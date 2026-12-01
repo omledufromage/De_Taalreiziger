@@ -6,7 +6,7 @@
 
 A text adventure for the terminal, in the style of a single-player MUD, written in Python. It is set in western and northwestern Faerûn after the War of the Silver Marches. Old allies no longer trust each other, and the player travels between the cities to help them work together again. To travel, trade, work and solve quests, the player has to read, understand and produce Dutch.
 
-- **Language:** standard Belgian Dutch, aimed at A2–B1, with some texts above and below that level. Informal Flemish speech (*ge/gij*, *'k*, *nen* …) appears only in what characters say, and the context always shows it is informal.
+- **Language:** standard Belgian Dutch, from A1 up to B2 and C1 where the situation calls for it, without overwhelming the player. Every quest shows its level. Informal Flemish speech (*ge/gij*, *'k*, *nen* …) appears only in what characters say, and the context always shows it is informal.
 - **World:** 2,849 rooms in 17 settlements and caravan stops (Waterdeep, Neverwinter, Luskan, Baldur's Gate, Silverymoon, Citadel Adbar …), connected by walking routes, caravans, coastal boats and hired horses. Some learning areas show everyday situations in present-day Belgium.
 - **Quests:** 76 quest modules in `game/quests/` and 14 story modules (the main campaign) in `game/story/`, plus paid jobs in three professions (koerier, handelaar, geleerde).
 
@@ -50,7 +50,7 @@ Commands are in Dutch. `help` lists the categories (`help verkennen`, `help reiz
 | `handboek` | Grammar help: `handboek lidwoorden`, `handboek woordvolgorde`, `handboek werkwoorden` |
 | `help` / `stop` | Help / quit (and save) |
 
-Some quests add their own actions (for example `quest plan` for the museum visit in Waterdeep). `quest lees` always shows the exact form. A first quest: in Waterdeep, type `quest route waar kan ik wachten`. Quest index lists where all 105 quest lines start, by city, with the person who gives each one and the command to take it.
+Some quests add their own actions (for example `quest plan` for the museum visit in Waterdeep). `quest lees` always shows the exact form. A first quest: in Waterdeep, type `quest route waar kan ik wachten`. The game has 105 quest lines; `quest aanbod` shows the ones you can take where you are.
 
 ## How the game teaches
 
@@ -70,11 +70,65 @@ If you find a mistake, type `meld fout` followed by what is wrong, in Dutch or E
 
 ## For developers
 
-Run the tests with:
+### Where things live
+
+| What | Where |
+| --- | --- |
+| Launcher (the player's entry point) | `terminal.py` |
+| Command handling, rooms, prompts, saves | `game/terminal.py` |
+| Player-facing Dutch of quests, story, language and engine modules: texts, accepted answers, feedback | `game/content/<kind>/<module>.json` (same name as the module); shared terminal text in `game/content/terminal.json` |
+| Money: prices, fares, wages, rewards | `game/data/economy.json`, by stable ID (design table: `docs/design/ECONOMY.md`) |
+| Quests (logic, IDs, stages) | `game/quests/` |
+| Main campaign and its consequences | `game/story/` |
+| Travel, money, inventory, careers, calendar, light | `game/engine/` |
+| Handbook, exercises, answer checks | `game/language/` |
+| Help pages (Dutch and English) | `game/help/commands/`, `game/help/creation/` |
+| Rooms, districts, residents | `game/data/regions/` (then run `python3 tools/build_world.py`, which rebuilds `game/data/world_export.json`) |
+| Items, fixed objects, doors, shops, transport | `game/data/items/`, `game/data/fixtures/`, `game/data/placements/`, `game/data/transport/` |
+| Archived browser client and old world generators | `legacy/` |
+
+Python modules keep logic, IDs, command words and save-state keys. Dutch text and amounts live only in the files above. `python3 tools/validate_content.py` checks the content keys, templates and economy references. `python3 tools/economy_report.py` lists every amount. Before changing anything in `game/`, read `docs/WORLD_BUILDING_AND_MODULES.md`; [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) has the file-level recipes.
+
+Never change a stable ID (room, item, NPC, quest) without saying so: saves and other content depend on them.
+
+### Tests
 
 ```bash
-python3 tools/run_tests.py
+python3 tools/run_tests.py            # all tests/test_*.py, in parallel
+python3 tools/run_tests.py museum     # only the tests whose name contains "museum"
+python3 tools/run_tests.py -j 1       # one at a time
 ```
+
+### Playing without touching your saves
+
+The game always writes to `saves/` next to the launcher it runs from. To test, use `tools/play.py`. It copies the game into `scratch/play-<name>-<date>/` and plays there:
+
+```bash
+python3 tools/play.py --name me --refresh --fresh --transcript create.txt \
+    -c nieuw -c Proef -c 1 -c mens -c onderzoeker -c kijk -c stop
+printf 'oost\nstop\n' | python3 tools/play.py --name me --slot Proef
+```
+
+`python3 tools/play.py --help` lists snapshots, restores and the other options.
+
+### Documents
+
+Binding for all contributors:
+
+- `LANGUAGE_LEARNING_CHARTER.md`: learning objectives, the quest design record, the Q1–Q7 quest gates, economy rules and quality gates.
+- [docs/WORLD_BUILDING_AND_MODULES.md](docs/WORLD_BUILDING_AND_MODULES.md): which module or data file owns each kind of change.
+- [docs/QUALITY_ASSURANCE.md](docs/QUALITY_ASSURANCE.md): the checks each feature needs.
+- [docs/POSTWAR_WORLD_REFERENCE.md](docs/POSTWAR_WORLD_REFERENCE.md), [docs/GEOGRAPHY_SOURCES.md](docs/GEOGRAPHY_SOURCES.md), [docs/ALPHA9_LORE_AND_CITY_FIRST_PLAN.md](docs/ALPHA9_LORE_AND_CITY_FIRST_PLAN.md): setting, geography and the city-first policy.
+- [docs/LANGUAGE_REFERENCES.md](docs/LANGUAGE_REFERENCES.md), [docs/A2_B1_LANGUAGE_PASS.md](docs/A2_B1_LANGUAGE_PASS.md): the references for levels, grammar and vocabulary.
+
+Working references:
+
+- [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md): placing objects, editing regions, transport, maps, help pages, save safety and what the terminal styling means.
+- [docs/QUEST_INDEX.md](docs/QUEST_INDEX.md): where every quest line starts.
+- [docs/design/ECONOMY.md](docs/design/ECONOMY.md): the economy table.
+- [docs/SILVER_MARCHES_CHECKPOINTS.md](docs/SILVER_MARCHES_CHECKPOINTS.md): the sequence of the main campaign.
+- [docs/TOLKIEN_SOURCE_POLICY.md](docs/TOLKIEN_SOURCE_POLICY.md): source policy for the Middle-earth learning area.
+- For players: `De_Taalreiziger_Quick_Start.txt`.
 
 ## Notice
 

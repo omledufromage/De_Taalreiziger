@@ -28,7 +28,8 @@
     "number": "pl",
     "countable": true,
     "pronoun": "ze",
-    "indef": "een paar leren laarzen"
+    "indef": "een paar leren laarzen",
+    "indef_number": "sg"
   },
   "koeriersjas": {
     "nl": "de blauwe koeriersjas",
@@ -39,7 +40,8 @@
     "rank": "medewerker",
     "description": "Op de blauwe jas staat een witte wegpaal geborduurd. Daaraan herken je een medewerker van het koeriersgilde.",
     "number": "sg",
-    "countable": true
+    "countable": true,
+    "pronoun": "hem"
   },
   "koerierslaarzen": {
     "nl": "de verstevigde koerierslaarzen",
@@ -51,7 +53,8 @@
     "number": "pl",
     "countable": true,
     "pronoun": "ze",
-    "indef": "een paar verstevigde koerierslaarzen"
+    "indef": "een paar verstevigde koerierslaarzen",
+    "indef_number": "sg"
   },
   "handelaarsvest": {
     "nl": "het groene handelaarsvest",
@@ -63,7 +66,8 @@
     "description": "Op het groene vest staat een gouden weegschaal geborduurd. Daaraan herken je een medewerker van het handelaarsgilde.",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "indef": "een groen handelaarsvest"
   },
   "handelaarsriem": {
     "nl": "de leren handelaarsriem",
@@ -97,7 +101,8 @@
     "rank": "vakkracht",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "indef": "een geborduurd geleerdenhemd"
   },
   "reismantel": {
     "nl": "de bruine reismantel",
@@ -146,7 +151,8 @@
     "number": "pl",
     "countable": true,
     "pronoun": "ze",
-    "indef": "een paar lage wandelschoenen"
+    "indef": "een paar lage wandelschoenen",
+    "indef_number": "sg"
   },
   "muts": {
     "nl": "de gebreide muts",

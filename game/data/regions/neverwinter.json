@@ -236,7 +236,7 @@
         "participle": "betaald"
       },
       "item": "item_fd_nw_market",
-      "npc": "Handelaar Noor",
+      "npc": "Handelaarster Noor",
       "intro": "Op deze markt kun je voedsel en een rugzak kopen. Een handelaar noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
       "focus": [
         {
@@ -256,7 +256,11 @@
       "npc_pronoun": "zij",
       "npc_short_name": "Noor",
       "npc_register": "je",
-      "npc_manner": "vriendelijk"
+      "npc_manner": "vriendelijk",
+      "npc_aliases": [
+        "handelaar",
+        "Handelaar Noor"
+      ]
     },
     {
       "id": "fd_nw_guild",

@@ -104,7 +104,8 @@
     "description": "Een fakkel brandt zes speluren. Als je ze dooft, kun je ze niet opnieuw aansteken.",
     "light_minutes": 360,
     "number": "sg",
-    "countable": true
+    "countable": true,
+    "pronoun": "ze"
   },
   "lantaarn": {
     "nl": "de lantaarn",
@@ -114,7 +115,8 @@
     "description": "Een gevulde lantaarn brandt 48 speluren. Je kunt ze doven om de resterende olie te bewaren.",
     "light_minutes": 2880,
     "number": "sg",
-    "countable": true
+    "countable": true,
+    "pronoun": "ze"
   },
   "lampolie": {
     "nl": "de lampolie",

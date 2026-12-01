@@ -185856,7 +185856,8 @@
         "slot": "voorwerp",
         "collectible": true,
         "number": "sg",
-        "countable": true
+        "countable": true,
+        "pronoun": "hem"
       },
       "npc": "",
       "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
@@ -189544,7 +189545,8 @@
         "slot": "voorwerp",
         "collectible": true,
         "number": "sg",
-        "countable": true
+        "countable": true,
+        "pronoun": "hem"
       },
       "npc": "Kobe Wouters",
       "intro": "Een bezoeker leest aandachtig een bronfragment. In de zaal over de jaren dertig tonen kranten hoe de spanningen opliepen.",
@@ -219284,7 +219286,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Handelaar Noor",
+      "npc": "Handelaarster Noor",
       "intro": "Op deze markt kun je voedsel en een rugzak kopen. Een handelaar noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
       "focus": [
         {
@@ -219304,7 +219306,11 @@
       "npc_pronoun": "zij",
       "npc_short_name": "Noor",
       "npc_register": "je",
-      "npc_manner": "vriendelijk"
+      "npc_manner": "vriendelijk",
+      "npc_aliases": [
+        "handelaar",
+        "Handelaar Noor"
+      ]
     },
     {
       "id": "fd_nw_guild",

@@ -4,8 +4,8 @@
     python3 tools/publish.py [--target public] [--dry-run]
 
 Copies the files of the current commit (`git ls-tree -r HEAD`, read with `git cat-file`; symlinks and
-submodules are skipped) that match ALLOW_LIST into the target, rewrites the README developer and history
-sections, writes a LICENSE, a public `.gitignore` and `.publish-commit` (the hash exported), runs a leak
+submodules are skipped) that match ALLOW_LIST into the target, rewrites the README (developer section: references to files that are
+not exported are removed; history section: replaced), writes a LICENSE, a public `.gitignore` and `.publish-commit` (the hash exported), runs a leak
 check (file names and contents), and removes from the target every file that is not part of the export.
 Kept in the target, never removed: the marker `.publish-target`, `.git` (folder, file or link) and every
 other top-level dotfile or dot-folder (`.github/` ...).
@@ -31,7 +31,7 @@ PUBLIC_GITIGNORE = 'saves/\nmeldingen/\n__pycache__/\n*.pyc\nscratch/\n.DS_Store
 
 # What goes public: tracked files whose path equals an entry, or lies under an entry ending in "/".
 # Everything else (.claude/, CLAUDE.md, NOTES.md, TODO.md, COORDINATION.md, REVIEWED.md, ROADMAP.md,
-# AGENTS.md, reviews/, quality/, docs/, WORK_*.md, V10_0_RELEASE_REPORT.md,
+# AGENTS.md, reviews/, quality/, most of docs/ (see ALLOW_LIST), WORK_*.md, V10_0_RELEASE_REPORT.md,
 # saves/, scratch/, public/ ...) stays private. EXCLUDE_ALWAYS wins over ALLOW_LIST.
 ALLOW_LIST = [
     'terminal.py',
@@ -42,15 +42,32 @@ ALLOW_LIST = [
     'LANGUAGE_LEARNING_CHARTER.md',
     'De_Taalreiziger_Quick_Start.txt',
     'legacy/',  # the game and tests read legacy/ (browser generator, Python legacy world data)
+    # developer documents: only these files of docs/ (docs/archive/, docs/local/, the FAERUN_*/LEGACY_*
+    # plans and docs/WORK_*.md stay private)
+    'docs/WORLD_BUILDING_AND_MODULES.md',
+    'docs/QUALITY_ASSURANCE.md',
+    'docs/POSTWAR_WORLD_REFERENCE.md',
+    'docs/GEOGRAPHY_SOURCES.md',
+    'docs/ALPHA9_LORE_AND_CITY_FIRST_PLAN.md',
+    'docs/LANGUAGE_REFERENCES.md',
+    'docs/A2_B1_LANGUAGE_PASS.md',
+    'docs/DEVELOPER_GUIDE.md',
+    'docs/QUEST_INDEX.md',
+    'docs/SILVER_MARCHES_CHECKPOINTS.md',
+    'docs/TOLKIEN_SOURCE_POLICY.md',
+    'docs/design/ECONOMY.md',
 ]
 EXCLUDE_ALWAYS = [
     '.claude/', 'CLAUDE.md', 'NOTES.md', 'TODO.md', 'COORDINATION.md', 'REVIEWED.md', 'ROADMAP.md',
-    'AGENTS.md', 'reviews/', 'quality/', 'docs/',
+    'AGENTS.md', 'reviews/', 'quality/',
     'V10_0_RELEASE_REPORT.md', 'saves/', 'scratch/', 'public/',
 ]
 EXCLUDE_GLOBS = ['WORK_*.md', '**/__pycache__/**', '**/*.pyc', '.gitignore']
 
-# Tests that check private documents or the quality registry; they cannot run in the public copy.
+# Tests that cannot run in the public copy because they still read a private file (checked with docs/
+# exported): release_consistency and postwar_cast need AGENTS.md; alpha8_104_rooms,
+# alpha9_major_cities_and_lore, quality_records and lore_validation_contracts need quality/reviews.json;
+# test_publish.py needs the project's git history.
 EXCLUDE_TESTS = [
     'tests/test_release_consistency.py',
     'tests/test_postwar_cast.py',
@@ -58,7 +75,6 @@ EXCLUDE_TESTS = [
     'tests/test_alpha9_major_cities_and_lore.py',
     'tests/test_quality_records.py',
     'tests/test_lore_validation_contracts.py',
-    'tests/audit_game.py',
     'tests/test_publish.py',
 ]
 
@@ -87,15 +103,6 @@ SECRET_PATTERNS = [
 ]
 NOREPLY_OK = '@users.noreply.' + 'github.com'
 EMAIL = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+')
-
-README_DEV_SECTION = """## For developers
-
-Run the tests with:
-
-```bash
-python3 tools/run_tests.py
-```
-"""
 
 README_HISTORY_SECTION = """## History
 
@@ -201,28 +208,135 @@ def uncommitted(root):
     return sorted(p for p in paths if _matches(p, ALLOW_LIST) and not _excluded(p))
 
 
+LINK = re.compile(r'\[([^\]]+)\]\(([^)\s]+)\)')
+REF_DEF = re.compile(r'^\s{0,3}\[[^\]]+\]:\s*(\S+)')           # [r]: docs/X.md
+CODE_SPAN = re.compile(r'`([^`]+)`')
+URL = re.compile(r'\b[a-z][a-z0-9+.-]*://\S+')
+FILE_SPAN = re.compile(r'^[\w./-]+\.(?:md|txt|py|json)$')   # `docs/X.md`, `AGENTS.md`, `quality/audit.py`
+CODE_WORD = re.compile(r'^[\w./-]+\.(?:md|py|json)$')           # in code blocks (`create.txt` is an example name)
+DIR_SPAN = re.compile(r'^[\w.-]+(?:/[\w.-]+)*/$')              # `quality/`, `game/data/regions/`
+BARE_PATH = re.compile(r'^[\w.-]+(?:/[\w.-]+)+/?$')            # a/b, a/b.md, a/b/ (needs a "/")
+PRIVATE_TOP = ('quality', 'reviews', 'scratch', 'saves', 'public', '.claude')
+FENCE = re.compile(r'^\s*(```|~~~)')
+LIST_ITEM = re.compile(r'^\s*(?:[-*+]|\d+[.)])\s')
+
+
+def _is_exported(ref, exported):
+    clean = ref.split('#')[0].split('?')[0]
+    return clean in exported or any(e.startswith(clean.rstrip('/') + '/') for e in exported)
+
+
+def _bare_paths(text):
+    """Paths written in plain text or a code block: words with a "/" that end in a known extension or start
+    with a private top-level folder, plus (code blocks) any `name.md|py|json` word."""
+    found = []
+    for word in re.split(r'\s+', URL.sub(' ', text)):
+        word = word.strip('()[]<>"\',;:!?')
+        if not word.endswith('/'):
+            word = word.rstrip('.')
+        if BARE_PATH.match(word) and (FILE_SPAN.match(word) or word.split('/')[0] in PRIVATE_TOP):
+            found.append(word)
+    return found
+
+
+def _refs(line, with_dirs):
+    """Repo paths a line refers to: relative markdown links, reference definitions, `file.ext` words inside code
+    spans (also spans with spaces: `python3 quality/audit.py`), `dir/` code spans (table rows only) and bare
+    paths in plain text. URLs and #anchors do not count."""
+    refs = [m.group(2) for m in LINK.finditer(line)
+            if not re.match(r'^[a-z]+:', m.group(2)) and not m.group(2).startswith('#')]
+    definition = REF_DEF.match(line)
+    if definition and not re.match(r'^[a-z]+:', definition.group(1)) and not definition.group(1).startswith('#'):
+        refs.append(definition.group(1).strip('<>'))
+    rest = LINK.sub('', line)
+    for span in CODE_SPAN.findall(rest):
+        for word in span.split():
+            if FILE_SPAN.match(word) or (with_dirs and DIR_SPAN.match(word)):
+                refs.append(word)
+    refs.extend(_bare_paths(CODE_SPAN.sub(' ', rest)))
+    return refs
+
+
+def _block_words(lines):
+    return [w for l in lines for w in re.split(r'\s+', l) if CODE_WORD.match(w)] + \
+        [w for l in lines for w in _bare_paths(l)]
+
+
+def _filter_dev_section(lines, exported):
+    """Developer section rules (headings and blank lines are kept):
+    1. a table row that refers to a path that is not exported is dropped (the `quality/` row);
+    2. a fenced code block (``` or ~~~) and an indented code line are dropped when a word in it names a file that
+       is not exported; a dropped block also takes the line before it that ends with ':' (the sentence that
+       introduces it). The line after it goes by rule 3;
+    3. any other line (list item or paragraph) is dropped when it has links, reference definitions, `file.ext`
+       references or bare paths and none of them is exported. A line that mixes exported and private references
+       stays (the private ones are unlinked later). A reference definition to a file that is not exported is dropped.
+    Afterwards runs of blank lines collapse to one."""
+    kept, i = [], 0
+    while i < len(lines):
+        line = lines[i]
+        fence = FENCE.match(line)
+        if fence:
+            mark = fence.group(1)
+            j = next((k for k in range(i + 1, len(lines)) if lines[k].lstrip().startswith(mark)), len(lines) - 1)
+            block = lines[i:j + 1]
+            if all(_is_exported(w, exported) for w in _block_words(block[1:-1])):
+                kept.extend(block)
+            else:
+                n = len(kept)
+                while n and not kept[n - 1].strip():
+                    n -= 1
+                if n and kept[n - 1].rstrip().endswith(':') and not kept[n - 1].startswith('#') \
+                        and not kept[n - 1].lstrip().startswith('|'):
+                    del kept[n - 1:]
+            i = j + 1
+            continue
+        i += 1
+        if not line.strip() or line.startswith('#'):
+            kept.append(line)
+        elif line.lstrip().startswith('|'):
+            if all(_is_exported(r, exported) for r in _refs(line, True)):
+                kept.append(line)
+        elif (line.startswith('    ') or line.startswith('\t')) and not LIST_ITEM.match(line):
+            if all(_is_exported(w, exported) for w in _block_words([line])):
+                kept.append(line)
+        else:
+            refs = _refs(line, False)
+            if not refs or any(_is_exported(r, exported) for r in refs):
+                kept.append(line)
+    result = []
+    for line in kept:
+        if not (line.strip() == '' and result and result[-1].strip() == ''):
+            result.append(line)
+    return result
+
+
+def _section(lines, title):
+    start = next((i for i, l in enumerate(lines) if l.strip() == title), None)
+    if start is None:
+        return None, None
+    end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('## ')), len(lines))
+    return start, end
+
+
 def rewrite_readme(text, exported):
-    """Replace the developer section and unlink references to files that are not exported."""
+    """Developer section: drop what refers only to private files. History section: replaced.
+    Everywhere: links to files that are not exported are unlinked."""
     lines = text.split('\n')
-    start = next((i for i, l in enumerate(lines) if l.strip() == '## For developers'), None)
+    start, end = _section(lines, '## For developers')
     if start is not None:
-        end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('## ')), len(lines))
-        lines[start:end] = README_DEV_SECTION.rstrip('\n').split('\n') + ['']
-    start = next((i for i, l in enumerate(lines) if l.strip() == '## History'), None)
+        lines[start:end] = _filter_dev_section(lines[start:end], exported)
+    start, end = _section(lines, '## History')
     if start is not None:
-        end = next((i for i in range(start + 1, len(lines)) if lines[i].startswith('## ')), len(lines))
         lines[start:end] = README_HISTORY_SECTION.rstrip('\n').split('\n') + ['']
     text = '\n'.join(lines)
 
     def unlink(match):
         label, href = match.group(1), match.group(2)
-        if re.match(r'^[a-z]+:', href) or href.startswith('#'):
-            return match.group(0)
-        clean = href.split('#')[0].split('?')[0]
-        if clean in exported or any(e.startswith(clean.rstrip('/') + '/') for e in exported):
+        if re.match(r'^[a-z]+:', href) or href.startswith('#') or _is_exported(href, exported):
             return match.group(0)
         return label
-    return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', unlink, text)
+    return LINK.sub(unlink, text)
 
 
 def build_export(root):

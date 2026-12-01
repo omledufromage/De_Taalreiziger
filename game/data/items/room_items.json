@@ -1001,7 +1001,8 @@
     "slot": "voorwerp",
     "collectible": true,
     "number": "sg",
-    "countable": true
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_2_4": {
     "nl": "het potlood",
@@ -1087,7 +1088,8 @@
     "slot": "voorwerp",
     "collectible": true,
     "number": "sg",
-    "countable": true
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r29_0_12": {
     "nl": "de kleine tekening",
