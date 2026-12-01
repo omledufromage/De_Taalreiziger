@@ -1,0 +1,1402 @@
+{
+  "area": {
+    "id": 40,
+    "name": "Triboar",
+    "level": "A1–B1",
+    "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+    "grammar": "begrijpen, vergelijken en verantwoord uitleggen",
+    "districts": [
+      "fd_tr_centrum",
+      "fd_tr_omgeving"
+    ],
+    "rooms": [
+      "fd_tr_r00",
+      "fd_tr_r01",
+      "fd_tr_r02",
+      "fd_tr_r03",
+      "fd_tr_r04",
+      "fd_tr_r05",
+      "fd_tr_r06",
+      "fd_tr_r07",
+      "fd_tr_r08",
+      "fd_tr_r09",
+      "fd_tr_r10",
+      "fd_tr_r11",
+      "fd_tr_r12",
+      "fd_tr_r13",
+      "fd_tr_r14",
+      "fd_tr_r15",
+      "fd_tr_r16",
+      "fd_tr_r17",
+      "fd_tr_r18",
+      "fd_tr_r19",
+      "fd_tr_r20",
+      "fd_tr_r21",
+      "fd_tr_r22",
+      "fd_tr_r23",
+      "fd_tr_r24",
+      "fd_tr_stop",
+      "medium_detail_question",
+      "medium_detail_question_source",
+      "medium_detail_trail_road",
+      "medium_detail_trail_cargo"
+    ],
+    "hub": "fd_tr_r02"
+  },
+  "districts": [
+    {
+      "id": "fd_tr_centrum",
+      "area": 40,
+      "name": "Het kruispunt",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_tr_r00",
+        "fd_tr_r01",
+        "fd_tr_r02",
+        "fd_tr_r03",
+        "fd_tr_r04",
+        "fd_tr_r05",
+        "fd_tr_r06",
+        "fd_tr_r07",
+        "fd_tr_r08",
+        "fd_tr_r09",
+        "fd_tr_r10",
+        "fd_tr_r11",
+        "fd_tr_r12",
+        "fd_tr_r13",
+        "fd_tr_r14",
+        "fd_tr_stop",
+        "medium_detail_question",
+        "medium_detail_question_source",
+        "medium_detail_trail_road",
+        "medium_detail_trail_cargo"
+      ],
+      "hub": "fd_tr_r02"
+    },
+    {
+      "id": "fd_tr_omgeving",
+      "area": 40,
+      "name": "De weiden en erven",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_tr_r15",
+        "fd_tr_r16",
+        "fd_tr_r17",
+        "fd_tr_r18",
+        "fd_tr_r19",
+        "fd_tr_r20",
+        "fd_tr_r21",
+        "fd_tr_r22",
+        "fd_tr_r23",
+        "fd_tr_r24"
+      ],
+      "hub": "fd_tr_r30"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_tr_r00",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 0,
+      "name": "De westelijke wagenpoort",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r00",
+      "npc": "",
+      "intro": "Voor de lage houten poort wachten twee wagens op toestemming om verder te rijden. Een houten bord geeft aan welke rijstrook voor geladen karren is bedoeld.",
+      "focus": [
+        {
+          "nl": "het rijstrookbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r05",
+        "oost": "fd_tr_r01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r01",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 1,
+      "name": "Het plein met de waterpomp",
+      "level": "A1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r01",
+      "npc": "",
+      "intro": "Midden op het plein staat een waterpomp waar bewoners hun kruiken vullen. Een natte cirkel van stenen laat zien waar je veilig kunt wachten zonder de paarden te hinderen.",
+      "focus": [
+        {
+          "nl": "de waterpomp",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r06",
+        "west": "fd_tr_r00",
+        "oost": "fd_tr_r02"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r02",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 2,
+      "name": "De noordelijke stadspoort",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r02",
+      "npc": "Poortwachter Bram",
+      "intro": "Bij de noordelijke poort komen reizigers van de Lange Weg de stad binnen. Een groot wegwijzerbord maakt onderscheid tussen de weg naar Longsaddle en de route door het centrum.",
+      "focus": [
+        {
+          "nl": "het wegwijzerbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r07",
+        "west": "fd_tr_r01",
+        "oost": "fd_tr_r03",
+        "noord": "fd_tr_stop"
+      },
+      "quests": [],
+      "dialogue": "Goedendag. Wil je naar de markt of zoek je de weg naar Longsaddle?",
+      "feature": null,
+      "npc_description": "Bram is een oudere poortwachter met een brede sjaal en een zorgvuldig bijgehouden schrift. Hij wijst eerst op het juiste bord voordat hij iemand de route uitlegt."
+    },
+    {
+      "id": "fd_tr_r03",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 3,
+      "name": "De stalstraat",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r03",
+      "npc": "",
+      "intro": "De geur van hooi hangt tussen de lage werkhuizen. Aan een deur hangt een bord waarop staat dat zieke dieren eerst door een dierenarts moeten worden onderzocht.",
+      "focus": [
+        {
+          "nl": "het stalbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r08",
+        "west": "fd_tr_r02",
+        "oost": "fd_tr_r04",
+        "noord": "medium_detail_question"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r04",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 4,
+      "name": "Het overdekte laadperron",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r04",
+      "npc": "",
+      "intro": "Onder een breed afdak staan kisten op houten blokken. De voorman heeft een overzicht opgehangen waarop staat welke lading vandaag nog mag vertrekken.",
+      "focus": [
+        {
+          "nl": "het laadoverzicht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r09",
+        "west": "fd_tr_r03"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r05",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 5,
+      "name": "De werkplaats voor tuigen",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r05",
+      "npc": "",
+      "intro": "Een vakvrouw herstelt een leren riem van een paardentuig. Op een werkbank liggen drie gespen naast een voorbeeld van een correcte sluiting.",
+      "focus": [
+        {
+          "nl": "de gesp",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r00",
+        "zuid": "fd_tr_r10",
+        "oost": "fd_tr_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r06",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 6,
+      "name": "Het wachthuis van de weg",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r06",
+      "npc": "",
+      "intro": "Binnen het wachthuis worden meldingen over kapotte wielen verzameld. Een kaart op de muur toont de plaatsen waar reizigers hulp kunnen vragen.",
+      "focus": [
+        {
+          "nl": "de wegenkaart",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r01",
+        "zuid": "fd_tr_r11",
+        "west": "fd_tr_r05",
+        "oost": "fd_tr_r07"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r07",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 7,
+      "name": "De open veemarkt",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r07",
+      "npc": "Marktvrouw Cato",
+      "intro": "Handelaars vergelijken de leeftijd en conditie van de dieren voordat ze een bod uitbrengen. Een prijslijst hangt aan de omheining en vermeldt duidelijk dat verzorging niet inbegrepen is. Bij de kraam van Cato ligt een groene doek naast de manden.",
+      "focus": [
+        {
+          "nl": "de prijslijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r02",
+        "zuid": "fd_tr_r12",
+        "west": "fd_tr_r06",
+        "oost": "fd_tr_r08"
+      },
+      "quests": [],
+      "dialogue": "Op het bord staan de prijzen. Wil je de hoeveelheid en de prijs vergelijken?",
+      "feature": null,
+      "npc_description": "Cato is een halfelf met een blauwe schort. Ze schrijft de prijs in krijt op de plank, veegt één cijfer weg en legt uit waarom het bedrag verandert.",
+      "npc_ancestry": "halfelf"
+    },
+    {
+      "id": "fd_tr_r08",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 8,
+      "name": "Het koerierskantoor",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r08",
+      "npc": "Koerier Elias",
+      "intro": "Achter een smalle balie worden brieven op bestemming gesorteerd. Een medewerker vraagt reizigers om de naam van de ontvanger en het juiste afleveradres te controleren.",
+      "focus": [
+        {
+          "nl": "het adresregister",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r03",
+        "zuid": "fd_tr_r13",
+        "west": "fd_tr_r07",
+        "oost": "fd_tr_r09"
+      },
+      "quests": [],
+      "dialogue": "Lees de opdracht aandachtig: voor wie is de brief bestemd?",
+      "feature": null,
+      "npc_description": "Elias heeft een versleten leren tas en schrijft adressen heel precies over. Bij twijfel laat hij de klant de naam hardop herhalen."
+    },
+    {
+      "id": "fd_tr_r09",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 9,
+      "name": "De herberg aan het kruispunt",
+      "level": "A1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r09",
+      "npc": "",
+      "intro": "Reizigers hangen hun natte jassen bij de ingang. Naast de haard ligt een lijst met de kamers die vanavond nog beschikbaar zijn.",
+      "focus": [
+        {
+          "nl": "de kamerlijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r04",
+        "zuid": "fd_tr_r14",
+        "west": "fd_tr_r08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r10",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 10,
+      "name": "De bakkerij bij het spoor",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r10",
+      "npc": "",
+      "intro": "Uit de oven komt de geur van vers brood. De bakker heeft een kort bericht op de deur geplakt: grote bestellingen moeten een dag vooraf worden doorgegeven.",
+      "focus": [
+        {
+          "nl": "het bestelbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r05",
+        "zuid": "fd_tr_r15",
+        "oost": "fd_tr_r11"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r11",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 11,
+      "name": "De smidse van het oosten",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r11",
+      "npc": "",
+      "intro": "Bij het vuur controleert een smid de rand van een beschadigd wagenwiel. Hij legt het wiel apart, zodat niemand het per ongeluk weer gebruikt.",
+      "focus": [
+        {
+          "nl": "het wagenwiel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r06",
+        "zuid": "fd_tr_r16",
+        "west": "fd_tr_r10",
+        "oost": "fd_tr_r12"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r12",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 12,
+      "name": "Het bureau voor vermiste bagage",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r12",
+      "npc": "Onderzoekster Hanne",
+      "intro": "Op de tafel van de onderzoeker liggen beschrijvingen van koffers en pakketten. Een aantekenboek houdt bij wie een vermissing heeft gemeld en op welk tijdstip.",
+      "focus": [
+        {
+          "nl": "het meldingsboek",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r07",
+        "zuid": "fd_tr_r17",
+        "west": "fd_tr_r11",
+        "oost": "fd_tr_r13",
+        "naar de registratieruimte": "fd_tr_r16",
+        "naar de wachtruimte van de getuige": "fd_tr_r18"
+      },
+      "quests": [],
+      "dialogue": "Een transportkist is verdwenen. Kun jij de verklaringen en het register vergelijken?",
+      "feature": null,
+      "npc_description": "Hanne draagt een donker vest en bewaart de meldingsformulieren in aparte mappen. Ze stelt rustige, gerichte vragen en schrijft tijdstippen meteen op."
+    },
+    {
+      "id": "fd_tr_r13",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 13,
+      "name": "Het schriftlokaal",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r13",
+      "npc": "",
+      "intro": "Een schrijver helpt bezoekers een duidelijke boodschap op te stellen. Aan de wand hangt een voorbeeld waarin afzender, bestemming en datum goed van elkaar zijn gescheiden.",
+      "focus": [
+        {
+          "nl": "het schrijfvoorbeeld",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r08",
+        "zuid": "fd_tr_r18",
+        "west": "fd_tr_r12",
+        "oost": "fd_tr_r14"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r14",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 14,
+      "name": "Het huis van de wagenmaker",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r14",
+      "npc": "",
+      "intro": "De wagenmaker laat een gebroken as zien en legt uit waarom een nieuwe houten verbinding tijd nodig heeft om te drogen. Op de werkbank staat een klok voor de levertermijnen.",
+      "focus": [
+        {
+          "nl": "de levertijdklok",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r09",
+        "zuid": "fd_tr_r19",
+        "west": "fd_tr_r13"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r15",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 15,
+      "name": "De paardenweide aan de rand",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r15",
+      "npc": "",
+      "intro": "Een rij jonge bomen scheidt de open weide van de handelsweg. Op het hek staat dat bezoekers geen dieren mogen voeren zonder toestemming.",
+      "focus": [
+        {
+          "nl": "het hekbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r10",
+        "zuid": "fd_tr_r20",
+        "oost": "fd_tr_r16"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_tr_r16",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 16,
+      "name": "De registratieruimte",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r16",
+      "npc": "Archivaris Koen",
+      "intro": "Een lijst beschrijft welke karavaan op maandag vertrok en welke lading later werd overgeladen. De aantekeningen lijken netjes, maar één aankomsttijd is met andere inkt geschreven.",
+      "focus": [
+        {
+          "nl": "het vertrekregister",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r11",
+        "zuid": "fd_tr_r21",
+        "west": "fd_tr_r15",
+        "oost": "fd_tr_r17",
+        "terug naar het bureau voor vermiste bagage": "fd_tr_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar het vertrek. Ik heb de tijden in het register genoteerd.",
+      "feature": null,
+      "npc_description": "Koen is een stille man met een net hemd en inkt aan zijn vingers. Hij controleert het vertrekregister regel voor regel en legt afwijkingen apart."
+    },
+    {
+      "id": "fd_tr_r17",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 17,
+      "name": "Het kleine posthuis",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r17",
+      "npc": "",
+      "intro": "In een houten kast liggen onbeantwoorde berichten. Een rode markering geeft aan welke brieven dringend zijn en welke op een volgende karavaan kunnen wachten.",
+      "focus": [
+        {
+          "nl": "de brievenkast",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r12",
+        "zuid": "fd_tr_r22",
+        "west": "fd_tr_r16",
+        "oost": "fd_tr_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r18",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 18,
+      "name": "De wachtruimte van de getuige",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r18",
+      "npc": "Reizigster Linde",
+      "intro": "Een reiziger zit bij het raam en houdt zijn handschoenen in zijn schoot. Op de tafel ligt een notitie over de laatste waarneming van een verdwenen kist.",
+      "focus": [
+        {
+          "nl": "de getuigenverklaring",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r13",
+        "zuid": "fd_tr_r23",
+        "west": "fd_tr_r17",
+        "oost": "fd_tr_r19",
+        "terug naar het bureau voor vermiste bagage": "fd_tr_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag gerust naar de kist. Ik zag meer dan één wagen vertrekken.",
+      "feature": null,
+      "npc_description": "Linde heeft een groene jas en modder op haar schoenen. Ze keek vanaf de wachtruimte uit op het laadperron en vertelt zorgvuldig wat ze zelf zag."
+    },
+    {
+      "id": "fd_tr_r19",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 19,
+      "name": "Het erf met hooibalen",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r19",
+      "npc": "",
+      "intro": "Op het erf worden hooibalen onder een zeil gelegd. Een boer meet de afstand tussen de stapels, zodat een wagen er veilig tussendoor kan rijden.",
+      "focus": [
+        {
+          "nl": "het zeil",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r14",
+        "zuid": "fd_tr_r24",
+        "west": "fd_tr_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r20",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 20,
+      "name": "Het oude kruispunt",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r20",
+      "npc": "",
+      "intro": "Hier komen twee onverharde paden samen. Op een paal wijzen aparte pijlen naar de boerderijen, het bos en de plaats waar je een gids kunt vinden.",
+      "focus": [
+        {
+          "nl": "de wegpaal",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r15",
+        "oost": "fd_tr_r21"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_tr_r21",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 21,
+      "name": "De boomgaard aan de zuidkant",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r21",
+      "npc": "",
+      "intro": "In de boomgaard worden gevallen appels in een mand verzameld. Een bord legt uit dat alleen rijp fruit voor de verkoop geschikt is; beschadigde appels gaan naar de dieren.",
+      "focus": [
+        {
+          "nl": "de fruitmand",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r16",
+        "west": "fd_tr_r20",
+        "oost": "fd_tr_r22"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_tr_r22",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 22,
+      "name": "De droge greppel",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r22",
+      "npc": "",
+      "intro": "Langs de weg loopt een ondiepe greppel die het regenwater van de velden moet afvoeren. Een nieuwe houten plank markeert de plaats waar je veilig kunt oversteken.",
+      "focus": [
+        {
+          "nl": "de oversteekplank",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r17",
+        "west": "fd_tr_r21",
+        "oost": "fd_tr_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_tr_r23",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 23,
+      "name": "De molen op de heuvel",
+      "level": "B1",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r23",
+      "npc": "",
+      "intro": "De molenaar onderzoekt een versleten tandwiel en maakt aantekeningen over de benodigde onderdelen. Een klein raam biedt uitzicht op de wagens die het kruispunt naderen.",
+      "focus": [
+        {
+          "nl": "het tandwiel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r18",
+        "west": "fd_tr_r22",
+        "oost": "fd_tr_r24"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_tr_r24",
+      "area": 40,
+      "district": "fd_tr_omgeving",
+      "pos": 24,
+      "name": "De zuidelijke rustweide",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_tr_r24",
+      "npc": "",
+      "intro": "Onder een rij wilgen staat een drinkbak voor paarden. Een duidelijk opschrift vraagt koetsiers de dieren na het drinken voldoende rust te geven.",
+      "focus": [
+        {
+          "nl": "de drinkbak",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_tr_r19",
+        "west": "fd_tr_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_tr_stop",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 25,
+      "name": "De karavaanhalte van Triboar",
+      "level": "A2",
+      "theme": "Reizen, verkeersinformatie, veehandel en routekeuzes",
+      "grammar": "reistijden, voorwaarden en routes lezen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "reizen",
+        "present": "reis",
+        "past": "reisde",
+        "participle": "gereisd"
+      },
+      "item": "item_fd_tr_stop",
+      "npc": "Voerman Arend",
+      "intro": "Bij het vertrekpunt worden reizigers over drie richtingen verdeeld: de Lange Weg naar het noorden, de route naar Amphail in het zuiden en de Evermoorweg naar het oosten. De dienstregeling is een spelafspraak, geen historische reistijd.",
+      "focus": [
+        {
+          "nl": "het vertrekbord",
+          "en": "departure board"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_tr_r02",
+        "lange weg naar amphail": "walk_cross_tr",
+        "lange weg naar longsaddle": "walk_fields_sch",
+        "evermoorweg naar yartar": "walk_river_trail"
+      },
+      "quests": [],
+      "dialogue": "De karavaan gaat alleen naar plaatsen die op het routebord staan.",
+      "feature": null,
+      "npc_description": "Arend is een rustige koetsier met stevige leren handschoenen. Hij leest de dienstregeling voor en controleert of elke reiziger de juiste bestemming heeft begrepen.",
+      "walk_minutes": {
+        "lange weg naar amphail": 60,
+        "lange weg naar longsaddle": 40,
+        "evermoorweg naar yartar": 40
+      }
+    },
+    {
+      "id": "medium_detail_question",
+      "name": "Het reizigersloket bij de stalstraat",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 26,
+      "level": "B1",
+      "theme": "De vraag die de getuige helpt",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de getuigenmelding",
+          "en": "witness report"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_question",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Vanuit het loket zie je de toegang tot de stalstraat. De getuigenmelding is aan één zijde van het venster opgeplakt.",
+      "exits": {
+        "zuid": "fd_tr_r03",
+        "oost": "medium_detail_question_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_question_source",
+      "name": "De herleesnis",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 27,
+      "level": "B1",
+      "theme": "De vraag die de getuige helpt",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het vervolgblad",
+          "en": "follow-up sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_question_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast een kleine olielamp ligt een blad met meerdere vervolgvragen. Het blad kan op de vensterbank worden gelegd om het beter te zien.",
+      "exits": {
+        "west": "medium_detail_question",
+        "noord": "medium_detail_trail_road",
+        "zuid": "medium_detail_trail_cargo"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_trail_road",
+      "name": "De wegwijzernis aan de stalstraat",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 28,
+      "level": "B1",
+      "theme": "Een getuigenvraag opvolgen",
+      "grammar": "een waarneming controleren",
+      "words": [
+        {
+          "nl": "het routeblad",
+          "en": "route sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_medium_detail_trail_road",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een smalle pijl wijst langs een getekende greppel. Naast de pijl is een droog vak vrijgehouden voor actuele routebladen.",
+      "exits": {
+        "zuid": "medium_detail_question_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_trail_cargo",
+      "name": "De laadsteun bij het reizigersloket",
+      "area": 40,
+      "district": "fd_tr_centrum",
+      "pos": 29,
+      "level": "B1",
+      "theme": "Een getuigenvraag opvolgen",
+      "grammar": "een waarneming controleren",
+      "words": [
+        {
+          "nl": "de vatenlijst",
+          "en": "barrel manifest"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_medium_detail_trail_cargo",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan twee houten steunen zie je kringen waar vaten hebben gestaan. De vatenlijst hangt naast een lege plek.",
+      "exits": {
+        "noord": "medium_detail_question_source"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

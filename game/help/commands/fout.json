@@ -1,0 +1,60 @@
+{
+  "title": [
+    "FOUTEN MELDEN",
+    "REPORTING MISTAKES"
+  ],
+  "entries": [
+    [
+      "meld fout <tekst>",
+      "Meld een fout in het spel. Schrijf in het Nederlands of het Engels wat er fout is.",
+      "Report a mistake in the game. Write in Dutch or English what is wrong."
+    ],
+    [
+      "fout <tekst>",
+      "Korte vorm van meld fout.",
+      "Short form of meld fout."
+    ],
+    [
+      "report <tekst>",
+      "Engelse vorm van meld fout.",
+      "English form of meld fout."
+    ],
+    [
+      "meldingen",
+      "Bekijk je laatste meldingen en waar het bestand staat. Ook: reports.",
+      "See your latest reports and where the file is. Also: reports."
+    ],
+    [
+      "meldingen naam <bijnaam>",
+      "Kies een bijnaam voor je nieuwe meldingen. Typ meldingen naam wis om hem weg te halen.",
+      "Choose a nickname for your new reports. Type meldingen naam wis to remove it."
+    ]
+  ],
+  "notes": [
+    [
+      "Het Nederlands in dit spel is nagekeken door AI, niet door een moedertaalspreker. Meld dus elke fout die je ziet: een woord, de of het, een onduidelijke opdracht, een goed antwoord dat niet wordt aanvaard, een uitgang of een prijs die niet klopt.",
+      "The Dutch in this game was checked by AI, not by a native speaker. So report every mistake you see: a word, de or het, an unclear instruction, a correct answer that is not accepted, an exit or a price that is wrong."
+    ],
+    [
+      "In een melding staan de plek waar je bent, je quest, de laatste regels op het scherm en je laatste commando’s. Daarin kan ook staan wat je in een oefening hebt getypt, of de naam van je personage. Lees het bestand dus voor je het verstuurt.",
+      "A report contains the place where you are, your quest, the last lines on screen and your last commands. These can include what you typed in an exercise, or your character’s name. So read the file before you send it."
+    ],
+    [
+      "Het spel verstuurt niets. De meldingen staan in meldingen/fouten.jsonl. Typ meldingen om het volledige pad te zien en stuur het bestand per mail of via chat naar Marcio.",
+      "The game sends nothing. The reports are in meldingen/fouten.jsonl. Type meldingen to see the full path and send the file to Marcio by mail or chat."
+    ],
+    [
+      "Bij elke melding staat een anoniem nummer dat bij deze computer hoort. Een bijnaam is niet verplicht. Als je er een kiest, gaat die mee met het bestand.",
+      "Every report carries an anonymous number that belongs to this computer. A nickname is optional. If you choose one, it travels with the file."
+    ],
+    [
+      "Tijdens een oefening of een vraag telt het woord fout als je antwoord. Meld de fout pas na de oefening: de vraag staat dan nog in de melding.",
+      "During an exercise or a question, the word fout counts as your answer. Report the mistake after the exercise: the question will still be in the report."
+    ]
+  ],
+  "related": [
+    "help",
+    "quest",
+    "oefen"
+  ]
+}

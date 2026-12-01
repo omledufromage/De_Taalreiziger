@@ -1,0 +1,59 @@
+{
+  "module": "adbar_residents",
+  "title": "Een kar voor de woonhal",
+  "texts": {
+    "city": "Citadel Adbar",
+    "stages_1_title": "De deur voor de kar",
+    "stages_1_goal": "Elke wil weten welke deur ze met de kar moet nemen.",
+    "stages_1_prompt": "Kies de deur. Typ quest antwoord <brede deur/kleine deur>.",
+    "stages_1_followup": "Loop vanuit het loket west en dan zuid naar het ontvangstpunt.",
+    "stages_1_location": "Het dienstloket bij de gieterij",
+    "stages_2_title": "Waar wachten de dozen?",
+    "stages_2_goal": "Mette moet inschrijven waar beide gesloten dozen na aankomst mogen wachten.",
+    "stages_2_prompt": "Geef de plek en het totale gewicht. Typ quest antwoord <tafel/rek> <gewicht>.",
+    "stages_2_followup": "Ga naar het oosten om het bericht voor de bewoners af te spreken.",
+    "stages_2_location": "Het ontvangstpunt van de woonhal",
+    "stages_3_title": "Een doorgang die vrij blijft",
+    "stages_3_goal": "Elsa wil een bericht dat bewoners en leveranciers ook na het uitladen kunnen volgen.",
+    "stages_3_prompt": "Geef de deur die vrij blijft voor voetgangers en de plek van de lege kar. Typ quest antwoord <kleine/brede deur> <naast het rek/voor de deur>.",
+    "stages_3_followup": "Ga oost door de stille galerij, dan zuid, oost en noord naar de eetzaal.",
+    "stages_3_location": "Het bord van de woonhal",
+    "stages_3_self_check": "Schrijf twee zinnen voor een leverancier. Gebruik “tot” en “na”. Zelfcheck: “Gebruik de brede deur tot de kar is uitgeladen. Zet de lege kar na het uitladen naast het rek.”",
+    "stages_sources_1_text": "Elke: “Ik breng een kar met twee dozen naar de woonhal.”",
+    "1_sources_2_text": "Woonhal: met een kar naar de brede deur. Te voet naar de kleine deur.",
+    "1_sources_2_location": "de bezoekersgalerij, ten westen van het loket",
+    "2_sources_1_text": "De tafel is vrij tot 16 uur. Daarna staat er eten op. Het rek blijft vrij voor dozen tot samen vijftien kilo.",
+    "stages_sources_2_text": "De kar komt om 16 uur aan. De eerste doos weegt vijf kilo, de tweede zeven kilo.",
+    "stages_sources_2_location": "de levernis, ten zuiden van het ontvangstpunt",
+    "3_sources_1_text": "Aantekening van Drorn Waranvil: “Gebruik de brede deur voor de kar tot die is uitgeladen. De kleine deur blijft vrij voor bewoners die te voet gaan.”",
+    "3_sources_2_text": "Melding van de bewoners: na het uitladen mag de kar niet voor een deur blijven staan. Zet de lege kar naast het rek. De stille gang blijft vrij.",
+    "3_sources_2_location": "de stille galerij, ten oosten van het bewonersbord"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "brede deur",
+      "de brede deur",
+      "door de brede deur"
+    ],
+    "stages_2_answers": [
+      "rek 12",
+      "rek 12 kilo",
+      "rek twaalf kilo",
+      "het rek 12 kilo",
+      "rek twaalf"
+    ],
+    "stages_3_answers": [
+      "kleine deur naast het rek",
+      "de kleine deur naast het rek",
+      "kleine deur kar naast het rek"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Lees op de wegwijzer welke deur voor een kar bedoeld is.",
+    "stages_1_result": "Elke noteert de brede deur als ingang voor de kar.",
+    "stages_2_feedback": "Tel beide gewichten op. Controleer welke plek om 16 uur vrij blijft en wat daar past.",
+    "stages_2_result": "Mette reserveert het rek voor de twee dozen. Samen wegen ze twaalf kilo.",
+    "stages_3_feedback": "Lees de twee momenten apart. Welke deur gebruiken voetgangers? Waar mag de kar na het uitladen blijven staan?",
+    "stages_3_result": "Elsa hangt het bericht op. De kleine deur blijft vrij voor voetgangers. Na het uitladen staat de kar naast het rek."
+  }
+}

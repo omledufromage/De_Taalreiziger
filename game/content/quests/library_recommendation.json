@@ -1,0 +1,38 @@
+{
+  "module": "library_recommendation",
+  "quest_id": "library:reading_advice",
+  "title": "Een boek voor de leeskring",
+  "level": "B1",
+  "texts": {
+    "perform_print": "Noor hangt de leestip op. Je krijgt {REWARD} koperstukken.",
+    "brief": "Noor: “Onze leeskring wil praten over buren die samen iets oplossen. Het verhaal mag spannend zijn, zolang het goed afloopt.”",
+    "summaries": "FICTIEVE VERHALEN — LEESFRAGMENTEN\n1. Licht op de trap. Als het licht uitvalt, zoeken twee buren samen naar de oorzaak. Ze herstellen de lamp en spreken af elkaar vaker te helpen.\n2. Een brief onder de deur. Lina wil haar buur om hulp vragen, maar schuift haar brief te laat onder zijn deur. Hij is al verhuisd en ze komt nooit te weten waarom.\n3. De pomp op het plein. De buren krijgen de oude pomp samen weer aan de praat. Een dag later blijkt het water onbruikbaar en het plein sluit.",
+    "model": "Ik raad Licht op de trap aan, omdat de buren samen naar de oorzaak zoeken en de lamp herstellen. Het verhaal loopt dus goed af.",
+    "progress_return": "[advies besproken]",
+    "progress_return_2": "[leeswens en verhaal vergelijken]",
+    "perform_print_2": "De leestip hangt op in de bibliotheek. Typ onderzoek leesadvies.",
+    "perform_print_3": "Help Noor een boek kiezen. Praat met Noor over leeskring en onderzoek de leesfragmenten in de zaal ten zuiden van de bibliotheek.",
+    "perform_print_4": "Geef bij Noor het nummer of de titel en de gebeurtenis die het einde bepaalt. Typ quest raad <nummer of titel> <herstel/verhuizing/sluiting>.",
+    "perform_print_5": "Bespreek je leestip met Noor in de bibliotheek.",
+    "observe_print": "Op het bord is nog plaats voor een leestip.",
+    "perform_print_6": "Lees de fragmenten en vraag Noor wat de leeskring wil.",
+    "perform_print_7": "Gebruik quest lees, quest raad of quest inleveren.",
+    "perform_print_8": "Formuleer eventueel zelf een advies met “omdat” en vergelijk het met het voorbeeld. Komt de samenwerking én de afloop aan bod?",
+    "perform_print_9": "Kijk opnieuw wie samenwerkt en hoe het verhaal uiteindelijk afloopt.",
+    "perform_print_10": "Bespreek eerst een passend advies met Noor.",
+    "perform_assessment_limits": "Vaste keuze; het eigen advies is een zelfcheck.",
+    "perform_print_12_message": "Voorbeeld: {MODEL} Typ quest inleveren om de leestip te publiceren."
+  },
+  "answers": {
+    "main": [
+      "1 herstel",
+      "1 lamp",
+      "licht op de trap herstel",
+      "licht op de trap lamp"
+    ]
+  },
+  "feedback": {
+    "perform_result": "verhaal en ondersteunende gebeurtenis gekozen"
+  },
+  "reward": "economy:quest.library_recommendation"
+}

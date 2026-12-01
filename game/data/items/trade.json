@@ -1,0 +1,129 @@
+{
+  "brood": {
+    "nl": "het brood",
+    "price": "economy:brood",
+    "buyback": "economy:brood",
+    "type": "food",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
+  },
+  "appel": {
+    "nl": "de appel",
+    "price": "economy:appel",
+    "buyback": "economy:appel",
+    "type": "food",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
+  },
+  "water": {
+    "nl": "het drinkwater",
+    "price": "economy:water",
+    "buyback": "economy:water",
+    "type": "water",
+    "number": "sg",
+    "countable": false,
+    "pronoun": "het",
+    "indef": "een portie drinkwater"
+  },
+  "rugzak": {
+    "nl": "de rugzak",
+    "price": "economy:rugzak",
+    "buyback": "economy:rugzak",
+    "type": "container",
+    "capacity": 12,
+    "description": "Een rugzak waarin je spullen kunt meenemen.",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
+  },
+  "katoenen doek": {
+    "nl": "de katoenen doek",
+    "price": "economy:katoenen doek",
+    "buyback": "economy:katoenen doek",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
+  },
+  "zeildoek": {
+    "nl": "het zeildoek",
+    "price": "economy:zeildoek",
+    "buyback": "economy:zeildoek",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
+  },
+  "groentesoep": {
+    "nl": "de groentesoep",
+    "price": "economy:groentesoep",
+    "buyback": "economy:groentesoep",
+    "type": "prepared_food",
+    "relief": 30,
+    "number": "sg",
+    "countable": false,
+    "pronoun": "ze",
+    "indef": "een portie groentesoep"
+  },
+  "gerstpap": {
+    "nl": "de gerstpap",
+    "price": "economy:gerstpap",
+    "buyback": "economy:gerstpap",
+    "type": "prepared_food",
+    "relief": 35,
+    "number": "sg",
+    "countable": false,
+    "pronoun": "ze",
+    "indef": "een portie gerstpap"
+  },
+  "oude_munt": {
+    "nl": "de oude munt",
+    "buyback": "economy:oude_munt",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
+  },
+  "sleutelring": {
+    "nl": "de sleutelring",
+    "en": "key ring",
+    "description": "Een metalen ring waaraan je sleutels kunt hangen. Je kunt een sleutel gebruiken terwijl die aan de ring hangt.",
+    "price": "economy:sleutelring",
+    "buyback": "economy:sleutelring",
+    "type": "container",
+    "capacity": 12,
+    "accepts": "key",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
+  },
+  "fakkel": {
+    "nl": "de fakkel",
+    "en": "torch",
+    "price": "economy:fakkel",
+    "buyback": "economy:fakkel",
+    "description": "Een fakkel brandt zes speluren. Als je ze dooft, kun je ze niet opnieuw aansteken.",
+    "light_minutes": 360,
+    "number": "sg",
+    "countable": true
+  },
+  "lantaarn": {
+    "nl": "de lantaarn",
+    "en": "lantern",
+    "price": "economy:lantaarn",
+    "buyback": "economy:lantaarn",
+    "description": "Een gevulde lantaarn brandt 48 speluren. Je kunt ze doven om de resterende olie te bewaren.",
+    "light_minutes": 2880,
+    "number": "sg",
+    "countable": true
+  },
+  "lampolie": {
+    "nl": "de lampolie",
+    "en": "lamp oil",
+    "price": "economy:lampolie",
+    "buyback": "economy:lampolie",
+    "description": "Met een flesje vul je een lege lantaarn.",
+    "number": "sg",
+    "countable": false,
+    "pronoun": "ze"
+  }
+}

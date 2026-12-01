@@ -1,0 +1,37 @@
+{
+  "title": [
+    "MAKEN",
+    "CRAFTING"
+  ],
+  "intro": [
+    "Aan de werkpost kun je werken aan een recept uit een aangenomen maakopdracht.",
+    "At the workpost you can work on a recipe from an accepted crafting assignment."
+  ],
+  "entries": [
+    [
+      "maak",
+      "Lees het recept en de aanwijzingen.",
+      "Read the recipe and instructions."
+    ],
+    [
+      "maak <keuzes>",
+      "Kies materialen of stappen volgens het recept.",
+      "Choose the materials or steps using the recipe."
+    ]
+  ],
+  "notes": [
+    [
+      "Voorbeeld voor de verzendkoker: maak linnen was buiten.",
+      "Example for the dispatch tube: maak linnen was buiten."
+    ],
+    [
+      "Lees de bronnen eerst. Gebruik quest inleveren wanneer het werk klaar is.",
+      "Read the sources first. Use quest inleveren to hand in the completed work."
+    ]
+  ],
+  "related": [
+    "quest",
+    "loopbaan",
+    "inventaris"
+  ]
+}

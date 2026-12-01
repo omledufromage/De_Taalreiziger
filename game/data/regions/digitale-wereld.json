@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 14,
+    "name": "Digitale Wereld",
+    "level": "A2",
+    "theme": "Telefoon, internet en privacy",
+    "grammar": "scheidbare werkwoorden; perfectum",
+    "districts": [
+      "d14_0",
+      "d14_1",
+      "d14_2",
+      "d14_3"
+    ],
+    "rooms": [
+      "r14_0_0",
+      "r14_0_1",
+      "r14_0_2",
+      "r14_0_3",
+      "r14_0_4",
+      "r14_0_5",
+      "r14_0_6",
+      "r14_0_7",
+      "r14_0_8",
+      "r14_0_9",
+      "r14_0_10",
+      "r14_0_11",
+      "r14_0_12",
+      "r14_0_13",
+      "r14_0_14",
+      "r14_0_15",
+      "r14_1_0",
+      "r14_1_1",
+      "r14_1_2",
+      "r14_1_3",
+      "r14_1_4",
+      "r14_1_5",
+      "r14_1_6",
+      "r14_1_7",
+      "r14_1_8",
+      "r14_1_9",
+      "r14_1_10",
+      "r14_1_11",
+      "r14_1_12",
+      "r14_1_13",
+      "r14_1_14",
+      "r14_1_15",
+      "r14_2_0",
+      "r14_2_1",
+      "r14_2_2",
+      "r14_2_3",
+      "r14_2_4",
+      "r14_2_5",
+      "r14_2_6",
+      "r14_2_7",
+      "r14_2_8",
+      "r14_2_9",
+      "r14_2_10",
+      "r14_2_11",
+      "r14_2_12",
+      "r14_2_13",
+      "r14_2_14",
+      "r14_2_15",
+      "r14_3_0",
+      "r14_3_1",
+      "r14_3_2",
+      "r14_3_3",
+      "r14_3_4",
+      "r14_3_5",
+      "r14_3_6",
+      "r14_3_7",
+      "r14_3_8",
+      "r14_3_9",
+      "r14_3_10",
+      "r14_3_11",
+      "r14_3_12",
+      "r14_3_13",
+      "r14_3_14",
+      "r14_3_15"
+    ],
+    "hub": "r14_0_0"
+  },
+  "districts": [
+    {
+      "id": "d14_0",
+      "area": 14,
+      "name": "Smartphone",
+      "level": "A2",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "rooms": [
+        "r14_0_0",
+        "r14_0_1",
+        "r14_0_2",
+        "r14_0_3",
+        "r14_0_4",
+        "r14_0_5",
+        "r14_0_6",
+        "r14_0_7",
+        "r14_0_8",
+        "r14_0_9",
+        "r14_0_10",
+        "r14_0_11",
+        "r14_0_12",
+        "r14_0_13",
+        "r14_0_14",
+        "r14_0_15"
+      ],
+      "hub": "r14_0_0"
+    },
+    {
+      "id": "d14_1",
+      "area": 14,
+      "name": "Computer",
+      "level": "A2",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "rooms": [
+        "r14_1_0",
+        "r14_1_1",
+        "r14_1_2",
+        "r14_1_3",
+        "r14_1_4",
+        "r14_1_5",
+        "r14_1_6",
+        "r14_1_7",
+        "r14_1_8",
+        "r14_1_9",
+        "r14_1_10",
+        "r14_1_11",
+        "r14_1_12",
+        "r14_1_13",
+        "r14_1_14",
+        "r14_1_15"
+      ],
+      "hub": "r14_1_0"
+    },
+    {
+      "id": "d14_2",
+      "area": 14,
+      "name": "Online berichten",
+      "level": "A2",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "rooms": [
+        "r14_2_0",
+        "r14_2_1",
+        "r14_2_2",
+        "r14_2_3",
+        "r14_2_4",
+        "r14_2_5",
+        "r14_2_6",
+        "r14_2_7",
+        "r14_2_8",
+        "r14_2_9",
+        "r14_2_10",
+        "r14_2_11",
+        "r14_2_12",
+        "r14_2_13",
+        "r14_2_14",
+        "r14_2_15"
+      ],
+      "hub": "r14_2_0"
+    },
+    {
+      "id": "d14_3",
+      "area": 14,
+      "name": "Cyberveiligheid",
+      "level": "A2",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "rooms": [
+        "r14_3_0",
+        "r14_3_1",
+        "r14_3_2",
+        "r14_3_3",
+        "r14_3_4",
+        "r14_3_5",
+        "r14_3_6",
+        "r14_3_7",
+        "r14_3_8",
+        "r14_3_9",
+        "r14_3_10",
+        "r14_3_11",
+        "r14_3_12",
+        "r14_3_13",
+        "r14_3_14",
+        "r14_3_15"
+      ],
+      "hub": "r14_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r14_0_0",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 0,
+      "name": "De winkeldeur — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_0",
+      "npc": "Technicus Adam",
+      "intro": "Bij de smartphonebalie vraagt iemand hulp met een instelling. Bij de ingang staan mandjes voor klanten.",
+      "focus": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_0_4",
+        "oost": "r14_0_1",
+        "volgende wijk": "r14_1_0",
+        "vorige regio": "r13_0_0",
+        "volgende regio": "r15_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Heb je dat al eens meegemaakt?",
+      "npc_description": "Adam heeft steil donker haar en een smalle baard. Op zijn linkerhand loopt een oud litteken tot aan zijn duim."
+    },
+    {
+      "id": "r14_0_1",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 1,
+      "name": "De etalage — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_1",
+      "npc": "",
+      "intro": "In de etalage liggen enkele nieuwe producten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_0_5",
+        "west": "r14_0_0",
+        "oost": "r14_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de etalage. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_2",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 2,
+      "name": "De paskamer — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_2",
+      "npc": "",
+      "intro": "Achter het gordijn kan een klant iets passen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_0_6",
+        "west": "r14_0_1",
+        "oost": "r14_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de paskamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_3",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 3,
+      "name": "Het zijgangpad — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_3",
+      "npc": "",
+      "intro": "Tussen de rekken loopt een smalle doorgang. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        },
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_0_7",
+        "west": "r14_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_4",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 4,
+      "name": "Het uitstalrek — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_4",
+      "npc": "",
+      "intro": "Aan het rek hangen producten in verschillende maten. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_0",
+        "zuid": "r14_0_8",
+        "oost": "r14_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_5",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 5,
+      "name": "De toonbank — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_5",
+      "npc": "",
+      "intro": "Op de toonbank ligt een bestelling klaar. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_1",
+        "zuid": "r14_0_9",
+        "west": "r14_0_4",
+        "oost": "r14_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toonbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_6",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 6,
+      "name": "De kassa — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_6",
+      "npc": "",
+      "intro": "Bij de kassa rekent een klant af. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        },
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_2",
+        "zuid": "r14_0_10",
+        "west": "r14_0_5",
+        "oost": "r14_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kassa. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_7",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 7,
+      "name": "Het binnenhof — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_7",
+      "npc": "",
+      "intro": "Achter de winkel ligt een rustig binnenhof. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_3",
+        "zuid": "r14_0_11",
+        "west": "r14_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_8",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 8,
+      "name": "De catalogustafel — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_8",
+      "npc": "Kobe Dubois",
+      "intro": "Een klant bladert door een catalogus. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_4",
+        "zuid": "r14_0_12",
+        "oost": "r14_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Heb je dat al eens meegemaakt?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r14_0_9",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 9,
+      "name": "Het magazijn — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_9",
+      "npc": "",
+      "intro": "In het magazijn worden extra voorraden bewaard. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_5",
+        "zuid": "r14_0_13",
+        "west": "r14_0_8",
+        "oost": "r14_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het magazijn. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_10",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 10,
+      "name": "De adviesplek — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_10",
+      "npc": "",
+      "intro": "Een verkoper geeft uitleg over een product. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_6",
+        "zuid": "r14_0_14",
+        "west": "r14_0_9",
+        "oost": "r14_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_11",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 11,
+      "name": "De doorgang — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_11",
+      "npc": "",
+      "intro": "Via de doorgang kom je bij het volgende rek. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_7",
+        "zuid": "r14_0_15",
+        "west": "r14_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_12",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 12,
+      "name": "De demonstratiehoek — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_12",
+      "npc": "",
+      "intro": "Hier kun je een product van dichterbij bekijken. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_8",
+        "oost": "r14_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_13",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 13,
+      "name": "De herstelplek — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_13",
+      "npc": "",
+      "intro": "Een medewerker controleert een beschadigd artikel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        },
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_9",
+        "west": "r14_0_12",
+        "oost": "r14_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herstelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_14",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 14,
+      "name": "De klantenbalie — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_14",
+      "npc": "",
+      "intro": "Bij de balie kun je iets vragen of terugbrengen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_10",
+        "west": "r14_0_13",
+        "oost": "r14_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de klantenbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_0_15",
+      "area": 14,
+      "district": "d14_0",
+      "pos": 15,
+      "name": "Het raam aan de straat — Smartphone",
+      "level": "A2",
+      "theme": "Smartphone",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de smartphone",
+          "en": "smartphone"
+        },
+        {
+          "nl": "de batterij",
+          "en": "battery"
+        },
+        {
+          "nl": "de oplader",
+          "en": "charger"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de app",
+          "en": "app"
+        },
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        },
+        {
+          "nl": "de instellingen",
+          "en": "settings"
+        },
+        {
+          "nl": "het netwerk",
+          "en": "network"
+        }
+      ],
+      "verb": {
+        "base": "opslaan",
+        "present": "sla op",
+        "past": "sloeg op",
+        "participle": "opgeslagen"
+      },
+      "item": "item_r14_0_15",
+      "npc": "",
+      "intro": "Door het raam zie je mensen voorbijwandelen. Bij de smartphonebalie vraagt iemand hulp met een instelling.",
+      "focus": [
+        {
+          "nl": "de melding",
+          "en": "notification"
+        },
+        {
+          "nl": "het contact",
+          "en": "contact"
+        },
+        {
+          "nl": "het wachtwoord",
+          "en": "password"
+        }
+      ],
+      "exits": {
+        "noord": "r14_0_11",
+        "west": "r14_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de straat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_0",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 0,
+      "name": "De ontvangsthal — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_0",
+      "npc": "Technicus Adam",
+      "intro": "In het computerlokaal werken bezoekers aan verschillende schermen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_1_4",
+        "oost": "r14_1_1",
+        "vorige wijk": "r14_0_0",
+        "volgende wijk": "r14_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Wat is er gisteren gebeurd?",
+      "npc_description": "Adam heeft steil donker haar en een smalle baard. Op zijn linkerhand loopt een oud litteken tot aan zijn duim."
+    },
+    {
+      "id": "r14_1_1",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 1,
+      "name": "Het mededelingenbord — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_1_5",
+        "west": "r14_1_0",
+        "oost": "r14_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_2",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 2,
+      "name": "De studietafel — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_1_6",
+        "west": "r14_1_1",
+        "oost": "r14_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_3",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 3,
+      "name": "De stille gang — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        },
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_1_7",
+        "west": "r14_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_4",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 4,
+      "name": "De demonstratieplek — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_0",
+        "zuid": "r14_1_8",
+        "oost": "r14_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_5",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 5,
+      "name": "De werkbank — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_1",
+        "zuid": "r14_1_9",
+        "west": "r14_1_4",
+        "oost": "r14_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_6",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 6,
+      "name": "Het vragenloket — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        },
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_2",
+        "zuid": "r14_1_10",
+        "west": "r14_1_5",
+        "oost": "r14_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_7",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 7,
+      "name": "De binnenruimte — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_3",
+        "zuid": "r14_1_11",
+        "west": "r14_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_8",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 8,
+      "name": "De leeszaal — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_4",
+        "zuid": "r14_1_12",
+        "oost": "r14_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Wat is er gisteren gebeurd?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r14_1_9",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 9,
+      "name": "Het depot — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_5",
+        "zuid": "r14_1_13",
+        "west": "r14_1_8",
+        "oost": "r14_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_10",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 10,
+      "name": "De bespreektafel — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_6",
+        "zuid": "r14_1_14",
+        "west": "r14_1_9",
+        "oost": "r14_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_11",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 11,
+      "name": "De doorgang — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_7",
+        "zuid": "r14_1_15",
+        "west": "r14_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_12",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 12,
+      "name": "De collegezaal — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_8",
+        "oost": "r14_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_13",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 13,
+      "name": "De oefenruimte — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        },
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_9",
+        "west": "r14_1_12",
+        "oost": "r14_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_14",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 14,
+      "name": "Het documentatiepunt — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_10",
+        "west": "r14_1_13",
+        "oost": "r14_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_1_15",
+      "area": 14,
+      "district": "d14_1",
+      "pos": 15,
+      "name": "De observatieruimte — Computer",
+      "level": "A2",
+      "theme": "Computer",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het toetsenbord",
+          "en": "keyboard"
+        },
+        {
+          "nl": "de muis",
+          "en": "mouse"
+        },
+        {
+          "nl": "het bestand",
+          "en": "file"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "het document",
+          "en": "document"
+        },
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        },
+        {
+          "nl": "de computer",
+          "en": "computer"
+        },
+        {
+          "nl": "het geheugen",
+          "en": "memory"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r14_1_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het computerlokaal werken bezoekers aan verschillende schermen.",
+      "focus": [
+        {
+          "nl": "de printer",
+          "en": "printer"
+        },
+        {
+          "nl": "de schijf",
+          "en": "disk"
+        },
+        {
+          "nl": "het programma",
+          "en": "software"
+        }
+      ],
+      "exits": {
+        "noord": "r14_1_11",
+        "west": "r14_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_0",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 0,
+      "name": "De ontvangsthal — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_0",
+      "npc": "Technicus Adam",
+      "intro": "Op het berichtenplatform verschijnen nieuwe meldingen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_2_4",
+        "oost": "r14_2_1",
+        "vorige wijk": "r14_1_0",
+        "volgende wijk": "r14_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Waarmee kan ik je helpen?",
+      "npc_description": "Adam heeft steil donker haar en een smalle baard. Op zijn linkerhand loopt een oud litteken tot aan zijn duim."
+    },
+    {
+      "id": "r14_2_1",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 1,
+      "name": "Het mededelingenbord — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_2_5",
+        "west": "r14_2_0",
+        "oost": "r14_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_2",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 2,
+      "name": "De studietafel — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_2_6",
+        "west": "r14_2_1",
+        "oost": "r14_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_3",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 3,
+      "name": "De stille gang — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_2_7",
+        "west": "r14_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_4",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 4,
+      "name": "De demonstratieplek — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_0",
+        "zuid": "r14_2_8",
+        "oost": "r14_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_5",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 5,
+      "name": "De werkbank — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_1",
+        "zuid": "r14_2_9",
+        "west": "r14_2_4",
+        "oost": "r14_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_6",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 6,
+      "name": "Het vragenloket — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_2",
+        "zuid": "r14_2_10",
+        "west": "r14_2_5",
+        "oost": "r14_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_7",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 7,
+      "name": "De binnenruimte — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_3",
+        "zuid": "r14_2_11",
+        "west": "r14_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_8",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 8,
+      "name": "De leeszaal — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_8",
+      "npc": "Lotte Claes",
+      "intro": "In de leeszaal maken studenten aantekeningen. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_4",
+        "zuid": "r14_2_12",
+        "oost": "r14_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Waarmee kan ik je helpen?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r14_2_9",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 9,
+      "name": "Het depot — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_5",
+        "zuid": "r14_2_13",
+        "west": "r14_2_8",
+        "oost": "r14_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_10",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 10,
+      "name": "De bespreektafel — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_6",
+        "zuid": "r14_2_14",
+        "west": "r14_2_9",
+        "oost": "r14_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_11",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 11,
+      "name": "De doorgang — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_7",
+        "zuid": "r14_2_15",
+        "west": "r14_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_12",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 12,
+      "name": "De collegezaal — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_8",
+        "oost": "r14_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_13",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 13,
+      "name": "De oefenruimte — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_9",
+        "west": "r14_2_12",
+        "oost": "r14_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_14",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 14,
+      "name": "Het documentatiepunt — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_10",
+        "west": "r14_2_13",
+        "oost": "r14_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_2_15",
+      "area": 14,
+      "district": "d14_2",
+      "pos": 15,
+      "name": "De observatieruimte — Online berichten",
+      "level": "A2",
+      "theme": "Online berichten",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bijlage",
+          "en": "attachment"
+        },
+        {
+          "nl": "de inbox",
+          "en": "inbox"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        },
+        {
+          "nl": "de e-mail",
+          "en": "email"
+        },
+        {
+          "nl": "het gesprek",
+          "en": "conversation"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r14_2_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Op het berichtenplatform verschijnen nieuwe meldingen.",
+      "focus": [
+        {
+          "nl": "de link",
+          "en": "link"
+        },
+        {
+          "nl": "de foto",
+          "en": "photo"
+        },
+        {
+          "nl": "de video",
+          "en": "video"
+        }
+      ],
+      "exits": {
+        "noord": "r14_2_11",
+        "west": "r14_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_0",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_0",
+      "npc": "Technicus Adam",
+      "intro": "Tijdens een workshop leren deelnemers hun accounts beter te beveiligen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_3_4",
+        "oost": "r14_3_1",
+        "vorige wijk": "r14_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Wat ga je nu doen?",
+      "npc_description": "Adam heeft steil donker haar en een smalle baard. Op zijn linkerhand loopt een oud litteken tot aan zijn duim."
+    },
+    {
+      "id": "r14_3_1",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_3_5",
+        "west": "r14_3_0",
+        "oost": "r14_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_2",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 2,
+      "name": "De studietafel — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_3_6",
+        "west": "r14_3_1",
+        "oost": "r14_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_3",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 3,
+      "name": "De stille gang — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        },
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        }
+      ],
+      "exits": {
+        "zuid": "r14_3_7",
+        "west": "r14_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_4",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_0",
+        "zuid": "r14_3_8",
+        "oost": "r14_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_5",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 5,
+      "name": "De werkbank — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_1",
+        "zuid": "r14_3_9",
+        "west": "r14_3_4",
+        "oost": "r14_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_6",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 6,
+      "name": "Het vragenloket — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        },
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_2",
+        "zuid": "r14_3_10",
+        "west": "r14_3_5",
+        "oost": "r14_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_7",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 7,
+      "name": "De binnenruimte — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_3",
+        "zuid": "r14_3_11",
+        "west": "r14_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_8",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 8,
+      "name": "De leeszaal — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_8",
+      "npc": "Milan Willems",
+      "intro": "In de leeszaal maken studenten aantekeningen. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_4",
+        "zuid": "r14_3_12",
+        "oost": "r14_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Ik heb je bericht ontvangen, maar de bijlage kan ik niet openen. Wat ga je nu doen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r14_3_9",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 9,
+      "name": "Het depot — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_5",
+        "zuid": "r14_3_13",
+        "west": "r14_3_8",
+        "oost": "r14_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_10",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 10,
+      "name": "De bespreektafel — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_6",
+        "zuid": "r14_3_14",
+        "west": "r14_3_9",
+        "oost": "r14_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_11",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 11,
+      "name": "De doorgang — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_7",
+        "zuid": "r14_3_15",
+        "west": "r14_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_12",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 12,
+      "name": "De collegezaal — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_8",
+        "oost": "r14_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r14_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_13",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 13,
+      "name": "De oefenruimte — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        },
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_9",
+        "west": "r14_3_12",
+        "oost": "r14_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_14",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_10",
+        "west": "r14_3_13",
+        "oost": "r14_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r14_3_15",
+      "area": 14,
+      "district": "d14_3",
+      "pos": 15,
+      "name": "De observatieruimte — Cyberveiligheid",
+      "level": "A2",
+      "theme": "Cyberveiligheid",
+      "grammar": "scheidbare werkwoorden; perfectum",
+      "words": [
+        {
+          "nl": "de beveiliging",
+          "en": "security"
+        },
+        {
+          "nl": "de toestemming",
+          "en": "permission"
+        },
+        {
+          "nl": "de oplichting",
+          "en": "scam"
+        },
+        {
+          "nl": "de privacy",
+          "en": "privacy"
+        },
+        {
+          "nl": "de identiteit",
+          "en": "identity"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de fraude",
+          "en": "fraud"
+        },
+        {
+          "nl": "de back-up",
+          "en": "backup"
+        }
+      ],
+      "verb": {
+        "base": "beschermen",
+        "present": "bescherm",
+        "past": "beschermde",
+        "participle": "beschermd"
+      },
+      "item": "item_r14_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Tijdens een workshop leren deelnemers hun accounts beter te beveiligen.",
+      "focus": [
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "de toegang",
+          "en": "access"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        }
+      ],
+      "exits": {
+        "noord": "r14_3_11",
+        "west": "r14_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r14_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r14_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "module": "journey_planner",
+  "texts": {
+    "show_print": "{label} — {price} koperstukken, {hours} uur en {minutes} minuten:",
+    "_steps_preparations_1": "open {name}",
+    "_steps": "vaar {bank}",
+    "_steps_preparations_1_2": "ontgrendel {name}",
+    "show_print_2": "  | {command} → {value}",
+    "show_duration": "{hours} uur",
+    "show_print_3": "  {command} — {price} koperstukken, {duration}",
+    "show_duration_2": "{minutes} min",
+    "show_duration_3": "{hours} uur {minutes} min",
+    "show_print_4": "Voer elke stap zelf uit. De prijs is het totale tarief. Bij geldgebrek kun je bij een halte werk nood vragen.",
+    "show_print_5": "Keer eerst via een gewone uitgang van de leerwereld terug naar de fysieke wereld.",
+    "show_print_6": "Deze route vermijdt gemarkeerde trappen. De beoordeling geldt voor de gemarkeerde stukken bij de Rauvin.",
+    "show_print_7": "Er is geen reisplan via de uitgangen en diensten die je kunt gebruiken.",
+    "show_print_8": "Je bent al op die plek.",
+    "show_print_9": "Je bent al bij de halte van die stad.",
+    "show_options_1": "Goedkoopste",
+    "show_options_2_1": "Snelste",
+    "show_options_1_2": "Goedkoopste en snelste",
+    "show_print_11": ", ",
+    "show_print_12": "  Te voet: ",
+    "show_print_13": "           ",
+    "show_print_14": ", ",
+    "show_print_10_message": "  Leerdoorgang: {value}"
+  },
+  "answers": {},
+  "feedback": {}
+}

@@ -1,0 +1,18 @@
+{
+  "binnendeur": {
+    "fixture": "community_interior_door",
+    "rooms": [
+      "r0_1_0",
+      "r0_1_1"
+    ]
+  },
+  "zijdeur": {
+    "fixture": "community_side_door",
+    "rooms": [
+      "r0_0_15",
+      "r0_1_3"
+    ],
+    "key": "buurthuis_side_key",
+    "key_hint": "Vraag bij het informatiepunt van het buurthuis naar de sleutel."
+  }
+}

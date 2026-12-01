@@ -1,0 +1,47 @@
+{
+  "module": "coastal_handoff",
+  "title": "Een handbrief naar Luskan",
+  "texts": {
+    "stages_1_result": "De reiziger neemt het advies voor de kustboot over. Die kost {FARE} koperstukken en duurt {HOURS} uur.",
+    "stages_answers_1": "boot {FARE} {HOURS}",
+    "stages_1_answers_2": "kustboot {FARE} {HOURS}",
+    "stages_1_answers_3": "boot {FARE} koperstukken {HOURS} uur",
+    "stages_sources_1_text": "Neverwinter naar Luskan: kustboot, {FARE} koperstukken en {HOURS} uur. De boot neemt reizigers met handbagage mee. Koop een nieuw biljet voor een volgende rit.",
+    "1_sources_2_text": "De brief moet binnen dertig uur in Luskan zijn. Budget: 45 koperstukken. Gewone karavaan: {ORDINARY_FARE} koperstukken en {ORDINARY_HOURS} uur. Snelle karavaan: {FAST_FARE} koperstukken en {FAST_HOURS} uur.",
+    "city": "Neverwinter / Luskan",
+    "stages_1_title": "Binnen dertig uur naar Luskan",
+    "stages_1_goal": "Vergelijk de vervoeropties en beveel er één aan voor de reiziger met de handbrief.",
+    "stages_1_prompt": "Typ quest antwoord <boot/gewone/snelle> <prijs> <reistijd in uren>.",
+    "stages_1_followup": "Vraag bij Marit in Luskan wat er aan de andere kant met de handbrief gebeurt. Je kunt ook te voet naar Luskan.",
+    "stages_1_location": "De rivierdoorgang bij de kustboot in Neverwinter",
+    "stages_2_title": "Een handbrief hoort niet in het vrachtboek",
+    "stages_2_goal": "De reiziger vraagt aan wie de brief mag worden gegeven en wie hem daarna meeneemt.",
+    "stages_2_prompt": "Typ quest antwoord <steigerbediende/vrachtloket> <bode/schipper>.",
+    "stages_2_followup": "De bevestiging ligt naast de dienstregeling.",
+    "stages_2_location": "De aanlegsteiger voor de kustvaart in Luskan",
+    "2_sources_1_text": "Wie een handbrief meebrengt, meldt zich bij de steigerbediende. Zij noteert de ontvangst en geeft de brief door aan de bode. Zware vracht gaat naar het vrachtloket.",
+    "stages_sources_2_text": "Op het vrachtloket registreren we kisten en rollen. Voor handbrieven verwijzen we naar de steiger. De bode neemt daar één keer per dag de brieven mee.",
+    "stages_sources_2_location": "het vrachtloket ten oosten van de havenmarkt",
+    "stages_2_writing_prompt": "Schrijf de afzender een korte ontvangstbevestiging.",
+    "stages_2_writing_checklist": "Noem waar de handbrief geregistreerd is en wie hem verder brengt.",
+    "stages_2_writing_model": "Uw brief is bij de aanlegsteiger geregistreerd. De bode neemt hem vandaar verder mee.",
+    "2_writing_vocabulary_1": "registreren",
+    "writing_vocabulary_1_2": "to record",
+    "writing_vocabulary_2_1": "de bode",
+    "stages_writing_vocabulary_2": "courier",
+    "writing_vocabulary_3_1": "meenemen",
+    "writing_vocabulary_3_2": "to take along"
+  },
+  "answers": {
+    "stages_2_answers": [
+      "steigerbediende bode",
+      "bij de steigerbediende bode",
+      "steigerbediende de bode"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Gebruik de tijdgrens én het budget. Welke dienst voldoet aan beide?",
+    "stages_2_feedback": "Lees waar handbrieven worden geregistreerd en wie die brieven daarna meeneemt.",
+    "stages_2_result": "Marit ontvangt de handbrief en vermeldt dat de bode hem meeneemt. Het vrachtloket hoeft niets te registreren."
+  }
+}

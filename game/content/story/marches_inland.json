@@ -1,0 +1,83 @@
+{
+  "module": "marches_inland",
+  "texts": {
+    "roll_cart": "rol de duwkar naar de werkbank",
+    "tarek_lead": "Tarek wil zelf met zijn collega praten. Hij geeft zijn gerepareerde duwkar mee met de voerman voor de schuilplaats buiten Everlund.",
+    "safe_route": "Hedda vraagt de familie om samen het hellingpad te nemen en aan de bank bij de gele bocht te rusten.",
+    "family_warm": "Nemi houdt een droge plek vrij voor de familie. Oma zit bij het vuur. Nemi zet haar tas binnen handbereik. De duwkar uit Mirabar staat bij de deur.",
+    "family_together": "Nemi houdt de familietafel vrij. Oma en haar kleindochter zitten naast elkaar. Nemi zet er twee kommen bij. De duwkar uit Mirabar staat bij de deur.",
+    "local_scene_return": "Op de plaats van de duwkar liggen twee strepen in het stof. De voerman heeft de kar meegenomen.",
+    "local_scene_return_2": "De duwkar staat naast de werkbank. De voerman wijst het wiel aan dat Tarek net heeft hersteld.",
+    "stages_return_1": "Waarom kwam Tarek niet terug?",
+    "stages_return_1_2": "Zoek Tarek in de buurt van de werkbank. Leg aan Neleke uit wat je wel kunt doorgeven en laat hem zijn eigen verhaal doen.",
+    "stages_return_1_3": "Typ quest antwoord <bestelling/ruzie> <zelf vertellen/doorvertellen>.",
+    "stages_return_1_4": "De ruzie was een vermoeden. Waarover beslist Tarek zelf, en wie wil het verdere verhaal vertellen?",
+    "stages_return_1_5": "Volg het wandelspoor bij Everlund en vraag Hedda naar de familie.",
+    "stages_return_1_6": "De werkbank voor stenen in Mirabar",
+    "stages_return_2": "Een weg voor het hele gezin",
+    "stages_return_2_2": "Ga ter plaatse kijken. Vertel Hedda over welke weg de hele familie samen kan lopen en waar oma kan uitrusten.",
+    "stages_return_2_3": "Typ quest antwoord <hellingpad/trap> <bank/steiger> <samen/apart>.",
+    "stages_return_2_4": "Combineer de beperking van oma met wat er ter plaatse is. De familie wil samen blijven.",
+    "stages_return_2_5": "Ga langs de gele bocht naar de samenkomst van de twee paden. Het ontvangsthuis ligt aan de noordkant.",
+    "stages_return_2_6": "De schuilplaats bij de Rauvin",
+    "stages_return_3": "Samen aangekomen",
+    "stages_return_3_2": "De familie heeft de helling genomen. Help Nemi bij het onthaal met respect voor oma’s bezit en de doorgang.",
+    "stages_return_3_3": "Typ quest antwoord <kachel/tafel> <tas naast oma/tas weg>.",
+    "stages_return_3_4": "Er zijn twee geschikte plekken. Houd hen samen en laat oma bij haar eigen tas.",
+    "stages_return_3_5": "De familie is veilig aangekomen. Praat op de zuidelijke oever van Silverymoon met Ana.",
+    "stages_return_3_6": "Het ontvangsthuis aan de Rauvin",
+    "local_scene_return_3": "De duwkar is klaar om te vertrekken. Typ ",
+    "stages_return_1_text": "Neleke: “Tarek heeft zijn schort laten hangen. Sinds er een bestelling voor oorlogsmateriaal kwam, heb ik hem hier niet meer gezien. Volgens de voerman mijden enkele karren de noordweg, maar hij weet niet wie daar reist. Ik dacht dat Tarek weg was omdat hij ruzie met mij had.”",
+    "return_1_2_text": "Tarek: “Ik heb die bestelling geweigerd. Ik wil wielen herstellen voor wie moet vertrekken. Het ging niet om Neleke. Ik vertel het haar het liefst zelf. Help je me een geschikt moment te vinden?”",
+    "return_1_2_location": "Het open herstelafdak naast de werkbank in Mirabar",
+    "return_1_required_action_location": "Het open herstelafdak in Mirabar",
+    "return_1_required_action_before": "Vraag Tarek eerst wat je met de duwkar mag doen.",
+    "return_1_required_action_done": "Je rolt de duwkar naast de werkbank. Tarek brengt de voerman naar de kar.",
+    "return_1_required_action_repeated": "De voerman weet waar de duwkar klaarstaat.",
+    "return_1_writing_prompt": "Vraag Neleke in een korte zin of Tarek later rustig met haar kan praten.",
+    "return_1_writing_checklist": "Doe een voorstel voor een moment en laat de inhoud aan Tarek.",
+    "return_1_writing_model": "Kun je straks na het werk even met Tarek praten? Hij wil je zelf iets uitleggen.",
+    "return_2_1_text": "Hedda: “Oma gebruikt een stok. Op vlakke stukken kan ze lopen, maar met de trap lukt het niet. Als er onderweg een bank staat, wil ze daar graag even zitten. Haar kleindochter blijft bij haar.”",
+    "stages_return_2_text": "Aan weerszijden van de bank loopt hetzelfde hellingpad door. Er zijn geen treden. Voorbij de bank zie je de gele paal in de bocht. Volg daar het pad verder naar boven.",
+    "stages_return_2_location": "De bank voor de gele bocht langs het hellingpad",
+    "return_3_1_text": "Nemi: “Oma is moe en haar tas is zwaar. Ze wil die zelf houden, maar je mag ze naast haar zetten. Binnen is zowel aan de tafel als bij de kachel plaats.”",
+    "return_3_2_text": "Naast de tafel staan twee stoelen dicht bij elkaar. Ook naast de kachel kunnen twee mensen samen zitten. In de doorgang naar de deur staat geen stoel. Daar moet iedereen kunnen passeren.",
+    "return_3_writing_prompt": "Verwelkom oma en haar kleindochter. Vraag in één zin of de plek en de tas goed staan.",
+    "return_3_writing_checklist": "Noem de gekozen plek en bied hulp aan zonder iemands spullen weg te nemen.",
+    "return_2_vocabulary_1": "het hellingpad",
+    "return_vocabulary_1_2": "ramp path",
+    "return_vocabulary_2_1": "de trede",
+    "stages_return_vocabulary_2": "step",
+    "2_vocabulary_3_1": "uitrusten",
+    "return_vocabulary_3_2": "rest",
+    "3_writing_model_1": "Willen jullie bij de kachel zitten? Vind je het goed dat ik je tas hier naast je zet?",
+    "3_writing_model_2": "Willen jullie aan tafel zitten? Zal ik je tas naast je stoel zetten?",
+    "return_writing_vocabulary_1": "iets weigeren",
+    "writing_vocabulary_1_2": "refuse something",
+    "writing_vocabulary_2_1": "een vermoeden",
+    "1_writing_vocabulary_2": "a suspicion",
+    "3_writing_vocabulary_1": "binnen handbereik",
+    "writing_vocabulary_1_2_2": "within reach",
+    "writing_vocabulary_2_1_2": "de doorgang",
+    "3_writing_vocabulary_2": "passage"
+  },
+  "answers": {
+    "stages_return_1_7_answers": [
+      "bestelling zelf vertellen",
+      "de bestelling zelf vertellen"
+    ],
+    "stages_return_2_1_answers": [
+      "hellingpad bank samen",
+      "hellingpad rustbank samen"
+    ],
+    "stages_return_3_1_answers": [
+      "kachel tas naast oma",
+      "bij de kachel tas naast oma"
+    ],
+    "return_3_alternatives_1_answers": [
+      "tafel tas naast oma",
+      "aan de tafel tas naast oma"
+    ]
+  },
+  "feedback": {}
+}

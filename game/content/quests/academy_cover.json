@@ -1,0 +1,97 @@
+{
+  "module": "academy_cover",
+  "title": "Kan iemand de lessen overnemen?",
+  "texts": {
+    "city": "Huis van de Taal · hedendaagse oefensituatie",
+    "full": "De coördinator plant één vervanger voor de hele namiddag in lokaal 3.",
+    "split": "De coördinator plant twee vervangers, met een overdracht om 16.30 uur in lokaal 3.",
+    "full_notice": "Woensdag gaan de lessen door in lokaal 3. Eén vervanger staat van 13.30 tot 19.00 uur ingepland.",
+    "split_notice": "Woensdag gaan de lessen door in lokaal 3. De vervangers wisselen om 16.30 uur. De lesuren blijven dezelfde.",
+    "stages_1_title": "Welke lesdag moet iemand overnemen?",
+    "stages_1_goal": "Geef de coördinator de juiste lesdag en het volledige tijdvak voor de vervanging.",
+    "stages_1_prompt": "Typ quest antwoord <dinsdag/woensdag> <13.30-19.00/16.30-19.00>.",
+    "stages_1_followup": "Vergelijk bij het planningsbord wie het blok volledig of in delen kan dekken.",
+    "stages_1_location": "De oefenbalie voor lesvervanging",
+    "stages_2_title": "Eén vervanger of een overdracht?",
+    "stages_2_goal": "Stel een volledig bezet blok samen. Noem één vervanger of de juiste twee in volgorde met hun overdrachtstijd.",
+    "stages_2_prompt": "Typ quest antwoord <indra volledig/sam lara 16.30>.",
+    "stages_2_followup": "Controleer bij het schoolbericht welke informatie naar leerlingen gaat.",
+    "stages_2_location": "Het planningsbord van de oefenacademie",
+    "stages_3_title": "Wat moet er in het bericht aan leerlingen?",
+    "stages_3_goal": "Controleer het bericht voor leerlingen aan de hand van de goedgekeurde vervanging.",
+    "stages_3_prompt": "Typ quest antwoord <volledig/gesplitst> lokaal 3 uren gelijk.",
+    "stages_3_followup": "Lees bij de oefenbalie het aangepaste lesrooster. Bekijk je eigen concept met schrijf.",
+    "stages_3_location": "Het schoolbericht in het Huis van de Taal",
+    "updates_1": "Bevestigde regeling: één vervanger voor de volledige namiddag.",
+    "updates_1_2": "Bevestigde regeling: twee vervangers met overdracht om 16.30 uur.",
+    "observe_notice_print": "De coördinator heeft het aangepaste lesrooster nog niet gepubliceerd.",
+    "stages_sources_1_text": "Dinsdag: lokaal 2. Woensdag: lokaal 3, van 13.30 tot 19.00 uur. De groep vóór 16.30 uur bestaat uit kinderen. Daarna komen jongeren en volwassenen.",
+    "1_sources_2_text": "Bericht van een leraar: ik kan woensdag niet lesgeven. Dinsdag ben ik er zoals gewoonlijk. Kan dit hele lesblok worden overgenomen?",
+    "1_sources_2_location": "de schoolbalie, ten oosten van het planningsloket",
+    "stages_1_writing_prompt": "Vraag in twee zinnen om een lesvervanging.",
+    "stages_1_writing_checklist": "Noem de juiste dag en het begin- en einduur.",
+    "stages_1_writing_model": "Ik kan woensdag geen les geven. Kan iemand de lessen van 13.30 tot 19.00 uur overnemen?",
+    "2_sources_1_text": "Indra kan van 13.30 tot 19.00 uur. Sam kan tot 16.30 uur, maar begint pas om 13.30 uur. Lara is vanaf 16.30 uur beschikbaar tot 19.00 uur.",
+    "stages_sources_2_text": "De lessen blijven in lokaal 3. Bij twee vervangers geven zij het rooster rechtstreeks aan elkaar door om 16.30 uur. De coördinator keurt beide volledige regelingen goed.",
+    "stages_sources_2_location": "de oefenbalie ten zuiden van het planningsbord",
+    "stages_2_writing_prompt": "Schrijf een korte afspraak aan de vervanger of vervangers.",
+    "stages_2_writing_checklist": "Noem het lokaal en leg de overdracht vast als je twee mensen gebruikt.",
+    "3_sources_1_text": "Maak duidelijk of er één of twee vervangers zijn. Noem het lokaal en zeg of lesuren veranderen. De reden van de afwezigheid hoeft niet in het bericht aan leerlingen.",
+    "3_sources_2_text": "Bevestig dat leerlingen hun eigen gewone lesuur volgen. Het lokaal blijft nummer 3. Als je twee vervangers aankondigt, gebruik dan de afgesproken overdrachtstijd.",
+    "3_sources_2_location": "het planningsbord van de oefenacademie",
+    "stages_3_writing_prompt": "Schrijf een kort bericht voor leerlingen en ouders.",
+    "stages_3_writing_checklist": "Zeg dat de lessen doorgaan, noem het lokaal en leg de individuele lesuren helder vast.",
+    "2_writing_model_1": "Indra neemt woensdag van 13.30 tot 19.00 uur alle lessen over in lokaal 3.",
+    "stages_writing_model_2": "Sam begint om 13.30 uur in lokaal 3. Lara neemt daar om 16.30 uur over. Geef het rooster rechtstreeks door.",
+    "stages_writing_vocabulary_1": "overnemen",
+    "writing_vocabulary_1_2": "to take over",
+    "writing_vocabulary_2_1": "zoals gewoonlijk",
+    "1_writing_vocabulary_2": "as usual",
+    "2_writing_vocabulary_1": "het rooster",
+    "writing_vocabulary_1_2_2": "schedule",
+    "writing_vocabulary_2_1_2": "de overdracht",
+    "stages_writing_vocabulary_2": "handover",
+    "writing_vocabulary_3_1": "bevestigen",
+    "writing_vocabulary_3_2": "to confirm",
+    "3_writing_model_1": " Kom op je gewone lesuur.",
+    "3_writing_model_2": " Kom op je gewone lesuur.",
+    "3_writing_vocabulary_1": "doorgaan",
+    "writing_vocabulary_1_2_3": "to go ahead",
+    "writing_vocabulary_2_1_3": "ingepland",
+    "3_writing_vocabulary_2": "scheduled",
+    "writing_vocabulary_3_1_2": "de lesmededeling",
+    "writing_vocabulary_3_2_2": "lesson notice"
+  },
+  "answers": {
+    "full_answers": [
+      "volledig lokaal 3 uren gelijk",
+      "volledig lokaal 3 dezelfde uren"
+    ],
+    "split_answers": [
+      "gesplitst lokaal 3 uren gelijk",
+      "gesplitst lokaal 3 dezelfde uren"
+    ],
+    "stages_1_answers": [
+      "woensdag 13.30-19.00",
+      "woensdag 13:30-19:00",
+      "woensdag 13.30 tot 19.00"
+    ],
+    "stages_2_answers": [
+      "indra volledig",
+      "indra hele dag",
+      "indra volledige namiddag"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "sam lara 16.30",
+      "sam daarna lara 16.30",
+      "sam lara 16:30"
+    ]
+  },
+  "feedback": {
+    "wrong_branch_feedback": "Die mededeling hoort bij de andere regeling. Kijk opnieuw naar de bevestiging.",
+    "stages_1_feedback": "Lees de dag in het afwezigheidsbericht. Vanaf hoe laat begint die volledige lesdag?",
+    "stages_1_result": "De aanvraag vermeldt woensdag van 13.30 tot 19.00 uur. Het rooster van dinsdag blijft geldig.",
+    "stages_2_feedback": "Controleer beide uiteinden van het blok. Als je twee mensen noemt, wie begint en wanneer neemt de tweede over?",
+    "stages_3_feedback": "Lees de goedgekeurde regeling en bevestig hetzelfde lokaal en dezelfde individuele lesuren."
+  }
+}

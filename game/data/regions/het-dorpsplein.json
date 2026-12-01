@@ -1,0 +1,5781 @@
+{
+  "area": {
+    "id": 0,
+    "name": "Het Dorpsplein",
+    "level": "A1",
+    "theme": "Begroeten en mensen",
+    "grammar": "tegenwoordige tijd",
+    "districts": [
+      "d0_0",
+      "d0_1",
+      "d0_2",
+      "d0_3"
+    ],
+    "rooms": [
+      "r0_0_0",
+      "r0_0_1",
+      "r0_0_2",
+      "r0_0_3",
+      "r0_0_4",
+      "r0_0_5",
+      "r0_0_6",
+      "r0_0_7",
+      "r0_0_8",
+      "r0_0_9",
+      "r0_0_10",
+      "r0_0_11",
+      "r0_0_12",
+      "r0_0_13",
+      "r0_0_14",
+      "r0_0_15",
+      "r0_1_0",
+      "r0_1_1",
+      "r0_1_2",
+      "r0_1_3",
+      "r0_1_4",
+      "r0_1_5",
+      "r0_1_6",
+      "r0_1_7",
+      "r0_1_8",
+      "r0_1_9",
+      "r0_1_10",
+      "r0_1_11",
+      "r0_1_12",
+      "r0_1_13",
+      "r0_1_14",
+      "r0_1_15",
+      "r0_2_0",
+      "r0_2_1",
+      "r0_2_2",
+      "r0_2_3",
+      "r0_2_4",
+      "r0_2_5",
+      "r0_2_6",
+      "r0_2_7",
+      "r0_2_8",
+      "r0_2_9",
+      "r0_2_10",
+      "r0_2_11",
+      "r0_2_12",
+      "r0_2_13",
+      "r0_2_14",
+      "r0_2_15",
+      "r0_3_0",
+      "r0_3_1",
+      "r0_3_2",
+      "r0_3_3",
+      "r0_3_4",
+      "r0_3_5",
+      "r0_3_6",
+      "r0_3_7",
+      "r0_3_8",
+      "r0_3_9",
+      "r0_3_10",
+      "r0_3_11",
+      "r0_3_12",
+      "r0_3_13",
+      "r0_3_14",
+      "r0_3_15"
+    ],
+    "hub": "r0_0_0"
+  },
+  "districts": [
+    {
+      "id": "d0_0",
+      "area": 0,
+      "name": "Het plein",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd",
+      "rooms": [
+        "r0_0_0",
+        "r0_0_1",
+        "r0_0_2",
+        "r0_0_3",
+        "r0_0_4",
+        "r0_0_5",
+        "r0_0_6",
+        "r0_0_7",
+        "r0_0_8",
+        "r0_0_9",
+        "r0_0_10",
+        "r0_0_11",
+        "r0_0_12",
+        "r0_0_13",
+        "r0_0_14",
+        "r0_0_15"
+      ],
+      "hub": "r0_0_0"
+    },
+    {
+      "id": "d0_1",
+      "area": 0,
+      "name": "Het buurthuis",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd",
+      "rooms": [
+        "r0_1_0",
+        "r0_1_1",
+        "r0_1_2",
+        "r0_1_3",
+        "r0_1_4",
+        "r0_1_5",
+        "r0_1_6",
+        "r0_1_7",
+        "r0_1_8",
+        "r0_1_9",
+        "r0_1_10",
+        "r0_1_11",
+        "r0_1_12",
+        "r0_1_13",
+        "r0_1_14",
+        "r0_1_15"
+      ],
+      "hub": "r0_1_0"
+    },
+    {
+      "id": "d0_2",
+      "area": 0,
+      "name": "Het café",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd",
+      "rooms": [
+        "r0_2_0",
+        "r0_2_1",
+        "r0_2_2",
+        "r0_2_3",
+        "r0_2_4",
+        "r0_2_5",
+        "r0_2_6",
+        "r0_2_7",
+        "r0_2_8",
+        "r0_2_9",
+        "r0_2_10",
+        "r0_2_11",
+        "r0_2_12",
+        "r0_2_13",
+        "r0_2_14",
+        "r0_2_15"
+      ],
+      "hub": "r0_2_0"
+    },
+    {
+      "id": "d0_3",
+      "area": 0,
+      "name": "Post en buren",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd",
+      "rooms": [
+        "r0_3_0",
+        "r0_3_1",
+        "r0_3_2",
+        "r0_3_3",
+        "r0_3_4",
+        "r0_3_5",
+        "r0_3_6",
+        "r0_3_7",
+        "r0_3_8",
+        "r0_3_9",
+        "r0_3_10",
+        "r0_3_11",
+        "r0_3_12",
+        "r0_3_13",
+        "r0_3_14",
+        "r0_3_15"
+      ],
+      "hub": "r0_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r0_0_0",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 0,
+      "name": "Het dorpsplein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_0",
+      "npc": "Mevrouw Peeters",
+      "intro": "Bij de fontein praten buren met elkaar.",
+      "focus": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_7",
+        "zuid": "r0_0_4",
+        "oost": "fd_wd_gate"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wat zie je hier?",
+      "exit_aliases": {
+        "leerportaal waterdeep": "oost"
+      },
+      "fixtures": [
+        "dorpsplein_wayfinding"
+      ],
+      "npc_description": "Mevrouw Peeters heeft kort grijs haar en zachte bruine ogen. Haar rode leesbril hangt aan een koordje."
+    },
+    {
+      "id": "r0_0_1",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 1,
+      "name": "Het straatbord — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_0_5",
+        "oost": "r0_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_2",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 2,
+      "name": "Het bankje — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        },
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_0_6",
+        "west": "r0_0_1",
+        "oost": "r0_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_3",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 3,
+      "name": "Het zijstraatje — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Op het dorpsplein komen mensen elkaar tegen bij de fontein.",
+      "focus": [
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_0_7",
+        "west": "r0_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_4",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 4,
+      "name": "De winkelruit — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Op het dorpsplein komen mensen elkaar tegen bij de fontein.",
+      "focus": [
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_0",
+        "zuid": "r0_0_8",
+        "oost": "r0_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_5",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 5,
+      "name": "De kraamtafel — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        },
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_1",
+        "zuid": "r0_0_9",
+        "west": "r0_0_4",
+        "oost": "r0_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_6",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 6,
+      "name": "De halte — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_2",
+        "zuid": "r0_0_10",
+        "west": "r0_0_5",
+        "oost": "r0_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de halte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_7",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 7,
+      "name": "Het binnenplein — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Op het dorpsplein komen mensen elkaar tegen bij de fontein.",
+      "focus": [
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_3",
+        "zuid": "r0_0_11",
+        "west": "r0_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_8",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 8,
+      "name": "De boekenstand — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_8",
+      "npc": "Lotte Peeters",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Op het dorpsplein komen mensen elkaar tegen bij de fontein.",
+      "focus": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_4",
+        "zuid": "r0_0_12",
+        "oost": "r0_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wat zie je hier?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r0_0_9",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 9,
+      "name": "Het achterpoortje — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_5",
+        "zuid": "r0_0_13",
+        "west": "r0_0_8",
+        "oost": "r0_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterpoortje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_10",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 10,
+      "name": "De ontmoetingsplek — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        },
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_6",
+        "zuid": "r0_0_14",
+        "west": "r0_0_9",
+        "oost": "r0_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_11",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 11,
+      "name": "De doorgang — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Op het dorpsplein komen mensen elkaar tegen bij de fontein.",
+      "focus": [
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_7",
+        "zuid": "r0_0_15",
+        "west": "r0_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_12",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 12,
+      "name": "Het rustige hoekje — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Op het dorpsplein komen mensen elkaar tegen bij de fontein. Verder naar het zuiden ligt de hoofdingang van het buurthuis.",
+      "focus": [
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_8",
+        "oost": "r0_0_13",
+        "zuid": "r0_1_0"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_13",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 13,
+      "name": "De activiteitenplek — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        },
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_9",
+        "west": "r0_0_12",
+        "oost": "r0_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_14",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 14,
+      "name": "Het infobord — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_10",
+        "west": "r0_0_13",
+        "oost": "r0_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_0_15",
+      "area": 0,
+      "district": "d0_0",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Het plein",
+      "level": "A1",
+      "theme": "Het plein",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": "item_r0_0_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Op het dorpsplein komen mensen elkaar tegen bij de fontein. Naar het zuiden zie je de blauwe zijdeur van het buurthuis.",
+      "focus": [
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "exits": {
+        "noord": "r0_0_11",
+        "west": "r0_0_14",
+        "zuid": "r0_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r0_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_0",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 0,
+      "name": "De ingang — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_0",
+      "npc": "Mevrouw Peeters",
+      "intro": "In het buurthuis ruik je koffie. Bij de hoofdingang hangt het openingsbord. Rechts is de binnendeur naar het informatiepunt.",
+      "focus": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_1_4",
+        "oost": "r0_1_1",
+        "volgende wijk": "r0_2_0",
+        "noord": "r0_0_12"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Welkom in het buurthuis! Lees gerust het openingsbord.",
+      "npc_description": "Mevrouw Peeters heeft kort grijs haar en zachte bruine ogen. Haar rode leesbril hangt aan een koordje."
+    },
+    {
+      "id": "r0_1_1",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_1",
+      "npc": "Samira",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Op de balie ligt een uitgiftebriefje.",
+      "focus": [
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_1_5",
+        "west": "r0_1_0",
+        "oost": "r0_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Kom je aan de werktafel helpen? Lees het briefje als je een sleutel nodig hebt.",
+      "npc_description": "Samira zit achter de balie. Ze houdt de sleutels van het buurthuis bij."
+    },
+    {
+      "id": "r0_1_2",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 2,
+      "name": "De zitruimte — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_1_6",
+        "west": "r0_1_1",
+        "oost": "r0_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_3",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_3",
+      "npc": "",
+      "intro": "Door de blauwe zijdeur in het noorden kom je op het pad langs het dorpsplein. Binnen ruik je koffie.",
+      "focus": [
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_1_7",
+        "west": "r0_1_2",
+        "noord": "r0_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_4",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_0",
+        "zuid": "r0_1_8",
+        "oost": "r0_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_5",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 5,
+      "name": "De werktafel — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_1",
+        "zuid": "r0_1_9",
+        "west": "r0_1_4",
+        "oost": "r0_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_6",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 6,
+      "name": "Het loket — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_2",
+        "zuid": "r0_1_10",
+        "west": "r0_1_5",
+        "oost": "r0_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_7",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 7,
+      "name": "De binnenplaats — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_3",
+        "zuid": "r0_1_11",
+        "west": "r0_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_8",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 8,
+      "name": "De leesplek — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_8",
+      "npc": "Milan Janssens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_4",
+        "zuid": "r0_1_12",
+        "oost": "r0_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Heb je een vraag?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r0_1_9",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 9,
+      "name": "De berging — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_5",
+        "zuid": "r0_1_13",
+        "west": "r0_1_8",
+        "oost": "r0_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_10",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_6",
+        "zuid": "r0_1_14",
+        "west": "r0_1_9",
+        "oost": "r0_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_11",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_7",
+        "zuid": "r0_1_15",
+        "west": "r0_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_12",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 12,
+      "name": "De kleine zaal — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_8",
+        "oost": "r0_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_13",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 13,
+      "name": "De oefenplek — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_9",
+        "west": "r0_1_12",
+        "oost": "r0_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_14",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 14,
+      "name": "De advieshoek — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_10",
+        "west": "r0_1_13",
+        "oost": "r0_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_1_15",
+      "area": 0,
+      "district": "d0_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Het buurthuis",
+      "level": "A1",
+      "theme": "Het buurthuis",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": "item_r0_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het buurthuis wordt koffie geschonken voor de buurtbewoners.",
+      "focus": [
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "noord": "r0_1_11",
+        "west": "r0_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_0",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 0,
+      "name": "De cafédeur — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_0",
+      "npc": "Mevrouw Peeters",
+      "intro": "In het café ruikt het naar versgezette koffie. Bij de deur ligt een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_2_4",
+        "oost": "r0_2_1",
+        "vorige wijk": "r0_1_0",
+        "volgende wijk": "r0_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wil je even kijken?",
+      "npc_description": "Mevrouw Peeters heeft kort grijs haar en zachte bruine ogen. Haar rode leesbril hangt aan een koordje."
+    },
+    {
+      "id": "r0_2_1",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 1,
+      "name": "De menukaart — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_1",
+      "npc": "",
+      "intro": "Op het bord staan drankjes en kleine gerechten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_2_5",
+        "west": "r0_2_0",
+        "oost": "r0_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de menukaart. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_2",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 2,
+      "name": "De tafel bij het raam — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_2",
+      "npc": "",
+      "intro": "Bij het raam zitten gasten te praten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        },
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_2_6",
+        "west": "r0_2_1",
+        "oost": "r0_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel bij het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_3",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 3,
+      "name": "Het gangpad — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_3",
+      "npc": "",
+      "intro": "De kelner loopt tussen de tafels door. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_2_7",
+        "west": "r0_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het gangpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_4",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 4,
+      "name": "De vensterbank — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_4",
+      "npc": "",
+      "intro": "Op de vensterbank staat een kleine plant. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_0",
+        "zuid": "r0_2_8",
+        "oost": "r0_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_5",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 5,
+      "name": "De serveertafel — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_5",
+      "npc": "",
+      "intro": "Op de serveertafel staan schone kopjes. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        },
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_1",
+        "zuid": "r0_2_9",
+        "west": "r0_2_4",
+        "oost": "r0_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de serveertafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_6",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 6,
+      "name": "De toog — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_6",
+      "npc": "",
+      "intro": "Aan de toog wordt een bestelling opgenomen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_2",
+        "zuid": "r0_2_10",
+        "west": "r0_2_5",
+        "oost": "r0_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toog. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_7",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 7,
+      "name": "Het terras — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_7",
+      "npc": "",
+      "intro": "Op het terras staan stoelen naast elkaar. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_3",
+        "zuid": "r0_2_11",
+        "west": "r0_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het terras. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_8",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 8,
+      "name": "De krantenhoek — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_8",
+      "npc": "Yassin Vermeulen",
+      "intro": "Een gast leest rustig de krant. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_4",
+        "zuid": "r0_2_12",
+        "oost": "r0_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wil je even kijken?",
+      "npc_description": "Yassin heeft dik donker haar en bruine ogen. Zijn linkerwenkbrauw heeft een smal streepje."
+    },
+    {
+      "id": "r0_2_9",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 9,
+      "name": "De voorraadkast — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_9",
+      "npc": "",
+      "intro": "Achter de toog staan glazen in een kast. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_5",
+        "zuid": "r0_2_13",
+        "west": "r0_2_8",
+        "oost": "r0_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_10",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 10,
+      "name": "De stamtafel — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_10",
+      "npc": "",
+      "intro": "Een groepje vaste gasten wisselt verhalen uit. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        },
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_6",
+        "zuid": "r0_2_14",
+        "west": "r0_2_9",
+        "oost": "r0_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_11",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 11,
+      "name": "De doorgang naar achteren — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_11",
+      "npc": "",
+      "intro": "Achter de toog leidt een deur naar de keuken. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_7",
+        "zuid": "r0_2_15",
+        "west": "r0_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang naar achteren. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_12",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 12,
+      "name": "De kleine eetruimte — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_12",
+      "npc": "",
+      "intro": "In de rustige ruimte staat een tafel voor vier. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_8",
+        "oost": "r0_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_13",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 13,
+      "name": "De spelletjestafel — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_13",
+      "npc": "",
+      "intro": "Op tafel ligt een kaartspel klaar. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        },
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_9",
+        "west": "r0_2_12",
+        "oost": "r0_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spelletjestafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_14",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 14,
+      "name": "De rekening — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_14",
+      "npc": "",
+      "intro": "Een gast vraagt om af te rekenen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_10",
+        "west": "r0_2_13",
+        "oost": "r0_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rekening. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_2_15",
+      "area": 0,
+      "district": "d0_2",
+      "pos": 15,
+      "name": "Het raam op het plein — Het café",
+      "level": "A1",
+      "theme": "Het café",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r0_2_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit over het plein. In het café ruikt het naar versgezette koffie.",
+      "focus": [
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "exits": {
+        "noord": "r0_2_11",
+        "west": "r0_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam op het plein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_0",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 0,
+      "name": "De toegang — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_0",
+      "npc": "Mevrouw Peeters",
+      "intro": "Langs de postbus en de huizen groeten buren elkaar. Een wegwijzer bij de toegang wijst naar de belangrijkste straten.",
+      "focus": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_3_4",
+        "oost": "r0_3_1",
+        "vorige wijk": "r0_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wat wil je doen?",
+      "npc_description": "Mevrouw Peeters heeft kort grijs haar en zachte bruine ogen. Haar rode leesbril hangt aan een koordje."
+    },
+    {
+      "id": "r0_3_1",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 1,
+      "name": "Het straatbord — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_3_5",
+        "west": "r0_3_0",
+        "oost": "r0_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_2",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 2,
+      "name": "Het bankje — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_3_6",
+        "west": "r0_3_1",
+        "oost": "r0_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_3",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 3,
+      "name": "Het zijstraatje — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        }
+      ],
+      "exits": {
+        "zuid": "r0_3_7",
+        "west": "r0_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijstraatje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_4",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 4,
+      "name": "De winkelruit — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_0",
+        "zuid": "r0_3_8",
+        "oost": "r0_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_5",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 5,
+      "name": "De kraamtafel — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_1",
+        "zuid": "r0_3_9",
+        "west": "r0_3_4",
+        "oost": "r0_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_6",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 6,
+      "name": "De halte — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_2",
+        "zuid": "r0_3_10",
+        "west": "r0_3_5",
+        "oost": "r0_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de halte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_7",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 7,
+      "name": "Het binnenplein — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_3",
+        "zuid": "r0_3_11",
+        "west": "r0_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_8",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 8,
+      "name": "De boekenstand — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_8",
+      "npc": "Thomas De Smet",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_4",
+        "zuid": "r0_3_12",
+        "oost": "r0_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Goedemorgen! Zoek je iemand op het dorpsplein? Wat wil je doen?",
+      "npc_description": "Thomas is slank gebouwd en heeft kort blond haar. Zijn wenkbrauwen zijn opvallend donker."
+    },
+    {
+      "id": "r0_3_9",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 9,
+      "name": "Het achterpoortje — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_5",
+        "zuid": "r0_3_13",
+        "west": "r0_3_8",
+        "oost": "r0_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterpoortje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_10",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 10,
+      "name": "De ontmoetingsplek — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_6",
+        "zuid": "r0_3_14",
+        "west": "r0_3_9",
+        "oost": "r0_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_11",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 11,
+      "name": "De doorgang — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_7",
+        "zuid": "r0_3_15",
+        "west": "r0_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_12",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 12,
+      "name": "Het rustige hoekje — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_8",
+        "oost": "r0_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r0_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_13",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 13,
+      "name": "De activiteitenplek — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_9",
+        "west": "r0_3_12",
+        "oost": "r0_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_14",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 14,
+      "name": "Het infobord — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_10",
+        "west": "r0_3_13",
+        "oost": "r0_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r0_3_15",
+      "area": 0,
+      "district": "d0_3",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Post en buren",
+      "level": "A1",
+      "theme": "Post en buren",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de brievenbus",
+          "en": "mailbox"
+        },
+        {
+          "nl": "de postbode",
+          "en": "mail carrier"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r0_3_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Langs de postbus en de huizen groeten buren elkaar.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        }
+      ],
+      "exits": {
+        "noord": "r0_3_11",
+        "west": "r0_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r0_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r0_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

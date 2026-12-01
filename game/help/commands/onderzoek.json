@@ -1,0 +1,39 @@
+{
+  "title": [
+    "VOORWERPEN, DOCUMENTEN EN MENSEN BEKIJKEN",
+    "EXAMINE OBJECTS, DOCUMENTS AND PEOPLE"
+  ],
+  "entries": [
+    [
+      "onderzoek rugzak",
+      "Bekijk wat er in je rugzak zit.",
+      "Inspect backpack contents"
+    ],
+    [
+      "onderzoek <document>",
+      "Lees en registreer een plaatselijk document als bron.",
+      "Read and register a local evidence document"
+    ],
+    [
+      "onderzoek <npc>",
+      "Bekijk ook zo een personage.",
+      "Also examine a named character"
+    ],
+    [
+      "onderzoek appelboom",
+      "Bekijk een voorwerp in de omgeving.",
+      "Examine a local object"
+    ],
+    [
+      "onderzoek [voorwerp]",
+      "Bekijk een voorwerp of een vast onderdeel van de omgeving.",
+      "Examine a local fixture or object"
+    ]
+  ],
+  "notes": [
+    [
+      "Gebruik de naam die je in de ruimte ziet. Voorbeeld: onderzoek wegwijzer op het dorpsplein.",
+      "Use the name shown in the room. Example: onderzoek wegwijzer on the village square."
+    ]
+  ]
+}

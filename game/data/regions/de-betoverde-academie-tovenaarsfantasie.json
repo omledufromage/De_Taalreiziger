@@ -1,0 +1,6160 @@
+{
+  "area": {
+    "id": 26,
+    "name": "De betoverde academie — tovenaarsfantasie",
+    "level": "A2",
+    "theme": "School, magie en fantasieverhalen",
+    "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+    "districts": [
+      "d26_0",
+      "d26_1",
+      "d26_2",
+      "d26_3"
+    ],
+    "rooms": [
+      "r26_0_0",
+      "r26_0_1",
+      "r26_0_2",
+      "r26_0_3",
+      "r26_0_4",
+      "r26_0_5",
+      "r26_0_6",
+      "r26_0_7",
+      "r26_0_8",
+      "r26_0_9",
+      "r26_0_10",
+      "r26_0_11",
+      "r26_0_12",
+      "r26_0_13",
+      "r26_0_14",
+      "r26_0_15",
+      "r26_1_0",
+      "r26_1_1",
+      "r26_1_2",
+      "r26_1_3",
+      "r26_1_4",
+      "r26_1_5",
+      "r26_1_6",
+      "r26_1_7",
+      "r26_1_8",
+      "r26_1_9",
+      "r26_1_10",
+      "r26_1_11",
+      "r26_1_12",
+      "r26_1_13",
+      "r26_1_14",
+      "r26_1_15",
+      "r26_2_0",
+      "r26_2_1",
+      "r26_2_2",
+      "r26_2_3",
+      "r26_2_4",
+      "r26_2_5",
+      "r26_2_6",
+      "r26_2_7",
+      "r26_2_8",
+      "r26_2_9",
+      "r26_2_10",
+      "r26_2_11",
+      "r26_2_12",
+      "r26_2_13",
+      "r26_2_14",
+      "r26_2_15",
+      "r26_3_0",
+      "r26_3_1",
+      "r26_3_2",
+      "r26_3_3",
+      "r26_3_4",
+      "r26_3_5",
+      "r26_3_6",
+      "r26_3_7",
+      "r26_3_8",
+      "r26_3_9",
+      "r26_3_10",
+      "r26_3_11",
+      "r26_3_12",
+      "r26_3_13",
+      "r26_3_14",
+      "r26_3_15"
+    ],
+    "hub": "r26_0_0"
+  },
+  "districts": [
+    {
+      "id": "d26_0",
+      "area": 26,
+      "name": "Het toelatingsexamen",
+      "level": "A2",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "rooms": [
+        "r26_0_0",
+        "r26_0_1",
+        "r26_0_2",
+        "r26_0_3",
+        "r26_0_4",
+        "r26_0_5",
+        "r26_0_6",
+        "r26_0_7",
+        "r26_0_8",
+        "r26_0_9",
+        "r26_0_10",
+        "r26_0_11",
+        "r26_0_12",
+        "r26_0_13",
+        "r26_0_14",
+        "r26_0_15"
+      ],
+      "hub": "r26_0_0"
+    },
+    {
+      "id": "d26_1",
+      "area": 26,
+      "name": "De toverdrankenklas",
+      "level": "B1",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "rooms": [
+        "r26_1_0",
+        "r26_1_1",
+        "r26_1_2",
+        "r26_1_3",
+        "r26_1_4",
+        "r26_1_5",
+        "r26_1_6",
+        "r26_1_7",
+        "r26_1_8",
+        "r26_1_9",
+        "r26_1_10",
+        "r26_1_11",
+        "r26_1_12",
+        "r26_1_13",
+        "r26_1_14",
+        "r26_1_15"
+      ],
+      "hub": "r26_1_0"
+    },
+    {
+      "id": "d26_2",
+      "area": 26,
+      "name": "Het verboden bos",
+      "level": "B2",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "rooms": [
+        "r26_2_0",
+        "r26_2_1",
+        "r26_2_2",
+        "r26_2_3",
+        "r26_2_4",
+        "r26_2_5",
+        "r26_2_6",
+        "r26_2_7",
+        "r26_2_8",
+        "r26_2_9",
+        "r26_2_10",
+        "r26_2_11",
+        "r26_2_12",
+        "r26_2_13",
+        "r26_2_14",
+        "r26_2_15"
+      ],
+      "hub": "r26_2_0"
+    },
+    {
+      "id": "d26_3",
+      "area": 26,
+      "name": "De bibliotheek der geheimen",
+      "level": "C1",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "rooms": [
+        "r26_3_0",
+        "r26_3_1",
+        "r26_3_2",
+        "r26_3_3",
+        "r26_3_4",
+        "r26_3_5",
+        "r26_3_6",
+        "r26_3_7",
+        "r26_3_8",
+        "r26_3_9",
+        "r26_3_10",
+        "r26_3_11",
+        "r26_3_12",
+        "r26_3_13",
+        "r26_3_14",
+        "r26_3_15"
+      ],
+      "hub": "r26_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r26_0_0",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 0,
+      "name": "De toegang — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_0",
+      "npc": "Docent Merel",
+      "intro": "In de hal van de toveracademie melden nieuwe leerlingen zich aan. Bij de doorgang hangt een versleten teken dat reizigers de weg wijst.",
+      "focus": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_0_4",
+        "oost": "r26_0_1",
+        "volgende wijk": "r26_1_0",
+        "volgende regio": "r27_0_0",
+        "vorige regio": "r25_0_0",
+        "terug naar het dorpsplein": "r0_0_1",
+        "terug naar de instelling": "fd_wd_fiction_gallery"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Heb je dat al eens meegemaakt?",
+      "npc_description": "Merel heeft een lichte bos krullen en bruine ogen. Wanneer ze glimlacht, verschijnt er een kuiltje in haar wang."
+    },
+    {
+      "id": "r26_0_1",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 1,
+      "name": "Het informatiebord — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_1",
+      "npc": "",
+      "intro": "Op een oude kaart zijn routes en bekende plaatsen aangeduid. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_0_5",
+        "west": "r26_0_0",
+        "oost": "r26_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiebord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_2",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 2,
+      "name": "De rustplaats — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_2",
+      "npc": "",
+      "intro": "Een stenen bank biedt plaats om even uit te rusten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_0_6",
+        "west": "r26_0_1",
+        "oost": "r26_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_3",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 3,
+      "name": "Het smalle pad — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_3",
+      "npc": "",
+      "intro": "Het pad kronkelt tussen muren en oude bomen. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_0_7",
+        "west": "r26_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_4",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 4,
+      "name": "De open ruimte — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_4",
+      "npc": "",
+      "intro": "Vanuit de open ruimte zie je de omgeving beter. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_0",
+        "zuid": "r26_0_8",
+        "oost": "r26_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_5",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 5,
+      "name": "De werkplek — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_5",
+      "npc": "",
+      "intro": "Iemand heeft hier gereedschap zorgvuldig neergelegd. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_1",
+        "zuid": "r26_0_9",
+        "west": "r26_0_4",
+        "oost": "r26_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_6",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 6,
+      "name": "De wachtpost — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_6",
+      "npc": "",
+      "intro": "Bij de post kijkt een wachter uit over de weg. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_2",
+        "zuid": "r26_0_10",
+        "west": "r26_0_5",
+        "oost": "r26_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtpost. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_7",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 7,
+      "name": "De binnenhof — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_7",
+      "npc": "",
+      "intro": "Op de binnenhof klinkt het geluid van voetstappen. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_3",
+        "zuid": "r26_0_11",
+        "west": "r26_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_8",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 8,
+      "name": "De kaartenkamer — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_8",
+      "npc": "Kobe Dubois",
+      "intro": "Een vergeelde kaart ligt uitgespreid op tafel. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        },
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_4",
+        "zuid": "r26_0_12",
+        "oost": "r26_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Heb je dat al eens meegemaakt?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r26_0_9",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 9,
+      "name": "De voorraadplaats — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_9",
+      "npc": "",
+      "intro": "Langs de muur staan kisten voor de reis. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        },
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_5",
+        "zuid": "r26_0_13",
+        "west": "r26_0_8",
+        "oost": "r26_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de voorraadplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_10",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 10,
+      "name": "De verzamelplek — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_10",
+      "npc": "",
+      "intro": "Reizigers bespreken zacht hun volgende bestemming. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_6",
+        "zuid": "r26_0_14",
+        "west": "r26_0_9",
+        "oost": "r26_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verzamelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_11",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 11,
+      "name": "De doorgang — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_11",
+      "npc": "",
+      "intro": "Achter de bocht is de rest van de route nog niet te zien. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_7",
+        "zuid": "r26_0_15",
+        "west": "r26_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_12",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 12,
+      "name": "De hoge zaal — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_12",
+      "npc": "",
+      "intro": "De hoge zaal wordt verlicht door smalle ramen. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_8",
+        "oost": "r26_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_13",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 13,
+      "name": "De oefenplek — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_13",
+      "npc": "",
+      "intro": "Hier bereiden reizigers zich voor op het vervolg van hun tocht. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_9",
+        "west": "r26_0_12",
+        "oost": "r26_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_14",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 14,
+      "name": "De raadkamer — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_14",
+      "npc": "",
+      "intro": "Op tafel ligt een brief met een verbroken zegel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_10",
+        "west": "r26_0_13",
+        "oost": "r26_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de raadkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_0_15",
+      "area": 26,
+      "district": "d26_0",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Het toelatingsexamen",
+      "level": "A2",
+      "theme": "Het toelatingsexamen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de toverschool",
+          "en": "magic school"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de toverstaf",
+          "en": "wand"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de spreuk",
+          "en": "spell"
+        },
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "het lokaal",
+          "en": "classroom"
+        }
+      ],
+      "verb": {
+        "base": "mengen",
+        "present": "meng",
+        "past": "mengde",
+        "participle": "gemengd"
+      },
+      "item": "item_r26_0_15",
+      "npc": "",
+      "intro": "In de verte zie je het landschap veranderen. In de hal van de toveracademie melden nieuwe leerlingen zich aan.",
+      "focus": [
+        {
+          "nl": "het examen",
+          "en": "exam"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de gang",
+          "en": "corridor"
+        }
+      ],
+      "exits": {
+        "noord": "r26_0_11",
+        "west": "r26_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_0",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 0,
+      "name": "De toegang — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_0",
+      "npc": "Docent Merel",
+      "intro": "In het lokaal voor toverdranken staan flessen en ketels op lange tafels. Bij de doorgang hangt een versleten teken dat reizigers de weg wijst.",
+      "focus": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_1_4",
+        "oost": "r26_1_1",
+        "volgende wijk": "r26_2_0",
+        "vorige wijk": "r26_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Welke oplossing zou je voorstellen?",
+      "npc_description": "Merel heeft een lichte bos krullen en bruine ogen. Wanneer ze glimlacht, verschijnt er een kuiltje in haar wang."
+    },
+    {
+      "id": "r26_1_1",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 1,
+      "name": "Het informatiebord — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_1",
+      "npc": "",
+      "intro": "Op een oude kaart zijn routes en bekende plaatsen aangeduid. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_1_5",
+        "west": "r26_1_0",
+        "oost": "r26_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiebord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_2",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 2,
+      "name": "De rustplaats — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_2",
+      "npc": "",
+      "intro": "Een stenen bank biedt plaats om even uit te rusten. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_1_6",
+        "west": "r26_1_1",
+        "oost": "r26_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_3",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 3,
+      "name": "Het smalle pad — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_3",
+      "npc": "",
+      "intro": "Het pad kronkelt tussen muren en oude bomen. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_1_7",
+        "west": "r26_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_4",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 4,
+      "name": "De open ruimte — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_4",
+      "npc": "",
+      "intro": "Vanuit de open ruimte zie je de omgeving beter. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_0",
+        "zuid": "r26_1_8",
+        "oost": "r26_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_5",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 5,
+      "name": "De werkplek — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_5",
+      "npc": "",
+      "intro": "Iemand heeft hier gereedschap zorgvuldig neergelegd. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_1",
+        "zuid": "r26_1_9",
+        "west": "r26_1_4",
+        "oost": "r26_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_6",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 6,
+      "name": "De wachtpost — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_6",
+      "npc": "",
+      "intro": "Bij de post kijkt een wachter uit over de weg. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_2",
+        "zuid": "r26_1_10",
+        "west": "r26_1_5",
+        "oost": "r26_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtpost. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_7",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 7,
+      "name": "De binnenhof — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_7",
+      "npc": "",
+      "intro": "Op de binnenhof klinkt het geluid van voetstappen. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_3",
+        "zuid": "r26_1_11",
+        "west": "r26_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_8",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 8,
+      "name": "De kaartenkamer — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "Een vergeelde kaart ligt uitgespreid op tafel. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_4",
+        "zuid": "r26_1_12",
+        "oost": "r26_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Welke oplossing zou je voorstellen?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r26_1_9",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 9,
+      "name": "De voorraadplaats — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_9",
+      "npc": "",
+      "intro": "Langs de muur staan kisten voor de reis. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_5",
+        "zuid": "r26_1_13",
+        "west": "r26_1_8",
+        "oost": "r26_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de voorraadplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_10",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 10,
+      "name": "De verzamelplek — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_10",
+      "npc": "",
+      "intro": "Reizigers bespreken zacht hun volgende bestemming. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_6",
+        "zuid": "r26_1_14",
+        "west": "r26_1_9",
+        "oost": "r26_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verzamelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_11",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 11,
+      "name": "De doorgang — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_11",
+      "npc": "",
+      "intro": "Achter de bocht is de rest van de route nog niet te zien. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_7",
+        "zuid": "r26_1_15",
+        "west": "r26_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_12",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 12,
+      "name": "De hoge zaal — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_12",
+      "npc": "",
+      "intro": "De hoge zaal wordt verlicht door smalle ramen. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_8",
+        "oost": "r26_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_13",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 13,
+      "name": "De oefenplek — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_13",
+      "npc": "",
+      "intro": "Hier bereiden reizigers zich voor op het vervolg van hun tocht. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_9",
+        "west": "r26_1_12",
+        "oost": "r26_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_14",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 14,
+      "name": "De raadkamer — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_14",
+      "npc": "",
+      "intro": "Op tafel ligt een brief met een verbroken zegel. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_10",
+        "west": "r26_1_13",
+        "oost": "r26_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de raadkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_1_15",
+      "area": 26,
+      "district": "d26_1",
+      "pos": 15,
+      "name": "Het uitkijkpunt — De toverdrankenklas",
+      "level": "B1",
+      "theme": "De toverdrankenklas",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de ketel",
+          "en": "cauldron"
+        },
+        {
+          "nl": "het ingrediënt",
+          "en": "ingredient"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "de fles",
+          "en": "bottle"
+        },
+        {
+          "nl": "de rook",
+          "en": "smoke"
+        },
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        },
+        {
+          "nl": "het experiment",
+          "en": "experiment"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_r26_1_15",
+      "npc": "",
+      "intro": "In de verte zie je het landschap veranderen. In het lokaal voor toverdranken staan flessen en ketels op lange tafels.",
+      "focus": [
+        {
+          "nl": "de druppel",
+          "en": "drop"
+        },
+        {
+          "nl": "het mengsel",
+          "en": "mixture"
+        },
+        {
+          "nl": "de waarschuwing",
+          "en": "warning"
+        }
+      ],
+      "exits": {
+        "noord": "r26_1_11",
+        "west": "r26_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_0",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 0,
+      "name": "De toegang — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_0",
+      "npc": "Docent Merel",
+      "intro": "Aan de rand van het verboden bos verdwijnen de paden tussen de bomen. Bij de doorgang hangt een versleten teken dat reizigers de weg wijst.",
+      "focus": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_2_4",
+        "oost": "r26_2_1",
+        "volgende wijk": "r26_3_0",
+        "vorige wijk": "r26_1_0"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Merel heeft een lichte bos krullen en bruine ogen. Wanneer ze glimlacht, verschijnt er een kuiltje in haar wang."
+    },
+    {
+      "id": "r26_2_1",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 1,
+      "name": "Het informatiebord — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_1",
+      "npc": "",
+      "intro": "Op een oude kaart zijn routes en bekende plaatsen aangeduid. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_2_5",
+        "west": "r26_2_0",
+        "oost": "r26_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiebord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_2",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 2,
+      "name": "De rustplaats — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_2",
+      "npc": "",
+      "intro": "Een stenen bank biedt plaats om even uit te rusten. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_2_6",
+        "west": "r26_2_1",
+        "oost": "r26_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_3",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 3,
+      "name": "Het smalle pad — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_3",
+      "npc": "",
+      "intro": "Het pad kronkelt tussen muren en oude bomen. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_2_7",
+        "west": "r26_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_4",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 4,
+      "name": "De open ruimte — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_4",
+      "npc": "",
+      "intro": "Vanuit de open ruimte zie je de omgeving beter. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_0",
+        "zuid": "r26_2_8",
+        "oost": "r26_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_5",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 5,
+      "name": "De werkplek — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_5",
+      "npc": "",
+      "intro": "Iemand heeft hier gereedschap zorgvuldig neergelegd. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_1",
+        "zuid": "r26_2_9",
+        "west": "r26_2_4",
+        "oost": "r26_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_6",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 6,
+      "name": "De wachtpost — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_6",
+      "npc": "",
+      "intro": "Bij de post kijkt een wachter uit over de weg. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_2",
+        "zuid": "r26_2_10",
+        "west": "r26_2_5",
+        "oost": "r26_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtpost. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_7",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 7,
+      "name": "De binnenhof — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_7",
+      "npc": "",
+      "intro": "Op de binnenhof klinkt het geluid van voetstappen. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_3",
+        "zuid": "r26_2_11",
+        "west": "r26_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_8",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 8,
+      "name": "De kaartenkamer — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_8",
+      "npc": "Lotte Claes",
+      "intro": "Een vergeelde kaart ligt uitgespreid op tafel. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "de uil",
+          "en": "owl"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_4",
+        "zuid": "r26_2_12",
+        "oost": "r26_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r26_2_9",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 9,
+      "name": "De voorraadplaats — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_9",
+      "npc": "",
+      "intro": "Langs de muur staan kisten voor de reis. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_5",
+        "zuid": "r26_2_13",
+        "west": "r26_2_8",
+        "oost": "r26_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de voorraadplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_10",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 10,
+      "name": "De verzamelplek — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_10",
+      "npc": "",
+      "intro": "Reizigers bespreken zacht hun volgende bestemming. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_6",
+        "zuid": "r26_2_14",
+        "west": "r26_2_9",
+        "oost": "r26_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verzamelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_11",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 11,
+      "name": "De doorgang — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_11",
+      "npc": "",
+      "intro": "Achter de bocht is de rest van de route nog niet te zien. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_7",
+        "zuid": "r26_2_15",
+        "west": "r26_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_12",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 12,
+      "name": "De hoge zaal — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_12",
+      "npc": "",
+      "intro": "De hoge zaal wordt verlicht door smalle ramen. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_8",
+        "oost": "r26_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_13",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 13,
+      "name": "De oefenplek — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_13",
+      "npc": "",
+      "intro": "Hier bereiden reizigers zich voor op het vervolg van hun tocht. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_9",
+        "west": "r26_2_12",
+        "oost": "r26_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_14",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 14,
+      "name": "De raadkamer — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_14",
+      "npc": "",
+      "intro": "Op tafel ligt een brief met een verbroken zegel. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_10",
+        "west": "r26_2_13",
+        "oost": "r26_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de raadkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_2_15",
+      "area": 26,
+      "district": "d26_2",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Het verboden bos",
+      "level": "B2",
+      "theme": "Het verboden bos",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "de uil",
+          "en": "owl"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "het spoor",
+          "en": "trail"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shadow"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        },
+        {
+          "nl": "de moed",
+          "en": "courage"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r26_2_15",
+      "npc": "",
+      "intro": "In de verte zie je het landschap veranderen. Aan de rand van het verboden bos verdwijnen de paden tussen de bomen.",
+      "focus": [
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bescherming",
+          "en": "protection"
+        }
+      ],
+      "exits": {
+        "noord": "r26_2_11",
+        "west": "r26_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_0",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 0,
+      "name": "De toegang — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_0",
+      "npc": "Docent Merel",
+      "intro": "In de oude bibliotheek staan boeken achter gesloten glazen deuren. Bij de doorgang hangt een versleten teken dat reizigers de weg wijst.",
+      "focus": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_3_4",
+        "oost": "r26_3_1",
+        "vorige wijk": "r26_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Merel heeft een lichte bos krullen en bruine ogen. Wanneer ze glimlacht, verschijnt er een kuiltje in haar wang."
+    },
+    {
+      "id": "r26_3_1",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 1,
+      "name": "Het informatiebord — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_1",
+      "npc": "",
+      "intro": "Op een oude kaart zijn routes en bekende plaatsen aangeduid. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_3_5",
+        "west": "r26_3_0",
+        "oost": "r26_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiebord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_2",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 2,
+      "name": "De rustplaats — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_2",
+      "npc": "",
+      "intro": "Een stenen bank biedt plaats om even uit te rusten. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_3_6",
+        "west": "r26_3_1",
+        "oost": "r26_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_3",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 3,
+      "name": "Het smalle pad — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_3",
+      "npc": "",
+      "intro": "Het pad kronkelt tussen muren en oude bomen. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        }
+      ],
+      "exits": {
+        "zuid": "r26_3_7",
+        "west": "r26_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_4",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 4,
+      "name": "De open ruimte — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_4",
+      "npc": "",
+      "intro": "Vanuit de open ruimte zie je de omgeving beter. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_0",
+        "zuid": "r26_3_8",
+        "oost": "r26_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_5",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 5,
+      "name": "De werkplek — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_5",
+      "npc": "",
+      "intro": "Iemand heeft hier gereedschap zorgvuldig neergelegd. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_1",
+        "zuid": "r26_3_9",
+        "west": "r26_3_4",
+        "oost": "r26_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_6",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 6,
+      "name": "De wachtpost — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_6",
+      "npc": "",
+      "intro": "Bij de post kijkt een wachter uit over de weg. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_2",
+        "zuid": "r26_3_10",
+        "west": "r26_3_5",
+        "oost": "r26_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtpost. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_7",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 7,
+      "name": "De binnenhof — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_7",
+      "npc": "",
+      "intro": "Op de binnenhof klinkt het geluid van voetstappen. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_3",
+        "zuid": "r26_3_11",
+        "west": "r26_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_8",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 8,
+      "name": "De kaartenkamer — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_8",
+      "npc": "Milan Willems",
+      "intro": "Een vergeelde kaart ligt uitgespreid op tafel. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        },
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_4",
+        "zuid": "r26_3_12",
+        "oost": "r26_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij deze proef is nauwkeurigheid belangrijker dan snelheid. Lees de instructies aandachtig. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r26_3_9",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 9,
+      "name": "De voorraadplaats — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_9",
+      "npc": "",
+      "intro": "Langs de muur staan kisten voor de reis. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        },
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_5",
+        "zuid": "r26_3_13",
+        "west": "r26_3_8",
+        "oost": "r26_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de voorraadplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_10",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 10,
+      "name": "De verzamelplek — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_10",
+      "npc": "",
+      "intro": "Reizigers bespreken zacht hun volgende bestemming. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_6",
+        "zuid": "r26_3_14",
+        "west": "r26_3_9",
+        "oost": "r26_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verzamelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_11",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 11,
+      "name": "De doorgang — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_11",
+      "npc": "",
+      "intro": "Achter de bocht is de rest van de route nog niet te zien. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_7",
+        "zuid": "r26_3_15",
+        "west": "r26_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_12",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 12,
+      "name": "De hoge zaal — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_12",
+      "npc": "",
+      "intro": "De hoge zaal wordt verlicht door smalle ramen. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_8",
+        "oost": "r26_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r26_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_13",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 13,
+      "name": "De oefenplek — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_13",
+      "npc": "",
+      "intro": "Hier bereiden reizigers zich voor op het vervolg van hun tocht. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_9",
+        "west": "r26_3_12",
+        "oost": "r26_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_14",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 14,
+      "name": "De raadkamer — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_14",
+      "npc": "",
+      "intro": "Op tafel ligt een brief met een verbroken zegel. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_10",
+        "west": "r26_3_13",
+        "oost": "r26_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de raadkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r26_3_15",
+      "area": 26,
+      "district": "d26_3",
+      "pos": 15,
+      "name": "Het uitkijkpunt — De bibliotheek der geheimen",
+      "level": "C1",
+      "theme": "De bibliotheek der geheimen",
+      "grammar": "gebiedende wijs; betrekkelijke bijzinnen",
+      "words": [
+        {
+          "nl": "het manuscript",
+          "en": "manuscript"
+        },
+        {
+          "nl": "de legende",
+          "en": "legend"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de verwijzing",
+          "en": "reference"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "explanation"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r26_3_15",
+      "npc": "",
+      "intro": "In de verte zie je het landschap veranderen. In de oude bibliotheek staan boeken achter gesloten glazen deuren.",
+      "focus": [
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "noord": "r26_3_11",
+        "west": "r26_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r26_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r26_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

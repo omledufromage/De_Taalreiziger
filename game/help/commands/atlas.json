@@ -1,0 +1,43 @@
+{
+  "title": [
+    "WERELDKAART",
+    "WORLD ATLAS"
+  ],
+  "entries": [
+    [
+      "atlas",
+      "Bekijk de regionale wandelkaarten en reismogelijkheden.",
+      "See the regional walking maps and transport options."
+    ],
+    [
+      "atlas kust",
+      "Volg de Zwaardkust van Luskan tot Baldur’s Gate.",
+      "Follow the Sword Coast from Luskan to Baldur’s Gate."
+    ],
+    [
+      "atlas binnenland",
+      "Volg de Lange Weg vanuit Waterdeep naar Yartar en Mirabar.",
+      "Follow the Long Road from Waterdeep towards Yartar and Mirabar."
+    ],
+    [
+      "atlas zilvermarsen",
+      "Volg de wegen vanuit Yartar naar de Zilvermarsen.",
+      "Follow the roads from Yartar into the Silver Marches."
+    ],
+    [
+      "atlas diensten",
+      "Bekijk de betaalde ritten en overtochten met prijzen en reistijden.",
+      "See paid rides and crossings with fares and travel times."
+    ],
+    [
+      "atlas toestand",
+      "Bekijk de openbare relaties na de oorlog om de Zilvermarsen.",
+      "Public relationships after the War of the Silver Marches"
+    ]
+  ],
+  "related": [
+    "kaart",
+    "routes",
+    "reisplan"
+  ]
+}

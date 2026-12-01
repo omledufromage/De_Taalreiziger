@@ -1,0 +1,17 @@
+{
+  "title": [
+    "SPECIALISATIE",
+    "SPECIALIZATION"
+  ],
+  "notes": [
+    [
+      "Bekijk je actieve specialisaties. Met klasse zie je welke acties er op deze plek voor je beschikbaar zijn. De eerste herkeuze is gratis.",
+      "View your active specializations. Use klasse to see which actions are available here. Your first change of specialization is free."
+    ]
+  ],
+  "related": [
+    "personage",
+    "klasse",
+    "loopbaan"
+  ]
+}

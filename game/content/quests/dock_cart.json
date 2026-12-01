@@ -1,0 +1,46 @@
+{
+  "module": "dock_cart",
+  "quest_id": "dock_cart:dispatch",
+  "title": "Een kar binnen het budget",
+  "level": "B1",
+  "texts": {
+    "progress_return": "[{value}/2 bronnen]",
+    "perform_print": "Je krijgt {REWARD} koperstukken en 1 beroepservaring als handelaar.",
+    "city": "Waterdeep",
+    "texts_2": "Werkbrief: “Breng de lege kisten vóór 12 uur naar de loods. Voor de kar hebben we hoogstens achttien koperstukken. Rik kan om 10 uur een kar ophalen. Hij kan de kisten vóór 11.30 uur bij de loods lossen. Om 12 uur kan hij de kar weer inleveren.”",
+    "texts_2_2": "Afhalen om 10 uur kost twaalf koperstukken. Lever de kar uiterlijk om 12 uur in. Een kar met bezorger kost zeventien koperstukken. De bezorger brengt de kisten om 11.30 uur naar de loods en neemt de kar weer mee. De haastdienst komt om 11 uur aan en kost eenentwintig koperstukken.",
+    "plans_afhalen_3": "Rik haalt de kar om 10 uur op. Hij brengt de kisten naar de loods en levert de kar uiterlijk om 12 uur in. Er blijven zes koperstukken over.",
+    "plans_bezorgen_3": "De bezorger brengt de kisten om 11.30 uur naar de loods. Rik blijft bij de loods. Er blijft één koperstuk over.",
+    "progress_return_2": "[voorstel klaar]",
+    "perform_print_2": "De gekozen dienst staat op de verhuurbon.",
+    "observe_print": "De verhuurbon vermeldt nog geen gekozen dienst.",
+    "perform_print_3": "Lees de werkbrief oost van het loket en de offertes in het verhuurhok ten zuiden van het loket.",
+    "perform_print_4": "Stel één dienst voor. Typ quest voorstel <afhalen/bezorgen> <prijs> <uur>.",
+    "perform_print_5": "Bij afhalen geef je het uiterste inleveruur. Bij vervoer geef je het aankomstuur bij de loods.",
+    "perform_print_6": "Bespreek de keuze bij het karrenloket.",
+    "perform_print_7": "Lees eerst de werkbrief en de offertes.",
+    "perform_print_8": "Zelfcheck: leg in twee zinnen uit wat de dienst kost en wie wat doet. Vergelijk met het voorstel. Gebruik quest inleveren om de dienst te boeken.",
+    "perform_print_9": "Vergelijk de prijs met het budget en controleer welk uur bij deze dienst hoort.",
+    "perform_print_10": "Gebruik quest lees, quest voorstel of quest inleveren.",
+    "perform_print_12": "Stel eerst een dienst voor.",
+    "perform_assessment_limits": "Vaste gegevens; vrije formulering is zelfcontrole.",
+    "perform_print_11_message": "Voorstel: {value}"
+  },
+  "answers": {
+    "main": [
+      "afhalen 12 12",
+      "afhalen twaalf 12",
+      "afhalen 12 12 uur",
+      "afhalen 12 12.00",
+      "bezorgen 17 11 30",
+      "bezorger 17 11 30",
+      "bezorgen zeventien 11 30",
+      "bezorgen 17 11 30 uur",
+      "bezorgen 17 half twaalf"
+    ]
+  },
+  "feedback": {
+    "perform_result": "dienst, prijs en tijd toegepast"
+  },
+  "reward": "economy:quest.dock_cart"
+}

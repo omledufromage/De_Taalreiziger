@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "baseline": "10.0-alpha2",
+  "authority": "world_export.json",
+  "geometry_policy": "ordinary walking only for physically neighbouring places; exhibits are pedagogical transitions",
+  "museum_periods": {
+    "1914-1918": 28,
+    "1939-1945": 29,
+    "general_history": 24
+  },
+  "entries": [
+    {
+      "legacy_area_id": 0,
+      "legacy_name": "Het Dorpsplein",
+      "legacy_hub": "r0_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_gate",
+      "access_mode": "modern_practice",
+      "cefr": "A1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Aangeduide overgang tussen de stadspoort en het hedendaagse oefendorp.",
+      "entry_exit": "west",
+      "return_exit": "oost"
+    },
+    {
+      "legacy_area_id": 1,
+      "legacy_name": "De Kledingwijk",
+      "legacy_hub": "r1_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 2,
+      "legacy_name": "Thuis en Huishouden",
+      "legacy_hub": "r2_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 3,
+      "legacy_name": "De Stad en het Verkeer",
+      "legacy_hub": "r3_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 4,
+      "legacy_name": "Gezondheid en Hulp",
+      "legacy_hub": "r4_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 5,
+      "legacy_name": "School en Muziek",
+      "legacy_hub": "r5_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 6,
+      "legacy_name": "Werk en Administratie",
+      "legacy_hub": "r6_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 7,
+      "legacy_name": "Natuur en Omgeving",
+      "legacy_hub": "r7_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 8,
+      "legacy_name": "Samenleving en Media",
+      "legacy_hub": "r8_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "B2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 9,
+      "legacy_name": "De Toekomstwerkplaats",
+      "legacy_hub": "r9_0_0",
+      "institution": "research",
+      "entry_room": "fd_wd_study",
+      "access_mode": "research_simulation",
+      "cefr": "B2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 10,
+      "legacy_name": "Eten en Boodschappen",
+      "legacy_hub": "r10_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 11,
+      "legacy_name": "Familie en Feesten",
+      "legacy_hub": "r11_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 12,
+      "legacy_name": "Sport en Beweging",
+      "legacy_hub": "r12_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_modern_studio",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 13,
+      "legacy_name": "Weer en Seizoenen",
+      "legacy_hub": "r13_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 14,
+      "legacy_name": "Digitale Wereld",
+      "legacy_hub": "r14_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 15,
+      "legacy_name": "Reizen en Verblijf",
+      "legacy_hub": "r15_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 16,
+      "legacy_name": "Wonen en Verhuizen",
+      "legacy_hub": "r16_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 17,
+      "legacy_name": "Kunsten en Cultuur",
+      "legacy_hub": "r17_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 18,
+      "legacy_name": "Kinderen en Onderwijs",
+      "legacy_hub": "r18_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 19,
+      "legacy_name": "Geld en Consument",
+      "legacy_hub": "r19_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 20,
+      "legacy_name": "Natuur en Wetenschap",
+      "legacy_hub": "r20_0_0",
+      "institution": "research",
+      "entry_room": "fd_wd_study",
+      "access_mode": "research_simulation",
+      "cefr": "B2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 21,
+      "legacy_name": "Recht en Samenleving",
+      "legacy_hub": "r21_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 22,
+      "legacy_name": "Opinie en Argumentatie",
+      "legacy_hub": "r22_0_0",
+      "institution": "house_of_language",
+      "entry_room": "fd_wd_language_hall",
+      "access_mode": "modern_practice",
+      "cefr": "B2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 23,
+      "legacy_name": "Taal en Literatuur",
+      "legacy_hub": "r23_0_0",
+      "institution": "library",
+      "entry_room": "fd_wd_library",
+      "access_mode": "literary_study",
+      "cefr": "C1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 24,
+      "legacy_name": "Geschiedenis en Erfgoed",
+      "legacy_hub": "r24_0_0",
+      "institution": "museum",
+      "entry_room": "fd_wd_memorial_gallery",
+      "access_mode": "historical_exhibit",
+      "cefr": "C1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 25,
+      "legacy_name": "Sterrenstelsels — ruimteopera",
+      "legacy_hub": "r25_0_0",
+      "institution": "library",
+      "entry_room": "fd_wd_fiction_gallery",
+      "access_mode": "fictional_book",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 26,
+      "legacy_name": "De betoverde academie — tovenaarsfantasie",
+      "legacy_hub": "r26_0_0",
+      "institution": "library",
+      "entry_room": "fd_wd_fiction_gallery",
+      "access_mode": "fictional_book",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 27,
+      "legacy_name": "Neonstad — cyberpunkdetective",
+      "legacy_hub": "r27_0_0",
+      "institution": "library",
+      "entry_room": "fd_wd_fiction_gallery",
+      "access_mode": "fictional_book",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 28,
+      "legacy_name": "Europa 1914–1918 — de Eerste Wereldoorlog",
+      "legacy_hub": "r28_0_0",
+      "institution": "museum",
+      "entry_room": "fd_wd_memorial_gallery",
+      "access_mode": "historical_exhibit",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 29,
+      "legacy_name": "Europa 1939–1945 — de Tweede Wereldoorlog",
+      "legacy_hub": "r29_0_0",
+      "institution": "museum",
+      "entry_room": "fd_wd_memorial_gallery",
+      "access_mode": "historical_exhibit",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 30,
+      "legacy_name": "De geschiedenis van wiskunde en statistiek",
+      "legacy_hub": "r30_0_0",
+      "institution": "research",
+      "entry_room": "fd_wd_study",
+      "access_mode": "research_simulation",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 31,
+      "legacy_name": "Het Instituut voor Wiskunde en Statistiek",
+      "legacy_hub": "r31_0_0",
+      "institution": "research",
+      "entry_room": "fd_wd_study",
+      "access_mode": "research_simulation",
+      "cefr": "B1",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    },
+    {
+      "legacy_area_id": 32,
+      "legacy_name": "Midden-aarde — De Hobbit en In de Ban van de Ring",
+      "legacy_hub": "r32_0_0",
+      "institution": "library",
+      "entry_room": "fd_wd_fiction_gallery",
+      "access_mode": "fictional_book",
+      "cefr": "A2",
+      "status": "legacy_unreviewed",
+      "geo_note": "Inside an educational exhibit/simulation, not a physically adjacent Faerûn settlement."
+    }
+  ],
+  "physical_locations": [
+    {
+      "name": "Waterdeep",
+      "area": 34,
+      "hub": "fd_wd_gate",
+      "coastal_city": true
+    },
+    {
+      "name": "Neverwinter",
+      "area": 35,
+      "hub": "fd_nw_stop",
+      "coastal_city": true
+    }
+  ],
+  "journeys": [
+    {
+      "from": "fd_wd_stop",
+      "to": "fd_nw_stop",
+      "transport": "caravan",
+      "duration_hours": 48,
+      "fare_copper": 40,
+      "source": "gameplay approximation, not a canonical road distance"
+    }
+  ],
+  "not_yet_integrated": [
+    {
+      "area": 33,
+      "name": "De Groene Wildernis",
+      "reason": "Existing old-village wilderness; future geographic reassignment requires map provenance"
+    }
+  ],
+  "wilderness": {
+    "legacy_area_id": 33,
+    "entry_room": "r0_0_0",
+    "legacy_hub": "wild_3_7",
+    "access_mode": "original_practice_world",
+    "entry_exit": "noord",
+    "return_exit": "zuid",
+    "status": "legacy_unreviewed"
+  }
+}

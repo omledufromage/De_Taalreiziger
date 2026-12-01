@@ -1,0 +1,99 @@
+{
+  "module": "riverward_water",
+  "title": "Water voor de Achterstraat",
+  "texts": {
+    "city": "Neverwinter",
+    "morning": "Jo kiest het ochtendtijdvak van 08.00 tot 10.00 uur. De medewerker opent het waterpunt aan de tuin.",
+    "afternoon": "Jo kiest het namiddagtijdvak van 16.00 tot 18.00 uur. De medewerker opent het waterpunt aan de tuin.",
+    "early_notice": "Het waterpunt aan de tuin is dagelijks open van 08.00 tot 10.00 uur. Breng per persoon één lege drinkfles mee.",
+    "late_notice": "Het waterpunt aan de tuin is dagelijks open van 16.00 tot 18.00 uur. Breng per persoon één lege drinkfles mee.",
+    "stages_1_title": "Voor welke straat is de kraan dicht?",
+    "stages_1_goal": "De buren willen weten welke straat zonder kraan zit en waar ze water kunnen halen.",
+    "stages_1_prompt": "Typ quest antwoord <achterstraat/brugstraat> <waterpunt bij de tuin/kraan bij de brug>.",
+    "stages_1_followup": "Lees op het werkterras welke tijdvakken de ploeg kan bemannen.",
+    "stages_1_location": "De tuin van de rivierwijk",
+    "stages_2_title": "Eén medewerker voor twee tijdvakken",
+    "stages_2_goal": "Kies één bemand tijdvak en benoem welke groep er het meest aan heeft.",
+    "stages_2_prompt": "Typ quest antwoord <ochtend ochtendploeg/namiddag ouders>.",
+    "stages_2_followup": "Meld het gekozen tijdvak bij Liese. Zij maakt er een kort openbaar bericht van.",
+    "stages_2_location": "Het werkterras van Neverwinter",
+    "stages_3_title": "Een bericht dat iedereen kan gebruiken",
+    "stages_3_goal": "Liese vraagt je het definitieve bericht te controleren. Geef het afgesproken tijdvak en wat een bezoeker meebrengt.",
+    "stages_3_prompt": "Typ quest antwoord <ochtend 8-10 een fles/namiddag 16-18 een fles>.",
+    "stages_3_followup": "Kijk bij het waterpunt of het open is. Typ daar vul fles.",
+    "stages_3_location": "Het bewonersloket bij de werf",
+    "water_service_print": "Jo vult je fles met drinkwater. Je betaalt niets.",
+    "updates_1": "Goedgekeurd tijdvak: dagelijks 08.00–10.00 uur.",
+    "updates_1_2": "Goedgekeurd tijdvak: dagelijks 16.00–18.00 uur.",
+    "water_service_print_2": "Het waterpunt wacht op een gepubliceerd uurrooster. Begin bij de tuin met Water voor de Achterstraat.",
+    "water_service_print_3": "Het waterpunt is nu gesloten.",
+    "water_service_print_4": "Je drinkfles bevat nog water. Vul alleen een lege fles.",
+    "stages_sources_1_text": "Werk aan de leiding. De kraan in de Achterstraat blijft tot het einde van de werken dicht. De kraan bij de brug blijft open voor de bewoners van de Brugstraat.",
+    "1_sources_2_text": "Jo: “Wie in de Achterstraat woont, kan water halen aan het nieuwe punt. Je vindt het ten zuiden van de tuin, naast de lage muur.”",
+    "1_sources_2_location": "het waterpunt, ten zuiden van de tuin",
+    "stages_1_writing_prompt": "Schrijf aan een buur waar die water kan halen.",
+    "stages_1_writing_checklist": "Noem de straat waarvan de kraan dicht is. Benoem de plaats van het tijdelijke punt.",
+    "stages_1_writing_model": "De kraan in de Achterstraat is dicht. Haal water aan het punt ten zuiden van de tuin.",
+    "2_sources_1_text": "Een medewerker kan elke dag één tijdvak werken. Keuze A is 08.00–10.00 uur. Keuze B is 16.00–18.00 uur. Tussen 10.00 en 16.00 uur staat de bevoorradingswagen op de plaats waar bewoners hun fles vullen.",
+    "stages_sources_2_text": "De ochtendploeg wil water meenemen voor ze vertrekt. Ouders die hun kinderen ophalen vragen een tijdvak in de namiddag. Aan het waterpunt kan je voortaan ook één fles voor een afwezige buur ophalen, met diens eigen lege fles.",
+    "stages_sources_2_location": "het waterpunt aan de tuin",
+    "stages_2_writing_prompt": "Schrijf een zin om je keuze aan de wijk uit te leggen.",
+    "stages_2_writing_checklist": "Noem de groep en het tijdvak. Geef geen twee tijdvakken als er één medewerker is.",
+    "3_sources_1_text": "Concept: vermeld alleen het goedgekeurde tijdvak en de plaats. Schrijf dat elke persoon één lege drinkfles meebrengt. Bewoners mogen ook met de eigen fles van een afwezige buur komen. Laat de namen op het loketblad staan.",
+    "3_sources_2_text": "Jo: “Ik hang het definitieve bericht op bij het waterpunt. Zet er volledige uren op en zeg hoe vaak dat tijdvak geldt.”",
+    "3_sources_2_location": "het waterpunt ten zuiden van de tuin",
+    "stages_3_writing_prompt": "Schrijf het bord voor het waterpunt in twee korte zinnen.",
+    "stages_3_writing_checklist": "Noem de plaats, de volledige uren en wat bezoekers meebrengen.",
+    "2_writing_model_1": "De ochtendploeg kan van 08.00 tot 10.00 uur water halen, vóór het werk begint.",
+    "stages_writing_model_2": "Ouders kunnen van 16.00 tot 18.00 uur water halen, nadat ze hun kinderen hebben opgehaald.",
+    "stages_writing_vocabulary_1": "het waterpunt",
+    "writing_vocabulary_1_2": "water collection point",
+    "writing_vocabulary_2_1": "ten zuiden van",
+    "1_writing_vocabulary_2": "south of",
+    "2_writing_vocabulary_1": "het tijdvak",
+    "writing_vocabulary_1_2_2": "time slot",
+    "writing_vocabulary_2_1_2": "bemannen",
+    "stages_writing_vocabulary_2": "to staff",
+    "writing_vocabulary_3_1": "de bevoorrading",
+    "writing_vocabulary_3_2": "resupply",
+    "3_writing_vocabulary_1": "meebrengen",
+    "writing_vocabulary_1_2_3": "to bring along",
+    "writing_vocabulary_2_1_3": "dagelijks",
+    "3_writing_vocabulary_2": "daily",
+    "writing_vocabulary_3_1_2": "goedgekeurd",
+    "writing_vocabulary_3_2_2": "approved"
+  },
+  "answers": {
+    "early_answers": [
+      "ochtend 8-10 een fles",
+      "ochtend 08.00-10.00 een fles",
+      "ochtend 8-10 één fles"
+    ],
+    "late_answers": [
+      "namiddag 16-18 een fles",
+      "namiddag 16.00-18.00 een fles",
+      "namiddag 16-18 één fles"
+    ],
+    "stages_1_answers": [
+      "achterstraat waterpunt bij de tuin",
+      "achterstraat waterpunt tuin"
+    ],
+    "stages_2_answers": [
+      "ochtend ochtendploeg",
+      "ochtend voor de ochtendploeg",
+      "ochtend de ochtendploeg"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "namiddag ouders",
+      "namiddag voor de ouders",
+      "namiddag de ouders"
+    ]
+  },
+  "feedback": {
+    "wrong_branch_feedback": "Dat tijdvak hoort bij het andere voorstel. Lees opnieuw het goedgekeurde tijdvak.",
+    "stages_1_feedback": "Lees welke kraan dicht blijft. Welke plaats noemt Jo voor de bewoners van die straat?",
+    "stages_1_result": "Het briefje verwijst de bewoners van de Achterstraat naar het tijdelijke waterpunt aan de tuin.",
+    "stages_2_feedback": "Wie kan vóór vertrek komen en wie vraagt een tijdvak na school? Kies één van de bemande tijdvakken.",
+    "stages_3_feedback": "Lees het bevestigde tijdvak en de afspraak over de fles. Neem geen namen op in een openbaar bericht."
+  }
+}

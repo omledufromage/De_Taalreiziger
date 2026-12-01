@@ -1,0 +1,335 @@
+{
+  "module": "museum_visit",
+  "quest_id": "museum:guided_visit",
+  "title": "Een bezoek voor twee groepen",
+  "level": "A2",
+  "texts": {
+    "notice": "Groepsbezoek op woensdag\nEr is een rondleiding om 10 uur en om 14 uur. Groepen van meer dan zes personen moeten reserveren. Groepen van zes personen of minder mogen zonder reservatie komen, behalve om 14 uur: dan moet elke groep reserveren. Er zijn weinig plaatsen. Reserveer dus alleen als het nodig is.",
+    "request_s1": "Ivo: “In de voormiddag komt er een groep van zes. De andere groep telt vier personen en kan pas na de middag komen. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s2": "Ivo: “Een groep van vier personen kan pas na de middag komen. De andere groep telt zeven personen en komt in de voormiddag. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s3": "Ivo: “Er komt een groep van vijf, maar die kan pas in de namiddag komen. De tweede groep telt zes personen en komt in de voormiddag. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s4": "Ivo: “Een groep van zeven personen komt in de voormiddag. De andere groep telt vijf personen. Die kan pas in de namiddag komen. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s5": "Ivo: “Een groep van zes personen kan pas na de middag komen. De andere groep telt vier personen en komt in de voormiddag. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s6": "Ivo: “In de voormiddag komt er een groep van vier. De andere groep telt zeven personen en kan pas na de middag komen. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s7": "Ivo: “Een groep van vijf personen komt in de voormiddag. De andere groep telt zes personen. Die kan pas in de namiddag komen. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_s8": "Ivo: “Er komt een groep van zeven, maar die kan pas in de namiddag komen. De tweede groep telt vijf personen en komt in de voormiddag. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "request_done": "Ivo: “Ada heeft de planning voor woensdag aan het bezoekbord gehangen.”",
+    "size_4": "vier",
+    "size_5": "vijf",
+    "size_6": "zes",
+    "size_7": "zeven",
+    "plan_line_with": "De groep van {size} komt om {hour} uur, met reservatie.",
+    "plan_line_without": "De groep van {size} komt om {hour} uur, zonder reservatie.",
+    "progress_draft": "[plan klaar voor Ada]",
+    "progress_sources": "[{count}/2 bronnen]",
+    "planning_display": "{notice}\nBezoekersplanning: {plan}",
+    "planning_display_failed": "{notice}\nDe oude planning is doorgestreept: {plan}\nAda heeft eronder geschreven: “Nieuwe planning volgt.”",
+    "brief": "Ada verwacht woensdag twee groepen voor een rondleiding. Ze wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren. Lees het bezoekbord in de museumhal: typ onderzoek bezoekbord. Vraag daarna Ivo naar het groepsbezoek. Hij staat in de Zaal van Getuigenissen, ten zuiden van de hal: typ praat ivo over groepsbezoek.",
+    "plan_instructions": "Geef Ada dan je plan. Noem voor elke groep het aantal personen, het uur van de rondleiding en of Ada moet reserveren (ja of nee). Typ quest plan <aantal> <uur> <ja/nee>, <aantal> <uur> <ja/nee>. Je mag ook zinnen typen, zoals: de groep van … komt om … uur met reservatie (of zonder reservatie). Typ daarna quest inleveren.",
+    "request": "Ivo: “In de voormiddag komt er een groep van zes. De andere groep telt vier personen en kan pas na de middag komen. Ada wil weten om hoe laat elke groep komt en voor welke groep ze moet reserveren.”",
+    "plan": "De groep van zes komt om 10 uur, zonder reservatie. De groep van vier komt om 14 uur, met reservatie.",
+    "size_2": "twee",
+    "size_3": "drie",
+    "size_8": "acht",
+    "size_9": "negen",
+    "size_11": "elf",
+    "size_12": "twaalf",
+    "interview_instructions": "Typ daarna quest plan in de museumhal. Ada stelt je dan vier korte vragen. Antwoord telkens met quest antwoord, gevolgd door een getal of door ja of nee. Ada schrijft elk antwoord in een volledige zin op: lees die zin goed. Typ op het einde quest inleveren.",
+    "interview_start": "Ada neemt pen en papier: “Ik heb vier korte vragen voor je.”",
+    "interview_ask_size": "Ada: “Welke groep komt om {hour} uur? Hoeveel personen zijn dat?”",
+    "interview_format_size": "Typ quest antwoord <aantal>, in cijfers of in letters.",
+    "interview_ask_booking": "Ada: “Moet ik voor de groep van {size} reserveren?”",
+    "interview_format_booking": "Typ quest antwoord ja of quest antwoord nee.",
+    "interview_echo_size": "Ada schrijft op: “De groep van {size} komt om {hour} uur.”",
+    "interview_echo_booked": "Ada schrijft op: “Voor de groep van {size} moet ik reserveren.”",
+    "interview_echo_not_booked": "Ada schrijft op: “Voor de groep van {size} hoef ik niet te reserveren.”",
+    "interview_readback": "Ada leest de hele planning voor: “{plan}” Klopt dat? Typ quest inleveren om de planning aan het bezoekbord te hangen. Wil je iets veranderen? Typ dan quest plan en beantwoord de vragen opnieuw.",
+    "progress_interview": "[{answered}/{total} vragen beantwoord]",
+    "interview_instructions_running": "Ada stelt je nu haar vragen. Antwoord telkens met quest antwoord, gevolgd door een getal of door ja of nee. Ada schrijft elk antwoord in een volledige zin op: lees die zin goed. Typ op het einde quest inleveren.",
+    "number_een_display": "één"
+  },
+  "answers": {
+    "yes": [
+      "ja",
+      "jawel",
+      "jazeker",
+      "oké",
+      "oke",
+      "ok",
+      "niet zonder"
+    ],
+    "yes_unless_no": [
+      "wel",
+      "zeker"
+    ],
+    "yes_with": [
+      "met"
+    ],
+    "no": [
+      "nee",
+      "neen",
+      "niet",
+      "zonder",
+      "geen"
+    ],
+    "booking": [
+      "reservatie",
+      "reservaties",
+      "reservering",
+      "reserveringen",
+      "reserveren",
+      "reserveer",
+      "reserveert",
+      "gereserveerd",
+      "boeken",
+      "boekt",
+      "geboekt"
+    ],
+    "also": [
+      "ook"
+    ],
+    "both": [
+      "beide groepen",
+      "twee groepen",
+      "alle twee",
+      "allebei",
+      "beide"
+    ],
+    "morning": [
+      "10",
+      "10u",
+      "10h",
+      "10:00",
+      "10.00",
+      "10u00",
+      "10h00",
+      "10uur",
+      "tien",
+      "voormiddag",
+      "voormiddags",
+      "ochtend",
+      "ochtends",
+      "morgens",
+      "voor de middag",
+      "voor middag"
+    ],
+    "afternoon": [
+      "14",
+      "14u",
+      "14h",
+      "14:00",
+      "14.00",
+      "14u00",
+      "14h00",
+      "14uur",
+      "veertien",
+      "twee uur",
+      "2 uur",
+      "2u",
+      "2h",
+      "2u00",
+      "2h00",
+      "namiddag",
+      "namiddags",
+      "na de middag",
+      "na middag",
+      "om twee",
+      "om 2"
+    ],
+    "unclear_time": [
+      "middag",
+      "middags"
+    ],
+    "unclear_evening": [
+      "avond",
+      "avonds"
+    ],
+    "size_4": [
+      "4",
+      "vier"
+    ],
+    "size_5": [
+      "5",
+      "vijf"
+    ],
+    "size_6": [
+      "6",
+      "zes"
+    ],
+    "size_7": [
+      "7",
+      "zeven"
+    ],
+    "other_numbers": [
+      "twee",
+      "drie",
+      "acht",
+      "negen",
+      "elf",
+      "twaalf",
+      "dertien",
+      "vijftien",
+      "twintig"
+    ],
+    "separators": [
+      ",",
+      ";",
+      "/",
+      "en"
+    ],
+    "main": [
+      "de groep van zes komt om 10 uur zonder reservatie, de groep van vier komt om 14 uur met reservatie"
+    ],
+    "size_2": [
+      "2",
+      "twee"
+    ],
+    "size_3": [
+      "3",
+      "drie"
+    ],
+    "size_8": [
+      "8",
+      "acht"
+    ],
+    "size_9": [
+      "9",
+      "negen"
+    ],
+    "size_11": [
+      "11",
+      "elf"
+    ],
+    "size_12": [
+      "12",
+      "twaalf"
+    ],
+    "interview_hour_10": [
+      "10",
+      "tien"
+    ],
+    "interview_hour_14": [
+      "14",
+      "veertien"
+    ],
+    "interview_other_numbers": [
+      "nul",
+      "een",
+      "één",
+      "dertien",
+      "vijftien",
+      "zestien",
+      "zeventien",
+      "achttien",
+      "negentien",
+      "twintig",
+      "eenentwintig",
+      "tweeëntwintig",
+      "drieëntwintig",
+      "vierentwintig",
+      "vijfentwintig",
+      "zesentwintig",
+      "zevenentwintig",
+      "achtentwintig",
+      "negenentwintig",
+      "dertig"
+    ],
+    "interview_size_units": [
+      "personen",
+      "mensen",
+      "man"
+    ],
+    "interview_size_frames": [
+      "de groep van {n}",
+      "een groep van {n}",
+      "groep van {n}",
+      "het is de groep van {n}",
+      "de groep van {n} personen",
+      "een groep van {n} personen",
+      "het zijn er {n}",
+      "dat zijn er {n}",
+      "het zijn {n} personen",
+      "dat zijn {n} personen"
+    ],
+    "interview_yes": [
+      "ja",
+      "jawel",
+      "jazeker"
+    ],
+    "interview_no": [
+      "nee",
+      "neen"
+    ],
+    "interview_yes_tails": [
+      "hoor",
+      "dat moet",
+      "dat is nodig",
+      "met reservatie"
+    ],
+    "interview_no_tails": [
+      "hoor",
+      "dat hoeft niet",
+      "dat is niet nodig",
+      "niet nodig",
+      "zonder reservatie"
+    ]
+  },
+  "feedback": {
+    "completed": "De bezoekersplanning hangt aan het bezoekbord.",
+    "wrong_room": "Ga naar Ada in de museumhal om de bezoeken te plannen.",
+    "read_sources": "Ada heeft eerst informatie nodig.",
+    "read_sources_again": "Heb je het bord al gelezen of al met Ivo gepraat voor je de opdracht aanvaardde? Doe dat dan nu opnieuw.",
+    "need_notice": "Lees het bezoekbord in de hal: typ onderzoek bezoekbord.",
+    "need_request": "Vraag Ivo in de Zaal van Getuigenissen naar het groepsbezoek: typ praat ivo over groepsbezoek.",
+    "proposal": "Ada leest je plan voor: “{plan}” Klopt dat? Typ quest inleveren om het op te hangen, of typ quest plan met een nieuw plan.",
+    "format_general": "Ada begrijpt je plan niet goed. Noem voor elke groep het aantal personen, het uur en ja of nee voor de reservatie. Bijvoorbeeld: quest plan <aantal> <uur> <ja/nee>, <aantal> <uur> <ja/nee>.",
+    "format_unknown_group": "Ivo heeft het over andere groepen. Vraag hem hoeveel personen er in elke groep zijn.",
+    "format_unknown_number": "Ada weet niet wat je bedoelt met ‘{number}’: is dat een aantal personen of een uur? Noem voor elke groep het aantal personen, het uur van de rondleiding en ja of nee.",
+    "format_unknown_time": "Op het bezoekbord staan maar twee rondleidingen. Kies voor elke groep een van die uren.",
+    "format_unclear_time": "Ada weet niet welk uur je bedoelt. In België is de middag ongeveer van 12 tot 14 uur. Op het bezoekbord staan maar twee rondleidingen: kies voor elke groep een van die twee uren.",
+    "format_unclear_evening": "Ada weet niet welk uur je bedoelt. ’s Avonds is er geen rondleiding. Op het bezoekbord staan maar twee rondleidingen: kies voor elke groep een van die twee uren.",
+    "format_missing_time": "Zeg voor elke groep ook om hoe laat ze komt.",
+    "format_missing_decision": "Zeg voor elke groep of Ada moet reserveren: ja of nee.",
+    "format_same_group": "Je noemt twee keer dezelfde groep. Plan elke groep één keer.",
+    "format_conflict": "Ada ziet voor één groep zowel ja als nee. Kies voor elke groep één antwoord.",
+    "need_draft": "Geef Ada eerst een plan: typ quest plan, gevolgd door je plan voor de twee groepen.",
+    "handin_ok": "Ada hangt je planning aan het bezoekbord en stuurt de groepen een bericht. Woensdag is alles goed gelopen.",
+    "handin_wrong": "Ada hangt je planning aan het bezoekbord en stuurt de groepen een bericht. Woensdag is het niet helemaal goed gelopen.",
+    "outcome_ok": "De groep van {size} heeft om {hour} uur de rondleiding gevolgd.",
+    "outcome_waited": "De groep van {size} is in de voormiddag gekomen, maar in de planning stond 14 uur. Ze hebben tot 14 uur gewacht.",
+    "outcome_missed": "De groep van {size} kon pas na de middag komen, maar in de planning stond 10 uur. Ze hebben de rondleiding gemist.",
+    "outcome_refused": "De groep van {size} is om {hour} uur zonder reservatie gekomen. De gids kon hen niet meenemen.",
+    "outcome_unneeded": "Ada had voor de groep van {size} plaatsen gereserveerd in de rondleiding van {hour} uur, maar dat was niet nodig. Daardoor kon een schoolklas niet meer reserveren.",
+    "outcome_unknown_group": "Ada heeft een bericht gestuurd naar een groep van {size}, maar zo’n groep heeft geen bezoek aangevraagd.",
+    "outcome_unknown_group_close_one": "Een groep die wel een bezoek heeft aangevraagd, heeft dus geen bericht gekregen.",
+    "outcome_unknown_group_close_both": "De twee groepen die wel een bezoek hebben aangevraagd, hebben dus geen bericht gekregen.",
+    "hint_time": "Tip: vraag Ivo nog eens wanneer de groep van {size} kan komen en zoek op het bord welke rondleiding daarbij past.",
+    "hint_threshold_missed": "Tip: lees op het bord wat er geldt voor groepen van meer dan zes personen en vergelijk dat met de groep van {size}.",
+    "hint_threshold_strict": "Tip: lees op het bord welke groepen zonder reservatie mogen komen en vergelijk dat met de groep van {size}.",
+    "hint_exception_missed": "Tip: lees op het bord wat er om 14 uur geldt. Let op het woord ‘behalve’.",
+    "hint_unknown_group": "Tip: vraag Ivo nog eens hoeveel personen er in elke groep zijn.",
+    "handin_retry": "Ada: “Volgende woensdag komen dezelfde groepen terug. Wil je een nieuw plan maken?”",
+    "result": "eerste plan juist: drempel (meer dan zes), uitzondering (behalve om 14 uur) en uren juist toegepast",
+    "result_after_retry": "plan juist na {attempts} pogingen, met hulp van de gevolgen en de tips",
+    "assessment_limits": "Vaste gegevens per groep (aantal, uur, ja of nee); zinnen worden alleen op die gegevens nagekeken, niet op grammatica.",
+    "paid": "Ada bedankt je. Je krijgt {amount} koperstukken.",
+    "usage": "Gebruik quest lees, quest plan of quest inleveren.",
+    "wrong_answer": "Lees op het bord nog eens wanneer een groep moet reserveren, en vraag Ivo wanneer elke groep komt.",
+    "interview_plan_text_ignored": "Ada stelt nu zelf de vragen. Antwoord telkens kort met quest antwoord.",
+    "interview_restart": "Ada legt het oude blad weg en begint opnieuw.",
+    "interview_invalid_size": "Ada wil alleen het aantal personen weten. Typ bijvoorbeeld quest antwoord vijf.",
+    "interview_invalid_booking": "Ada wil alleen ja of nee horen.",
+    "interview_hour_as_size": "Let op: om {hour} uur is er een rondleiding. Ada wil weten hoeveel personen er in de groep zijn.",
+    "interview_size_out_of_range": "Ada kijkt verbaasd: “Een groep van {number}? Dat lijkt me niet juist. Vraag het nog eens aan Ivo.”",
+    "interview_same_group": "Ada: “De groep van {size} komt al om {other_hour} uur. Welke andere groep komt om {hour} uur?”",
+    "interview_not_started": "Ada stelt haar vragen pas als je quest plan typt. Typ eerst quest plan.",
+    "interview_already_done": "Ada heeft al je antwoorden. Typ quest inleveren, of typ quest plan om opnieuw te beginnen.",
+    "interview_handin_early": "Je plan is nog niet klaar. Ada heeft nog vragen voor je.",
+    "interview_need_plan": "Ada heeft nog geen plan. Typ quest plan: dan stelt ze je de vragen.",
+    "interview_usage": "Gebruik quest lees, quest plan, quest antwoord of quest inleveren.",
+    "result_first_try_threshold": "eerste plan juist: de uren, de drempel (meer dan zes) en de uitzondering (behalve om 14 uur) zijn juist toegepast",
+    "result_first_try_exception": "eerste plan juist: de uren en de uitzondering (behalve om 14 uur) zijn juist toegepast; de drempel (meer dan zes) maakte in dit scenario geen verschil",
+    "assessment_limits_interview": "Vier korte antwoorden: twee aantallen en twee keer ja of nee. Het spel controleert alleen die gegevens. Het kan niet zien of de speler een juist antwoord begreep of gokte. De volledige zinnen die Ada opschrijft, zijn een leesvoorbeeld; het spel controleert niet of de speler ze begrijpt."
+  },
+  "reward": "economy:quest.museum_visit"
+}

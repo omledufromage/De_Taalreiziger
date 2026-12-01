@@ -1,0 +1,40 @@
+{
+  "module": "audit_quests",
+  "texts": {
+    "waterdeep_title": "Waar kan ik wachten?",
+    "waterdeep_goal": "Help Lotte om een bezoeker een plek te wijzen.",
+    "waterdeep_prompt": "Kies de plek. Typ quest antwoord <wachtruimte/infobalie>.",
+    "waterdeep_followup": "Het kaartje ligt op de balie. Je kunt verder naar het plein ten oosten van de balie.",
+    "waterdeep_location": "De openbare informatiebalie",
+    "baldurs_gate_title": "Wat mag in het openbare verslag?",
+    "baldurs_gate_goal": "Het havenarchief moet een openbaar verslag rechtzetten. De redactie moet uitleggen waarom ze het aantal voorlopig weglaat.",
+    "baldurs_gate_prompt": "Typ quest antwoord <aantal/onbevestigd/intern> <niet geteld/controle verpakking/geen levering>.",
+    "baldurs_gate_followup": "Het openbare verslag is aangepast. Onderzoek het openbare verslag om de uiteindelijke formulering te zien.",
+    "baldurs_gate_location": "Het archief van de haven",
+    "baldurs_gate_self_check": "Schrijf een openbaar bericht van twee zinnen. Behoud de vastgestelde stand van zaken en laat het interne cijfer weg. Zelfcheck: “De telling aan de kade is afgerond. We publiceren het aantal zodra de controle van de verpakking is afgerond.”",
+    "waterdeep_sources_1_text": "Lotte: “Een bezoeker is om negen uur hier. Ze wil binnen wachten.”",
+    "waterdeep_sources_2_text": "Openingstijden: wachtruimte vanaf acht uur. Infobalie vanaf tien uur.",
+    "baldurs_gate_sources_1_text": "Verslag om 9 uur: de rederij verwacht acht rollen. Er is nog geen telling aan de kade. Voorlopig afschrift voor het openbare bord: “Acht rollen ontvangen.”",
+    "baldurs_gate_sources_2_text": "Richtlijn voor het openbare bord: publiceer een aantal als het door de telling aan de kade is bevestigd. Is de telling afgerond maar alleen intern beschikbaar, vermeld dan dat de hoeveelheid nog niet openbaar is. Is de telling nog niet afgerond, vermeld dan dat de hoeveelheid nog niet is bevestigd. Update om 11 uur: de telling is klaar. De cijfers blijven intern tot de controle van de beschadigde verpakking is afgerond.",
+    "baldurs_gate_sources_2_location": "de doorgang naar de bovenstad, ga noord en daarna west"
+  },
+  "answers": {
+    "waterdeep_answers": [
+      "wachtruimte",
+      "de wachtruimte",
+      "in de wachtruimte",
+      "naar de wachtruimte"
+    ],
+    "baldurs_gate_answers": [
+      "intern controle verpakking",
+      "intern controle van de verpakking",
+      "intern de verpakking wordt gecontroleerd"
+    ]
+  },
+  "feedback": {
+    "waterdeep_feedback": "Kijk welke plek al open is om negen uur.",
+    "waterdeep_result": "Lotte schrijft op het kaartje: “Je kunt vanaf acht uur in de wachtruimte wachten.”",
+    "baldurs_gate_feedback": "De tweede bron zegt dat de telling klaar is. Bepaal welk deel nog intern blijft en waarom.",
+    "baldurs_gate_result": "Het openbare verslag vermeldt dat de telling klaar is. Het aantal blijft intern tot de controle van de verpakking is afgerond."
+  }
+}

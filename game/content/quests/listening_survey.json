@@ -1,0 +1,88 @@
+{
+  "module": "listening_survey",
+  "title": "Wat zeggen twaalf formulieren?",
+  "texts": {
+    "city": "Silverymoon",
+    "bulletin": "De redactie plaatst een voorlopige stand van zaken: zeven van twaalf reacties noemden storend geluid op dinsdag en drie van tien op donderdag. Uit die cijfers alleen blijkt niet waardoor het verschil is ontstaan.",
+    "hold": "De redactie wacht met de cijfers. Op het bord staat een oproep om op beide dagen hetzelfde formulier uit te delen aan alle bezoekers, telkens in hetzelfde uur.",
+    "stages_1_title": "Wie heeft er geantwoord?",
+    "stages_1_goal": "De leesgroep wil een verslag. Geef aan hoeveel ingeleverde formulieren storend geluid noemen.",
+    "stages_1_prompt": "Typ quest antwoord <meldingen> van <ingeleverde formulieren>. Gebruik cijfers.",
+    "stages_1_followup": "Ga naar de vergelijkingskamer ten noorden van het enquêteloket.",
+    "stages_1_location": "Het enquêteloket ten westen van de zaal voor korte verhalen",
+    "stages_2_title": "Een lager cijfer, dezelfde bezoekers?",
+    "stages_2_goal": "Een bezoeker zegt dat het scherm het probleem heeft opgelost. Bepaal wat je daarover kunt besluiten.",
+    "stages_2_prompt": "Typ quest antwoord <minder meldingen oorzaak onzeker / scherm bewezen / evenveel meldingen>.",
+    "stages_2_followup": "Ga naar de redactie ten noorden van de vergelijkingskamer.",
+    "stages_2_location": "De vergelijkingskamer ten noorden van het enquêteloket",
+    "stages_3_title": "Wat kunnen we nu bekendmaken?",
+    "stages_3_goal": "Kies welk bericht de leesgroep krijgt. Geef daarbij aan hoe je de reikwijdte of de vervolgmeting bewaakt.",
+    "stages_3_prompt": "Typ quest antwoord <cijfers met voorbehoud> of <uitstel zelfde uitdeling>.",
+    "stages_3_followup": "Lees het enquêtebord ten oosten van de redactie.",
+    "stages_3_location": "De redactie van het leesonderzoek, ten noorden van de vergelijkingskamer",
+    "stages_sources_1_text": "Ile: “We hebben dinsdag achttien bezoekers een formulier gegeven. Er kwamen er twaalf terug. Vraag Samira in welke antwoorden bezoekers over storend geluid schreven.”",
+    "1_sources_2_text": "Samira telde zeven formulieren waarop bezoekers storend geluid meldden. Op de andere ingeleverde formulieren werd geluid niet genoemd.",
+    "1_sources_2_location": "de zaal voor korte verhalen ten oosten van het loket",
+    "stages_1_writing_prompt": "Vat de eerste telling in één zin samen voor de leesgroep.",
+    "stages_1_writing_checklist": "Gebruik van of op. Noem de ingeleverde formulieren als groep waarover je spreekt.",
+    "stages_1_writing_model": "Op zeven van de twaalf ingeleverde formulieren meldden bezoekers storend geluid.",
+    "2_sources_1_text": "Op donderdag kwamen tien formulieren terug. Op drie ervan stond storend geluid. Voor die bijeenkomst stond er voor het eerst een scherm tussen de leeszaal en de gang.",
+    "stages_sources_2_text": "Samira: “Dinsdag hebben we bij binnenkomst uitgedeeld. Donderdag kregen alleen de bezoekers die tot het einde bleven een formulier. We weten dus niet hoe mensen die eerder weggingen de tweede bijeenkomst hebben ervaren.”",
+    "stages_sources_2_location": "de gespreksbank ten westen van de vergelijkingskamer",
+    "stages_2_writing_prompt": "Reageer op de bezoeker. Erken het verschil en leg uit waarom de oorzaak nog onzeker is.",
+    "stages_2_writing_checklist": "Vermeld één concreet verschil in de manier waarop de formulieren werden uitgedeeld.",
+    "stages_2_writing_model": "Op donderdag waren er minder meldingen onder de respondenten. We weten nog niet of het scherm hielp, want op donderdag kregen alleen bezoekers die tot het einde bleven een formulier.",
+    "3_sources_1_text": "Bente: “Een voorlopig bericht met de aantallen en hun beperking is verdedigbaar. We kunnen ook wachten met de cijfers en eerst op beide dagen op dezelfde manier meten. In geen van beide gevallen hebben we toestemming om individuele citaten te publiceren.”",
+    "3_sources_2_text": "Voorstel voor een vervolgmeting: geef op beide dagen bij binnenkomst aan alle bezoekers hetzelfde korte formulier en doe dat in hetzelfde uur. Bewaar de antwoorden per dag. Gebruik in het openbare bericht alleen totalen of een oproep tot deelname.",
+    "3_sources_2_location": "de archieftafel ten westen van de redactie",
+    "stages_3_writing_prompt": "Schrijf een kort bericht voor bezoekers dat past bij het gekozen publicatiebesluit.",
+    "stages_3_writing_checklist": "Schrijf bij publicatie welke aantallen en beperking relevant zijn. Vermeld bij uitstel wie de formulieren krijgt, wanneer en hoe. Gebruik geen individuele citaten.",
+    "observe_print": "De redactie heeft nog geen bericht geplaatst.",
+    "3_writing_model_1": "Op dinsdag meldden zeven van de twaalf respondenten storend geluid, op donderdag drie van de tien. De formulieren zijn anders uitgedeeld, waardoor het verschil niet zonder meer aan het scherm kan worden toegeschreven.",
+    "3_writing_model_2": "Om de bijeenkomsten beter te kunnen vergelijken, delen we bij aankomst op beide dagen hetzelfde formulier uit. U krijgt het formulier van ons als u tijdens het meetuur binnenkomt. De cijfers volgen na de nieuwe meting.",
+    "stages_writing_vocabulary_1": "invullen",
+    "writing_vocabulary_1_2": "Je antwoord op een formulier schrijven.",
+    "writing_vocabulary_2_1": "indienen",
+    "1_writing_vocabulary_2": "Een formulier officieel afgeven.",
+    "writing_vocabulary_3_1": "de melding",
+    "writing_vocabulary_3_2": "Een bericht waarin iemand iets opmerkt of doorgeeft.",
+    "2_writing_vocabulary_1": "aan de hand van",
+    "writing_vocabulary_1_2_2": "Met de genoemde informatie als basis.",
+    "writing_vocabulary_2_1_2": "de respondent",
+    "stages_writing_vocabulary_2": "Iemand die een vraag of bevraging beantwoordt.",
+    "writing_vocabulary_3_1_2": "de oorzaak",
+    "writing_vocabulary_3_2_2": "Datgene waardoor iets gebeurt.",
+    "3_writing_vocabulary_1": "onder voorbehoud",
+    "writing_vocabulary_1_2_3": "Met een beperking of zolang een voorwaarde nog niet zeker is.",
+    "writing_vocabulary_2_1_3": "toeschrijven aan",
+    "3_writing_vocabulary_2": "Aangeven wat je als verklaring voor een gevolg beschouwt.",
+    "writing_vocabulary_3_1_3": "zonder meer",
+    "writing_vocabulary_3_2_3": "Zonder verdere controle of voorwaarden."
+  },
+  "answers": {
+    "stages_1_answers": [
+      "7 van 12",
+      "7 op 12",
+      "7 uit 12"
+    ],
+    "stages_2_answers": [
+      "minder meldingen oorzaak onzeker",
+      "minder meldingen oorzaak onbekend"
+    ],
+    "stages_3_answers": [
+      "cijfers met voorbehoud",
+      "cijfers onder voorbehoud"
+    ],
+    "stages_3_alternatives_1_answers": [
+      "uitstel zelfde uitdeling",
+      "uitstel dezelfde uitdeling"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Vergelijk wat Ile uitdeelde met wat weer binnenkwam. Samira telde alleen ingeleverde formulieren.",
+    "stages_1_result": "Op zeven van de twaalf ingeleverde formulieren staat een melding van storend geluid.",
+    "stages_2_feedback": "De tweede telling is lager. Kijk wie op elke dag een formulier kon krijgen voordat je iets over de oorzaak zegt.",
+    "stages_2_result": "Er zijn minder meldingen op de ingeleverde formulieren van donderdag. De telling bepaalt de oorzaak niet.",
+    "stages_3_feedback": "Een bericht met cijfers vraagt een voorbehoud over de oorzaak. Bij uitstel moet de uitdeling op beide dagen op dezelfde manier."
+  }
+}

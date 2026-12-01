@@ -1,0 +1,244 @@
+{
+  "academy_cover:plan": {
+    "main": "De coördinator plant één vervanger voor de hele namiddag in lokaal 3.",
+    "alternative": "De coördinator plant twee vervangers, met een overdracht om 16.30 uur in lokaal 3."
+  },
+  "academy_cover:publish": {
+    "main": "Woensdag gaan de lessen door in lokaal 3. Eén vervanger staat van 13.30 tot 19.00 uur ingepland.",
+    "alternative": "Woensdag gaan de lessen door in lokaal 3. De vervangers wisselen om 16.30 uur. De lesuren blijven dezelfde."
+  },
+  "adbar_iron_door:archive": {
+    "main": "Het archief bewaart het volledige verslag. In het afschrift voor het loket staan de tijdelijke sluiting en de gewone ingang van de woonhal.",
+    "alternative": "Het archief bewaart het volledige verslag. In het afschrift voor het loket staan de toegang onder begeleiding voor opgeroepen medewerkers en de gewone ingang van de woonhal."
+  },
+  "adbar_iron_door:notice": {
+    "main": "Op het bord hangt een nieuw bericht. De peilgalerij blijft gesloten tot de volgende controle. Wie naar de woonhal gaat, kan de gewone ingang gebruiken.",
+    "alternative": "Op het bord hangt een nieuw bericht. Tot de volgende controle mogen alleen opgeroepen medewerkers de peilgalerij in, onder begeleiding. De gewone ingang van de woonhal blijft open."
+  },
+  "adbar_kitchen:message": {
+    "main": "Het ploegbericht verwijst naar het late loket tussen zeven en halfacht, met de reserveringskaart.",
+    "alternative": "Het ploegbericht verwijst naar de zijtafel vanaf halfacht. Eén ploeglid tekent bij ontvangst."
+  },
+  "adbar_kitchen:plan": {
+    "main": "De keuken houdt de zes kommen klaar bij het late loket. De ploeg haalt ze daar zelf af.",
+    "alternative": "De keuken brengt de zes kommen naar de zijtafel. Eén ploeglid tekent voor alle kommen."
+  },
+  "approaches:pass_on": {
+    "main": "Bente zoekt Lev bij Cato op de markt. Lev hoort dat ze een middag wil blijven en houdt de bank naast zijn mand vrij.",
+    "alternative": "Lev neemt de lege broodtrommel mee naar de knotbomen. Bente wacht daar en ze lopen het laatste stuk samen."
+  },
+  "awning_market:publish": {
+    "main": "De katoenkraam krijgt de plek onder de luifel. De doorgang van 120 centimeter blijft vrij.",
+    "alternative": "De zeildoekkraam krijgt de plek onder de luifel. De doorgang van 120 centimeter blijft vrij."
+  },
+  "civic_receipt:channel": {
+    "main": "Noor kiest het oefenportaal. De aanvulling gebruikt het kenmerk F14 van haar bestaande dossier.",
+    "alternative": "Noor kiest het documentenloket. De aanvulling gebruikt het kenmerk F14 van haar bestaande dossier."
+  },
+  "civic_receipt:status": {
+    "main": "De aanvulling is ontvangen via het oefenportaal. Er is nog geen beslissing over het dossier.",
+    "alternative": "Het documentenloket heeft de aanvulling bij het dossier gevoegd. Er is nog geen beslissing over het dossier."
+  },
+  "dock_permit:disposition": {
+    "main": "Lotte noteert in het openbare register dat de kade gedeeld blijft. De naam van het gilde komt alleen voor bij de ploeg die het werk uitvoert.",
+    "alternative": "Lotte schrijft het gilde en de overige gebruikers aan voor een gezamenlijk overleg. In afwachting blijft het bestaande, gedeelde gebruik van de kade gelden."
+  },
+  "everyday:road_offer": {
+    "main": "Isak bestelt soep onder het afdak. De reiziger wacht droog en kan na twintig minuten eten.",
+    "alternative": "Isak maakt meteen een droge tafel vrij. De reiziger ordent haar spullen en vertrekt zonder maaltijd."
+  },
+  "exhibition_loan:caption": {
+    "main": "In de vitrine: werkblad uit Werkplaats aan het Voorplein. Tijdelijk in bruikleen. Bekijk het blad achter glas.",
+    "alternative": "Aan de werktafel: afdruk van een werkblad. Gebruik de afdruk om de lijnen te volgen. De werkplaats blijft anoniem."
+  },
+  "exhibition_loan:handover": {
+    "main": "De afhaling bij de werkplaats is geregeld. Het originele blad gaat de volgende ochtend terug naar Dena in Leilon.",
+    "alternative": "De proefdrukken komen terug bij het drukkersloket in Waterdeep. De afdruk aan de werktafel blijft bij het atelier."
+  },
+  "exhibition_loan:packing": {
+    "main": "De bode gebruikt een platte kist. Het atelier tekent voor de ontvangst van het originele blad.",
+    "alternative": "De bode gebruikt een koker. Het atelier noteert het druknummer."
+  },
+  "exhibition_loan:permission": {
+    "main": "Dena leent het originele werkblad uit voor de gesloten vitrine en laat de naam van haar werkplaats vermelden.",
+    "alternative": "Dena geeft toestemming voor een afdruk aan de werktafel, zonder de naam van haar werkplaats te vermelden."
+  },
+  "felbarr_memory:inscription": {
+    "main": "De steenhouwer brengt de gezamenlijke tekst aan. De steen noemt de terugkeer en het onderdak in Sundabar.",
+    "alternative": "De steenhouwer brengt een bronvermelding aan. Op de steen blijft zichtbaar waarover de verklaringen uiteenlopen."
+  },
+  "harbor_charge:distribution": {
+    "main": "Selma laat bij de tol een tariefcorrectie ophangen. Het bord vermeldt dat het gevraagde bedrag geen havenheffing is. Het bericht noemt geen betrokkenen.",
+    "alternative": "Selma opent een vertrouwelijk onderzoek naar de herkomst van het briefje. Ze bewaart de namen in het klachtendossier. Het openbare tariefbord blijft zoals het was."
+  },
+  "housing:book": {
+    "main": "De beheerder boekt dinsdag van 09.00 tot 11.00 uur. De bewoner ontvangt een bevestiging.",
+    "alternative": "De beheerder boekt dinsdag van 15.00 tot 17.00 uur. De bewoner ontvangt een bevestiging."
+  },
+  "housing:update": {
+    "main": "De bewoner bevestigt woensdag van 09.00 tot 11.00 uur. De dinsdagafspraak vervalt.",
+    "alternative": "De bewoner bevestigt donderdag van 15.00 tot 17.00 uur. De dinsdagafspraak vervalt."
+  },
+  "listening_survey:publish": {
+    "main": "De redactie plaatst een voorlopige stand van zaken: zeven van twaalf reacties noemden storend geluid op dinsdag en drie van tien op donderdag. Uit die cijfers alleen blijkt niet waardoor het verschil is ontstaan.",
+    "alternative": "De redactie wacht met de cijfers. Op het bord staat een oproep om op beide dagen hetzelfde formulier uit te delen aan alle bezoekers, telkens in hetzelfde uur."
+  },
+  "local_lives:leilon_table": {
+    "main": "Nienke schenkt aan de tafel bij het raam. Janna’s vader kan binnen met de anderen praten.",
+    "alternative": "Nienke staat met een kan buiten onder het afdak. Janna komt zelf even langs met brood."
+  },
+  "local_lives:luskan_meal": {
+    "main": "Elin brengt brood naar de kade. Jelle tilt zijn beker op naar de waterkant, zijn lesplek van vroeger.",
+    "alternative": "Elin en Jelle eten aan de marktkraam. Wie Jelle heeft leren varen, krijgt een stuk brood."
+  },
+  "local_lives:perform": {
+    "main": "Nela speelt één rustig wijsje met Sam. Sam geeft het begin aan. Aan het eind laat het publiek zijn handen stil.",
+    "alternative": "Nela schuift het spelen een week op. Ze legt haar viool weg en blijft naast Sam luisteren."
+  },
+  "luskan_apprentice:repair": {
+    "main": "Otte noemt Riske voortaan gewoon bij haar werk. Voor de ploeg zegt hij dat hij haar niet bij de gestrande mand heeft gezien.",
+    "alternative": "Otte spreekt Riske rustig bij de markt. Ze neemt zijn verontschuldiging aan en kiest morgen zelf met wie ze op de kade werkt."
+  },
+  "marches:adbar_handoff": {
+    "main": "Fenn levert één lamp aan de voerman. Daarmee kan die de aankomende groep bij het wachten helpen.",
+    "alternative": "Brina stuurt een begeleider naar de wachtstrook. Die brengt de aankomende groep tot aan de openbare ingang."
+  },
+  "marches:adbar_offer": {
+    "lamp": "Dagna vraagt Fenn één lamp naar de openbare wachtstrook te sturen. De andere lamp blijft bij de woonhal.",
+    "guide": "Dagna vraagt een begeleider bij de openbare wachtstrook. De lampen blijven allebei in Adbar."
+  },
+  "marches:decision": {
+    "renewed": "Everlund, Silverymoon, Adbar en Felbarr richten samen de Liga van de Zilvermarsen opnieuw op. Sundabar opent een ontvangstpunt aan de poort.",
+    "limited": "Adbar, Everlund en Felbarr spreken hulp bij aankomst af. Silverymoon geeft waarschuwingen door. Elke stad houdt haar eigen bestuur.",
+    "local": "Er komt vandaag geen gezamenlijke afspraak. Nemi houdt het ontvangsthuis open en de bestaande lokale hulp blijft beschikbaar."
+  },
+  "marches:felbarr_terms": {
+    "trial": "Tithmel wil één gezamenlijke proef aan de openbare weg overwegen. Morinn wil pas over de Liga praten nadat die proef is gelukt.",
+    "shelter": "Felbarr belooft rechtstreeks onderdak aan reizigers. Tithmel geeft daarvoor toestemming; Morinn laat de vraag over de Liga open."
+  },
+  "marches:lead": {
+    "private": "Mara geeft je toestemming om bij Lotte naar haar broer te vragen. Haar familiebrief blijft privé.",
+    "public": "Mara geeft je toestemming om de naam van haar broer aan de havenwerkers te vragen. Haar familiebrief blijft privé."
+  },
+  "marches:mara_closure": {
+    "listen": "Mara blijft nog even bij het achterpad. Ze vraagt je het verhaal alleen aan haar te vertellen.",
+    "visit": "Mara wil Hilde later zelf ontmoeten. Ze vraagt je tot dan niets buiten de familie te vertellen.",
+    "wait": "Mara vraagt om tijd voor zichzelf. Ze zal laten weten wanneer ze verder wil praten."
+  },
+  "marches:refuge": {
+    "main": "Nemi houdt een droge plek vrij voor de familie. Oma zit bij het vuur. Nemi zet haar tas binnen handbereik. De duwkar uit Mirabar staat bij de deur.",
+    "alternative": "Nemi houdt de familietafel vrij. Oma en haar kleindochter zitten naast elkaar. Nemi zet er twee kommen bij. De duwkar uit Mirabar staat bij de deur."
+  },
+  "marches:sundabar": {
+    "main": "Runa maakt bij de binnenpoort plaats voor de volgende groep. Over Jelle praat ze alleen met Mara.",
+    "alternative": "Runa zet bij de oude oven een bank klaar voor de volgende groep. Over Jelle praat ze alleen met Mara."
+  },
+  "marches_south:help": {
+    "night": "Mette laat een deken meegaan naar de logeerkamer. Timo houdt het ochtendbrood vrij voor de gasten van zijn eigen herberg.",
+    "table": "Mette stuurt twee kommen mee voor aan de tafel overdag. Timo houdt het ochtendbrood vrij voor de gasten van zijn eigen herberg."
+  },
+  "marches_south:room": {
+    "night": "Tess houdt vanavond de logeerkamer vrij voor één gezin. Haar werktafel blijft overdag in gebruik.",
+    "table": "Tess zet overdag een tafel klaar voor één gezin. Tegen de avond moet de kamer weer vrij zijn."
+  },
+  "market_allocation:plan": {
+    "main": "De handelsschool krijgt acht vellen. De boekbinder en de werktafel krijgen vandaag niets uit deze levering.",
+    "alternative": "De boekbinder krijgt vijf vellen en de werktafel drie. Deze levering gaat vandaag niet naar de handelsschool."
+  },
+  "medium:billing:terms": {
+    "main": "Aya tekent voor acht koper terugbetaling morgen.",
+    "alternative": "Aya schrijft acht koper tegoed in, een week geldig."
+  },
+  "medium:detail:question": {
+    "main": "De lage weg leidt naar Yartar. De getuige noemt geen bevestigd nummer.",
+    "alternative": "Het groene vat wijst op de wagen naar Yartar. De getuige noemt geen bevestigd nummer."
+  },
+  "medium:passage:choice": {
+    "main": "Een vrijwilliger helpt op het korte pad. De bewoner is sneller bij de tuin.",
+    "alternative": "De bewoner gebruikt de hoge omweg. Ze kan meteen vertrekken, met een kwartier extra looptijd."
+  },
+  "neighbourhood_lesson:activity": {
+    "main": "Mila schrijft zich in voor lezen om tien uur in de leeszaal.",
+    "alternative": "Mila schrijft zich in voor tekenen om twee uur in het atelier."
+  },
+  "neighbourhood_lesson:update": {
+    "main": "Mila komt om elf uur naar dezelfde leeszaal om te lezen.",
+    "alternative": "Mila komt om drie uur naar hetzelfde atelier om te tekenen."
+  },
+  "ordinary:invitation": {
+    "main": "Nadia komt na de middag naar de bank. Sanne zet twee kopjes neer en laat Nadia kiezen waarover ze praten.",
+    "alternative": "Sanne geeft Nadia een kort mondeling bericht aan haar deur. Nadia kiest zelf een dag voor hun volgende gesprek."
+  },
+  "rauvin_access:notice": {
+    "main": "Bij de splitsing: het hellingpad is zonder treden en duurt vijftig minuten. Het trappenpad duurt vijfendertig minuten. Beide komen uit bij de samenkomst.",
+    "alternative": "De schoolgroep krijgt een eigen routebrief: volg het hellingpad zonder treden. Reken op vijftig minuten en volg na de bank de gele pijl. Het openbare bord blijft ongewijzigd."
+  },
+  "rehearsal:update": {
+    "main": "De repetitie blijft in de kleine zaal. Het nieuwe beginuur is 17.15 uur.",
+    "alternative": "De repetitie blijft op de binnenplaats. Het nieuwe beginuur is 17.45 uur."
+  },
+  "rehearsal:venue": {
+    "main": "De kleine zaal wordt om 17 uur voor de repetitie gereserveerd.",
+    "alternative": "De overdekte binnenplaats wordt om 17.30 uur voor de repetitie gereserveerd."
+  },
+  "reopening_residents:next": {
+    "main": "Liese maakt een afspraak voor Noor aan het loket en wijst haar op de verklaring van een buur. Noor blijft voorlopig op haar tijdelijke adres. Ze krijgt eerst schriftelijk bericht over haar dossier.",
+    "alternative": "Liese schrijft de groep voor de wijkvergadering in. Iedere bewoner kan zijn adresbewijs voorgaand aan het overleg afzonderlijk aan het loket laten registreren. De bewoners blijven voorlopig op hun tijdelijke adres."
+  },
+  "repair_record:dispatch": {
+    "main": "De conciërge krijgt via het loket een opdracht om de plank opnieuw te controleren.",
+    "alternative": "De herstelploeg krijgt de opdracht en vraagt de sleutel bij de conciërge."
+  },
+  "riverwater:publish": {
+    "main": "Het waterpunt aan de tuin is dagelijks open van 08.00 tot 10.00 uur. Breng per persoon één lege drinkfles mee.",
+    "alternative": "Het waterpunt aan de tuin is dagelijks open van 16.00 tot 18.00 uur. Breng per persoon één lege drinkfles mee."
+  },
+  "riverwater:schedule": {
+    "main": "Jo kiest het ochtendtijdvak van 08.00 tot 10.00 uur. De medewerker opent het waterpunt aan de tuin.",
+    "alternative": "Jo kiest het namiddagtijdvak van 16.00 tot 18.00 uur. De medewerker opent het waterpunt aan de tuin."
+  },
+  "routebook:audience": {
+    "main": "De halte krijgt een algemene waarschuwing dat reizigers het plaatselijke bord moeten controleren.",
+    "alternative": "Het depot krijgt de bevestigde plaatselijke voorwaarde. Er verschijnt nog geen algemeen bericht aan de halte."
+  },
+  "routebook:field": {
+    "main": "De meettafel heeft nu een bevestigde voorwaarde voor het lage kustpad.",
+    "alternative": "De meettafel heeft nu een bevestigde laadbonvoorwaarde voor het binnenspoor."
+  },
+  "routebook:publish": {
+    "main": "De griffier verspreidt een voorlopig bericht: controleer de plaatselijke voorwaarden vóór vertrek.",
+    "alternative": "De griffier verspreidt alleen de bevestigde correctie. De andere route blijft op de vragenlijst staan."
+  },
+  "sailmakers_trial:reference": {
+    "main": "De referentie bevestigt dat Elin de voorraad heeft geteld en verschillen heeft genoteerd.",
+    "alternative": "De referentie bevestigt dat Elin stroken zeildoek heeft gemeten en de maten heeft genoteerd."
+  },
+  "sailmakers_trial:shift": {
+    "main": "De werkplaats verwacht Elin in de ochtend voor het tellen van de voorraad.",
+    "alternative": "De werkplaats verwacht Elin in de middag voor het meten van stroken."
+  },
+  "sundabar_table:bread": {
+    "main": "Eske verdeelt het brood op de brede tafel. Iemand vertelt hoe de oude straat rook als er in de ochtend werd gebakken.",
+    "alternative": "Aan de straatkant van het hek wacht een ouder met een kind. Ze breken brood boven de kleine tafel en blijven aan dezelfde kant van de poort."
+  },
+  "sundabar_table:site": {
+    "main": "Eske zet de brede tafel naast de oude oven. Loek zet een broodmand en twee bekers klaar.",
+    "alternative": "Sef houdt bij de poort ruimte voor de kleine tafel. Loek zet een broodmand en twee bekers klaar."
+  },
+  "unsealed_letter:circulation": {
+    "main": "Ada plaatst een toegelichte aankondiging op het programmabord. Ze schrijft de vraag toe aan medewerkers van het Sundabarse uitwisselingsloket.",
+    "alternative": "Ada stuurt het stuk rechtstreeks naar geïnteresseerde werkplaatsen. De begeleidende brief noemt als afzender de medewerkers van het Sundabarse uitwisselingsloket."
+  },
+  "waiting_time_study:publish": {
+    "main": "Bij deze vijf bezoekers was de mediaan vijf minuten. Eén bezoeker wachtte twintig minuten. Die meting is opgenomen in de reeks.",
+    "alternative": "Bij deze vijf bezoekers was de mediaan vijf minuten en het gemiddelde acht minuten. De wachttijd van twintig minuten trekt het gemiddelde omhoog."
+  },
+  "witness:consent": {
+    "main": "Maren bezorgt het dossier persoonlijk aan de vertrouwenspersoon. Er komt geen bericht op het plein.",
+    "alternative": "Maren kondigt alleen het uitstel aan op het plein. Het dossier blijft bij het aanspreekpunt."
+  },
+  "witness:resolution": {
+    "main": "Het bord krijgt een anonieme correctie. De verklaring blijft geldig. De griffier ontvangt de stukken vertrouwelijk.",
+    "alternative": "De griffier krijgt het dossier vertrouwelijk, neemt het onjuiste bord weg en bericht de betrokkenen afzonderlijk."
+  }
+}

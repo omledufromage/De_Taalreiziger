@@ -1,0 +1,9 @@
+{
+  "module": "local_maps",
+  "texts": {
+    "draw_return": "\n\nElke lijn staat voor één stap.",
+    "draw_return_2": "Noord ↑\n\n"
+  },
+  "answers": {},
+  "feedback": {}
+}

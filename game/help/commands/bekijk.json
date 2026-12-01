@@ -1,0 +1,45 @@
+{
+  "title": [
+    "VOORWERPEN BEKIJKEN",
+    "EXAMINE ITEMS"
+  ],
+  "entries": [
+    [
+      "bekijk <voorwerp>",
+      "Bekijk een voorwerp dat je bij je hebt.",
+      "Examine a carried item."
+    ],
+    [
+      "bekijk <nummer>",
+      "Gebruik het nummer uit inventaris. Bijvoorbeeld: bekijk 2.",
+      "Use the number shown in the inventory. Example: bekijk 2."
+    ],
+    [
+      "bekijk rugzak",
+      "Bekijk hoeveel plaats er is en wat er in je rugzak zit.",
+      "See your backpack’s capacity and contents."
+    ],
+    [
+      "bekijk sleutelring",
+      "Bekijk welke sleutels aan de ring hangen.",
+      "See which keys are on the ring."
+    ],
+    [
+      "bekijk <persoon>",
+      "Bekijk een persoon in je omgeving.",
+      "Examine a person nearby."
+    ],
+    [
+      "bekijk <jouw naam>",
+      "Bekijk je eigen uiterlijk en wat je draagt. Ook bekijk jezelf werkt.",
+      "See your appearance and what you wear. You can also type bekijk jezelf."
+    ]
+  ],
+  "related": [
+    "inventaris",
+    "sleutelring",
+    "onderzoek",
+    "beschrijf",
+    "kleding"
+  ]
+}

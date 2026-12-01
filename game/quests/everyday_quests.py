@@ -1,0 +1,125 @@
+"""Short, distinct language jobs for the seven starter slots."""
+from game.content import load_content
+from game.data.economy import amount as economy_amount
+
+CONTENT = load_content(__name__)
+
+from game.quests.linked_quest import Source, Stage
+
+ASSIGNMENTS = (
+    Stage(
+        'everyday:directions', CONTENT.text('assignments_1_title'), 'A1', 'everyday_wd_info',
+        (
+            Source('praat mila over de bezoeker', CONTENT.text('assignments_sources_1_text')),
+            Source('onderzoek het toegangsplan', CONTENT.text('1_sources_2_text'),
+                   'everyday_wd_map', CONTENT.text('1_sources_2_location')),
+        ),
+        CONTENT.text('assignments_1_goal'),
+        CONTENT.text('assignments_1_prompt'),
+        CONTENT.answers('assignments_1_answers'),
+        CONTENT.feedback('assignments_1_feedback'),
+        CONTENT.feedback('assignments_1_result'),
+        CONTENT.text('assignments_1_followup'), economy_amount('quests', 'everyday:directions', 'reward'), CONTENT.text('assignments_1_location'),
+        CONTENT.text('assignments_1_self_check'),
+        'wandelkaartje', 'koerier',
+    ),
+    Stage(
+        'everyday:appointment', CONTENT.text('assignments_2_title'), 'A2', 'everyday_be_desk',
+        (
+            Source('onderzoek de afspraakmail', CONTENT.text('2_sources_1_text')),
+            Source('onderzoek de persoonlijke agenda', CONTENT.text('assignments_sources_2_text'),
+                   'everyday_be_agenda', CONTENT.text('assignments_sources_2_location')),
+        ),
+        CONTENT.text('assignments_2_goal'),
+        CONTENT.text('assignments_2_prompt'),
+        CONTENT.answers('assignments_2_answers'),
+        CONTENT.feedback('assignments_2_feedback'),
+        CONTENT.feedback('assignments_2_result'),
+        CONTENT.text('assignments_2_followup'), economy_amount('quests', 'everyday:appointment', 'reward'), CONTENT.text('assignments_2_location'),
+        CONTENT.text('assignments_2_self_check'),
+        'afspraakbevestiging', 'koerier',
+    ),
+    Stage(
+        'everyday:market', CONTENT.text('assignments_3_title'), 'A2', 'everyday_bg_checkout',
+        (
+            Source('onderzoek het boodschappenbriefje',
+                   CONTENT.text('3_sources_1_text')),
+            Source('onderzoek het kasticket', CONTENT.text('3_sources_2_text'),
+                   'everyday_bg_receipt', CONTENT.text('3_sources_2_location')),
+        ),
+        CONTENT.text('assignments_3_goal'),
+        CONTENT.text('assignments_3_prompt'),
+        CONTENT.answers('assignments_3_answers'),
+        CONTENT.feedback('assignments_3_feedback'),
+        CONTENT.feedback('assignments_3_result'),
+        CONTENT.text('assignments_3_followup'), economy_amount('quests', 'everyday:market', 'reward'), CONTENT.text('assignments_3_location'),
+        CONTENT.text('assignments_3_self_check'),
+        'verbeterde rekening', 'handelaar',
+    ),
+    Stage(
+        'everyday:mixup', CONTENT.text('assignments_4_title'), 'A2', 'everyday_nw_garden',
+        (
+            Source('praat naima over de tas', CONTENT.text('4_sources_1_text')),
+            Source('onderzoek het bezoekersbriefje', CONTENT.text('4_sources_2_text'),
+                   'everyday_nw_shelter', CONTENT.text('4_sources_2_location')),
+        ),
+        CONTENT.text('assignments_4_goal'),
+        CONTENT.text('assignments_4_prompt'),
+        CONTENT.answers('assignments_4_answers'),
+        CONTENT.feedback('assignments_4_feedback'),
+        CONTENT.feedback('assignments_4_result'),
+        CONTENT.text('assignments_4_followup'), economy_amount('quests', 'everyday:mixup', 'reward'), CONTENT.text('assignments_4_location'),
+        CONTENT.text('assignments_4_self_check'),
+        'terugbrengbriefje', 'koerier',
+    ),
+    Stage(
+        'everyday:venue', CONTENT.text('assignments_5_title'), 'A2', 'everyday_sm_queue',
+        (
+            Source('onderzoek het programma', CONTENT.text('5_sources_1_text')),
+            Source('onderzoek het wijzigingsbericht', CONTENT.text('5_sources_2_text'),
+                   'everyday_sm_notice', CONTENT.text('5_sources_2_location')),
+        ),
+        CONTENT.text('assignments_5_goal'),
+        CONTENT.text('assignments_5_prompt'),
+        CONTENT.answers('assignments_5_answers'),
+        CONTENT.feedback('assignments_5_feedback'),
+        CONTENT.feedback('assignments_5_result'),
+        CONTENT.text('assignments_5_followup'), economy_amount('quests', 'everyday:venue', 'reward'), CONTENT.text('assignments_5_location'),
+        CONTENT.text('assignments_5_self_check'),
+        'bezoekerskaartje', 'koerier',
+    ),
+    Stage(
+        'everyday:road_offer', CONTENT.text('assignments_6_title'), 'B1', 'everyday_road_shelter',
+        (
+            Source('praat isak over de pauze', CONTENT.text('6_sources_1_text')),
+            Source('onderzoek de pauzekeuzes', CONTENT.text('6_sources_2_text'),
+                   'everyday_road_menu', CONTENT.text('6_sources_2_location')),
+        ),
+        CONTENT.text('assignments_6_goal'),
+        CONTENT.text('assignments_6_prompt'),
+        CONTENT.answers('assignments_6_answers'),
+        CONTENT.feedback('assignments_6_feedback'),
+        CONTENT.feedback('assignments_6_result'),
+        CONTENT.text('assignments_6_followup'), economy_amount('quests', 'everyday:road_offer', 'reward'), CONTENT.text('assignments_6_location'),
+        CONTENT.text('assignments_6_self_check'),
+        'pauzebonnetje', 'handelaar',
+        (((CONTENT.text('assignments_6_alternatives_1'), CONTENT.text('6_alternatives_1_2_2')),
+          CONTENT.text('6_alternatives_1_2')),),
+    ),
+    Stage(
+        'everyday:hall_notice', CONTENT.text('assignments_7_title'), 'B1', 'everyday_ca_landing',
+        (
+            Source('onderzoek de vraag van de huismeester', CONTENT.text('7_sources_1_text')),
+            Source('onderzoek het onderhoudsblad', CONTENT.text('7_sources_2_text'),
+                   'everyday_ca_board', CONTENT.text('7_sources_2_location')),
+        ),
+        CONTENT.text('assignments_7_goal'),
+        CONTENT.text('assignments_7_prompt'),
+        CONTENT.answers('assignments_7_answers'),
+        CONTENT.feedback('assignments_7_feedback'),
+        CONTENT.feedback('assignments_7_result'),
+        CONTENT.text('assignments_7_followup'), economy_amount('quests', 'everyday:hall_notice', 'reward'), CONTENT.text('assignments_7_location'),
+        CONTENT.text('assignments_7_self_check'),
+        'bewonersbericht', 'koerier',
+    ),
+)

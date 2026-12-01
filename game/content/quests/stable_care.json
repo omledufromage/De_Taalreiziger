@@ -1,0 +1,60 @@
+{
+  "module": "stable_care",
+  "title": "De zorg na de rit",
+  "texts": {
+    "city": "Neverwinter / Leilon",
+    "stages_1_title": "Wat hoort bij de aankomst?",
+    "stages_1_goal": "Stalhouder Maya vraagt je een bezoeker te vertellen waar die zich aanmeldt en wie het paard later ophaalt.",
+    "stages_1_prompt": "Typ quest antwoord <stalhouder/kraam> <eigenaar/begeleider>.",
+    "stages_1_followup": "Vergelijk in Leilon de voorwaarden voor een veranderde vertrektijd.",
+    "stages_1_location": "De stal aan de Hoge Weg in Neverwinter",
+    "stages_2_title": "Vroeger vertrekken na een rustpauze",
+    "stages_2_goal": "Bram wil weten wat het vroegste toegestane vertrek is. Bevestig ook of het paard opnieuw voer nodig heeft vóór diezelfde rit.",
+    "stages_2_prompt": "Typ quest antwoord <15.00/16.00/17.00> <nieuw voer/voer gehad>.",
+    "stages_2_followup": "Je ontvangt een voerbon. Bij paard voer kan een stalhouder die één keer toepassen op je eigen paard.",
+    "stages_2_location": "De verhuurstal in Leilon",
+    "stages_sources_1_text": "Meld elk paard aan bij de stalhouder. Een huurpaard blijft bij de stalhouder. Een eigen paard blijft in zijn eigen box tot de eigenaar het weer ophaalt. Onderteken de aankomstbon.",
+    "1_sources_2_text": "Ik ben net aangekomen met mijn eigen paard. Ik ga naar de markt en kom daarna terug. Waar geef ik mijn naam op en waar blijft mijn paard?",
+    "1_sources_2_location": "de straat van de bakker, ten zuiden van de stal",
+    "stages_1_writing_prompt": "Geef de bezoeker twee korte aanwijzingen.",
+    "stages_1_writing_checklist": "Zeg waar de bezoeker zich meldt en wie het paard straks ophaalt.",
+    "stages_1_writing_model": "Meld je bij de stalhouder en onderteken de bon. Haal je paard na het marktbezoek hier weer op.",
+    "2_sources_1_text": "De ruiter vraagt vertrek om 15.00 uur. Het paard is om 08.00 uur aangekomen en heeft al voer gekregen. De oude afspraak staat op 17.00 uur.",
+    "stages_sources_2_text": "Een eigenaar wacht na aankomst minstens acht uur voor de volgende rit. Bij gewijzigd vertrek bevestigt de stalhouder het eerste toegestane uur.",
+    "stages_sources_2_location": "de ontvangstbank ten noorden van de stal",
+    "stages_2_writing_prompt": "Schrijf een korte bevestiging van de wijziging.",
+    "stages_2_writing_checklist": "Vermeld het vroegste tijdstip en geef de reden in gewone taal.",
+    "stages_2_writing_model": "Vertrek om 16.00 uur kan, want dan heeft het paard acht uur gerust.",
+    "stages_writing_vocabulary_1": "aanmelden",
+    "writing_vocabulary_1_2": "to check in",
+    "writing_vocabulary_2_1": "de aankomstbon",
+    "1_writing_vocabulary_2": "arrival slip",
+    "writing_vocabulary_3_1": "ophalen",
+    "writing_vocabulary_3_2": "to collect",
+    "2_writing_vocabulary_1": "vroegstens",
+    "writing_vocabulary_1_2_2": "at the earliest",
+    "writing_vocabulary_2_1_2": "het vertrek",
+    "stages_writing_vocabulary_2": "departure",
+    "writing_vocabulary_3_1_2": "rusten",
+    "writing_vocabulary_3_2_2": "to rest"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "stalhouder eigenaar",
+      "bij de stalhouder eigenaar",
+      "stalhouder de eigenaar"
+    ],
+    "stages_2_answers": [
+      "16.00 voer gehad",
+      "16:00 voer gehad",
+      "16 uur voer gehad",
+      "16.00 al voer"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Lees waar elk paard wordt aangemeld en wie volgens het bord een eigen paard ophaalt.",
+    "stages_1_result": "Maya neemt de aankomstbon aan. De eigenaar haalt het paard na het marktbezoek op in dezelfde stal.",
+    "stages_2_feedback": "Tel acht uur vanaf aankomst, niet vanaf de oude afspraak. Het briefje vermeldt of het paard vóór de volgende rit al voer kreeg.",
+    "stages_2_result": "Bram bevestigt vertrek vanaf 16.00 uur. Het al klaargezette voer telt voor de volgende rit."
+  }
+}

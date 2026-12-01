@@ -1,0 +1,32 @@
+{
+  "module": "campaign_journal",
+  "texts": {
+    "show_heading": "{TITLE} · Hoofdstuk {index}/{value} · {TITLE_4} [{LEVEL}]{optional}",
+    "show_character_progress_print": "Hoofdverhaal [{bar}] {completed}/{value} afgerond",
+    "show_print": "{TITLE} · Afgerond",
+    "show_print_2": "Typ {command} voor de weg.",
+    "show_optional": " · Optioneel",
+    "show_detail": "Hier begint dit hoofdstuk.",
+    "show_character_progress_print_2": "Optioneel · gesprek met Mara afgerond",
+    "show_detail_2": "Volg deze opdracht opnieuw om eraan verder te werken.",
+    "show_print_3": "Je kunt ook privé met Mara praten. Typ quest spoor mara.",
+    "show_print_4": "Je bent op de juiste plek.",
+    "show_character_progress_print_4": "Hoofdstuk · nog geen opdracht aanvaard",
+    "show_character_progress_print_5": "Optioneel · gesprek met Mara beschikbaar",
+    "show_print_5": "Mara’s gesprek komt later beschikbaar. Typ quest spoor voor het volgende hoofdstuk.",
+    "show_print_6": "Je hebt Mara gesproken. Zij bepaalt zelf hoe het gesprek verdergaat.",
+    "show_print_7": "Bekijk je onthaalpunten met verzameling opvangkaart.",
+    "show_detail_3": "Voer de afgesproken handeling uit.",
+    "show_print_9": "Gebruik verzameling route opvangkaart <nummer> voor de weg naar een onthaalpunt.",
+    "show_print_10": "Mara’s gesprek blijft beschikbaar. Typ quest spoor mara.",
+    "show_detail_4": "Je hield rekening met de aanwijzingen. Ga terug om je antwoord in te leveren.",
+    "show_detail_5": "Lees of beluister de volgende aanwijzing.",
+    "show_detail_6": "Alle aanwijzingen zijn er. Ga terug en kijk welke vraag je moet beantwoorden.",
+    "show_print_8_message": "{location} — {command}",
+    "show_character_progress_print_3_message": "Huidig hoofdstuk · {TITLE}",
+    "show_character_progress_print_6_message": "Laatst afgerond · {TITLE}",
+    "show_print_12_message": "Typ {command}."
+  },
+  "answers": {},
+  "feedback": {}
+}

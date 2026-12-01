@@ -1,0 +1,67 @@
+{
+  "module": "luskan_apprentice",
+  "title": "Iedereen zag een groene sjaal",
+  "texts": {
+    "city": "Luskan",
+    "corrected": "Otte noemt Riske voortaan gewoon bij haar werk. Voor de ploeg zegt hij dat hij haar niet bij de gestrande mand heeft gezien.",
+    "private": "Otte spreekt Riske rustig bij de markt. Ze neemt zijn verontschuldiging aan en kiest morgen zelf met wie ze op de kade werkt.",
+    "stages_1_title": "Wie stond er bij de mand?",
+    "stages_1_goal": "Riske wordt aangesproken over de gestrande mand. Vergelijk wat elk van de drie mensen kon zien.",
+    "stages_1_prompt": "Typ quest antwoord <riske bij mand/riske op steiger> <marit/elin>.",
+    "stages_1_followup": "Vraag Otte op de kade wie er op de volgende dienst staat.",
+    "stages_1_location": "De havenmarkt in Luskan",
+    "stages_2_title": "Een plek in de volgende ploeg",
+    "stages_2_goal": "Stel voor hoe Otte zijn uitspraak rechtzet. Volg Riske’s voorkeur voor dat gesprek en de volgende dienst.",
+    "stages_2_prompt": "Typ quest antwoord <ploeg uitspraak corrigeren/markt prive zelf kiezen>.",
+    "stages_2_followup": "Kom terug bij de kade of de markt om te horen hoe Riske weer meedoet.",
+    "stages_2_location": "De stenen zeekade in Luskan",
+    "local_scene_return": "Riske wacht aan de kant van Elins kraam. Je kunt haar bekijken.",
+    "observe_print": "Otte wrijft aan een rafel van zijn werkjas. Als hij de naam van een leerling hoort, zet hij zijn mand neer om te luisteren.",
+    "stages_sources_1_text": "Elin: “Riske en Dory dragen allebei een groene sjaal. Ik zag vanuit mijn kraam iemand met groen bij de mand. Volgens mij was het Riske, maar van hier kon ik geen gezicht zien.”",
+    "1_sources_2_text": "Otte: “Ik heb Riske zelf bij de mand zien staan. Ik keek recht in haar gezicht.”",
+    "1_sources_2_location": "De stenen zeekade in Luskan",
+    "1_sources_3_text": "Marit: “Ik stond met Riske op de steiger toen de mand kantelde. Ze droeg samen met mij een tas aan boord. Dat kon ik goed zien. De kade ligt verderop.”",
+    "1_sources_3_location": "De aanlegsteiger voor de kustvaart in Luskan",
+    "2_sources_1_text": "Otte: “Ik zag een groene sjaal en voelde druk om iemand aan te wijzen. Ik zag geen gezicht. Ik wil zelf rechtzetten wat ik zei. Riske kan kiezen of dat eerst onder vier ogen gebeurt of meteen voor de ploeg.”",
+    "stages_sources_2_text": "Riske: “Als Otte het voor de ploeg zegt, wil ik alleen dat hij zijn uitspraak corrigeert. Als ik hem bij de markt spreek, wil ik morgen zelf kiezen met wie ik werk. Over de mensen die hem onder druk zetten, spreek ik later zelf met mijn ploeg.”",
+    "stages_sources_2_location": "De havenmarkt in Luskan",
+    "stages_2_writing_prompt": "Schrijf één korte zin die Otte kan gebruiken om zijn uitspraak te corrigeren of om Riske apart te spreken.",
+    "stages_2_writing_checklist": "Zeg concreet wat hij wel zag. Laat Riske beslissen of ze meer wil vertellen.",
+    "observe_print_2": "Riske is een halfelf met een groene sjaal. Ze maakt met een stuk garen een oefenknoop en trekt die meteen weer los.",
+    "stages_vocabulary_1": "de sjaal",
+    "stages_vocabulary_1_2": "scarf",
+    "stages_vocabulary_2_1": "kantelen",
+    "stages_1_vocabulary_2": "tip over",
+    "stages_vocabulary_3_1": "het gezicht",
+    "1_vocabulary_3_2": "face",
+    "2_writing_model_1": "Toen de mand kantelde zag ik een groene sjaal. Ik heb Riske daar niet gezien.",
+    "stages_writing_model_2": "Riske, kunnen wij hier even apart praten? Ik wil rechtzetten wat ik over jou heb gezegd.",
+    "2_writing_vocabulary_1": "onder vier ogen",
+    "writing_vocabulary_1_2": "in private",
+    "writing_vocabulary_2_1": "iets rechtzetten",
+    "stages_writing_vocabulary_2": "to set something right",
+    "writing_vocabulary_3_1": "iemand aanwijzen",
+    "writing_vocabulary_3_2": "to single someone out",
+    "observe_print_spoken_line": "Otte: “Ik kon het gezicht niet zien. Riske stond op de steiger bij Marit.”",
+    "observe_print_spoken_line_2": "Riske: “Ik draag morgen mijn eigen sjaal. Iedereen mag zien dat ik hier werk.”"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "riske op steiger marit",
+      "riske op de steiger marit"
+    ],
+    "stages_2_answers": [
+      "ploeg uitspraak corrigeren",
+      "voor de ploeg uitspraak corrigeren"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "markt prive zelf kiezen",
+      "op de markt prive zelf kiezen"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Wie was zelf samen met Riske? Bij welke plek zag die persoon Riske?",
+    "stages_1_result": "Elin beseft dat ze op de sjaal is afgegaan. Ze vraagt Otte eerst zelf te zeggen wat hij wel kon zien.",
+    "stages_2_feedback": "Wat mag Otte voor de ploeg zeggen? Wie kiest de nieuwe werkpartner als het gesprek bij de markt begint?"
+  }
+}

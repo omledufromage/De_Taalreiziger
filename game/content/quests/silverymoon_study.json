@@ -1,0 +1,61 @@
+{
+  "module": "silverymoon_study",
+  "title": "Een avond om te lezen",
+  "texts": {
+    "city": "Silverymoon",
+    "stages_1_title": "Waar lezen we?",
+    "stages_1_goal": "Mila zoekt de zaal voor onze leesgroep.",
+    "stages_1_prompt": "Kies de juiste zaal. Typ quest antwoord <a/b>.",
+    "stages_1_followup": "Ga west naar het boekingsloket voor de volgende opdracht.",
+    "stages_1_location": "Het loket van de leesgroep",
+    "stages_2_title": "Een halfuur voor de leesgroep",
+    "stages_2_goal": "Sem zoekt een tijdstip waarop iedereen er is en de groep een halfuur kan lezen.",
+    "stages_2_prompt": "Geef de begintijd. Typ quest antwoord <uur:minuten>.",
+    "stages_2_followup": "Ga west naar het berichtenloket om de route naar de zaal door te geven.",
+    "stages_2_location": "Het boekingsloket van het studiehuis",
+    "stages_3_title": "Een nieuwe weg naar zaal A",
+    "stages_3_goal": "Ibe ziet twee verschillende instructies. Hij wil de leesgroep op tijd naar de juiste deur sturen.",
+    "stages_3_prompt": "Geef de nieuwe deur en zeg wat er met het uur gebeurt. Typ quest antwoord <noord/zuid> <blijft/verandert>.",
+    "stages_3_followup": "Volg het pad naar de zaal, ten westen van het berichtenloket.",
+    "stages_3_location": "Het berichtenloket van het studiehuis",
+    "stages_3_self_check": "Schrijf voor de leesgroep twee zinnen met de deur en het tijdstip. Zelfcheck: “Neem vanavond de noorddeur. We beginnen zoals afgesproken om 18.30 uur.”",
+    "stages_sources_1_text": "Mila: “Vandaag lezen we korte verhalen. We zingen vandaag niet.”",
+    "1_sources_2_text": "Programma: korte verhalen in zaal A. Zingen in zaal B.",
+    "1_sources_2_location": "de programmagang ten zuiden van het loket",
+    "2_sources_1_text": "Sem: “De groep kan pas om 18 uur aankomen. We hebben de zaal een halfuur nodig.”",
+    "stages_sources_2_text": "Uurrooster voor zaal A: vrij om 17.30 uur, om 18.30 uur en om 19 uur. De zaal sluit om 19.15 uur.",
+    "stages_sources_2_location": "de klokgang ten zuiden van het boekingsloket",
+    "3_sources_1_text": "Oude wegwijzer, 15 uur: “Gebruik de zuiddeur voor zaal A.”",
+    "3_sources_2_text": "Wijziging, 17 uur: “De zuiddeur blijft deze avond dicht. De leesgroep gebruikt de noorddeur. De boeking om 18.30 uur blijft gelden.”",
+    "3_sources_2_location": "het lokaal voor wijzigingen ten zuiden van het berichtenloket"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "a",
+      "zaal a",
+      "in zaal a"
+    ],
+    "stages_2_answers": [
+      "18:30",
+      "18.30",
+      "18.30 uur",
+      "om halfzeven",
+      "halfzeven",
+      "half zeven"
+    ],
+    "stages_3_answers": [
+      "noord blijft",
+      "noorddeur blijft",
+      "noord 18:30 blijft",
+      "noorddeur tijdstip blijft"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Zoek op het programma waar de groep korte verhalen leest.",
+    "stages_1_result": "Mila schrijft zaal A naast de naam van de leesgroep.",
+    "stages_2_feedback": "Kijk wanneer iedereen er is. Tel een halfuur bij de begintijd en vergelijk de eindtijd met het sluitingsuur.",
+    "stages_2_result": "Sem boekt zaal A van 18.30 tot 19 uur.",
+    "stages_3_feedback": "Vergelijk de tijdstippen van de twee berichten. Welke instructie is het meest recent? Lees ook wat er over de boeking staat.",
+    "stages_3_result": "Ibe hangt een nieuw bericht op. De leesgroep komt om 18.30 uur via de noorddeur."
+  }
+}

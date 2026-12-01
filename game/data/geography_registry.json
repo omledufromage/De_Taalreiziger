@@ -1,0 +1,812 @@
+{
+  "version": "10.0-alpha9",
+  "setting_baseline": "Faerûn, unspecified edition/era; use shared geographic facts, do not canonize original room layouts",
+  "source": "https://forgottenrealms.fandom.com/",
+  "settlements": [
+    {
+      "name": "Waterdeep",
+      "type": "metropolis",
+      "parent_region": "The North / Sword Coast",
+      "priority": "P0",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Waterdeep"
+    },
+    {
+      "name": "Neverwinter",
+      "type": "major_city",
+      "parent_region": "The North / Sword Coast North",
+      "priority": "P0",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Neverwinter"
+    },
+    {
+      "name": "Baldur's Gate",
+      "type": "metropolis",
+      "parent_region": "Western Heartlands / Sword Coast",
+      "priority": "P0",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate"
+    },
+    {
+      "name": "Silverymoon",
+      "type": "major_city",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P0",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Silverymoon"
+    },
+    {
+      "name": "Citadel Adbar",
+      "type": "fortress_city",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P0",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Citadel_Adbar",
+      "proposed_playable_rooms": 70
+    },
+    {
+      "name": "Mirabar",
+      "type": "mining_city",
+      "parent_region": "The North / Savage Frontier",
+      "priority": "P1",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Mirabar"
+    },
+    {
+      "name": "Yartar",
+      "type": "trading_city",
+      "parent_region": "The North / Dessarin Valley",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Yartar"
+    },
+    {
+      "name": "Triboar",
+      "type": "trading_town",
+      "parent_region": "The North / Savage Frontier",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Triboar",
+      "lore": "Long Road / Evermoor Way crossroads"
+    },
+    {
+      "name": "Longsaddle",
+      "type": "hamlet",
+      "parent_region": "The North / Savage Frontier",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Longsaddle"
+    },
+    {
+      "name": "Everlund",
+      "type": "city_and_waypoint",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P1",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Everlund"
+    },
+    {
+      "name": "Daggerford",
+      "type": "town",
+      "parent_region": "Sword Coast / Delimbiyr Vale",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Daggerford"
+    },
+    {
+      "name": "Leilon",
+      "type": "town",
+      "parent_region": "Sword Coast North",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Leilon"
+    },
+    {
+      "name": "Amphail",
+      "type": "village",
+      "parent_region": "The North / Long Road",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Amphail"
+    },
+    {
+      "name": "Luskan",
+      "type": "port_city",
+      "parent_region": "The North / Sword Coast North",
+      "priority": "P1",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Luskan"
+    },
+    {
+      "name": "Auvandell",
+      "type": "village",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Auvandell"
+    },
+    {
+      "name": "Sundabar",
+      "type": "fortress_city",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P2",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Sundabar"
+    },
+    {
+      "name": "Citadel Felbarr",
+      "type": "fortress_city",
+      "parent_region": "The North / Silver Marches",
+      "priority": "P1",
+      "wiki": "https://forgottenrealms.fandom.com/wiki/Citadel_Felbarr"
+    }
+  ],
+  "route_sources": {
+    "Daggerford–Baldurs Gate": "https://forgottenrealms.fandom.com/wiki/Daggerford",
+    "Yartar–Everlund–Silverymoon": "https://forgottenrealms.fandom.com/wiki/Evermoor_Way",
+    "Silverymoon–Citadel Adbar": "https://forgottenrealms.fandom.com/wiki/Adbar_Road",
+    "Silverymoon–Auvandell–Sundabar": "https://forgottenrealms.fandom.com/wiki/The_Silver_Road",
+    "Sundabar–Citadel Felbarr": "https://forgottenrealms.fandom.com/wiki/Citadel_Felbarr"
+  },
+  "route_contract": "Road links are staged express caravan services; intermediate geographic waypoints may be abstracted. Prices/durations and local room positions are gameplay inventions.",
+  "priority_rule": "Prioritize large city districts and high-quality language tasks before further uniform expansions of hamlets; do not create 960 peripheral filler rooms.",
+  "campaign_scope": "west_and_northwest_faerun",
+  "coastal_services": "transport/coastal_services.json",
+  "era_convention": "Eclectic late-15th-century DR adaptation for broad geography; historical regional names need not imply an active polity. Terminal calendar is pedagogical and independent.",
+  "west3_local_adaptations": [
+    {
+      "city": "Neverwinter",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Neverwinter",
+        "https://forgottenrealms.fandom.com/wiki/Neverwinter/Protector%27s_Enclave"
+      ],
+      "supported": "Late-15th-century rebuilding, post-disaster resettlement and commercial activity in the Protector’s Enclave.",
+      "original": "Local council room, market workbench, housing office, unnamed footbridge notice, characters and work schedule.",
+      "source_access": "2026-11-27, indexed article excerpts. Full page open blocked."
+    },
+    {
+      "city": "Waterdeep",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep/Trades_Ward"
+      ],
+      "supported": "The Trades Ward includes guild institutions and related trades in the late 15th century DR.",
+      "original": "Game street sequence, visitor information desk, trader school and teaching materials.",
+      "source_access": "2026-11-27, indexed article excerpt."
+    },
+    {
+      "city": "Silverymoon",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Vault_of_the_Sages",
+        "https://forgottenrealms.fandom.com/wiki/Silverymoon/Southbank"
+      ],
+      "supported": "A Rauvin south bank linked by the Moonbridge, associated with libraries and study institutions.",
+      "original": "Public reading room, map workshop, editor and fictional historical water gauge documents. The reading room is an original site.",
+      "source_access": "2026-11-27, indexed article excerpts."
+    }
+  ],
+  "west4_local_adaptations": [
+    {
+      "city": "Baldur's Gate",
+      "era": "Late-15th-century DR-inspired game adaptation",
+      "supported": "The Lower City is the Chionthar-side mercantile district around Gray Harbor. Seatower includes the western docks.",
+      "original": "The playable quay, sailmaker, merchant stalls, goods and tariffs. The quest connects the game market to the Lower City on foot.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate/Lower_City",
+        "https://forgottenrealms.fandom.com/wiki/Baldur%27s_Gate/Seatower"
+      ],
+      "source_access": "Indexed article excerpts, 2026-11-27. No direct page access.",
+      "physical_service_change": false
+    }
+  ],
+  "west6_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "setting": "Late-15th-century DR-inspired game adaptation",
+      "baseline_context": "Trades Ward guild activity is published setting background.",
+      "original": "Three-room residential courtyard, adjoining passage, NPCs, doors, warehouse and loading schedule. These are original local game inventions.",
+      "source_access": "Indexed excerpt checked 2026-11-27.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep/Trades_Ward"
+      ],
+      "rooms": [
+        "fd_wd_civic_court",
+        "fd_wd_civic_entry",
+        "fd_wd_civic_loading"
+      ],
+      "intercity_route_change": false
+    }
+  ],
+  "west8_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "setting": "Late-15th-century DR-inspired game adaptation",
+      "baseline_context": "The City Watch handles routine law enforcement in Waterdeep. Magisters handle adjudication.",
+      "original": "The local records desk, receiving office, reporting procedure and all named characters are original to the game. The clerk updates a report.",
+      "source_access": "Waterdeep: Dragon Heist player guide, A Brief Guide to Waterdeep, checked 2026-11-27.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/wdh"
+      ],
+      "rooms": [
+        "fd_wd_watch_desk",
+        "fd_wd_receiving_office"
+      ],
+      "intercity_route_change": false
+    }
+  ],
+  "west9_local_adaptations": [
+    {
+      "city": "Neverwinter",
+      "rooms": [
+        "fd_nw_loan_counter",
+        "fd_nw_loan_office",
+        "fd_nw_loan_workroom"
+      ],
+      "baseline_context": "Protector’s Enclave was an early centre of rebuilding.",
+      "original": "The depot annex, shared workshop and all three characters are original setting adaptations.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Neverwinter/Protector%27s_Enclave"
+      ],
+      "source_access": "Indexed article checked 2026-11-27.",
+      "intercity_route_change": false
+    }
+  ],
+  "west10_local_adaptations": [
+    {
+      "city": "Citadel Adbar",
+      "rooms": [
+        "fd_ca_reception",
+        "fd_ca_waiting",
+        "fd_ca_ramp",
+        "fd_ca_lockers",
+        "fd_ca_dispatch",
+        "fd_ca_scales",
+        "fd_ca_loading",
+        "fd_ca_inspection",
+        "fd_ca_records",
+        "fd_ca_landing",
+        "fd_ca_lookout",
+        "fd_ca_reading"
+      ],
+      "era": "Late-15th-century DR-inspired local adaptation",
+      "supported": "Caravan Door, central foundry, extensive interior and guarded mine access; Drorn Waranvil taught after retiring from the Iron Guard.",
+      "original": "Local room topology, permits, staff except Drorn, all incident events and dialogue; access is limited to a supervised visitor route.",
+      "source_access": "2026-11-27. 5e guide read; wiki indexed excerpt available, direct open blocked. Earlier editions cited for historical scale only.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north",
+        "https://forgottenrealms.fandom.com/wiki/Citadel_Adbar"
+      ],
+      "intercity_route_change": false
+    }
+  ],
+  "west11_local_adaptations": [
+    {
+      "city": "Baldur's Gate",
+      "rooms": [
+        "fd_bg_goods_counter",
+        "fd_bg_receiving_pier",
+        "fd_bg_ledger_office",
+        "fd_bg_checking_bench",
+        "fd_bg_carrier_window",
+        "fd_bg_message_shelf",
+        "fd_bg_linen_rack",
+        "fd_bg_old_records"
+      ],
+      "era": "Late-15th-century DR-inspired adaptation",
+      "supported": "Gray Harbor and its freight administration in the Lower City. Erl Namorran held the office in 1482 DR.",
+      "original": "All eight rooms and their placement, all contemporary NPCs, and the delivery incident and procedure.",
+      "source_access": "2026-11-27. Official city guide opened, Gazetteer and character article available as indexed extracts.",
+      "sources": [
+        "https://www.dndbeyond.com/posts/1556-baldurs-gate-a-dark-tour-through-its-dangerous",
+        "https://www.dndbeyond.com/sources/dnd/bgdia/baldurs-gate-gazetteer",
+        "https://forgottenrealms.fandom.com/wiki/Erl_Namorran"
+      ],
+      "intercity_route_change": false
+    }
+  ],
+  "west12_local_adaptations": [
+    {
+      "city": "Silverymoon",
+      "rooms": [
+        "fd_sm_public_study",
+        "fd_sm_programme_board",
+        "fd_sm_booking_desk",
+        "fd_sm_clock_gallery",
+        "fd_sm_notice_desk",
+        "fd_sm_access_office",
+        "fd_sm_notice_bench",
+        "fd_sm_north_porch",
+        "fd_sm_public_reading",
+        "fd_sm_return_desk"
+      ],
+      "era": "Late-15th-century DR-inspired local adaptation",
+      "supported": "Silverymoon is noted for scholarship, including the Vault of the Sages, Map House and southern Conclave.",
+      "original": "This annex, its ten rooms, local connections, staff and reading event are original.",
+      "source_access": "2026-11-27. Published 5e guide indexed excerpt and setting reference.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north",
+        "https://forgottenrealms.fandom.com/wiki/Map_House"
+      ],
+      "intercity_route_change": false
+    }
+  ],
+  "west15_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "fd_wd_dock_lost_property",
+        "fd_wd_dock_cupboard",
+        "fd_wd_dock_alley",
+        "fd_wd_dock_landing",
+        "fd_wd_dock_noticeboard",
+        "fd_wd_dock_back_steps",
+        "fd_wd_dock_wash_bench"
+      ],
+      "era": "Late-15th-century DR-inspired local adaptation",
+      "supported": "The Dock Ward combines working warehouses and tenements near the harbour.",
+      "original": "All seven rooms, local links, personnel and lost-property procedure.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/wdh",
+        "https://www.dndbeyond.com/sources/dnd/wdh/volos-waterdeep-enchiridion"
+      ],
+      "source_access": "2026-11-27. Official book index and indexed Enchiridion excerpt.",
+      "intercity_route_change": false
+    }
+  ],
+  "west16_local_adaptations": [
+    {
+      "city": "Neverwinter",
+      "rooms": [
+        "fd_nw_works_office",
+        "fd_nw_board_store",
+        "fd_nw_joiners_bench",
+        "fd_nw_sorting_yard",
+        "fd_nw_works_terrace",
+        "fd_nw_rebuild_noticeboard",
+        "fd_nw_residents_desk",
+        "fd_nw_upper_path"
+      ],
+      "era": "Late-15th-century DR-inspired original local adaptation",
+      "supported": "Neverwinter is being rebuilt under Lord Protector Dagult Neverember.",
+      "original": "All eight rooms, routes within the quarter, personnel and work orders.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north",
+        "https://www.dndbeyond.com/sources/dnd/scag"
+      ],
+      "source_access": "2026-11-27. Indexed 5e rulebook excerpt.",
+      "intercity_route_change": false
+    }
+  ],
+  "west18_local_adaptations": [
+    {
+      "city": "Citadel Adbar",
+      "rooms": [
+        "fd_ca_foundry_service",
+        "fd_ca_foundry_route",
+        "fd_ca_hall_receiving",
+        "fd_ca_delivery_list",
+        "fd_ca_hall_notice",
+        "fd_ca_quiet_gallery",
+        "fd_ca_boot_bench",
+        "fd_ca_shared_landing"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Adbar has a central foundry and restricts access to its mines. Drorn Waranvil is a retired Iron Guard veteran.",
+      "original": "Visitor service and residential layout, local staff, delivery and Drorn’s written instructions.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north"
+      ],
+      "source_access": "2026-11-27. Indexed 5e rulebook excerpts for pp. 59–60.",
+      "intercity_route_change": false
+    }
+  ],
+  "west20_local_adaptations": [
+    {
+      "city": "Baldur's Gate",
+      "rooms": [
+        "fd_bg_permit_desk",
+        "fd_bg_stall_square",
+        "fd_bg_form_gallery",
+        "fd_bg_resident_notice",
+        "fd_bg_temple_porch",
+        "fd_bg_signwriters_alcove"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The Water Queen’s House occupies a pier. Allandra Grey leads its waveservants.",
+      "original": "Public approach, civic stall and permit, local staff and Allandra’s written route restriction.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/bgdia/baldurs-gate-gazetteer"
+      ],
+      "source_access": "2026-11-27. Indexed 5e Gazetteer entry for the Water Queen’s House.",
+      "intercity_route_change": false
+    }
+  ],
+  "west23_local_adaptations": [
+    {
+      "city": "Silverymoon",
+      "rooms": [
+        "fd_sm_music_desk",
+        "fd_sm_music_stock",
+        "fd_sm_music_cases",
+        "fd_sm_music_passage",
+        "fd_sm_music_return",
+        "fd_sm_music_workshop",
+        "fd_sm_music_coats",
+        "fd_sm_music_rehearsal"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The 5e guide places Ultrumm’s Music Conservatory in Southbank and associates Master Bard Forell Luekuan with the revived Fochlucan institution.",
+      "original": "Eight-room public annex, local route and Nela, a loan and repair, and Forell Luekuan’s appearance as a visiting teacher in an original note.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/scag",
+        "https://forgottenrealms.fandom.com/wiki/Fochlucan"
+      ],
+      "source_access": "2026-11-27. Indexed 5e Sword Coast Adventurer’s Guide, College of Fochlucan section.",
+      "intercity_route_change": false
+    }
+  ],
+  "west24_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "fd_wd_cart_desk",
+        "fd_wd_cart_foreman",
+        "fd_wd_cart_offers",
+        "fd_wd_cart_queue",
+        "fd_wd_cart_alley",
+        "fd_wd_cart_return"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Published Waterdeep setting material describes docks, warehouses and maritime trade in the Dock Ward.",
+      "original": "Six-room service and warehouse route with fictional rental procedures, staff and quotes.",
+      "sources": [
+        "https://www.dndbeyond.com/sources/dnd/wdh"
+      ],
+      "source_access": "2026-11-27. Volo’s Waterdeep Enchiridion and published Dock Ward references.",
+      "intercity_route_change": false
+    }
+  ],
+  "west45_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "wd_paper_dock",
+        "wd_paper_inspection",
+        "wd_paper_market",
+        "wd_paper_board"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Dock Ward warehouses and piers support the harbour side of the scenario. Waterdeep has a separate Trades Ward.",
+      "original": "The paper shipment, customers and all four rooms and links are an original adaptation off existing game streets.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep/Dock_Ward",
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep/Trades_Ward",
+        "https://www.dndbeyond.com/sources/dnd/wdh/volos-waterdeep-enchiridion"
+      ],
+      "source_access": "2026-11-28. Wiki search excerpts and the Dock Ward section of the Enchiridion; full Wiki pages were inaccessible.",
+      "intercity_route_change": false
+    }
+  ],
+  "west47_local_adaptations": [
+    {
+      "city": "Silverymoon",
+      "rooms": [
+        "sm_survey_intake",
+        "sm_survey_forms",
+        "sm_survey_comparison",
+        "sm_survey_method",
+        "sm_survey_editor",
+        "sm_survey_records",
+        "sm_survey_public"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Silverymoon has a documented tradition of libraries and learning institutions. The setting distinguishes Northbank and Southbank.",
+      "original": "An annex to the existing fictional study house; the public survey, personnel, interior plan and passages are original.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Silverymoon",
+        "https://forgottenrealms.fandom.com/wiki/Vault_of_the_Sages",
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north"
+      ],
+      "source_access": "2026-11-28, indexed wiki material and the previously recorded 5e guide. Full Silverymoon wiki page was inaccessible.",
+      "intercity_route_change": false
+    }
+  ],
+  "west48_local_adaptations": [
+    {
+      "city": "Baldur's Gate",
+      "rooms": [
+        "bg_trial_intake",
+        "bg_trial_sign",
+        "bg_trial_visitors",
+        "bg_trial_goods",
+        "bg_trial_planner",
+        "bg_trial_roster",
+        "bg_trial_supervisor",
+        "bg_trial_agreement",
+        "bg_trial_reference",
+        "bg_trial_work_log",
+        "bg_trial_dispatch"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The Lower City surrounds Gray Harbor on the Chionthar and serves waterfront commerce.",
+      "original": "The eleven workshop, approach, and dispatch rooms, apprentices and work procedures are original, attached to existing in-game streets.",
+      "sources": [
+        "https://www.dndbeyond.com/posts/1556-baldurs-gate-a-dark-tour-through-its-dangerous",
+        "https://forgottenrealms.fandom.com/wiki/Gray_Harbor"
+      ],
+      "source_access": "2026-11-28, official Dungeons & Dragons setting article, Lower City and Gray Harbor sections.",
+      "intercity_route_change": false
+    }
+  ],
+  "west49_local_adaptations": [
+    {
+      "city": "Citadel Adbar",
+      "rooms": [
+        "ca_meal_requests",
+        "ca_meal_labels",
+        "ca_meal_planner",
+        "ca_meal_passages",
+        "ca_meal_counter",
+        "ca_meal_serving",
+        "ca_meal_late_window",
+        "ca_meal_messenger",
+        "ca_meal_notices",
+        "ca_meal_bench"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Citadel Adbar is a fortress city in the Silver Marches with inhabited stone halls.",
+      "original": "The communal kitchen, meal plan, shops, passages and diners are original extensions of the in-game dining area. They remain in the inhabited halls.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Citadel_Adbar",
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north"
+      ],
+      "source_access": "2026-11-28. Indexed Citadel Adbar article, together with the previously verified setting chapter used for the residential halls.",
+      "intercity_route_change": false
+    }
+  ],
+  "west51_local_adaptations": [
+    {
+      "city": "Neverwinter",
+      "rooms": [
+        "loan_nw_intake",
+        "loan_nw_list",
+        "loan_nw_audit",
+        "loan_nw_drafts",
+        "loan_nw_editor",
+        "loan_nw_display",
+        "loan_nw_exhibit_board",
+        "loan_nw_wrapup",
+        "loan_nw_return",
+        "loan_nw_mail"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The High Road is an established route connecting Waterdeep, Leilon and Neverwinter.",
+      "original": "Original local exhibits and workrooms attached to the existing game streets; no mapped canonical interiors.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Neverwinter",
+        "https://forgottenrealms.fandom.com/wiki/High_Road"
+      ],
+      "source_access": "2026-11-28. Indexed High Road and place entries and Leilon adventure preview.",
+      "intercity_route_change": false
+    },
+    {
+      "city": "Leilon",
+      "rooms": [
+        "loan_ll_permission",
+        "loan_ll_terms",
+        "loan_ll_models"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The High Road is an established route connecting Waterdeep, Leilon and Neverwinter.",
+      "original": "Original local exhibits and workrooms attached to the existing game streets; no mapped canonical interiors.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Leilon",
+        "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/247122-sample.pdf"
+      ],
+      "source_access": "2026-11-28. Indexed High Road and place entries and Leilon adventure preview.",
+      "intercity_route_change": false
+    },
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "loan_wd_pack",
+        "loan_wd_procedure",
+        "loan_wd_carrier_bay",
+        "loan_wd_proofs"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The High Road is an established route connecting Waterdeep, Leilon and Neverwinter.",
+      "original": "Original local exhibits and workrooms attached to the existing game streets; no mapped canonical interiors.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep",
+        "https://forgottenrealms.fandom.com/wiki/Waterdeep/Trades_Ward"
+      ],
+      "source_access": "2026-11-28. Indexed High Road and place entries and Leilon adventure preview.",
+      "intercity_route_change": false
+    }
+  ],
+  "west52_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "be_receipt_intake",
+        "be_receipt_directory",
+        "be_receipt_channel",
+        "be_receipt_guide",
+        "be_receipt_reply",
+        "be_receipt_status",
+        "be_receipt_notes",
+        "be_receipt_exit"
+      ],
+      "era": "Fictional contemporary Belgian role-play",
+      "supported": "The practice rooms belong to the educational studio reached via the House of Language.",
+      "original": "The simulated municipal office and procedure are original examples, with no real municipality or application.",
+      "sources": [],
+      "source_access": "Fictional educational setting. No additional Faerûn location is introduced.",
+      "intercity_route_change": false
+    }
+  ],
+  "west53_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "fd_wd_hire_stable",
+        "fd_wd_hire_offers",
+        "fd_wd_hire_tack",
+        "fd_ll_hire_stable",
+        "fd_ll_hire_terms",
+        "transit_ride_high_arrive",
+        "transit_ride_high_detail"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "The High Road links Waterdeep and Leilon along the established northbound road.",
+      "original": "The two hire stables, the supervised handover, the prices and time, and the optional rest-stop scene are original.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/High_Road",
+        "https://d1vzi28wh99zvq.cloudfront.net/pdf_previews/247122-sample.pdf"
+      ],
+      "source_access": "2026-11-28. Indexed High Road source and published Leilon adventure preview.",
+      "intercity_route_change": true,
+      "route": "Waterdeep stable ↔ Leilon stable, riding only along the existing High Road."
+    }
+  ],
+  "west54_local_adaptations": [
+    {
+      "location": "Everlund–Silverymoon overland corridor",
+      "rooms": [
+        "walk_rauvin_stand",
+        "walk_rauvin_lodge",
+        "walk_rauvin_access_fork",
+        "walk_rauvin_access_steps",
+        "walk_rauvin_access_join",
+        "walk_rauvin_ramp_start",
+        "walk_rauvin_ramp_passage",
+        "walk_rauvin_ramp_bench",
+        "walk_rauvin_ramp_approach",
+        "walk_rauvin_service_rack",
+        "walk_rauvin_access_desk",
+        "walk_rauvin_access_table",
+        "walk_rauvin_access_board"
+      ],
+      "era": "5e late 15th century DR-inspired adaptation",
+      "supported": "Rauvin Vale road references place Everlund and Silverymoon on the overland corridor. Everlund Pass includes higher terrain.",
+      "original": "The exact alignment, fork, resting places, route times, authority and people are original game designs.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Rauvin_Road",
+        "https://forgottenrealms.fandom.com/wiki/Everlund_Pass"
+      ],
+      "source_access": "2026-11-28, wiki indexed article excerpts and their Storm King’s Thunder citations.",
+      "intercity_route_change": false
+    }
+  ],
+  "west55_local_adaptations": [
+    {
+      "city": "Waterdeep",
+      "rooms": [
+        "wd_wait_study_intake",
+        "wd_wait_study_times",
+        "wd_wait_study_calculate",
+        "wd_wait_study_rules",
+        "wd_wait_study_verify",
+        "wd_wait_study_control",
+        "wd_wait_study_report",
+        "wd_wait_study_brief",
+        "wd_wait_study_public",
+        "wd_wait_study_annotations"
+      ],
+      "era": "Original institutional annex in the established campaign adaptation",
+      "supported": "The new annex connects to the project’s existing Research Atelier.",
+      "original": "The research group, survey sample, offices and publication decisions are entirely original.",
+      "sources": [],
+      "source_access": "This institutional space introduces no additional published geography.",
+      "intercity_route_change": false
+    }
+  ],
+  "west56_local_adaptations": [
+    {
+      "city": "Neverwinter",
+      "rooms": [
+        "nw_lesson_welcome",
+        "nw_lesson_sign",
+        "nw_lesson_activity",
+        "nw_lesson_supplies",
+        "nw_lesson_reading_room",
+        "nw_lesson_update",
+        "nw_lesson_letters",
+        "nw_lesson_drawing_room",
+        "nw_lesson_guest",
+        "nw_lesson_policy",
+        "nw_lesson_board",
+        "nw_lesson_bench"
+      ],
+      "era": "Original neighbourhood annex in the established 5e-inspired adaptation",
+      "supported": "Neverwinter is an established Sword Coast city. The small library is an existing original project location.",
+      "original": "The neighbourhood group, staff, room layout and links are original local details.",
+      "sources": [
+        "https://forgottenrealms.fandom.com/wiki/Neverwinter",
+        "https://www.dndbeyond.com/sources/dnd/scag/the-sword-coast-and-the-north"
+      ],
+      "source_access": "Previously documented city context in docs/GEOGRAPHY_SOURCES.md. No claim about published local floor plans.",
+      "intercity_route_change": false
+    }
+  ],
+  "west60_local_adaptations": [
+    {
+      "canonical": "Citadel Adbar and Drorn Waranvil, retired from the Iron Guard and veteran of Felbarr",
+      "source": "Sword Coast Adventurer’s Guide, chapter 2, Dwarvenhold",
+      "adaptation": "Drorn’s advice, the missing report and the measurement gallery are original. No new geography."
+    }
+  ],
+  "west61_local_adaptations": [
+    {
+      "canonical": "Gray Harbor tariffs under the harbor authority and Guild operations in the Lower City",
+      "source": "Baldur’s Gate: Descent into Avernus, Baldur’s Gate Gazetteer, and D&D Beyond article #1556",
+      "adaptation": "The second charge, all the remedies and the invented evidence are specific to the game."
+    },
+    {
+      "canonical": "Allandra Grey leads the Water Queen’s House and Nine-Fingers Keene leads the Guild",
+      "source": "Baldur’s Gate: Descent into Avernus, Baldur’s Gate Gazetteer",
+      "adaptation": "Allandra gives original dialogue on the public quay. Keene contributes an original written response."
+    }
+  ],
+  "west62_local_adaptations": [
+    {
+      "canonical": "Auvandell on the Silver Road between the mountain pass and Sundabar",
+      "source": "The Silver Road and Auvandell in geographic sources",
+      "adaptation": "Original village stop, witness and bread oven. Road stages and exact game times are original."
+    },
+    {
+      "canonical": "Sundabar’s damaged surface and dwarf undercity after the war",
+      "source": "Sword Coast Adventurer’s Guide, chapter 2, Sundabar, and Storm King’s Thunder, chapter 3",
+      "adaptation": "A guarded receiving point outside the undercity is an original narrow visitor arrangement. Public through carriages stay outside the walls."
+    },
+    {
+      "canonical": "Citadel Felbarr stands by the Redrun, northwest of Sundabar, with King Morinn and Queen Tithmel co-ruling",
+      "source": "Storm King’s Thunder, Citadel Felbarr and royal couple; Forgotten Realms Wiki, geography",
+      "adaptation": "Original memorial dispute, record contents, room layout, witnesses and authorized texts."
+    }
+  ],
+  "west63_local_adaptations": [
+    {
+      "canonical": "Waterdeep’s Open Lord Laeral Silverhand, Lords’ Alliance agent Jalester and Dock Ward patrol captain Hyustus Staget",
+      "source": "Waterdeep: Dragon Heist and the D&D Beyond introduction to the City of Splendors",
+      "adaptation": "Jalester and Staget appear through original office correspondence. No published political episode is reproduced."
+    },
+    {
+      "canonical": "The Master Mariners’ Guild is associated with the Dock Ward.",
+      "source": "City System, Dock Ward, and Forgotten Realms Wiki",
+      "adaptation": "The local representative, the request for exclusive use and the remedies are original."
+    }
+  ],
+  "west64_local_adaptations": [
+    {
+      "canonical": "Dagult Neverember led Neverwinter’s rebuilding as Lord Protector.",
+      "source": "Sword Coast Adventurer’s Guide, Neverwinter; D&D Beyond article on Waterdeep’s Open Lord",
+      "adaptation": "This ward, its policy, reopening and signed proclamation are original. No published reopening event is reproduced."
+    }
+  ],
+  "west65_local_adaptations": [
+    {
+      "canonical": "Silverymoon’s relationship with Sundabar suffered after the war and dissolution of Luruar. Taern Hornblade represents Silverymoon in the Lords’ Alliance for Methrammar Aerasumé.",
+      "source": "Sword Coast Adventurer’s Guide, chapter 2, Silverymoon and Sundabar",
+      "adaptation": "The request, permissions, historical header proposal and original memo from Taern are made for this quest."
+    }
+  ],
+  "west66_local_adaptations": [
+    {
+      "canonical": "High Captain Beniago Kurth is associated with the docks and trade. High Captain Barri Baram and Ship Baram are associated with fishing.",
+      "source": "Sword Coast Adventurer’s Guide, chapter 2, Luskan; Acquisitions Incorporated, chapter 4, Travelling to Luskan",
+      "adaptation": "The offer, dock slot, terms, intermediaries’ replies and conditional dispatch are invented."
+    }
+  ],
+  "west67_local_adaptations": [
+    {
+      "canonical": "Auvandell is a pass-side stop, Sundabar has restricted postwar access, and Felbarr is a working fortress.",
+      "source": "The corridor sources in docs/archive/WORK_FELBARR_MEMORIAL.md",
+      "adaptation": "The staged water, visitor handover and readability task are original and use the West62 rooms."
+    }
+  ]
+}

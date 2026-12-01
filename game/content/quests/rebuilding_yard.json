@@ -1,0 +1,46 @@
+{
+  "module": "rebuilding_yard",
+  "quest_id": "rebuilding_yard:priorities",
+  "title": "Eén ploeg, twee klussen",
+  "level": "B1",
+  "texts": {
+    "progress_return": "[{value}/3 bronnen gelezen]",
+    "observe_print": "Na de toewijzing: {free} droge planken nog vrij.",
+    "sources_2": "Voor de toewijzing: drie droge planken zijn vrij. De natte planken blijven apart.",
+    "sources_2_2": "Bewonersbrief: “Het achterpad naar de woningen blijft open, maar is lang. Als de trap eerder klaar is, kunnen we weer langs de korte weg. We willen ook dat het luik boven de gedeelde voorraad droog blijft. Een doek houdt de voorraad voorlopig droog.”",
+    "sources_2_3": "Vandaag is er één ploeg voor één klus. Voor de trap zijn drie droge planken nodig. Voor het luik zijn twee droge planken nodig. Morgen komt er nieuw hout en kan de andere klus volgen.",
+    "plans_trap_3": "De trap staat vandaag op het rooster. Het achterpad blijft open tot de korte weg klaar is. Het luik volgt morgen.",
+    "plans_luik_3": "Het luik staat vandaag op het rooster. De voorraad krijgt een blijvende bescherming. De trap volgt morgen.",
+    "progress_return_2": "[werkbon klaar om in te leveren]",
+    "perform_print": "De werkbon is bevestigd. Onderzoek de werkbon op het werfkantoor.",
+    "perform_print_2": "Tijdens de herstellingen bewaren de bewoners hun gezamenlijke voorraad op één plek. Ine heeft vandaag één ploeg voor de voorraad of de toegang tot de woningen. Lees de voorraadkaart in de plankenberging, de bewonersbrief aan het bewonersloket en het werkrooster op het werkterras.",
+    "perform_print_3": "Kies welke behoefte voorrang krijgt. Geef de klus, het aantal droge planken en de reden. Typ quest kies <trap/luik> <aantal> <toegang/voorraad>.",
+    "perform_print_4": "Gebruik quest inleveren op het werfkantoor als je keuze klaar is.",
+    "perform_print_5": "Bespreek je keuze met Ine op het werfkantoor.",
+    "observe_print_2": "De ploeg heeft nog geen bevestigde werkbon.",
+    "perform_print_6": "Lees eerst de voorraadkaart, de bewonersbrief en het werkrooster.",
+    "perform_print_7": "Bekijk hoeveel droge planken die klus vraagt. Kies de behoefte die de klus direct helpt.",
+    "perform_print_8": "Zelfcheck: schrijf één zin met “vandaag” en één met “morgen”. Vertel de bewoners wat eerst gebeurt en waarom.",
+    "perform_print_9": "Je krijgt 25 koperstukken en 1 beroepservaring als geleerde.",
+    "perform_print_10": "Gebruik quest lees, quest kies of quest inleveren.",
+    "perform_print_12": "Stel eerst een werkbon voor met quest kies.",
+    "perform_assessment_limits": "Vaste antwoorden; vrij schrijven is zelfcontrole.",
+    "perform_print_11_message": "Voorstel: {value}",
+    "perform_print_13_message": "Werkbon bevestigd. {result}"
+  },
+  "answers": {
+    "answers_trap": [
+      "trap 3 toegang",
+      "trap drie toegang",
+      "trap 3 korte weg"
+    ],
+    "answers_luik": [
+      "luik 2 voorraad",
+      "luik twee voorraad",
+      "luik 2 droge voorraad"
+    ]
+  },
+  "feedback": {
+    "perform_result": "voorraad, werkrooster en bewonersprioriteit toegepast"
+  }
+}

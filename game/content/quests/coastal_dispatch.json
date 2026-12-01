@@ -1,0 +1,37 @@
+{
+  "module": "coastal_dispatch",
+  "quest_id": "dispatch:coastal",
+  "title": "Het bericht voor de herstelploeg",
+  "level": "A2–B1",
+  "texts": {
+    "read_notice_print": "{TITLE} [A2–B1]",
+    "read_notice_print_2": "Bericht van loketbediende Nele: “{value} Bezorg dit bericht binnen {value_2} uur bij depotbeheerder Ilyas. Het vervoer mag maximaal {value_3} koperstukken kosten.”",
+    "read_notice_label": "{kind} karavaan",
+    "read_notice_print_3": "  {label}: {fare} koperstukken, {hours} uur onderweg.",
+    "perform_print": "Ilyas geeft het bericht door. {value} Beloning: {value_2} koperstukken.",
+    "perform_print_2": "Controleer beide voorwaarden. Het vervoer mag hoogstens {value} koperstukken kosten en moet binnen {value_2} uur passen. Geef ook de prijs en het aantal uren.",
+    "perform_print_3": "Dat past binnen de termijn en het budget. Nele geeft je het bericht mee. Ga naar de {departure}, typ reis neverwinter {kind} en bezorg het bericht bij Ilyas. Je kunt bij Nele opnieuw beginnen als de termijn verstrijkt.",
+    "briefs_depot_need": "De herstelploeg heeft een laadplaats bij het depot nodig.",
+    "briefs_depot_outcome": "De ploeg houdt een laadplaats vrij.",
+    "briefs_omleiding_need": "Een brug gaat dicht. Ilyas moet de ploeg tijdig omleiden.",
+    "briefs_omleiding_outcome": "De ploeg zet wegwijzers voor de omleiding.",
+    "read_notice_print_4": "Je kunt ook de andere opdracht lezen. Typ quest kies depot of quest kies omleiding.",
+    "read_notice_print_5": "Vergelijk prijs én reistijd. Antwoord met quest antwoord <dienst> <prijs> <uren>.",
+    "perform_print_4": "Gebruik quest kies <depot/omleiding>, quest lees, quest antwoord <dienst> <prijs> <uren> of quest inleveren.",
+    "perform_print_5": "Dit bericht is al bezorgd en uitbetaald.",
+    "perform_parsed": "(?:de )?(boot|kustboot|gewone|snelle)(?: karavaan)? (\\d+)(?: koperstukken?)? (\\d+)(?: uur)?",
+    "perform_print_6": "Kies bij Nele: quest kies depot of quest kies omleiding.",
+    "perform_print_7": "Lees het bericht bij Nele in het kantoor voor zeetransport.",
+    "perform_print_8": "Het bericht ligt klaar. Neem de gekozen dienst en meld je bij Ilyas.",
+    "perform_print_9": "Lees het bericht eerst bij Nele.",
+    "perform_print_10": "Bezorg het bericht persoonlijk bij depotbeheerder Ilyas.",
+    "perform_print_11": "Ilyas heeft het bevestigde bericht via de afgesproken reis nodig.",
+    "perform_print_12": "De herstelploeg is al vertrokken. Vraag Nele om een nieuwe termijn.",
+    "perform_skill": "voorwaarden en vervoersaanbiedingen vergelijken",
+    "perform_assessment_limits": "Geen beoordeling van vrije tekst of grammatica."
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "prijs, reistijd en dienst gecontroleerd"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": [
+    "LOOPBAAN",
+    "CAREER"
+  ],
+  "notes": [
+    [
+      "Bekijk je voortgang in je beroep. Met loopbaan route vind je de weg naar een werkpost of je volgende beschikbare opdracht.",
+      "See your progress in your profession. Use loopbaan route to find a workpost or your next available assignment."
+    ]
+  ],
+  "related": [
+    "personage",
+    "beroep",
+    "werk"
+  ],
+  "entries": [
+    [
+      "loopbaan",
+      "Bekijk je beroepsmijlpalen en aanbevelingen.",
+      "See your professional milestones and recommendations"
+    ],
+    [
+      "loopbaan route",
+      "Vind je volgende opdracht of werkpost.",
+      "Find the next assignment or workpost"
+    ],
+    [
+      "loopbaan vakwerk",
+      "Bekijk opdrachten en voorwerpen bij hogere beroepsrangen",
+      "See assignments and items for higher career ranks."
+    ]
+  ]
+}

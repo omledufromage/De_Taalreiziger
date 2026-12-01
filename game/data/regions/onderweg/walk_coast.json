@@ -1,0 +1,170 @@
+{
+  "district": {
+    "id": "walk_coast",
+    "area": 48,
+    "name": "De noordelijke kustweg te voet",
+    "level": "A2–B1",
+    "grammar": "richtingen en plaatselijke instructies",
+    "rooms": [
+      "walk_north_wind",
+      "walk_north_den",
+      "walk_north_berm",
+      "walk_north_lu"
+    ],
+    "hub": "walk_north_wind"
+  },
+  "rooms": [
+    {
+      "id": "walk_north_wind",
+      "name": "De open bocht bij de eerste duinen",
+      "area": 48,
+      "district": "walk_coast",
+      "pos": 54,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het windbord",
+          "en": "wind notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_north_wind",
+      "intro": "Zand schuift tegen een lage rand van gras. De bocht zelf is hard genoeg om stevig op te stappen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_nw_stop",
+        "noord": "walk_north_den"
+      },
+      "walk_minutes": {
+        "zuid": 40,
+        "noord": 1406
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_north_den",
+      "name": "De doorgang tussen de scheve dennen",
+      "area": 48,
+      "district": "walk_coast",
+      "pos": 55,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het teken op de stam",
+          "en": "mark on the trunk"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_north_den",
+      "intro": "Twee dennen groeien van elkaar weg. Daartussen liggen oude naalden op een strook harde grond.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_north_wind",
+        "noord": "walk_north_berm"
+      },
+      "walk_minutes": {
+        "zuid": 1406,
+        "noord": 1406
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_north_berm",
+      "name": "De brede berm met de stenen bank",
+      "area": 48,
+      "district": "walk_coast",
+      "pos": 56,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de wachtregel",
+          "en": "waiting instruction"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_north_berm",
+      "intro": "De rand van de bank is glad van regen en van handen. Je kunt vanaf hier buiten het wagenspoor wachten. De halte van Luskan ligt verder naar het noorden. Richting Neverwinter loopt het pad eerst tussen de scheve dennen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_north_den",
+        "noord": "walk_north_lu"
+      },
+      "walk_minutes": {
+        "zuid": 1406,
+        "noord": 1408
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_north_lu",
+      "name": "Het landpad boven de buitenhaven",
+      "area": 48,
+      "district": "walk_coast",
+      "pos": 57,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de havenwijzer",
+          "en": "harbour sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_north_lu",
+      "intro": "Het geluid van de haven komt van beneden. Langs het pad is plaats om elkaar kort te laten passeren.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_north_berm",
+        "noord": "fd_ls_stop"
+      },
+      "walk_minutes": {
+        "zuid": 1408,
+        "noord": 60
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

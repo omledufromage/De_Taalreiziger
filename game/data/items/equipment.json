@@ -1,0 +1,128 @@
+{
+  "buurthuis_side_key": {
+    "nl": "de sleutel van de zijdeur",
+    "en": "side door key",
+    "kind": "key",
+    "protected": true,
+    "description": "De blauwe sleutel past op de zijdeur van het buurthuis."
+  },
+  "adbar_inspection_lamp": {
+    "nl": "de inspectielamp van Adbar",
+    "en": "Adbar inspection lamp",
+    "kind": "loan"
+  },
+  "waxed_tube": {
+    "nl": "Gewaxte verzendkoker",
+    "en": "waxed dispatch tube",
+    "kind": "craft"
+  },
+  "packing_sample": {
+    "nl": "Proefpakket met paklijst",
+    "en": "sample parcel with packing list",
+    "kind": "craft"
+  },
+  "annotated_rubbing": {
+    "nl": "Geannoteerde afdruk",
+    "en": "annotated rubbing",
+    "kind": "craft"
+  },
+  "travel_kit": {
+    "nl": "het reispakket",
+    "en": "travel kit",
+    "kind": "craft"
+  },
+  "two_trades_pin": {
+    "nl": "De Speld van Twee Vakken",
+    "en": "Pin of Two Trades",
+    "kind": "reward",
+    "proper": true
+  },
+  "opvangkaart": {
+    "nl": "De opvangkaart",
+    "kind": "reward"
+  },
+  "clerk_seal": {
+    "nl": "Het griffierszegel",
+    "kind": "reward"
+  },
+  "travel_backpack": {
+    "nl": "De reizigersrugzak",
+    "kind": "reward",
+    "capacity": 24
+  },
+  "caravan_pass": {
+    "nl": "De karavaanpas",
+    "kind": "reward"
+  },
+  "merchant_card": {
+    "nl": "De handelaarskaart",
+    "kind": "reward"
+  },
+  "mountain_boots": {
+    "nl": "De berglaarzen van Felbarr",
+    "kind": "reward"
+  },
+  "griffiersbewijs": {
+    "nl": "Het griffiersbewijs",
+    "kind": "reward"
+  },
+  "onderhoudsmap": {
+    "nl": "De onderhoudsmap",
+    "kind": "reward"
+  },
+  "routekaart": {
+    "nl": "De nagekeken routekaart",
+    "kind": "reward"
+  },
+  "bruikleenfiche": {
+    "nl": "De afgestempelde bruikleenfiche",
+    "kind": "reward"
+  },
+  "steenafdruk": {
+    "nl": "De afdruk van de gedenksteen",
+    "kind": "reward"
+  },
+  "map_coin": {
+    "nl": "De kaartmunt",
+    "kind": "reward"
+  },
+  "gate_coin": {
+    "nl": "De poortmunt",
+    "kind": "reward"
+  },
+  "violin_coin": {
+    "nl": "De vioolmunt",
+    "kind": "reward"
+  },
+  "workshop_coin": {
+    "nl": "De werkplaatsmunt",
+    "kind": "reward"
+  },
+  "ring": {
+    "nl": "De ring van de valse toon",
+    "hint": "Typ draag ring. Luister naar Fer en Aaf in Luskan of naar de vertegenwoordiger bij de pakhuizen in Waterdeep. Bij de zeekade kun je ook naar Otte luisteren.",
+    "kind": "magic"
+  },
+  "mantel": {
+    "nl": "De onzichtbaarheidsmantel",
+    "hint": "Typ gebruik mantel bij de pakhuizen in Waterdeep of op de passagierskade tijdens De tweede heffing.",
+    "kind": "magic"
+  },
+  "amulet": {
+    "nl": "Het nabijheidsamulet",
+    "hint": "Typ gebruik amulet in de eetzaal van Adbar, in de riviertuin van Neverwinter of op het bordes tijdens De stem naast de deur.",
+    "kind": "magic"
+  },
+  "lens": {
+    "nl": "De lens voor oude inkt",
+    "hint": "Gebruik lens in Yartar bij Een ingetrokken afspraak of bij de kraam onder de luifel in Baldur’s Gate.",
+    "kind": "magic"
+  },
+  "lichtstaf": {
+    "nl": "de lichtstaf",
+    "en": "light staff",
+    "kind": "magic",
+    "protected": true,
+    "description": "In de punt van de houten staf zit een matte steen. Typ gebruik lichtstaf om het licht aan of uit te doen."
+  }
+}

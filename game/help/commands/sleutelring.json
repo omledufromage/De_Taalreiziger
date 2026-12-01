@@ -1,0 +1,39 @@
+{
+  "title": [
+    "SLEUTELRING",
+    "KEY RING"
+  ],
+  "entries": [
+    [
+      "koop sleutelring",
+      "Koop een sleutelring bij de algemene winkel op de markt.",
+      "Buy a key ring from the general shop at a market."
+    ],
+    [
+      "hang <sleutel> aan sleutelring",
+      "Hang een losse sleutel aan de ring.",
+      "Put a loose key on the ring."
+    ],
+    [
+      "haal <sleutel> van sleutelring",
+      "Haal een sleutel van de ring.",
+      "Take a key off the ring."
+    ],
+    [
+      "bekijk sleutelring",
+      "Bekijk de sleutels aan de ring.",
+      "See the keys on the ring."
+    ]
+  ],
+  "notes": [
+    [
+      "Met ontgrendel <deur> kun je ook een sleutel aan de ring gebruiken.",
+      "Unlocking a door also works with a key on the ring."
+    ]
+  ],
+  "related": [
+    "bekijk",
+    "ontgrendel",
+    "inventaris"
+  ]
+}

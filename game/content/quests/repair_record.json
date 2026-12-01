@@ -1,0 +1,68 @@
+{
+  "module": "repair_record",
+  "title": "De plank die op papier al vastzat",
+  "texts": {
+    "city": "Neverwinter",
+    "porter": "De conciërge krijgt via het loket een opdracht om de plank opnieuw te controleren.",
+    "team": "De herstelploeg krijgt de opdracht en vraagt de sleutel bij de conciërge.",
+    "public_notice": "De binnenplaats is open. Gebruik voorlopig het pad aan de oostkant.",
+    "stages_1_title": "Welke melding is afgehandeld?",
+    "stages_1_goal": "Op het wijkbord staat dat de plank vastzit. De beheerder vraagt of de dossiers dat bevestigen.",
+    "stages_1_prompt": "Typ quest antwoord <nummer van de open melding> <toestand van de plank>.",
+    "stages_1_followup": "Leg de vervolgactie vast bij de beheerder, ten oosten van het loket.",
+    "stages_1_location": "Het loket voor meldingen, ten zuiden van het bewonersloket bij de werf",
+    "stages_2_title": "Een omweg en een opdrachtbrief",
+    "stages_2_goal": "Kies wie de plank verder opvolgt en geef bewoners een bruikbare route.",
+    "stages_2_prompt": "Typ quest antwoord <conciërge of herstelploeg> <kant van het pad>.",
+    "stages_2_followup": "Onderzoek het wijkbord en de opdrachtbrief om te zien wie welke informatie krijgt.",
+    "stages_2_location": "De beheerderskamer ten oosten van het loket voor meldingen",
+    "stages_sources_1_text": "Binnenplaats, melding 81. Maandag: losse plank. Dinsdag: melding 81 afgesloten. Reden: dezelfde vraag staat al open als melding 76.",
+    "1_sources_2_text": "Binnenplaats, melding 76. Woensdag, 8 uur: ik ben langs geweest. De plank beweegt nog. Het pad aan de oostkant is vrij. — Wim",
+    "1_sources_2_location": "de rand van de binnenplaats ten zuiden van het loket",
+    "stages_1_writing_prompt": "Leg een buur in twee zinnen uit waarom er nog een melding openstaat.",
+    "stages_1_writing_checklist": "Gebruik twee verschillende werkwoorden voor wat met de melding en wat met de plank is gebeurd.",
+    "stages_1_writing_model": "De dubbele melding is afgesloten. De plank zit nog los, dus melding 76 blijft open.",
+    "2_sources_1_text": "Els: “De conciërge kan de plank zelf nakijken. Je mag ook de herstelploeg sturen. Die kan de sleutel rechtstreeks bij de conciërge ophalen.”",
+    "stages_sources_2_text": "Laat de binnenplaats open. Zolang er geen nieuwe controle is, gebruiken bewoners het pad aan de oostkant. Schrijf alleen in de aparte opdrachtbrief wie de controle doet.",
+    "stages_sources_2_location": "de postnis ten zuiden van de beheerder",
+    "stages_2_writing_prompt": "Schrijf een kort bericht voor de bewoners en een afzonderlijk verzoek voor de gekozen medewerker.",
+    "stages_2_writing_checklist": "Noem de kant van het pad voor bewoners. Vraag de medewerker om actie en formuleer de status als een waarneming.",
+    "2_writing_model_1": "Bewoners: gebruik voorlopig het pad aan de oostkant. Aan de conciërge: wilt u de plank opnieuw nakijken? Bij de laatste controle zat ze nog los.",
+    "stages_writing_model_2": "Bewoners: gebruik voorlopig het pad aan de oostkant. Aan de herstelploeg: wilt u de plank opnieuw nakijken? Ze zat bij de laatste controle nog los. U kunt de sleutel bij de conciërge ophalen.",
+    "observe_print": "Oud bericht: de plank is vastgezet. De binnenplaats is open.",
+    "observe_print_2": "De beheerder heeft de opdrachtbrief nog niet vrijgegeven.",
+    "stages_writing_vocabulary_1": "afsluiten",
+    "writing_vocabulary_1_2": "In een dossier stopt de behandeling van deze melding.",
+    "writing_vocabulary_2_1": "loszitten",
+    "1_writing_vocabulary_2": "Kunnen bewegen terwijl iets vast hoort te zitten.",
+    "2_writing_vocabulary_1": "voorlopig",
+    "writing_vocabulary_1_2_2": "Voor de komende tijd, tot er een nieuw bericht of besluit is.",
+    "writing_vocabulary_2_1_2": "opvolgen",
+    "stages_writing_vocabulary_2": "Verder behandelen en nagaan wat er nog moet gebeuren.",
+    "writing_vocabulary_3_1": "de opdrachtbrief",
+    "writing_vocabulary_3_2": "Een apart bericht waarin iemand een taak krijgt.",
+    "writing_vocabulary_4_1": "de conciërge",
+    "writing_vocabulary_4_2": "De persoon die het gebouw en de toegang mee beheert.",
+    "observe_print_3_message": "{value} De plank bewoog nog bij de controle van vanmorgen."
+  },
+  "answers": {
+    "stages_1_answers": [
+      "76 los",
+      "76 nog los",
+      "76 beweegt nog"
+    ],
+    "stages_2_answers": [
+      "conciërge oost",
+      "conciërge oostkant"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "herstelploeg oost",
+      "herstelploeg oostkant"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Kijk bij welke melding de controle van woensdag staat. Lees wat Wim ter plaatse heeft gezien.",
+    "stages_1_result": "Melding 81 was dubbel geregistreerd. Melding 76 blijft open, want de plank zit nog los.",
+    "stages_2_feedback": "Beide medewerkers kunnen helpen. Zoek welke kant in het werkrooster staat voor de bewoners."
+  }
+}

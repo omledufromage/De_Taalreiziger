@@ -1,0 +1,18 @@
+{
+  "ring": {
+    "quest": "case:verdwijning",
+    "room": "fd_case_ls_warehouse"
+  },
+  "mantel": {
+    "quest": "civic:delivery_correction",
+    "room": "fd_wd_ext04"
+  },
+  "amulet": {
+    "quest": "case:karavaan",
+    "room": "fd_ca_r10"
+  },
+  "lens": {
+    "quest": "archive:silverymoon",
+    "room": "witness_yt_copy"
+  }
+}

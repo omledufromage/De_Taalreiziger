@@ -1,0 +1,33 @@
+{
+  "module": "campaign_rewards",
+  "texts": {
+    "archive_text_return": "{appointment}\n{final}\nVoorbeeld bij herhaling: “Sinds vanochtend druppelt de kraan bij de wasmachine opnieuw. Wanneer kan iemand langskomen?”",
+    "read_print": "{item} — {benefit}",
+    "read_print_2": "Bij {value}: {topic}.",
+    "read_print_3": "Typ verzameling route {code} om de locatie te vinden.",
+    "show_list_print": "  {item} — {benefit} Details: verzameling {code}.",
+    "show_list_print_2": "  Nog te verdienen — {TITLE}",
+    "rewards_opvangkaart": "Vind de plaatsen waar je een lege fles kunt vullen.",
+    "rewards_griffiersbewijs": "Een ontvangstbewijs met de toegestane samenvatting voor Esra.",
+    "rewards_griffiersbewijs_2": "Esra: “Het bewijs volstaat om de behandeling te bevestigen. Een vraag naar de identiteit of verblijfplaats verwijs ik naar de griffier.”",
+    "rewards_onderhoudsmap": "Je actuele afspraak, het werkverslag en een model voor een nieuwe melding.",
+    "rewards_onderhoudsmap_2": "Opvolgkaartje: vermeld de plek, het tijdstip en wat je ziet. Vraag wanneer de beheerder opnieuw kan langskomen.",
+    "rewards_routekaart": "Lees de regel voor je gecontroleerde pad of plan een route ernaartoe.",
+    "rewards_bruikleenfiche": "Een draagbaar exemplaar van je publieksbijschrift en de retourinstructie.",
+    "rewards_bruikleenfiche_2": "Bij de vitrine staat het type op het publieksbord. De fiche vertelt wie het stuk mag gebruiken en wat de bode terugbrengt.",
+    "rewards_steenafdruk": "De inscriptie die je liet aanbrengen, met een verwijzing naar de herinnering van Drorn.",
+    "show_list_print_3": "BELONINGEN VOOR LANGERE TOCHTEN",
+    "show_list_print_4": "Gebruik verzameling <naam> om een verdiend stuk te raadplegen.",
+    "archive_text_return_2": "De griffier behandelt de stukken vertrouwelijk. Het onjuiste bord is weggehaald. De griffier brengt de betrokkenen afzonderlijk op de hoogte.",
+    "archive_text_return_3": "Controleer vóór je vertrek de voorwaarden op het plaatselijke bord.",
+    "archive_text_return_4": "De verklaring blijft geldig. Het openbare bericht is anoniem. De griffier bewaart de stukken vertrouwelijk.",
+    "read_print_4": "Onbekend verzamelstuk. Typ verzameling.",
+    "read_print_5": "Bera kan je vertellen waar je Drorn spreekt. Typ bij haar praat bera over drorn.",
+    "read_print_6": "Typ verzameling route opvangkaart <nummer> voor de weg naar een onthaalpunt.",
+    "read_print_10": "Dat onthaalpunt staat niet op je kaart. Typ verzameling opvangkaart.",
+    "read_print_9_message": "Je hebt dit stuk nog niet verdiend. Rond de reeks {TITLE} af.",
+    "read_print_8_message": "Bestemming — {value}"
+  },
+  "answers": {},
+  "feedback": {}
+}

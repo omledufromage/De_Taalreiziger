@@ -1,0 +1,23 @@
+{
+  "title": [
+    "MET MENSEN PRATEN",
+    "TALK TO PEOPLE"
+  ],
+  "entries": [
+    [
+      "praat <npc> over <onderwerp>",
+      "Stel een getuige vragen over een onderwerp.",
+      "Interview a quest witness on a topic"
+    ],
+    [
+      "praat [npc]",
+      "Praat met iemand of stel een getuige vragen over een onderwerp.",
+      "Speak to a local character; ask witnesses about topics"
+    ],
+    [
+      "praat <naam> over geruchten",
+      "Vraag naar een verhaal in de buurt",
+      "Ask for news of a nearby story."
+    ]
+  ]
+}

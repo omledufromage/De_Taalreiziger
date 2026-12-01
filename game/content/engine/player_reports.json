@@ -1,0 +1,25 @@
+{
+  "module": "player_reports",
+  "texts": {
+    "ask_text": "Wat is er fout? Beschrijf het in het Nederlands of het Engels (Enter = annuleren):",
+    "saved": "Bedankt. Je melding is opgeslagen op deze computer ({count} in totaal). Typ meldingen om te zien waar het bestand staat.",
+    "saved_privacy": "In de melding staan deze plek, je quest, de laatste regels op het scherm en je laatste commando’s. Er wordt niets verstuurd: jij beslist of je het bestand doorstuurt.",
+    "nickname_tip": "Tip: typ meldingen naam en dan een bijnaam, zodat Marcio weet dat de meldingen van jou zijn.",
+    "cancelled": "Geen melding opgeslagen.",
+    "truncated": "Je tekst was te lang. Alleen de eerste 1000 tekens zijn opgeslagen.",
+    "write_failed": "De melding kon niet worden opgeslagen. Dat heeft geen gevolgen voor je spel. (Systeemfout: {error})",
+    "meld_hint": "Wil je een fout in het spel melden? Typ meld fout en dan wat er fout is.",
+    "list_empty": "Er zijn nog geen meldingen op deze computer.",
+    "list_header": "{count} meldingen. Bestand: {path}. Stuur dit bestand per mail of via chat naar Marcio.",
+    "list_header_one": "1 melding. Bestand: {path}. Stuur dit bestand per mail of via chat naar Marcio.",
+    "list_line": "{date} · {room} · {text}",
+    "list_nickname": "Je bijnaam voor meldingen: {nickname}.",
+    "list_nickname_none": "Je hebt geen bijnaam. Bij je meldingen staat alleen een anoniem nummer.",
+    "nickname_set": "Vanaf nu staat bij je nieuwe meldingen de bijnaam {nickname}.",
+    "nickname_removed": "Bijnaam gewist. Bij nieuwe meldingen staat alleen een anoniem nummer.",
+    "nickname_invalid": "Een bijnaam heeft 1 tot 30 tekens: letters, cijfers, spaties, - of _.",
+    "identity_damaged": "Het bestand {path} is beschadigd. Meldingen worden opgeslagen zonder nummer of bijnaam. Stuur het bestand naar Marcio."
+  },
+  "answers": {},
+  "feedback": {}
+}

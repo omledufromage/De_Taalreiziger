@@ -1,0 +1,9 @@
+{
+  "module": "discovery",
+  "texts": {
+    "invitation_return": "Wil je hiermee aan de slag? Typ quest neem {title}",
+    "room_text_return": "{value} valt je op."
+  },
+  "answers": {},
+  "feedback": {}
+}

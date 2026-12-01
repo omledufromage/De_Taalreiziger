@@ -1,0 +1,38 @@
+{
+  "module": "archive_editing",
+  "quest_id": "archive:silverymoon",
+  "title": "Een bijschrift met een bron",
+  "level": "B1",
+  "texts": {
+    "progress_return": "[{value}/2 bronnen gelezen]",
+    "perform_print": "Bijschrift gepubliceerd. Ada betaalt je {REWARD} koperstukken.",
+    "sources_2": "de routewijziging",
+    "sources_3": "Werkplan van Rana, 12 mei: “We willen de peilschaal in juni naar de zuidelijke oever verplaatsen. De datum hangt af van de waterstand.”",
+    "sources_2_2": "de aankondiging",
+    "sources_3_2": "Bezoekverslag van Joris, 3 juli: “Op de zuidelijke oever zag ik de peilschaal naast de trap. Ik weet niet wanneer ze daar is geplaatst.”",
+    "editions_kaart_3": "Op 3 juli zag Joris de peilschaal op de zuidelijke oever. De datum van de verplaatsing is onbekend.",
+    "editions_catalogus_3": "Rana wilde de peilschaal in juni verplaatsen. Het werkplan geeft geen zekerheid over de uitvoering.",
+    "progress_return_2": "[bijschrift nagekeken]",
+    "perform_print_2": "Gebruik quest lees, quest redigeer of quest inleveren.",
+    "perform_print_3": "Het bijschrift is gepubliceerd. Lees de samenvattingskaart in de leeszaal.",
+    "perform_print_4": "Lees de routewijziging bij de kaartenmaker en de aankondiging op het avondplein.",
+    "perform_print_5": "De bezoekerskaart vermeldt waar de peilschaal werkelijk is gezien. De catalogus kan het oorspronkelijke plan beschrijven, met een voorbehoud.",
+    "perform_print_6": "Stel bij Ada één bijschrift voor: quest redigeer <kaart/catalogus> <plan/verslag> <maand>.",
+    "perform_print_7": "Controleer het voorstel en gebruik quest inleveren om het te publiceren.",
+    "perform_print_8": "Ga naar Ada in de leeszaal om het bijschrift te bespreken.",
+    "observe_print": "Oud ontwerp: “De peilschaal werd in juni verplaatst.” Het bijschrift wacht op controle.",
+    "perform_print_spoken_line": "Redacteur Ada: “We maken een kaart van de paden langs de Rauvin die na de oorlog weer in gebruik zijn genomen. De kaartenmaker heeft een werkplan voor de peilschaal. Een bezoeker heeft later opgeschreven waar hij ze zag. Op onze kaart staat dat de peilschaal in juni is verplaatst. Kun je nagaan waarop dat gebaseerd is?”",
+    "perform_print_9": "Lees eerst beide bronnen. Typ quest lees voor de vindplaatsen.",
+    "perform_print_10": "Gebruik quest redigeer <kaart/catalogus> <plan/verslag> <maand>.",
+    "perform_print_11": "Een geplande maand is geen waarneming. Kijk welke bron bij je publicatie past en welke maand die bron vermeldt.",
+    "perform_print_12": "Bespreek eerst een voorstel met Ada.",
+    "perform_assessment_limits": "Vaste keuzes gecontroleerd. Het bijschrift is een modeltekst, geen beoordeling van vrije tekst of grammatica.",
+    "perform_print_13_message": "Voorstel voor publicatie: {preview}",
+    "perform_print_14_message": "  In je notities: {text}"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "bron en maand bij het doel van de publicatie gekozen"
+  },
+  "reward": "economy:quest.archive_editing"
+}

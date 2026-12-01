@@ -1,0 +1,129 @@
+DE TAALREIZIGER — EEN WERELD VAN WOORDEN
+Kronieken van Faerûn · V10.0-personal-language1-refs-start-regions-modular-walking-doors-objects-dutch-quit-styled-room-layout-quest-help-newbie-map-world-atlas-road-landmarks-inventory-shops-buy-help-lighting-harptos-calendar-help-appearance-clothing-guild-inventory-roaming-npcs-quest-discovery · TERMINAL ONLY
+
+INSTALL
+Extract the ZIP into a new folder. In the De_Taalreiziger directory run:
+  python3 terminal.py
+Select nieuw to create a character. At the Ras and Specialisatie prompts, type
+help to compare the choices, or try help elf or help onderzoeker for one choice.
+If you make a mistake, enter your choice again at the same prompt.
+During play, type help for the command list or help personage for a topic page
+with related commands under Zie ook. Type stop to quit, then press Enter to
+save or type n to discard the changes made during that play session.
+Help shows Dutch and English side by side on a wide terminal and one after the
+other in a narrow window.
+Type newbie off to hide the short interaction hints in parentheses, or
+newbie on to restore them until you reach vakkracht (8 XP in one profession).
+Keep the game/ folder next to terminal.py. It contains the game code and data.
+
+START AND RETURN
+  onderzoek wegwijzer           Read the map at the village square.
+  oost                           Walk from the village square to Waterdeep.
+  kijk <richting>                Look into an adjacent room without walking.
+  quest spoor route              In Waterdeep, find the Neverwinter story opening.
+  quest route waar kan ik wachten   In Waterdeep, find a short local A1 assignment.
+  help / help opdrachten         Browse command categories or quest commands.
+  help quest                     See detailed quest syntax with examples.
+  praat <person> / onderzoek <object>   Find a lead by talking or reading.
+  quest neem <title>             Accept the quest that the clue or person introduced.
+  quest aanbod                   Optional beginner list for the current room.
+  quest spoor                    Resume the main story after a break.
+  personage                      See character and career stats and the story bar.
+
+SHOPPING
+  prijzen / winkel                Read the seller's current price list.
+  koop brood                       Buy bread from a seller that stocks it.
+
+APPEARANCE
+  bekijk <your name>                See your appearance and clothing.
+  beschrijf jezelf                  Describe hair, eyes and build after 3 profession XP.
+  kleding / draag <garment>        See your wardrobe or change clothes.
+
+LIGHT
+  datum                            Show the Harptos date and today’s daylight hours.
+  hulp kalender                    Read the month order, festivals, and seasons.
+  hulp licht                       Read the commands for darkness and light.
+  steek fakkel aan                 Light a torch when an unlit path gets dark.
+  vul lantaarn / steek lantaarn aan   Fill your lantern with lamp oil, then light it.
+
+INVENTORY
+  inventaris                     See the numbered list of what you carry.
+  bekijk 2. / bekijk rugzak       Examine item 2 or see what is in your backpack.
+  koop sleutelring               Buy a key ring at a general market.
+  hang <key> aan sleutelring     Keep a key on the ring. It can still open its lock.
+  haal <key> van sleutelring      Take a key off the ring.
+
+MAPS
+  kaart                           Show nearby rooms and exits.
+  kaart stad / kaart Waterdeep    Open a settlement map and district directory.
+  kaart wijk <code>               Open a district listed on the settlement map.
+  atlas kust / binnenland / zilvermarsen   Open a regional sheet.
+  atlas diensten                  Read routes, tariffs and travel times.
+  kaart zoek <name>                Find a particular room or landmark.
+  kaart naar <place>               Read the commands to reach the place.
+
+QUEST JOURNAL
+  quest lijst                    First page of eight accepted quests.
+  quest lijst 2                  Next page. Follow the page links for longer lists.
+  quest lijst open               Incomplete quests. Add a page number when needed.
+  quest lijst afgerond           Completed quests, with their original numbers.
+  quest stand [number or title]  Saved progress and the next step. Omit the selector
+                                  for your tracked quest.
+  quest route stand [selector]   Directions for that step when it has a location.
+  quest volg <number or title>   Track one quest in the ordinary status line.
+  quest route bron [number]      Locate a source for the tracked chapter.
+  quest lees / quest inleveren   Read instructions / hand in at the right place.
+
+LANGUAGE REFERENCE
+  handboek bronnen              Official grammar, level and vocabulary references.
+  oefen taal                     Complete A2–B1 sentences and get feedback.
+  oefen taal opdracht            See practice for the tracked quest.
+  handboek voornaamwoorden       Pronoun examples and reference.
+  handboek                       Open the reference index from anywhere.
+  handboek lidwoorden            de, het, een, plural and diminutive.
+  handboek woordvolgorde         Main clauses, inversion, subordinates and questions.
+  handboek werkwoorden           Present, past and participles.
+  handboek woorden               Room, dictionary and tracked-chapter help.
+  woordenboek <word> / vertaal <word>   Look up words and verb forms.
+  woorden / quest woorden        See room or tracked-chapter vocabulary.
+  zinnen / oefen / school        Fixed sentence, vocabulary and school exercises.
+  lidwoorden aan / uit           Toggle contextual article colours in a terminal.
+
+TRAVEL AND WORK
+  kijk / kaart / atlas           See your room, exits and live intercity routes.
+  n / z / o / w / ga <exit>       Take a local exit.
+  reisplan <city>                 Compare cheapest and fastest routes.
+  loop bekend <city>              Walk back via visited rooms to a known stop.
+  routes / reis <city> gewone    See services / buy a normal caravan ticket.
+  werk nood                       Ask at a stop or workpost when short of fare.
+  geld / prijzen / koop / verkoop  Inspect, buy and sell provisions or gear.
+  loopbaan / loopbaan vakwerk    Check careers, assignments and crafts.
+  verzameling                    Check earned gear and benefits.
+  verzameling opvangkaart        See earned refill stops and refuge-card roads.
+  verzameling rit opvangkaart    Check a free help-wagon seat at an eligible stop.
+
+SAVES
+Files are stored in saves/ beside terminal.py. Previous versions are in
+saves/backups/. To bring a West119 character over, copy its .json from the
+old saves/ folder into the new saves/ folder (create it if needed) and select
+the character. Keep the old installation until you have checked the copy.
+
+If a listed save fails to load, the game preserves it and returns to character
+selection. With the game closed, choose an earlier file from saves/backups/.
+Copy it into saves/ using a distinct lowercase filename such as hersteld.json.
+Choose hersteld at the character menu if two slots display the same name.
+
+WORLD AND QUALITY
+2,848 rooms, 52 regions, 173 subregions, 17 physical settlements, 105 authored
+quest lines and 235 stages. Citadel Adbar has 60 rooms. The story bar counts
+15 required chapters, with Mara’s conversation displayed separately when available.
+See V10_0_RELEASE_REPORT.md for verification and open editorial items.
+
+REPORTING MISTAKES
+The Dutch in this game was checked by AI, not by a native speaker.
+  meld fout <text>               Report a mistake (also fout <text> or report <text>).
+  meldingen                      See your reports and the path of the file (also: reports).
+  meldingen naam <nickname>      Optional nickname that goes with new reports;
+                                 meldingen naam wis removes it.
+Nothing is sent: reports stay in meldingen/fouten.jsonl. Send that file to
+Marcio by mail or chat. Type help fout for details.

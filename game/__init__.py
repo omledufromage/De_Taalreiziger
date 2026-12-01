@@ -1,0 +1,1 @@
+"""De Taalreiziger game package."""

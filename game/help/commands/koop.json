@@ -1,0 +1,29 @@
+{
+  "title": [
+    "KOPEN",
+    "BUYING"
+  ],
+  "entries": [
+    [
+      "koop <artikel>",
+      "Koop één artikel bij de verkoper in deze ruimte. Kies een artikel uit de prijslijst.",
+      "Buy one item from the seller here. Choose an item from the price list."
+    ],
+    [
+      "koop brood",
+      "Koop een brood als de verkoper brood aanbiedt.",
+      "Buy a loaf of bread if the seller offers it."
+    ]
+  ],
+  "notes": [
+    [
+      "Op de prijslijst staat hoeveel je betaalt in koperstukken.",
+      "The price list shows how many copper pieces you will pay."
+    ]
+  ],
+  "related": [
+    "prijzen",
+    "winkel",
+    "inventaris"
+  ]
+}

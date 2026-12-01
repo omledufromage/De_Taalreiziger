@@ -1,0 +1,38 @@
+{
+  "module": "courier_round",
+  "quest_id": "work:waterdeep_courier",
+  "title": "Bezorging aan de wijkbalie",
+  "level": "A2",
+  "texts": {
+    "perform_print": "Bas registreert de bezorging. Je krijgt {REWARD} koperstukken en 1 beroepservaring als koerier.",
+    "perform_print_2": "  {name}: {text}",
+    "policy": "De blauwe bak is voor folders. Gesloten post geef je rechtstreeks aan Lotte.",
+    "results_brief": "Lotte legt de brief ongeopend in haar lade en ondertekent het ontvangstbewijs.",
+    "results_folders": "Lotte zet de folders uit de blauwe bak in het rek voor bezoekers.",
+    "progress_return": "[zending kiezen]",
+    "labels_brief_1": "persoonlijk",
+    "labels_brief_2": "Brief voor Lotte. Persoonlijk afgeven. Vraag om een ontvangstbewijs.",
+    "labels_folders_2": "Folders voor bezoekers. Leg ze in de blauwe bak bij de wijkbalie. Vraag geen handtekening.",
+    "progress_return_2": "[bezorgd; meld je bij Bas]",
+    "progress_return_3": "[zending onderweg]",
+    "perform_print_3": "Gebruik quest lees, quest kies, quest bezorg of quest inleveren.",
+    "perform_print_4": "Bas heeft deze bezorging al geregistreerd.",
+    "perform_print_5": "Kies bij Bas met quest kies <brief/folders>. Volg de kade naar de wijkbalie.",
+    "perform_print_6": "Vraag Lotte naar de bezorging en gebruik quest bezorg <persoonlijk/bak>. Meld je daarna bij Bas.",
+    "perform_print_7": "Bas geeft je de zending mee. Lees het etiket opnieuw met quest lees.",
+    "perform_print_8": "Bas laat je de twee etiketten naast elkaar leggen om met Lotte af te stemmen.",
+    "perform_print_spoken_line": "Koerier Bas: “Kies één zending voor de wijkbalie. Ik wil achteraf weten hoe je ze bezorgd hebt.”",
+    "perform_print_9": "Kies bij Bas een zending zolang je nog niets hebt bezorgd.",
+    "perform_print_10": "Neem eerst een zending bij Bas en bespreek de bezorging persoonlijk met Lotte.",
+    "perform_print_11": "Lees het etiket. Controleer of de zending rechtstreeks naar Lotte moet of in de bak mag.",
+    "perform_print_12": "Bezorg de zending eerst. Meld je daarna bij Bas aan de werkpost.",
+    "perform_assessment_limits": "Vaste keuze; geen vrije grammatica.",
+    "observe_print_spoken_line": "”",
+    "observe_print_spoken_line_2": "Lotte: “"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "bezorgwijze juist toegepast"
+  },
+  "reward": "economy:quest.courier_round"
+}

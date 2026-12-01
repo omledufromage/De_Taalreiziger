@@ -1,0 +1,59 @@
+{
+  "title": [
+    "LICHT EN DONKER",
+    "LIGHT AND DARKNESS"
+  ],
+  "entries": [
+    [
+      "licht",
+      "Bekijk welke lichtbron brandt en hoelang nog.",
+      "See which light source is active and how long it will burn."
+    ],
+    [
+      "koop fakkel",
+      "Koop een fakkel bij de markt.",
+      "Buy a torch at a market."
+    ],
+    [
+      "steek fakkel aan",
+      "Steek een fakkel aan. Ze brandt maximaal zes speluren.",
+      "Light a torch. It burns for up to six in-game hours."
+    ],
+    [
+      "vul lantaarn",
+      "Vul een lege lantaarn met lampolie.",
+      "Fill an empty lantern with lamp oil."
+    ],
+    [
+      "steek lantaarn aan",
+      "Steek de gevulde lantaarn aan. Ze brandt maximaal 48 speluren.",
+      "Light the filled lantern. It burns for up to 48 in-game hours."
+    ],
+    [
+      "doof lantaarn",
+      "Doof je lantaarn om de resterende olie te bewaren.",
+      "Put out your lantern to save the remaining oil."
+    ],
+    [
+      "gebruik lichtstaf",
+      "Laat de lichtstaf oplichten of doof ze. De staf verbruikt geen brandstof.",
+      "Toggle the light staff on or off. It uses no fuel."
+    ]
+  ],
+  "notes": [
+    [
+      "In het donker kun je nog een uitgang volgen. Gebruik een lichtbron om de omgeving goed te zien.",
+      "In the dark you can still follow an exit. Use a light source to see the surroundings clearly."
+    ],
+    [
+      "Fakkels die je dooft, kun je niet opnieuw aansteken. Je gebruikt één lichtbron tegelijk.",
+      "Extinguished torches cannot be relit. You use one light source at a time."
+    ]
+  ],
+  "related": [
+    "koop",
+    "prijzen",
+    "inventaris",
+    "kijk"
+  ]
+}

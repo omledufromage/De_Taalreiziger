@@ -1,0 +1,37 @@
+{
+  "title": [
+    "SPECIALISATIES",
+    "SPECIALIZATIONS"
+  ],
+  "intro": [
+    "Je specialisatie geeft je extra acties bij sommige opdrachten.",
+    "Your specialization gives you extra actions in some quests."
+  ],
+  "entries": [
+    [
+      "ontdekkingsreiziger",
+      "Lees kaarten en borden om een geschikte route te vinden.",
+      "Read maps and signs to find a suitable route."
+    ],
+    [
+      "onderzoeker",
+      "Vergelijk bronnen en controleer wat er precies gebeurd is.",
+      "Compare sources and check exactly what happened."
+    ],
+    [
+      "onderhandelaar",
+      "Vergelijk voorwaarden en zoek een afspraak die haalbaar is.",
+      "Compare terms and seek a workable agreement."
+    ],
+    [
+      "bemiddelaar",
+      "Luister naar verschillende wensen en zoek een oplossing voor iedereen.",
+      "Listen to different needs and look for a solution that works for everyone."
+    ],
+    [
+      "ambachtsmens",
+      "Lees werkbonnen en inspecties om een reparatie voor te stellen.",
+      "Read work orders and inspection notes to propose a repair."
+    ]
+  ]
+}

@@ -1,0 +1,856 @@
+{
+  "district": {
+    "id": "highroad_walk",
+    "area": 48,
+    "name": "De Hoge Weg te voet",
+    "level": "A1–B2",
+    "grammar": "richtingen, voorwaarden en bronverwijzing",
+    "rooms": [
+      "walk_hoge_wd_fence",
+      "walk_hoge_wd_post",
+      "walk_hoge_reed",
+      "walk_hoge_plank",
+      "walk_hoge_rise",
+      "walk_hoge_shed",
+      "walk_hoge_wall",
+      "walk_hoge_ll_south",
+      "walk_hoge_ll_north",
+      "walk_hoge_ll_bench",
+      "walk_hoge_cross",
+      "walk_hoge_longbank",
+      "walk_hoge_edge",
+      "walk_hoge_signal",
+      "walk_hoge_nw_post",
+      "walk_hoge_nw_edge",
+      "everyday_road_shelter",
+      "everyday_road_menu",
+      "medium_passage_choice",
+      "medium_passage_choice_source",
+      "medium_passage_separate",
+      "medium_passage_separate_source"
+    ],
+    "hub": "walk_hoge_wd_fence"
+  },
+  "rooms": [
+    {
+      "id": "walk_hoge_wd_fence",
+      "name": "Het pad voorbij de watergreppel",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 30,
+      "level": "A1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het wandelbord",
+          "en": "walking sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_wd_fence",
+      "intro": "Een smalle plank ligt over een droge greppel. Noordwaarts volgt het pad de bleke stenen langs het hek.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_wd_stop",
+        "noord": "walk_hoge_wd_post"
+      },
+      "walk_minutes": {
+        "zuid": 30,
+        "noord": 430
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_wd_post",
+      "name": "De wegpaal met de witte ring",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 31,
+      "level": "A1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de wegpaal",
+          "en": "waymarker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_wd_post",
+      "intro": "Een laag hek houdt het pad vrij van schapen. Op een paal trekt een witte ring de aandacht.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_wd_fence",
+        "noord": "walk_hoge_reed"
+      },
+      "walk_minutes": {
+        "zuid": 430,
+        "noord": 780
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_reed",
+      "name": "Het rustpunt bij het riet",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 32,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de routekaart",
+          "en": "route map"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_reed",
+      "intro": "Riet beweegt in de greppel en raakt af en toe de rand van de bank. Het pad buigt om het natste stuk heen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_wd_post",
+        "noord": "walk_hoge_plank",
+        "oost": "walk_hoge_rise",
+        "west": "everyday_road_shelter"
+      },
+      "walk_minutes": {
+        "zuid": 780,
+        "noord": 610,
+        "oost": 590
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_plank",
+      "name": "De lage plank over de sloot",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 33,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de dieptemeter",
+          "en": "depth gauge"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_plank",
+      "intro": "Het water staat vlak onder de plank. Aan beide uiteinden liggen stenen om modder van je schoenen te vegen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_reed",
+        "noord": "walk_hoge_shed"
+      },
+      "walk_minutes": {
+        "zuid": 610,
+        "noord": 640
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_rise",
+      "name": "De droge rug boven de sloot",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 34,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het omleidingsbord",
+          "en": "diversion sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_rise",
+      "intro": "Vanaf de droge berm hoor je water tussen de wilgen. Aan de landkant geeft een haag beschutting.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_hoge_reed",
+        "noord": "walk_hoge_shed"
+      },
+      "walk_minutes": {
+        "west": 590,
+        "noord": 720
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_shed",
+      "name": "Het open schuilhok",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 35,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het rustbericht",
+          "en": "rest notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_shed",
+      "intro": "Een bank loopt langs de achterwand. De voorste helft van de vloer blijft vrij voor wandelaars met natte kleren.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_plank",
+        "noord": "walk_hoge_wall",
+        "oost": "walk_hoge_rise"
+      },
+      "walk_minutes": {
+        "zuid": 640,
+        "noord": 710,
+        "oost": 720
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_wall",
+      "name": "Het pad langs de lage muur",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 36,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het routebericht",
+          "en": "route bulletin"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_wall",
+      "intro": "Tussen twee losliggende stenen komt een pluk gras omhoog. Achter de muur loopt een droog spoor naar Leilon.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_shed",
+        "noord": "walk_hoge_ll_south"
+      },
+      "walk_minutes": {
+        "zuid": 710,
+        "noord": 350
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_ll_south",
+      "name": "De zuidelijke voetweg bij Leilon",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 37,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de richtingsplaat",
+          "en": "direction plate"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_ll_south",
+      "intro": "De eerste daken van Leilon verschijnen achter een rij struiken. Langs het pad staan twee banken met een opening ertussen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_wall",
+        "noord": "fd_ll_stop"
+      },
+      "walk_minutes": {
+        "zuid": 350,
+        "noord": 50
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_ll_north",
+      "name": "De noordelijke groenzone bij Leilon",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 38,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het vertrekbericht",
+          "en": "departure notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_ll_north",
+      "intro": "Een rij jonge bomen scheidt de voetweg van het drukke wagenspoor. Er staat een rek voor natte mantels.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_ll_stop",
+        "noord": "walk_hoge_ll_bench"
+      },
+      "walk_minutes": {
+        "zuid": 25,
+        "noord": 390
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_ll_bench",
+      "name": "De bank bij de brugpaal",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 39,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het ochtendbericht",
+          "en": "morning notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_ll_bench",
+      "intro": "Twee houten palen vangen takken op voordat ze tegen de brug komen. Vanaf de bank zie je het water sneller stromen aan de buitenkant van de bocht.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_ll_north",
+        "noord": "walk_hoge_cross",
+        "oost": "walk_hoge_longbank"
+      },
+      "walk_minutes": {
+        "zuid": 390,
+        "noord": 505,
+        "oost": 600
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_cross",
+      "name": "De kleine brug met de rode leuning",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 40,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de brugregel",
+          "en": "bridge rule"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_cross",
+      "intro": "De leuning ligt aan de kant waar het water sneller stroomt. Op het midden van de brug is geen ruimte om te blijven staan.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_ll_bench",
+        "noord": "walk_hoge_edge"
+      },
+      "walk_minutes": {
+        "zuid": 505,
+        "noord": 605
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_longbank",
+      "name": "Het pad langs de hoge oever",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 41,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de omwegwijzer",
+          "en": "detour marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_longbank",
+      "intro": "Wortels houden de buitenrand van het pad vast. Tussen de bomen ligt een smalle droge strook met uitzicht op de kleine brug.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_hoge_ll_bench",
+        "noord": "walk_hoge_edge"
+      },
+      "walk_minutes": {
+        "west": 600,
+        "noord": 630
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_edge",
+      "name": "Het kruispunt bij de elzen",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 42,
+      "level": "A2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het aansluitbord",
+          "en": "junction sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_edge",
+      "intro": "Op de hoofdbaan liggen vochtige bladeren. De hoge oeverroute komt hier uit tussen twee jonge elzen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_cross",
+        "noord": "walk_hoge_signal",
+        "oost": "walk_hoge_longbank",
+        "west": "medium_passage_choice"
+      },
+      "walk_minutes": {
+        "zuid": 605,
+        "noord": 760,
+        "oost": 630
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_signal",
+      "name": "De halte onder het scheve afdak",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 43,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de reserveplaat",
+          "en": "spare notice plate"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_signal",
+      "intro": "De afdrukken van laarzen stoppen aan de rand van het droge zand. Een haak onder het afdak houdt de reserveplaat op haar plaats.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_edge",
+        "noord": "walk_hoge_nw_post",
+        "oost": "medium_passage_separate"
+      },
+      "walk_minutes": {
+        "zuid": 760,
+        "noord": 660
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_nw_post",
+      "name": "Het meldpunt bij de zuidelijke weg",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 44,
+      "level": "B2",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het meldbord",
+          "en": "reporting board"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_nw_post",
+      "intro": "Een plank met drie klemmen hangt op ooghoogte. Onder de klemmen staat een plankje om op te schrijven.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_signal",
+        "noord": "walk_hoge_nw_edge"
+      },
+      "walk_minutes": {
+        "zuid": 660,
+        "noord": 790
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_hoge_nw_edge",
+      "name": "De voetweg langs de eerste tuinen",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 45,
+      "level": "B1",
+      "theme": "Te voet langs de Hoge Weg",
+      "grammar": "richtingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het tuinbord",
+          "en": "garden sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "stappen",
+        "present": "stap",
+        "past": "stapte",
+        "participle": "gestapt"
+      },
+      "item": "item_walk_hoge_nw_edge",
+      "intro": "Achter de laatste bocht verschijnen lage tuinen. Een kruiwagen staat naast het pad, met het wiel van de weg af gedraaid.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_hoge_nw_post",
+        "noord": "fd_nw_stop"
+      },
+      "walk_minutes": {
+        "zuid": 790,
+        "noord": 105
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_road_shelter",
+      "name": "Het pauzeafdak langs de Hoge Weg",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 90,
+      "level": "B1",
+      "theme": "Droog wachten of snel verder?",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het pauzebonnetje",
+          "en": "break ticket"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_road_shelter",
+      "npc": "Isak",
+      "npc_description": "Isak schuift een droge plank onder de tafel en houdt een kleine lepel bij de pot.",
+      "dialogue": "Vraag me over de pauze. Aan de uitgifteplank staat hoe lang je moet wachten.",
+      "intro": "Het afdak is breed genoeg voor een tafel en een lage bank. Regen blijft in druppels aan de buitenste rand hangen.",
+      "exits": {
+        "oost": "walk_hoge_reed",
+        "noord": "everyday_road_menu"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_road_menu",
+      "name": "De uitgifteplank onder het dak",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 91,
+      "level": "B1",
+      "theme": "Droog wachten of snel verder?",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "de pauzekeuzes",
+          "en": "break offers"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_road_menu",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Bij de uitgifteplank staan een bord, twee mokken en een lege plek voor een tas.",
+      "exits": {
+        "zuid": "everyday_road_shelter"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_choice",
+      "name": "De overlegbank bij de elzen",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 92,
+      "level": "B1",
+      "theme": "Twee werkbare oplossingen",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de prioriteitenkaart",
+          "en": "priorities card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_choice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder de elzen staat een bank met een brede plank om over een kaart te kunnen buigen. Iemand heeft op de kaart twee paden aangeduid.",
+      "exits": {
+        "terug naar de weg": "walk_hoge_edge",
+        "oost": "medium_passage_choice_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_choice_source",
+      "name": "De opmetingsnis",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 93,
+      "level": "B1",
+      "theme": "Twee werkbare oplossingen",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het padadvies",
+          "en": "path guidance"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_choice_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Bij een korte meetlat ligt het padadvies. Op de houten rand zie je schoenafdrukken van wie hier gewacht heeft.",
+      "exits": {
+        "west": "medium_passage_choice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_separate",
+      "name": "Het aankondigingspunt bij het scheve afdak",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 94,
+      "level": "B1",
+      "theme": "Een bord voor wandelaars en leveranciers",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het tijdelijke bericht",
+          "en": "temporary notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_separate",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het bord staat een paar stappen van het afdak af. De titels voor wandelaars en leveranciers kunnen onder elkaar worden gehangen.",
+      "exits": {
+        "west": "walk_hoge_signal",
+        "oost": "medium_passage_separate_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_separate_source",
+      "name": "De nis voor vervoer",
+      "area": 48,
+      "district": "highroad_walk",
+      "pos": 95,
+      "level": "B1",
+      "theme": "Een bord voor wandelaars en leveranciers",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de leverinstructie",
+          "en": "delivery instructions"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_separate_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In een nis ligt het leverblad naast een zware houten afstandsmal. Het blad vermeldt voor wie de instructie geldt.",
+      "exits": {
+        "west": "medium_passage_separate"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

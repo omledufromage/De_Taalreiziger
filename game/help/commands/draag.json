@@ -1,0 +1,23 @@
+{
+  "title": [
+    "VOORWERPEN DRAGEN",
+    "WEAR OBJECTS"
+  ],
+  "entries": [
+    [
+      "draag",
+      "Draag het voorwerp als het draagbaar is.",
+      "Wear the ordinary room item, if wearable"
+    ],
+    [
+      "draag ring",
+      "Doe de ring van de valse toon aan.",
+      "Put on the ring of the false note."
+    ],
+    [
+      "doe ring af",
+      "Doe de ring weer uit.",
+      "Take the ring off."
+    ]
+  ]
+}

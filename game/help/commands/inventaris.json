@@ -1,0 +1,42 @@
+{
+  "title": [
+    "INVENTARIS",
+    "INVENTORY"
+  ],
+  "notes": [
+    [
+      "Bekijk je genummerde lijst met voorwerpen en je geld. Typ daarna bijvoorbeeld bekijk 2.",
+      "View your numbered item list and your money. Then try bekijk 2."
+    ],
+    [
+      "Je hebt 16 losse plaatsen. Elk exemplaar telt apart. Een brandende fakkel telt ook mee.",
+      "You have 16 loose slots. Each copy counts separately. A burning torch counts too."
+    ],
+    [
+      "Gedragen kleding, de rugzak en de inhoud, sleutels aan de sleutelring en water in je fles tellen niet mee.",
+      "Worn clothing, the backpack and its contents, keys on the key ring, and water in your bottle do not use loose slots."
+    ],
+    [
+      "Bij een volle inventaris kun je nog een opdrachtbeloning krijgen. Je houdt de voorwerpen die je al hebt.",
+      "You can still receive a quest item with a full inventory. You keep the items you already have."
+    ]
+  ],
+  "related": [
+    "bekijk",
+    "sleutelring",
+    "personage",
+    "geld"
+  ],
+  "entries": [
+    [
+      "leg <voorwerp> in rugzak",
+      "Stop een los voorwerp in je rugzak.",
+      "Put a loose item into your backpack."
+    ],
+    [
+      "haal <voorwerp> uit rugzak",
+      "Pak een voorwerp uit je rugzak als je een losse plaats vrij hebt.",
+      "Retrieve an item from your backpack if you have a loose slot free."
+    ]
+  ]
+}

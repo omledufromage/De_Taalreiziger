@@ -1,0 +1,6160 @@
+{
+  "area": {
+    "id": 12,
+    "name": "Sport en Beweging",
+    "level": "A2",
+    "theme": "Sport, lichaam en vrije tijd",
+    "grammar": "imperatief; modale werkwoorden",
+    "districts": [
+      "d12_0",
+      "d12_1",
+      "d12_2",
+      "d12_3"
+    ],
+    "rooms": [
+      "r12_0_0",
+      "r12_0_1",
+      "r12_0_2",
+      "r12_0_3",
+      "r12_0_4",
+      "r12_0_5",
+      "r12_0_6",
+      "r12_0_7",
+      "r12_0_8",
+      "r12_0_9",
+      "r12_0_10",
+      "r12_0_11",
+      "r12_0_12",
+      "r12_0_13",
+      "r12_0_14",
+      "r12_0_15",
+      "r12_1_0",
+      "r12_1_1",
+      "r12_1_2",
+      "r12_1_3",
+      "r12_1_4",
+      "r12_1_5",
+      "r12_1_6",
+      "r12_1_7",
+      "r12_1_8",
+      "r12_1_9",
+      "r12_1_10",
+      "r12_1_11",
+      "r12_1_12",
+      "r12_1_13",
+      "r12_1_14",
+      "r12_1_15",
+      "r12_2_0",
+      "r12_2_1",
+      "r12_2_2",
+      "r12_2_3",
+      "r12_2_4",
+      "r12_2_5",
+      "r12_2_6",
+      "r12_2_7",
+      "r12_2_8",
+      "r12_2_9",
+      "r12_2_10",
+      "r12_2_11",
+      "r12_2_12",
+      "r12_2_13",
+      "r12_2_14",
+      "r12_2_15",
+      "r12_3_0",
+      "r12_3_1",
+      "r12_3_2",
+      "r12_3_3",
+      "r12_3_4",
+      "r12_3_5",
+      "r12_3_6",
+      "r12_3_7",
+      "r12_3_8",
+      "r12_3_9",
+      "r12_3_10",
+      "r12_3_11",
+      "r12_3_12",
+      "r12_3_13",
+      "r12_3_14",
+      "r12_3_15"
+    ],
+    "hub": "r12_0_0"
+  },
+  "districts": [
+    {
+      "id": "d12_0",
+      "area": 12,
+      "name": "Sporthal",
+      "level": "A2",
+      "grammar": "imperatief; modale werkwoorden",
+      "rooms": [
+        "r12_0_0",
+        "r12_0_1",
+        "r12_0_2",
+        "r12_0_3",
+        "r12_0_4",
+        "r12_0_5",
+        "r12_0_6",
+        "r12_0_7",
+        "r12_0_8",
+        "r12_0_9",
+        "r12_0_10",
+        "r12_0_11",
+        "r12_0_12",
+        "r12_0_13",
+        "r12_0_14",
+        "r12_0_15"
+      ],
+      "hub": "r12_0_0"
+    },
+    {
+      "id": "d12_1",
+      "area": 12,
+      "name": "Zwembad",
+      "level": "A2",
+      "grammar": "imperatief; modale werkwoorden",
+      "rooms": [
+        "r12_1_0",
+        "r12_1_1",
+        "r12_1_2",
+        "r12_1_3",
+        "r12_1_4",
+        "r12_1_5",
+        "r12_1_6",
+        "r12_1_7",
+        "r12_1_8",
+        "r12_1_9",
+        "r12_1_10",
+        "r12_1_11",
+        "r12_1_12",
+        "r12_1_13",
+        "r12_1_14",
+        "r12_1_15"
+      ],
+      "hub": "r12_1_0"
+    },
+    {
+      "id": "d12_2",
+      "area": 12,
+      "name": "Fietsen",
+      "level": "A2",
+      "grammar": "imperatief; modale werkwoorden",
+      "rooms": [
+        "r12_2_0",
+        "r12_2_1",
+        "r12_2_2",
+        "r12_2_3",
+        "r12_2_4",
+        "r12_2_5",
+        "r12_2_6",
+        "r12_2_7",
+        "r12_2_8",
+        "r12_2_9",
+        "r12_2_10",
+        "r12_2_11",
+        "r12_2_12",
+        "r12_2_13",
+        "r12_2_14",
+        "r12_2_15"
+      ],
+      "hub": "r12_2_0"
+    },
+    {
+      "id": "d12_3",
+      "area": 12,
+      "name": "Wandelen en lopen",
+      "level": "A2",
+      "grammar": "imperatief; modale werkwoorden",
+      "rooms": [
+        "r12_3_0",
+        "r12_3_1",
+        "r12_3_2",
+        "r12_3_3",
+        "r12_3_4",
+        "r12_3_5",
+        "r12_3_6",
+        "r12_3_7",
+        "r12_3_8",
+        "r12_3_9",
+        "r12_3_10",
+        "r12_3_11",
+        "r12_3_12",
+        "r12_3_13",
+        "r12_3_14",
+        "r12_3_15"
+      ],
+      "hub": "r12_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r12_0_0",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 0,
+      "name": "De ingang — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_0",
+      "npc": "Coach Pieter",
+      "intro": "In de sporthal oefenen spelers op een houten vloer. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_0_4",
+        "oost": "r12_0_1",
+        "volgende wijk": "r12_1_0",
+        "vorige regio": "r11_0_0",
+        "volgende regio": "r13_0_0",
+        "noord": "wild_7_4",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Heb je dat al eens meegemaakt?",
+      "npc_description": "Pieter is lang en heeft brede schouders. Zijn zwarte krullen zijn aan de zijkanten kort geknipt."
+    },
+    {
+      "id": "r12_0_1",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_0_5",
+        "west": "r12_0_0",
+        "oost": "r12_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_2",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 2,
+      "name": "De zitruimte — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_0_6",
+        "west": "r12_0_1",
+        "oost": "r12_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_3",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        },
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_0_7",
+        "west": "r12_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_4",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_0",
+        "zuid": "r12_0_8",
+        "oost": "r12_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_5",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 5,
+      "name": "De werktafel — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_1",
+        "zuid": "r12_0_9",
+        "west": "r12_0_4",
+        "oost": "r12_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_6",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 6,
+      "name": "Het loket — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        },
+        {
+          "nl": "de bal",
+          "en": "ball"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_2",
+        "zuid": "r12_0_10",
+        "west": "r12_0_5",
+        "oost": "r12_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_7",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 7,
+      "name": "De binnenplaats — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_3",
+        "zuid": "r12_0_11",
+        "west": "r12_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_8",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 8,
+      "name": "De leesplek — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_8",
+      "npc": "Lotte Peeters",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_4",
+        "zuid": "r12_0_12",
+        "oost": "r12_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Heb je dat al eens meegemaakt?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r12_0_9",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 9,
+      "name": "De berging — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_5",
+        "zuid": "r12_0_13",
+        "west": "r12_0_8",
+        "oost": "r12_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_10",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_6",
+        "zuid": "r12_0_14",
+        "west": "r12_0_9",
+        "oost": "r12_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_11",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_7",
+        "zuid": "r12_0_15",
+        "west": "r12_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_12",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 12,
+      "name": "De kleine zaal — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_8",
+        "oost": "r12_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_13",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 13,
+      "name": "De oefenplek — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        },
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_9",
+        "west": "r12_0_12",
+        "oost": "r12_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_14",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 14,
+      "name": "De advieshoek — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_10",
+        "west": "r12_0_13",
+        "oost": "r12_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_0_15",
+      "area": 12,
+      "district": "d12_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Sporthal",
+      "level": "A2",
+      "theme": "Sporthal",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de bal",
+          "en": "ball"
+        },
+        {
+          "nl": "het doel",
+          "en": "goal"
+        },
+        {
+          "nl": "de wedstrijd",
+          "en": "match"
+        },
+        {
+          "nl": "het team",
+          "en": "team"
+        },
+        {
+          "nl": "de speler",
+          "en": "player"
+        },
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        },
+        {
+          "nl": "de sporttas",
+          "en": "gym bag"
+        },
+        {
+          "nl": "de ploeg",
+          "en": "team"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r12_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de sporthal oefenen spelers op een houten vloer.",
+      "focus": [
+        {
+          "nl": "de training",
+          "en": "training"
+        },
+        {
+          "nl": "de scheidsrechter",
+          "en": "referee"
+        },
+        {
+          "nl": "de score",
+          "en": "score"
+        }
+      ],
+      "exits": {
+        "noord": "r12_0_11",
+        "west": "r12_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_0",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 0,
+      "name": "De ingang — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_0",
+      "npc": "Coach Pieter",
+      "intro": "Aan het zwembad liggen handdoeken en zwemzakken op de banken. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_1_4",
+        "oost": "r12_1_1",
+        "vorige wijk": "r12_0_0",
+        "volgende wijk": "r12_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Wat is er gisteren gebeurd?",
+      "npc_description": "Pieter is lang en heeft brede schouders. Zijn zwarte krullen zijn aan de zijkanten kort geknipt."
+    },
+    {
+      "id": "r12_1_1",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_1_5",
+        "west": "r12_1_0",
+        "oost": "r12_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_2",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 2,
+      "name": "De zitruimte — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_1_6",
+        "west": "r12_1_1",
+        "oost": "r12_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_3",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        },
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_1_7",
+        "west": "r12_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_4",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_0",
+        "zuid": "r12_1_8",
+        "oost": "r12_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_5",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 5,
+      "name": "De werktafel — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_1",
+        "zuid": "r12_1_9",
+        "west": "r12_1_4",
+        "oost": "r12_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_6",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 6,
+      "name": "Het loket — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        },
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_2",
+        "zuid": "r12_1_10",
+        "west": "r12_1_5",
+        "oost": "r12_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_7",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 7,
+      "name": "De binnenplaats — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_3",
+        "zuid": "r12_1_11",
+        "west": "r12_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_8",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 8,
+      "name": "De leesplek — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_8",
+      "npc": "Milan Janssens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_4",
+        "zuid": "r12_1_12",
+        "oost": "r12_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Wat is er gisteren gebeurd?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r12_1_9",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 9,
+      "name": "De berging — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_5",
+        "zuid": "r12_1_13",
+        "west": "r12_1_8",
+        "oost": "r12_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_10",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_6",
+        "zuid": "r12_1_14",
+        "west": "r12_1_9",
+        "oost": "r12_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_11",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_7",
+        "zuid": "r12_1_15",
+        "west": "r12_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_12",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 12,
+      "name": "De kleine zaal — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_8",
+        "oost": "r12_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_13",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 13,
+      "name": "De oefenplek — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        },
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_9",
+        "west": "r12_1_12",
+        "oost": "r12_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_14",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 14,
+      "name": "De advieshoek — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_10",
+        "west": "r12_1_13",
+        "oost": "r12_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_1_15",
+      "area": 12,
+      "district": "d12_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Zwembad",
+      "level": "A2",
+      "theme": "Zwembad",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "het zwembad",
+          "en": "swimming pool"
+        },
+        {
+          "nl": "de zwembroek",
+          "en": "swimming trunks"
+        },
+        {
+          "nl": "het badpak",
+          "en": "swimsuit"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "de diepte",
+          "en": "depth"
+        }
+      ],
+      "verb": {
+        "base": "kunnen",
+        "present": "kan",
+        "past": "kon",
+        "participle": "gekund"
+      },
+      "item": "item_r12_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Aan het zwembad liggen handdoeken en zwemzakken op de banken.",
+      "focus": [
+        {
+          "nl": "de kleedkamer",
+          "en": "changing room"
+        },
+        {
+          "nl": "de baan",
+          "en": "lane"
+        },
+        {
+          "nl": "de zwemles",
+          "en": "swimming lesson"
+        }
+      ],
+      "exits": {
+        "noord": "r12_1_11",
+        "west": "r12_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_0",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 0,
+      "name": "Het begin van het pad — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_0",
+      "npc": "Coach Pieter",
+      "intro": "Langs het fietspad staan fietsen tegen een rek. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_2_4",
+        "oost": "r12_2_1",
+        "vorige wijk": "r12_1_0",
+        "volgende wijk": "r12_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Waarmee kan ik je helpen?",
+      "npc_description": "Pieter is lang en heeft brede schouders. Zijn zwarte krullen zijn aan de zijkanten kort geknipt."
+    },
+    {
+      "id": "r12_2_1",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 1,
+      "name": "De wegwijzer — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_2_5",
+        "west": "r12_2_0",
+        "oost": "r12_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_2",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 2,
+      "name": "De open plek — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_2_6",
+        "west": "r12_2_1",
+        "oost": "r12_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_3",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 3,
+      "name": "Het zijpad — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_2_7",
+        "west": "r12_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_4",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 4,
+      "name": "De oude boom — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_0",
+        "zuid": "r12_2_8",
+        "oost": "r12_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_5",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 5,
+      "name": "De gevallen stam — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_1",
+        "zuid": "r12_2_9",
+        "west": "r12_2_4",
+        "oost": "r12_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_6",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 6,
+      "name": "De waterkant — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_2",
+        "zuid": "r12_2_10",
+        "west": "r12_2_5",
+        "oost": "r12_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_7",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 7,
+      "name": "De beschutte plek — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_3",
+        "zuid": "r12_2_11",
+        "west": "r12_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_8",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 8,
+      "name": "Het vogelpad — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_8",
+      "npc": "Yassin Vermeulen",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_4",
+        "zuid": "r12_2_12",
+        "oost": "r12_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Waarmee kan ik je helpen?",
+      "npc_description": "Yassin heeft dik donker haar en bruine ogen. Zijn linkerwenkbrauw heeft een smal streepje."
+    },
+    {
+      "id": "r12_2_9",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 9,
+      "name": "De bosrand — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_5",
+        "zuid": "r12_2_13",
+        "west": "r12_2_8",
+        "oost": "r12_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_10",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 10,
+      "name": "Het dierenpaadje — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_6",
+        "zuid": "r12_2_14",
+        "west": "r12_2_9",
+        "oost": "r12_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_11",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 11,
+      "name": "De splitsing — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_7",
+        "zuid": "r12_2_15",
+        "west": "r12_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_12",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 12,
+      "name": "De lichte helling — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_8",
+        "oost": "r12_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_13",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 13,
+      "name": "De bloemenstrook — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_9",
+        "west": "r12_2_12",
+        "oost": "r12_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_14",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 14,
+      "name": "De informatiepaal — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_10",
+        "west": "r12_2_13",
+        "oost": "r12_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_2_15",
+      "area": 12,
+      "district": "d12_2",
+      "pos": 15,
+      "name": "Het uitzicht — Fietsen",
+      "level": "A2",
+      "theme": "Fietsen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de fiets",
+          "en": "bike"
+        },
+        {
+          "nl": "de fietsbel",
+          "en": "bicycle bell"
+        },
+        {
+          "nl": "het fietspad",
+          "en": "cycle path"
+        },
+        {
+          "nl": "het slot",
+          "en": "lock"
+        },
+        {
+          "nl": "de band",
+          "en": "tyre"
+        },
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de fietspomp",
+          "en": "bicycle pump"
+        },
+        {
+          "nl": "de ketting",
+          "en": "chain"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r12_2_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Langs het fietspad staan fietsen tegen een rek.",
+      "focus": [
+        {
+          "nl": "het stuur",
+          "en": "handlebars"
+        },
+        {
+          "nl": "de helm",
+          "en": "helmet"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        }
+      ],
+      "exits": {
+        "noord": "r12_2_11",
+        "west": "r12_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_0",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 0,
+      "name": "Het begin van het pad — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_0",
+      "npc": "Coach Pieter",
+      "intro": "Op het wandelpad loopt een kleine groep in een rustig tempo. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_3_4",
+        "oost": "r12_3_1",
+        "vorige wijk": "r12_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Wat ga je nu doen?",
+      "npc_description": "Pieter is lang en heeft brede schouders. Zijn zwarte krullen zijn aan de zijkanten kort geknipt."
+    },
+    {
+      "id": "r12_3_1",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 1,
+      "name": "De wegwijzer — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_3_5",
+        "west": "r12_3_0",
+        "oost": "r12_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_2",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 2,
+      "name": "De open plek — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_3_6",
+        "west": "r12_3_1",
+        "oost": "r12_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_3",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 3,
+      "name": "Het zijpad — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de pauze",
+          "en": "break"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        }
+      ],
+      "exits": {
+        "zuid": "r12_3_7",
+        "west": "r12_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_4",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 4,
+      "name": "De oude boom — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_0",
+        "zuid": "r12_3_8",
+        "oost": "r12_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_5",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 5,
+      "name": "De gevallen stam — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_1",
+        "zuid": "r12_3_9",
+        "west": "r12_3_4",
+        "oost": "r12_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_6",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 6,
+      "name": "De waterkant — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_2",
+        "zuid": "r12_3_10",
+        "west": "r12_3_5",
+        "oost": "r12_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_7",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 7,
+      "name": "De beschutte plek — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_3",
+        "zuid": "r12_3_11",
+        "west": "r12_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_8",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 8,
+      "name": "Het vogelpad — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_8",
+      "npc": "Thomas De Smet",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_4",
+        "zuid": "r12_3_12",
+        "oost": "r12_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Gisteren hebben we samen getraind. Vandaag doen we rustig aan. Wat ga je nu doen?",
+      "npc_description": "Thomas is slank gebouwd en heeft kort blond haar. Zijn wenkbrauwen zijn opvallend donker."
+    },
+    {
+      "id": "r12_3_9",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 9,
+      "name": "De bosrand — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_5",
+        "zuid": "r12_3_13",
+        "west": "r12_3_8",
+        "oost": "r12_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bosrand. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_10",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 10,
+      "name": "Het dierenpaadje — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_6",
+        "zuid": "r12_3_14",
+        "west": "r12_3_9",
+        "oost": "r12_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_11",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 11,
+      "name": "De splitsing — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_7",
+        "zuid": "r12_3_15",
+        "west": "r12_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_12",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 12,
+      "name": "De lichte helling — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_8",
+        "oost": "r12_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r12_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_13",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 13,
+      "name": "De bloemenstrook — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de pauze",
+          "en": "break"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_9",
+        "west": "r12_3_12",
+        "oost": "r12_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_14",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 14,
+      "name": "De informatiepaal — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_10",
+        "west": "r12_3_13",
+        "oost": "r12_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r12_3_15",
+      "area": 12,
+      "district": "d12_3",
+      "pos": 15,
+      "name": "Het uitzicht — Wandelen en lopen",
+      "level": "A2",
+      "theme": "Wandelen en lopen",
+      "grammar": "imperatief; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de stap",
+          "en": "step"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de adem",
+          "en": "breath"
+        },
+        {
+          "nl": "de conditie",
+          "en": "fitness"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        },
+        {
+          "nl": "de wandelschoen",
+          "en": "hiking shoe"
+        },
+        {
+          "nl": "de pauze",
+          "en": "break"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_r12_3_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Op het wandelpad loopt een kleine groep in een rustig tempo.",
+      "focus": [
+        {
+          "nl": "de route",
+          "en": "route"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "de helling",
+          "en": "slope"
+        }
+      ],
+      "exits": {
+        "noord": "r12_3_11",
+        "west": "r12_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r12_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r12_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

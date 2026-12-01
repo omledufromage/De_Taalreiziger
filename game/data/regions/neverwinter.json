@@ -1,0 +1,2472 @@
+{
+  "area": {
+    "id": 35,
+    "name": "Neverwinter",
+    "level": "A1",
+    "theme": "Handel en reizen",
+    "grammar": "vragen, vergelijken, prijzen",
+    "districts": [
+      "fd_neverwinter"
+    ],
+    "rooms": [
+      "fd_nw_stop",
+      "fd_nw_market",
+      "fd_nw_guild",
+      "fd_nw_ext00",
+      "fd_nw_ext01",
+      "fd_nw_ext02",
+      "fd_nw_ext03",
+      "fd_nw_ext04",
+      "fd_nw_ext05",
+      "fd_nw_ext06",
+      "fd_nw_ext07",
+      "fd_nw_ext08",
+      "fd_nw_ext09",
+      "fd_nw_loan_counter",
+      "fd_nw_loan_office",
+      "fd_nw_loan_workroom",
+      "fd_nw_works_office",
+      "fd_nw_board_store",
+      "fd_nw_joiners_bench",
+      "fd_nw_sorting_yard",
+      "fd_nw_works_terrace",
+      "fd_nw_rebuild_noticeboard",
+      "fd_nw_residents_desk",
+      "fd_nw_upper_path",
+      "crate_nw_desk",
+      "crate_nw_storage",
+      "crate_nw_claims",
+      "everyday_nw_garden",
+      "everyday_nw_shelter",
+      "medium_passage_needs",
+      "medium_passage_needs_source",
+      "repair_record_desk",
+      "repair_record_walkway",
+      "repair_record_manager",
+      "repair_record_post",
+      "loan_nw_intake",
+      "loan_nw_list",
+      "loan_nw_audit",
+      "loan_nw_drafts",
+      "loan_nw_editor",
+      "loan_nw_display",
+      "loan_nw_exhibit_board",
+      "loan_nw_wrapup",
+      "loan_nw_return",
+      "loan_nw_mail",
+      "nw_lesson_welcome",
+      "nw_lesson_sign",
+      "nw_lesson_activity",
+      "nw_lesson_supplies",
+      "nw_lesson_reading_room",
+      "nw_lesson_update",
+      "nw_lesson_letters",
+      "nw_lesson_drawing_room",
+      "nw_lesson_guest",
+      "nw_lesson_policy",
+      "nw_lesson_board",
+      "nw_lesson_bench",
+      "fd_case_nw_bridge",
+      "fd_case_nw_shelter",
+      "fd_case_nw_start",
+      "fd_nw_water_point",
+      "fd_nw_high_stable",
+      "ordinary_neverwinter_garden_shed"
+    ],
+    "hub": "fd_nw_stop"
+  },
+  "districts": [
+    {
+      "id": "fd_neverwinter",
+      "area": 35,
+      "name": "Het handelsgebied",
+      "level": "A1",
+      "grammar": "vragen en prijzen",
+      "rooms": [
+        "fd_nw_stop",
+        "fd_nw_market",
+        "fd_nw_guild",
+        "fd_nw_ext00",
+        "fd_nw_ext01",
+        "fd_nw_ext02",
+        "fd_nw_ext03",
+        "fd_nw_ext04",
+        "fd_nw_ext05",
+        "fd_nw_ext06",
+        "fd_nw_ext07",
+        "fd_nw_ext08",
+        "fd_nw_ext09",
+        "fd_nw_loan_counter",
+        "fd_nw_loan_office",
+        "fd_nw_loan_workroom",
+        "fd_nw_works_office",
+        "fd_nw_board_store",
+        "fd_nw_joiners_bench",
+        "fd_nw_sorting_yard",
+        "fd_nw_works_terrace",
+        "fd_nw_rebuild_noticeboard",
+        "fd_nw_residents_desk",
+        "fd_nw_upper_path",
+        "crate_nw_desk",
+        "crate_nw_storage",
+        "crate_nw_claims",
+        "everyday_nw_garden",
+        "everyday_nw_shelter",
+        "medium_passage_needs",
+        "medium_passage_needs_source",
+        "repair_record_desk",
+        "repair_record_walkway",
+        "repair_record_manager",
+        "repair_record_post",
+        "loan_nw_intake",
+        "loan_nw_list",
+        "loan_nw_audit",
+        "loan_nw_drafts",
+        "loan_nw_editor",
+        "loan_nw_display",
+        "loan_nw_exhibit_board",
+        "loan_nw_wrapup",
+        "loan_nw_return",
+        "loan_nw_mail",
+        "nw_lesson_welcome",
+        "nw_lesson_sign",
+        "nw_lesson_activity",
+        "nw_lesson_supplies",
+        "nw_lesson_reading_room",
+        "nw_lesson_update",
+        "nw_lesson_letters",
+        "nw_lesson_drawing_room",
+        "nw_lesson_guest",
+        "nw_lesson_policy",
+        "nw_lesson_board",
+        "nw_lesson_bench",
+        "fd_case_nw_bridge",
+        "fd_case_nw_shelter",
+        "fd_case_nw_start",
+        "fd_nw_water_point",
+        "fd_nw_high_stable",
+        "ordinary_neverwinter_garden_shed"
+      ],
+      "hub": "fd_nw_stop"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_nw_stop",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 0,
+      "name": "De noordelijke halte",
+      "level": "A2",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_nw_stop",
+      "npc": "Koetsier Daan",
+      "intro": "Een karavaan komt aan in Neverwinter. Tussen de oude stadspoort en een pas gemetselde muur wacht koetsier Daan. Op het bord staan de prijzen voor de terugreis naar Waterdeep.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "oost": "fd_nw_market",
+        "hoge weg naar leilon": "walk_hoge_nw_edge",
+        "hoge weg naar luskan": "walk_north_wind"
+      },
+      "quests": [],
+      "dialogue": "De terugreis naar Waterdeep duurt met de gewone karavaan twee dagen.",
+      "feature": null,
+      "npc_description": "Daan heeft rossig haar en een leren vest met veel zakken. Terwijl hij de paarden verzorgt, legt hij een deken over de bank van zijn wagen.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Daan",
+      "npc_manner": "druk",
+      "walk_minutes": {
+        "hoge weg naar leilon": 105,
+        "hoge weg naar luskan": 40
+      }
+    },
+    {
+      "id": "fd_nw_market",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 0,
+      "name": "De noordelijke markt",
+      "level": "A1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_nw_market",
+      "npc": "Handelaar Noor",
+      "intro": "Op deze markt kun je voedsel en een rugzak kopen. Een handelaar noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_stop",
+        "oost": "fd_nw_guild",
+        "zuid": "loan_nw_intake"
+      },
+      "quests": [],
+      "dialogue": "Welkom! We hebben brood, appels, drinkwater en rugzakken. Wat heb je nodig?",
+      "feature": null,
+      "npc_description": "Noor draagt een donkerblauwe jas en een smalle zilveren ring. Ze zet de prijzen op een krijtbord en helpt een klant met het inpakken van brood.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Noor",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_nw_guild",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 0,
+      "name": "De noordelijke werkpost",
+      "level": "A2",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_nw_guild",
+      "npc": "Bibliothecaris Fien",
+      "intro": "Een medewerker helpt koeriers en bezoekers. Je kunt korte betaalde opdrachten uitvoeren door instructies goed te lezen.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_market",
+        "onderzoek overstroming": "fd_case_nw_start",
+        "zuid": "fd_nw_ext00"
+      },
+      "quests": [],
+      "dialogue": "Ik zoek iemand die brieven kan lezen en de juiste informatie kan doorgeven.",
+      "feature": null,
+      "npc_description": "Fien is een oudere vrouw met ronde glazen en een donker vest. Ze legt brieven en rekeningen op volgorde en onderstreept belangrijke datums met een potlood.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Fien",
+      "npc_manner": "formeel"
+    },
+    {
+      "id": "fd_case_nw_bridge",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2214,
+      "name": "De beschadigde brug",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_nw_bridge",
+      "npc": "Brugwachter Tessa",
+      "intro": "Het water staat hoog onder de brug. Een veiligheidsbericht is aan het hek bevestigd.",
+      "focus": [],
+      "exits": {
+        "terug naar het coördinatiepunt voor noodhulp": "fd_case_nw_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "feature": null,
+      "npc_description": "Tessa draagt een felgekleurde mantel en houdt een afsluitlint vast. Ze vraagt iedereen afstand te houden."
+    },
+    {
+      "id": "fd_case_nw_shelter",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2215,
+      "name": "Het tijdelijke opvangpunt",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_nw_shelter",
+      "npc": "Vrijwilliger Jens",
+      "intro": "In de zaal staan veldbedden en kannen drinkwater. Bij de ingang hangt een lijst met dringende hulpvragen.",
+      "focus": [],
+      "exits": {
+        "terug naar het coördinatiepunt voor noodhulp": "fd_case_nw_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "feature": null,
+      "npc_description": "Jens draagt droge dekens en een lijst met namen. Hij helpt bezoekers rustig naar de juiste tafel."
+    },
+    {
+      "id": "fd_case_nw_start",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2219,
+      "name": "Het coördinatiepunt voor noodhulp",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_nw_start",
+      "npc": "Coördinator Evi",
+      "intro": "Kaarten en veiligheidsberichten liggen op een lange tafel. Na de storm moeten de hulpverleners veilige routes en dringende behoeften bepalen.",
+      "focus": [],
+      "exits": {
+        "spoor overstroming 1": "fd_case_nw_bridge",
+        "spoor overstroming 2": "fd_case_nw_shelter",
+        "terug naar de noordelijke werkpost": "fd_nw_guild"
+      },
+      "quests": [],
+      "dialogue": "Vertel wat je uit de bronnen kunt afleiden. Controleer alle gegevens vóór je een conclusie trekt.",
+      "feature": null,
+      "npc_description": "Evi heeft natte laarzen en een stevige regenmantel. Ze leest de actuele meldingen voordat ze vrijwilligers opdrachten geeft."
+    },
+    {
+      "id": "fd_nw_ext00",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 200,
+      "name": "Het herstelde stadsplein",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext00",
+      "npc": "",
+      "intro": "Op het plein staan tijdelijke banken tussen nieuwe stenen. Een mededeling laat zien welke herstellingen klaar zijn en waar bezoekers nog voorzichtig moeten lopen. Aan het hek hangt het bericht van Neverember met een korte toelichting.",
+      "focus": [
+        {
+          "nl": "het herstelbericht",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_nw_guild",
+        "oost": "fd_nw_ext01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_ext01",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 201,
+      "name": "De doorgang langs de rivier",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext01",
+      "npc": "Schipper Rein",
+      "intro": "Aan het eind van de doorgang loopt een helling naar een aanlegsteiger bij de riviermonding. Op de leuning staat de terugvaart naar Waterdeep aangegeven.",
+      "focus": [
+        {
+          "nl": "het veiligheidsplan",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext00",
+        "oost": "fd_nw_ext02"
+      },
+      "quests": [],
+      "dialogue": "De volgende boot gaat pas weg als we de touwen losmaken. Vraag gerust naar de kust of de reizigers.",
+      "feature": null,
+      "npc_ancestry": "dwerg",
+      "npc_description": "Rein is een dwerg die al jaren langs de kust vaart. Aan de rand van de steiger rolt hij een nat touw op."
+    },
+    {
+      "id": "fd_nw_ext02",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 202,
+      "name": "De straat van de bakker",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext02",
+      "npc": "",
+      "intro": "De bakker hangt een duidelijke prijslijst aan het raam. Voor grote bestellingen vraagt hij klanten om uiterlijk de avond ervoor te bellen of langs te komen.",
+      "focus": [
+        {
+          "nl": "de prijslijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext01",
+        "oost": "fd_nw_ext03",
+        "noord": "fd_nw_high_stable"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_ext03",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 203,
+      "name": "De wijkvergadering",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "het lek",
+          "en": "leak"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext03",
+      "npc": "Voorzitter Sofie",
+      "intro": "Sofie zit aan het uiteinde van de tafel. Ze draait de vergaderagenda naar je toe en wijst op de melding van een lek bij Noor. Boven op de agenda staat een extra punt over de heropening.",
+      "focus": [
+        {
+          "nl": "de vergaderagenda",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext02",
+        "oost": "fd_nw_ext04",
+        "zuid": "fd_nw_works_office"
+      },
+      "quests": [],
+      "dialogue": "We zoeken een afspraak die past voor Noor en de herstelploeg. Kijk ook welke weg die dag open is.",
+      "feature": null,
+      "npc_description": "Aan Sofies mouw hangt een draadje van haar groene trui. Ze zet een streepje naast elke melding die de wijkraad nog moet behandelen."
+    },
+    {
+      "id": "fd_nw_ext04",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 204,
+      "name": "Het materiaaldepot",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext04",
+      "npc": "Depotbeheerder Ilyas",
+      "intro": "Onder het afdak van het depot liggen planken op maat. Eén laadplaats is vrijgehouden voor de volgende herstelploeg.",
+      "focus": [
+        {
+          "nl": "de leenkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext03",
+        "oost": "fd_nw_ext05",
+        "noord": "fd_nw_loan_counter",
+        "zuid": "crate_nw_desk"
+      },
+      "quests": [],
+      "dialogue": "Heb je het bericht uit Waterdeep? Meld je met quest inleveren.",
+      "feature": null,
+      "npc_description": "Ilyas draagt een jas met zaagsel op de zakken. Hij noteert welke ladingen eerst moeten vertrekken."
+    },
+    {
+      "id": "fd_nw_ext05",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 205,
+      "name": "De kleine stadsbibliotheek",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext05",
+      "npc": "",
+      "intro": "Twee bezoekers vergelijken een reisgids en een boek met korte verhalen. Een bibliothecaris vraagt welk niveau ze prettig vinden om zelfstandig te lezen. Bij de uitgang hangt het startbord met de namen van de begeleiders van de buurtles. Op een rek bij de uitleenbalie ligt de openbare richtlijn voor oude adressen.",
+      "focus": [
+        {
+          "nl": "de boekenlijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext04",
+        "oost": "fd_nw_ext06",
+        "noord": "nw_lesson_welcome",
+        "zuid": "nw_lesson_board"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_ext06",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 206,
+      "name": "De tuin van de rivierwijk",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext06",
+      "npc": "",
+      "intro": "Tussen stenen muurtjes staan nieuwe planten in bakken. Op het bord staat dat bezoekers de bloemen voorlopig moeten laten staan. Aan de westkant staat een tuinhok met een klein afdak. Typ ga tuinhok.",
+      "focus": [
+        {
+          "nl": "het tuinbord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext05",
+        "oost": "fd_nw_ext07",
+        "noord": "everyday_nw_garden",
+        "zuid": "fd_nw_water_point",
+        "tuinhok": "ordinary_neverwinter_garden_shed"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_ext07",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 207,
+      "name": "De markt voor herstellingen",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de werktijd",
+          "en": "working time"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext07",
+      "npc": "Aannemer Mira",
+      "intro": "Links van de ingang staat Mira naast een bank met buizen en dichtingstape. Ze schuift een offerte over de werkbank en vraagt of de ploeg vandaag of morgen moet komen.",
+      "focus": [
+        {
+          "nl": "de offerte",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext06",
+        "oost": "fd_nw_ext08",
+        "zuid": "fd_nw_works_terrace",
+        "noord": "medium_passage_needs"
+      },
+      "quests": [],
+      "dialogue": "Een noodherstelling kan vandaag. Voor de definitieve herstelling heb ik morgenvroeg tijd. Vraag me naar de herstellingen.",
+      "feature": null,
+      "npc_description": "Mira draagt een werkbroek met grijze kniestukken. Ze houdt met één hand een rol tape tegen terwijl ze met de andere de uren op de offerte aanduidt."
+    },
+    {
+      "id": "fd_nw_ext08",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 208,
+      "name": "Het loket voor tijdelijke huisvesting",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de gang",
+          "en": "hallway"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext08",
+      "npc": "Bewoner Noor",
+      "intro": "Noor staat aan het loket met een ingevuld aanvraagformulier. Met haar vinger houdt ze de plaats vrij waar het uur van de afspraak moet komen. Noor heeft ook een bon en een aantekening met haar oude adres bij zich.",
+      "focus": [
+        {
+          "nl": "het aanvraagformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext07",
+        "oost": "fd_nw_ext09",
+        "zuid": "loan_nw_mail"
+      },
+      "quests": [],
+      "dialogue": "Ik heb een lek in de gang. Vraag me wanneer ik thuis ben of bevestig het uur van de afspraak.",
+      "feature": null,
+      "npc_description": "Noor heeft haar mouwen opgerold. Ze vouwt haar formulier dubbel tot ze opnieuw gevraagd wordt wanneer ze thuis is."
+    },
+    {
+      "id": "fd_nw_ext09",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 209,
+      "name": "De rustige brugwachterspost",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de omleiding",
+          "en": "detour"
+        },
+        {
+          "nl": "de voetbrug",
+          "en": "footbridge"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_nw_ext09",
+      "npc": "",
+      "intro": "Door het raam zie je een hek op de voetbrug. Aan de deur hangt een brugrichtlijn met twee aanwijzingen, één voor vandaag en één voor morgen.",
+      "focus": [
+        {
+          "nl": "de brugrichtlijn",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_nw_ext08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_loan_counter",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 210,
+      "name": "De uitleenbalie bij het materiaaldepot",
+      "level": "A1",
+      "theme": "Heropbouw en gedeeld gereedschap",
+      "grammar": "Vraag om de juiste hamer",
+      "words": [
+        {
+          "nl": "de hamer",
+          "en": "hammer"
+        },
+        {
+          "nl": "de leenlijst",
+          "en": "loan list"
+        }
+      ],
+      "verb": {
+        "base": "lenen",
+        "present": "leen",
+        "past": "leende",
+        "participle": "geleend"
+      },
+      "item": "item_fd_nw_loan_counter",
+      "npc": "Uitleenmedewerker Elin",
+      "intro": "Op een lage plank staan hamers met houten handvatten. Naast de plank hangt de leenlijst.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_nw_ext04",
+        "oost": "fd_nw_loan_office"
+      },
+      "quests": [],
+      "dialogue": "Typ quest lijst voor de opdracht in deze ruimte. Typ quest reeks voor het overzicht.",
+      "feature": null,
+      "npc_description": "Elin zet een leihamer recht naast het bijbehorende nummer."
+    },
+    {
+      "id": "fd_nw_loan_office",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 211,
+      "name": "Het uitleenkantoor",
+      "level": "A2",
+      "theme": "Heropbouw en gedeeld gereedschap",
+      "grammar": "Kies een tijd waarop je de hamer kunt terugbrengen",
+      "words": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de openingsuren",
+          "en": "opening hours"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_fd_nw_loan_office",
+      "npc": "Planner Joris",
+      "intro": "De twee tijdvakken staan op een bord bij het loket. Achter Joris ligt een kast voor gereedschap dat teruggebracht is.",
+      "focus": [],
+      "exits": {
+        "west": "fd_nw_loan_counter",
+        "noord": "fd_nw_loan_workroom"
+      },
+      "quests": [],
+      "dialogue": "Typ quest lijst voor de opdracht in deze ruimte. Typ quest reeks voor het overzicht.",
+      "feature": null,
+      "npc_description": "Joris schrijft met kleine cijfers om ruimte voor late afspraken over te houden."
+    },
+    {
+      "id": "fd_nw_loan_workroom",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 212,
+      "name": "De werkzaal van de buurt",
+      "level": "B1",
+      "theme": "Heropbouw en gedeeld gereedschap",
+      "grammar": "Typ quest antwoord <a/b> <reden waarom de andere bank dichtblijft>",
+      "words": [
+        {
+          "nl": "de werkbank",
+          "en": "workbench"
+        },
+        {
+          "nl": "het controlerapport",
+          "en": "inspection report"
+        }
+      ],
+      "verb": {
+        "base": "wiebelen",
+        "present": "wiebel",
+        "past": "wiebelde",
+        "participle": "gewiebeld"
+      },
+      "item": "item_fd_nw_loan_workroom",
+      "npc": "Werkplaatsbeheerder Aïda",
+      "intro": "De werkbanken staan aan weerszijden van een brede doorgang. Aan werkbank A hangt een briefje met het nummer van de controle.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_nw_loan_office"
+      },
+      "quests": [],
+      "dialogue": "Typ quest lijst voor de opdracht in deze ruimte. Typ quest reeks voor het overzicht.",
+      "feature": null,
+      "npc_description": "Aïda draagt een leren schort. Ze stopt haar aantekeningen in een vak naast de deur."
+    },
+    {
+      "id": "fd_nw_works_office",
+      "name": "Het werfkantoor",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 250,
+      "level": "B1",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "de werkbon",
+          "en": "work order"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_works_office",
+      "npc": "Werfleider Ine",
+      "intro": "Ine houdt het papier vlak met een steen. Op de hoek van de tafel ligt een potlood. Het raam kijkt uit op de straat waar de ploeg wacht. Ine houdt het afgewerkte werkbriefje apart om vragen over de keuring te beantwoorden.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_nw_ext03",
+        "oost": "fd_nw_board_store"
+      },
+      "quests": [],
+      "dialogue": "Lees de voorraadkaart ten oosten van hier, de bewonersbrief en het werkrooster. Daarna kunnen we een klus inplannen.",
+      "feature": null,
+      "npc_description": "Ine draagt een grijze jas met een leren lap op de elleboog. Ze zet drie korte streepjes naast de voorraadregel."
+    },
+    {
+      "id": "fd_nw_board_store",
+      "name": "De plankenberging",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 251,
+      "level": "A2",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "de voorraadkaart",
+          "en": "stock sheet"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_board_store",
+      "npc": "",
+      "intro": "Drie droge planken liggen hoog in het rek. Onder het raam staan natte planken recht tegen de muur. Aan een spijker hangt de voorraadkaart.",
+      "focus": [],
+      "exits": {
+        "west": "fd_nw_works_office",
+        "oost": "fd_nw_joiners_bench"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_joiners_bench",
+      "name": "De bank van de schrijnwerker",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 252,
+      "level": "A2",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "het merkteken",
+          "en": "mark"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_joiners_bench",
+      "npc": "Schrijnwerker Mare",
+      "intro": "Mare houdt een houten lat met haar duim tegen de werkbank. Het uiteinde met de witte streep steekt over de rand. Het andere uiteinde is donker van de regen. In het hek zit een smalle voetgangerspoort naar het bewonersloket.",
+      "focus": [],
+      "exits": {
+        "west": "fd_nw_board_store",
+        "oost": "fd_nw_sorting_yard",
+        "zuid": "fd_nw_rebuild_noticeboard",
+        "door de bewonerspoort": "fd_nw_residents_desk"
+      },
+      "quests": [],
+      "dialogue": "Kijk naar het witte merkteken. Daarmee houden we de planken uit elkaar. Wil je weten wat de kleine poort nodig heeft? Vraag naar de herstelbon. Wil je weten hoe je droog bij het werkterras komt? Vraag me naar de storm.",
+      "feature": null,
+      "npc_description": "Mare is een mens uit Neverwinter. Houtstof blijft tussen de lijnen van haar handen zitten. Ze duwt de planken met de witte kant naar je toe.",
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "fd_nw_sorting_yard",
+      "name": "De sorteerplaats",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 253,
+      "level": "A1",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "de pijl",
+          "en": "arrow"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_sorting_yard",
+      "npc": "",
+      "intro": "Op de grond liggen twee houten pijlen. Een lege kar staat bij de grootste pijl. Je hoort stemmen bij het loket.",
+      "focus": [],
+      "exits": {
+        "west": "fd_nw_joiners_bench",
+        "oost": "fd_nw_works_terrace",
+        "zuid": "fd_nw_residents_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_works_terrace",
+      "name": "Het werkterras",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 254,
+      "level": "B1",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "het werkrooster",
+          "en": "work schedule"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_works_terrace",
+      "npc": "Buurtwerker Tessel",
+      "intro": "Tessel heeft droge dekens klaargelegd in de werkruimte. De deur staat op een kier. Op het terras hangt het rooster onder glas, met plaats voor één taak vandaag en een levering morgen. Het keuringsbericht voor de nieuwe woningen hangt vlak eronder.",
+      "focus": [],
+      "exits": {
+        "west": "fd_nw_sorting_yard",
+        "noord": "fd_nw_ext07",
+        "zuid": "fd_nw_upper_path"
+      },
+      "quests": [],
+      "dialogue": "De werkruimte is droog. Kun je helpen om de kinderen hier te krijgen?",
+      "feature": null,
+      "npc_description": "Tessel is een halfling uit de rivierwijk. Ze zet twee bekers naast de droge dekens en let op wie er door de regen aankomt.",
+      "npc_ancestry": "halfling"
+    },
+    {
+      "id": "fd_nw_rebuild_noticeboard",
+      "name": "Het prikbord van de werf",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 255,
+      "level": "B1",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "het voorbeeldbriefje",
+          "en": "sample notice"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_rebuild_noticeboard",
+      "npc": "",
+      "intro": "In het onderste vak van het prikbord ligt een oud briefje. Twee punaises houden een leeg blad boven het briefje vast. Bij de rand van het bord hangen de vragen van bewoners die op nieuws over hun woning wachten.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_nw_joiners_bench",
+        "oost": "fd_nw_residents_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_nw_residents_desk",
+      "name": "Het bewonersloket bij de werf",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 256,
+      "level": "B1",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "de bewonersbrief",
+          "en": "residents’ letter"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_residents_desk",
+      "npc": "Medewerker Liese",
+      "intro": "Twee lage stoelen staan onder het raam, naast een bakje voor bewonersbrieven. Liese bewaart de afspraken apart van haar vergaderblad. De kleine bewonerspoort zit vlak naast het loket.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_nw_sorting_yard",
+        "west": "fd_nw_rebuild_noticeboard",
+        "oost": "fd_nw_upper_path",
+        "zuid": "repair_record_desk",
+        "door de bewonerspoort": "fd_nw_joiners_bench"
+      },
+      "quests": [],
+      "dialogue": "Lees wat de bewoners van de twee klussen vragen. De brief ligt hier voor je.",
+      "feature": null,
+      "npc_description": "Liese trekt de gordijnrand opzij om beter te kunnen lezen. Met haar vlakke hand houdt ze de brief op zijn plaats."
+    },
+    {
+      "id": "fd_nw_upper_path",
+      "name": "Het open achterpad langs de werf",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 257,
+      "level": "A2",
+      "theme": "Herstellingen in de rivierwijk",
+      "grammar": "prioriteit uitleggen en plannen",
+      "words": [
+        {
+          "nl": "het richtingsbord",
+          "en": "direction sign"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_fd_nw_upper_path",
+      "npc": "Mara Veld",
+      "intro": "Het achterpad ligt boven de natte werf. Dat zie je aan de donkere lijn op de stenen onder je voeten. Het pad buigt om een muur van ruwe steen en is breed genoeg voor twee mensen naast elkaar. Tegen de muur staat een lage bank uit de wind.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_nw_works_terrace",
+        "west": "fd_nw_residents_desk"
+      },
+      "quests": [],
+      "dialogue": "Het pad is breed genoeg om naast elkaar te lopen. Als je Tessel helpt, vraag me dan naar de kinderen.",
+      "feature": null,
+      "npc_description": "Mara is een vrouw uit Sundabar. Ze woont nu in Neverwinter. Ze wrijft de regendruppels van haar mouw en houdt haar tas dicht tegen zich aan.",
+      "npc_ancestry": "mens",
+      "npc_aliases": [
+        "Mara",
+        "Mara Veld"
+      ]
+    },
+    {
+      "id": "crate_nw_desk",
+      "name": "Het ontvangstloket van het depot",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 24,
+      "level": "B2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "het ontvangstboek",
+          "en": "receipt ledger"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_nw_desk",
+      "npc": "Depotbediende Amina",
+      "npc_description": "Amina heeft haar mouwen opgerold. Ze legt haar pen neer voordat ze het zware ontvangstboek naar je toe schuift.",
+      "dialogue": "Vergelijk het boek met het rapport in vak C. De aanvragen liggen in de wachtkamer.",
+      "intro": "Achter de toonbank verdwijnt een gang tussen de rekken. Het ontvangstboek ligt naast een lege klem voor het eindbericht.",
+      "exits": {
+        "noord": "fd_nw_ext04",
+        "oost": "crate_nw_storage",
+        "zuid": "crate_nw_claims"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_nw_storage",
+      "name": "Vak C tussen de depotrekken",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 25,
+      "level": "B2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "het depotrapport",
+          "en": "depot report"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_nw_storage",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een zware gesloten kist staat op een lage pallet. Het blauwe zegel is vanaf het pad te zien. Het depotrapport hangt aan de zijkant van het rek.",
+      "exits": {
+        "west": "crate_nw_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_nw_claims",
+      "name": "De wachtkamer bij het depot",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 26,
+      "level": "B2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "de aanvraag",
+          "en": "collection application"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_nw_claims",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee bezoekers wachten aan tegenovergestelde kanten van de tafel. Op de tafel ligt het blad waarop de bediende beide aanvragen bijhoudt.",
+      "exits": {
+        "noord": "crate_nw_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_nw_garden",
+      "name": "Het tuinloket langs de rivier",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 27,
+      "level": "A2",
+      "theme": "Een tas aan de verkeerde bank",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het terugbrengbriefje",
+          "en": "return note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_nw_garden",
+      "npc": "Naima",
+      "npc_description": "Naima is een halfelf. Ze tekent de volgorde van de banken met haar vinger op de toonbank. Bij de laatste bank houdt ze even stil.",
+      "dialogue": "Ik kan vertellen waar ik mijn tas heb gezet. Vraag me over de tas.",
+      "intro": "Twee banken staan langs hetzelfde pad, met genoeg ruimte ertussen voor een derde. Naima wacht bij het loket.",
+      "exits": {
+        "zuid": "fd_nw_ext06",
+        "oost": "everyday_nw_shelter"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "halfelf"
+    },
+    {
+      "id": "everyday_nw_shelter",
+      "name": "Het afdak tussen de tuinbanken",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 28,
+      "level": "A2",
+      "theme": "Een tas aan de verkeerde bank",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het bezoekersbriefje",
+          "en": "visitor note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_nw_shelter",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder het afdak zit een kort briefje tussen twee latjes. Aan de andere kant is nog plaats voor een tas.",
+      "exits": {
+        "west": "everyday_nw_garden"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_needs",
+      "name": "Het bewonersloket bij de herstelmarkt",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 29,
+      "level": "A2",
+      "theme": "Wie heeft vandaag doorgang nodig?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het bewonersverzoek",
+          "en": "resident request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_needs",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een metalen klem houdt een bewonersverzoek op een plank. Ernaast kan iemand een boodschappenkarretje neerzetten.",
+      "exits": {
+        "zuid": "fd_nw_ext07",
+        "oost": "medium_passage_needs_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_passage_needs_source",
+      "name": "De hoek met leverbriefjes",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 30,
+      "level": "A2",
+      "theme": "Wie heeft vandaag doorgang nodig?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de leverafspraak",
+          "en": "delivery appointment"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_passage_needs_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In deze hoek hangen leverbriefjes aan nagels. Eén briefje heeft de datum van morgen.",
+      "exits": {
+        "west": "medium_passage_needs"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "repair_record_desk",
+      "name": "Het loket voor meldingen",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2220,
+      "level": "A2",
+      "theme": "Meldingen over de binnenplaats",
+      "grammar": "status onderscheiden en een vervolgactie vragen",
+      "words": [
+        {
+          "nl": "het dossierblad",
+          "en": "case sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_repair_record_desk",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Door het loketraam komt de geur van nat hout naar binnen. Het dossierblad is opengevouwen. Naast de lege enveloppen ligt een statuskaart die de beheerder kan bijwerken.",
+      "exits": {
+        "noord": "fd_nw_residents_desk",
+        "zuid": "repair_record_walkway",
+        "oost": "repair_record_manager"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "repair_record_walkway",
+      "name": "De rand van de binnenplaats",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2221,
+      "level": "A2",
+      "theme": "Meldingen over de binnenplaats",
+      "grammar": "status onderscheiden en een vervolgactie vragen",
+      "words": [
+        {
+          "nl": "het controlebriefje",
+          "en": "inspection note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_repair_record_walkway",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een lage bank houdt voetgangers weg van een losse plank. Op de rugleuning zit een controlebriefje. Aan de oostkant van de binnenplaats loopt een pad langs de muur.",
+      "exits": {
+        "noord": "repair_record_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "repair_record_manager",
+      "name": "De beheerderskamer bij de binnenplaats",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2222,
+      "level": "B1",
+      "theme": "Meldingen over de binnenplaats",
+      "grammar": "status onderscheiden en een vervolgactie vragen",
+      "words": [
+        {
+          "nl": "de verzendkaart",
+          "en": "dispatch card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_repair_record_manager",
+      "npc": "Beheerder Els",
+      "npc_description": "Els hangt haar sleutelbos aan een haak onder het raam. Ze vouwt de leesbril dicht wanneer je binnenkomt.",
+      "dialogue": "Vraag me wie de sleutel heeft. De instructies voor het wijkbord staan in het werkrooster in de postnis.",
+      "intro": "Door het lage raam ziet Els wie de binnenplaats op loopt. Aan haar muur hangt het wijkbord. Op de tafel liggen de verzendkaart en een map voor de opdrachtbrief.",
+      "exits": {
+        "west": "repair_record_desk",
+        "zuid": "repair_record_post"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "repair_record_post",
+      "name": "De postnis bij de beheerder",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2223,
+      "level": "B1",
+      "theme": "Meldingen over de binnenplaats",
+      "grammar": "status onderscheiden en een vervolgactie vragen",
+      "words": [
+        {
+          "nl": "het werkrooster",
+          "en": "work schedule"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_repair_record_post",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de nis staat een houten rek. Op de onderste plank ligt het werkrooster. Bovenaan hangen touwtjes om de brieven per adres samen te binden.",
+      "exits": {
+        "noord": "repair_record_manager"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_intake",
+      "name": "Het tentoonstellingsloket bij de markt",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2279,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een verzoek om toestemming formuleren",
+      "words": [
+        {
+          "nl": "de aanvraagstrook",
+          "en": "request slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_intake",
+      "npc": "Jonas",
+      "npc_description": "Jonas houdt een rol linnen tussen zijn arm en zijn vest.",
+      "dialogue": "Vraag me over de tentoonstelling. We zoeken iets dat laat zien hoe het patroon is gemaakt.",
+      "intro": "Een lege vitrine staat langs de muur. Jonas telt de haken aan de achterwand voordat hij de lijsttafel in de zuidelijke kamer opzoekt.",
+      "exits": {
+        "noord": "fd_nw_market",
+        "zuid": "loan_nw_list",
+        "oost": "loan_nw_audit"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_list",
+      "name": "De lijsttafel van het buurtatelier",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2280,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "bruikleen onderscheiden van een schenking",
+      "words": [
+        {
+          "nl": "het linnen doek",
+          "en": "linen cloth"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_list",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Drie houten handvatten liggen op een linnen doek. Op het doek is een lege rechthoek getekend voor het werkblad. De stuklijst hangt tijdens de voorbereiding op de markt.",
+      "exits": {
+        "noord": "loan_nw_intake"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_audit",
+      "name": "De registerkamer van de tentoonstelling",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2288,
+      "level": "B2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "het effect van een verkeerde registeraanduiding verklaren",
+      "words": [
+        {
+          "nl": "het ontwerpregister",
+          "en": "draft register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_audit",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het register is opengelegd op een schuin blad. Iemand heeft een regel in haast tussen de andere geschreven. Aan de noordkant staat een kleinere tafel voor correcties.",
+      "exits": {
+        "west": "loan_nw_intake",
+        "noord": "loan_nw_drafts",
+        "oost": "loan_nw_editor"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_drafts",
+      "name": "De correctietafel naast het register",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2289,
+      "level": "B2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "het verschil tussen eigendom en toestemming benoemen",
+      "words": [
+        {
+          "nl": "de potloodstreep",
+          "en": "pencil mark"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_drafts",
+      "npc": "Saskia",
+      "npc_description": "Saskia heeft donkere krullen en een dun touwtje rond haar potlood.",
+      "dialogue": "Vraag me over het onderscheid. Toestemming en eigendom zijn verschillende zaken.",
+      "intro": "Saskia houdt een kopie van het register tegen het licht. Naast een potloodstreep ligt een papier waarop alleen het woord werkblad staat.",
+      "exits": {
+        "zuid": "loan_nw_audit"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_editor",
+      "name": "De bijschriftredactie van het buurtatelier",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2290,
+      "level": "C1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "doelpubliek en reikwijdte van een tekst bijeenbrengen",
+      "words": [
+        {
+          "nl": "het toestemmingsafschrift",
+          "en": "permission copy"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_editor",
+      "npc": "Nora",
+      "npc_description": "Nora houdt een stukje karton op armlengte om de grootte van de letters te schatten.",
+      "dialogue": "Lees de toestemming voordat we het kaartje voor bezoekers afmaken.",
+      "intro": "Op de schrijftafel staat een houder voor een smal bijschrift. Achter de noordelijke deur valt licht op het vlak van de vitrine. Ten oosten is de gang naar de afsluitbalie.",
+      "exits": {
+        "west": "loan_nw_audit",
+        "noord": "loan_nw_display",
+        "oost": "loan_nw_wrapup"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_display",
+      "name": "De zaal met de vitrine en de werktafel",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2291,
+      "level": "B2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "gebruik en naamsvermelding uit een richtlijn afleiden",
+      "words": [
+        {
+          "nl": "de zaalrichtlijn",
+          "en": "exhibition guideline"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_display",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De linkerwand is leeg boven de werktafel. Aan de andere kant staat de vitrine. Tussen beide plekken hangt een kaart met aanwijzingen voor het bijschrift.",
+      "exits": {
+        "zuid": "loan_nw_editor",
+        "oost": "loan_nw_exhibit_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_exhibit_board",
+      "name": "Het tentoonstellingsbord aan het einde van de zaal",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2292,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een handige korte publieke instructie lezen",
+      "words": [
+        {
+          "nl": "het tentoonstellingsbord",
+          "en": "exhibition board"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_exhibit_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee hoeken van het bord zijn bedekt met geel papier. De rechterklem kan omhoog zonder dat de houder beweegt. Via de zuidelijke deur kom je bij de afsluitbalie.",
+      "exits": {
+        "west": "loan_nw_display",
+        "zuid": "loan_nw_wrapup"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_wrapup",
+      "name": "De afsluitbalie in de tentoonstellingsgang",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2293,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een bestemming en tijd opnemen in een overdracht",
+      "words": [
+        {
+          "nl": "de afsluitkaart",
+          "en": "closing slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_wrapup",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op het blad van de balie zit een ondiepe groef voor kaartjes. Onder het blad staat een mand voor verpakkingen die naar de afhaalnis mogen.",
+      "exits": {
+        "west": "loan_nw_editor",
+        "noord": "loan_nw_exhibit_board",
+        "zuid": "loan_nw_return",
+        "oost": "loan_nw_mail"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_return",
+      "name": "De afhaalnis voor de ochtendbode",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2294,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "terugbezorgen onderscheiden van achterlaten",
+      "words": [
+        {
+          "nl": "de bodeafspraak",
+          "en": "courier instructions"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_return",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan een haak naast het lege rek hangt een kaart voor de volgende ochtend. Op de grond is plaats gemaakt voor één verpakking zodat de doorgang vrij blijft.",
+      "exits": {
+        "noord": "loan_nw_wrapup"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_nw_mail",
+      "name": "De bodelijst bij de zijgang van het atelier",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2295,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "de bestemming op een afhaallijst lezen",
+      "words": [
+        {
+          "nl": "de bodelijst",
+          "en": "courier pickup list"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_nw_mail",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een lijst hangt naast de deur naar de noordelijke straat. De laatste regel heeft ruimte voor een bestemming. Aan de andere kant van de wand wordt aan de afsluitbalie gewerkt.",
+      "exits": {
+        "west": "loan_nw_wrapup",
+        "noord": "fd_nw_ext08"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_welcome",
+      "name": "Het onthaal voor buurtlessen",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2334,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een naam en plaats begrijpen",
+      "words": [
+        {
+          "nl": "de welkomstkaart",
+          "en": "welcome card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_welcome",
+      "npc": "Mila",
+      "npc_description": "Mila draagt een blauwe mantel en heeft een opgevouwen blad in haar zak.",
+      "dialogue": "Dag! Vraag me over mijn eerste les. Ik zoek Lotte.",
+      "intro": "Mila staat bij de tafel. Ze kijkt naar het bord in het noorden. In het westen zie je een tafel met boeken.",
+      "exits": {
+        "zuid": "fd_nw_ext05",
+        "noord": "nw_lesson_sign",
+        "west": "nw_lesson_activity"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_sign",
+      "name": "De hoek met het wachtbankbord",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2335,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een plaats met bij aangeven",
+      "words": [
+        {
+          "nl": "het wachtbankbord",
+          "en": "waiting-bench sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_sign",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Er staat een bank. Een klein bord geeft aan dat je hier mag wachten. Ga naar de bibliotheek voor de namen van de begeleiders.",
+      "exits": {
+        "zuid": "nw_lesson_welcome"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_activity",
+      "name": "De keuzetafel voor buurtlessen",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2336,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een voorkeur met graag uitdrukken",
+      "words": [
+        {
+          "nl": "het inschrijfbriefje",
+          "en": "registration slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_activity",
+      "npc": "Lotte",
+      "npc_description": "Lotte draagt een gele doek om haar hals en heeft een klein potlood achter haar oor.",
+      "dialogue": "Vraag me over de les. Je kunt hier lezen of tekenen.",
+      "intro": "Lotte staat naast de tafel. Links ligt een boek. Rechts ligt een potlood. De kast staat in het westen.",
+      "exits": {
+        "oost": "nw_lesson_welcome",
+        "west": "nw_lesson_supplies",
+        "zuid": "nw_lesson_update"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_supplies",
+      "name": "De kast met spullen voor de les",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2337,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een voorwerp bij een activiteit noemen",
+      "words": [
+        {
+          "nl": "de activiteitenkaart",
+          "en": "activity card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_supplies",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de kast liggen boeken en potloden. Eén plank is leeg. De leeszaal ligt ten noorden van de kast.",
+      "exits": {
+        "oost": "nw_lesson_activity",
+        "noord": "nw_lesson_reading_room"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_reading_room",
+      "name": "De leeszaal van de buurtles",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2338,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een eenvoudige leesplek herkennen",
+      "words": [
+        {
+          "nl": "het leesboek",
+          "en": "reading book"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_reading_room",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de lage tafel ligt een open boek. De bladzijden zijn groot. Aan de zuidkant staat de deur naar de kast open.",
+      "exits": {
+        "zuid": "nw_lesson_supplies"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_update",
+      "name": "De berichttafel van de begeleiders",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2339,
+      "level": "A2",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een nieuw uur in plaats van een oud uur lezen",
+      "words": [
+        {
+          "nl": "het laatste briefje",
+          "en": "latest notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_update",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de tafel liggen briefjes met twee verschillende kleuren. Links is plaats voor de briefjes van de leesgroep. De begeleiders houden de plank aan de westkant vrij voor de leeswijzer.",
+      "exits": {
+        "noord": "nw_lesson_activity",
+        "west": "nw_lesson_letters",
+        "zuid": "nw_lesson_guest"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_letters",
+      "name": "De plank met de leeswijzer",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2340,
+      "level": "A2",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een verandering in tijd beperken tot de genoemde informatie",
+      "words": [
+        {
+          "nl": "de leeswijzer",
+          "en": "reading guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_letters",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een touw houdt de kaart recht langs de rand van de plank. Boven de tekst is een uur in grotere letters geschreven. De westelijke deur leidt naar het tekenatelier.",
+      "exits": {
+        "oost": "nw_lesson_update",
+        "west": "nw_lesson_drawing_room"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_drawing_room",
+      "name": "Het kleine tekenatelier van de buurtles",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2341,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "uitdrukken waarmee iemand tekent",
+      "words": [
+        {
+          "nl": "het tekenblad",
+          "en": "drawing paper"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_drawing_room",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een potlood ligt op het blad. Op de tafel staat een beker met nog drie potloden. Door de deur in het oosten ga je terug.",
+      "exits": {
+        "oost": "nw_lesson_letters"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_guest",
+      "name": "Het bezoekersloket van de buurtles",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2342,
+      "level": "B1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "inschrijven onderscheiden van komen kijken",
+      "words": [
+        {
+          "nl": "de kijkafspraak",
+          "en": "visitor arrangement"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_guest",
+      "npc": "Mila",
+      "npc_description": "Mila draagt haar blauwe mantel open. Het opgevouwen blad steekt nog uit haar zak.",
+      "dialogue": "Vraag me over de buur. Hij wil eerst zien hoe een les verloopt.",
+      "intro": "Mila kijkt door het lage raam naar de bezoekersbank. Naast het loket staat een smalle deur. De afspraak voor bezoekers ligt op de zuidelijke tafel.",
+      "exits": {
+        "noord": "nw_lesson_update",
+        "zuid": "nw_lesson_policy",
+        "oost": "nw_lesson_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_policy",
+      "name": "De leestafel bij het bezoekersloket",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2343,
+      "level": "B1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "wie alleen kijkt en wie meedoet uit elkaar houden",
+      "words": [
+        {
+          "nl": "de bezoekersafspraak",
+          "en": "visitor arrangement"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_policy",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee rijen woorden staan op het blad. In de eerste staat wie een plaats aan tafel nodig heeft. In de tweede staat wie op de bank mag zitten.",
+      "exits": {
+        "noord": "nw_lesson_guest"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_board",
+      "name": "Het bord voor bezoekers van de buurtles",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2344,
+      "level": "B1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "een openbare instructie voor bezoekers lezen",
+      "words": [
+        {
+          "nl": "de bezoekerskaart",
+          "en": "visitor card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De klem op het bord kan open zonder het bovenste blad mee te trekken. Langs het bord zie je de bank in het oosten. Naar het noorden keer je terug naar de bibliotheek.",
+      "exits": {
+        "west": "nw_lesson_guest",
+        "noord": "fd_nw_ext05",
+        "oost": "nw_lesson_bench"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "nw_lesson_bench",
+      "name": "De bezoekersbank naast de buurtles",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2345,
+      "level": "A1",
+      "theme": "Meedoen aan een buurtles",
+      "grammar": "de plaats van een bezoeker aanwijzen",
+      "words": [
+        {
+          "nl": "de bezoekersbank",
+          "en": "visitor bench"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tekenen",
+        "present": "teken",
+        "past": "tekende",
+        "participle": "getekend"
+      },
+      "item": "item_nw_lesson_bench",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bank staat naast een muur. Vanaf de bank zie je de tafel. Via de deur in het westen kom je bij het bord.",
+      "exits": {
+        "west": "nw_lesson_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_nw_water_point",
+      "name": "Het tijdelijke waterpunt aan de tuin",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2370,
+      "level": "A2",
+      "theme": "Voorzieningen tijdens werken",
+      "grammar": "Vertellen waar en wanneer je ergens terechtkunt",
+      "words": [
+        {
+          "nl": "het waterpunt",
+          "en": "water collection point"
+        },
+        {
+          "nl": "de drinkfles",
+          "en": "drinking bottle"
+        }
+      ],
+      "verb": {
+        "base": "vullen",
+        "present": "vul",
+        "past": "vulde",
+        "participle": "gevuld"
+      },
+      "item": "item_fd_nw_water_point",
+      "npc": "Medewerker Jo",
+      "npc_description": "Jo draagt opgestroopte mouwen. Met één hand houdt die het rek vast terwijl een fles erop schuift.",
+      "dialogue": "Ik hang het uurrooster aan de lage muur. Als het punt open is, kan ik één lege fles voor je vullen.",
+      "intro": "Een groot watervat staat op een houten bok. Naast de kraan staat een rek om flessen rechtop te zetten. Via de lage muur kom je vanaf de tuin op de binnenplaats. Aan het einde van de binnenplaats worden lege vaten op de wagen geladen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_nw_ext06"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_nw_high_stable",
+      "name": "De stal aan de Hoge Weg in Neverwinter",
+      "level": "A2",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2373,
+      "theme": "Een paard onderbrengen na een rit",
+      "grammar": "Een afspraak bevestigen en een voorwaarde uitleggen",
+      "words": [
+        {
+          "nl": "de stal",
+          "en": "stable"
+        },
+        {
+          "nl": "de rustpauze",
+          "en": "rest break"
+        }
+      ],
+      "verb": {
+        "base": "ophalen",
+        "present": "haal op",
+        "past": "haalde op",
+        "participle": "opgehaald"
+      },
+      "item": "item_fd_nw_high_stable",
+      "npc": "Stalhouder Maya",
+      "npc_description": "Maya legt een schoon halster naast een stapel droge doeken. Ze houdt haar duim op de regel waar de volgende naam moet komen.",
+      "dialogue": "Meld je hier als je aankomt. Ik kan een rit naar Leilon boeken. Typ routes voor de prijzen.",
+      "intro": "Onder het dak staan twee boxen bij een lage drinkbak. Op de drempel ligt een mat van gevlochten touw. Aan de muur hangt het formulier voor wie een paard brengt of komt ophalen.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_nw_ext02"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ordinary_neverwinter_garden_shed",
+      "area": 35,
+      "district": "fd_neverwinter",
+      "pos": 2389,
+      "name": "Het tuinhok bij het afdak",
+      "level": "A2",
+      "theme": "Dieren en uiterlijk",
+      "grammar": "voor, achter, links en rechts",
+      "words": [
+        {
+          "nl": "de poot",
+          "en": "paw"
+        },
+        {
+          "nl": "de halsband",
+          "en": "collar"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_ordinary_neverwinter_garden_shed",
+      "npc": "",
+      "intro": "De deur van het hok staat op een kier. Onder het afdak liggen droge bladeren tegen de muur. Het tuinpad loopt vlak langs de deur.",
+      "focus": [],
+      "exits": {
+        "terug naar de tuin": "fd_nw_ext06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    }
+  ]
+}

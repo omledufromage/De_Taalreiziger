@@ -1,0 +1,164 @@
+{
+  "district": {
+    "id": "transit_west",
+    "area": 48,
+    "name": "De westelijke handelswegen",
+    "level": "A2–B1",
+    "grammar": "reisvoorwaarden en instructies",
+    "rooms": [
+      "transit_trade_arrive",
+      "transit_trade_detail",
+      "transit_south_arrive",
+      "transit_south_detail"
+    ],
+    "hub": "transit_trade_arrive"
+  },
+  "rooms": [
+    {
+      "id": "transit_trade_arrive",
+      "name": "De weegplaats bij de veldweg",
+      "area": 48,
+      "district": "transit_west",
+      "pos": 0,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een gewichtsvoorwaarde toepassen",
+      "words": [
+        {
+          "nl": "het weegbord",
+          "en": "weighing sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_trade_arrive",
+      "npc": "",
+      "intro": "Op een lage weegschaal liggen lege graanzakken. Wagens wachten naast de berm.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_trade_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_stop",
+          "fd_df_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_trade_detail",
+      "name": "De bank bij de graanschuur",
+      "area": 48,
+      "district": "transit_west",
+      "pos": 1,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een gewichtsvoorwaarde toepassen",
+      "words": [
+        {
+          "nl": "de laadlijst",
+          "en": "loading list"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_trade_detail",
+      "npc": "",
+      "intro": "Onder de dakrand staan twee zakken op een houten pallet. Aan de deur hangt de laadlijst.",
+      "focus": [],
+      "exits": {
+        "west": "transit_trade_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_south_arrive",
+      "name": "Het afdak bij de handelsweg",
+      "area": 48,
+      "district": "transit_west",
+      "pos": 2,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een voorraad verdelen volgens een voorwaarde",
+      "words": [
+        {
+          "nl": "het verdeelbord",
+          "en": "distribution sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_south_arrive",
+      "npc": "",
+      "intro": "Een rij kannen staat met de oren naar buiten. De wagen met water wordt als eerste uitgeladen.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_south_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_df_stop",
+          "fd_bg_r00"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_south_detail",
+      "name": "De telling aan de pomp",
+      "area": 48,
+      "district": "transit_west",
+      "pos": 3,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een voorraad verdelen volgens een voorwaarde",
+      "words": [
+        {
+          "nl": "de voorraadstaat",
+          "en": "stock record"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_south_detail",
+      "npc": "",
+      "intro": "Een krijtstreep naast de pomp geeft aan hoe hoog het water gisteren stond. Vandaag hangt er een nieuwe voorraadstaat.",
+      "focus": [],
+      "exits": {
+        "west": "transit_south_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    }
+  ]
+}

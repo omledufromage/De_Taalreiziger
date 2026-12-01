@@ -1,0 +1,2098 @@
+{
+  "items": {
+    "owned_mount.buy_price": {
+      "price": 155,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/quests/owned_mount.py:BUY_PRICE"
+    },
+    "owned_mount.sale_price": {
+      "buyback": 95,
+      "repeatable": true,
+      "flow": "source",
+      "used_in": "game/quests/owned_mount.py:SALE_PRICE"
+    },
+    "owned_mount.feed_price": {
+      "price": 4,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/quests/owned_mount.py:FEED_PRICE"
+    },
+    "reismantel": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/clothing.json",
+      "price": 36,
+      "buyback": 12
+    },
+    "sjaal": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/clothing.json",
+      "price": 12,
+      "buyback": 4
+    },
+    "reisbroek": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/clothing.json",
+      "price": 24,
+      "buyback": 8
+    },
+    "wandelschoenen": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/clothing.json",
+      "price": 28,
+      "buyback": 9
+    },
+    "muts": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/clothing.json",
+      "price": 10,
+      "buyback": 3
+    },
+    "brood": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 8,
+      "buyback": 3
+    },
+    "appel": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 3,
+      "buyback": 1
+    },
+    "water": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 2,
+      "buyback": 0
+    },
+    "rugzak": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 80,
+      "buyback": 35
+    },
+    "katoenen doek": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 6,
+      "buyback": 3
+    },
+    "zeildoek": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 14,
+      "buyback": 7
+    },
+    "groentesoep": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 5,
+      "buyback": 0
+    },
+    "gerstpap": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 7,
+      "buyback": 0
+    },
+    "oude_munt": {
+      "flow": "source",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "buyback": 35
+    },
+    "sleutelring": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 12,
+      "buyback": 4
+    },
+    "fakkel": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 6,
+      "buyback": 2
+    },
+    "lantaarn": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 40,
+      "buyback": 14
+    },
+    "lampolie": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/items/trade.json",
+      "price": 8,
+      "buyback": 2
+    }
+  },
+  "transport": {
+    "river_ferry.fare": {
+      "fare": 4,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/quests/river_ferry.py:FARE"
+    },
+    "marches_ride.journey.price": {
+      "fare": 0,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/story/marches_ride.py:price"
+    },
+    "foundation.gewone.price": {
+      "fare": 40,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/engine/foundation.py:gewone"
+    },
+    "foundation.snelle.price": {
+      "fare": 70,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/engine/foundation.py:snelle"
+    },
+    "caravan.fast_surcharge": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/engine/foundation.py",
+      "fare": 30
+    },
+    "road.fd_df_stop.fd_wd_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 35
+    },
+    "road.fd_bg_r00.fd_df_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 90
+    },
+    "road.fd_nw_stop.fd_wd_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 40
+    },
+    "road.fd_ll_stop.fd_wd_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 25
+    },
+    "road.fd_ls_stop.fd_nw_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 30
+    },
+    "road.fd_am_stop.fd_wd_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 32
+    },
+    "road.fd_ll_stop.fd_nw_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 25
+    },
+    "road.fd_am_stop.fd_tr_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 46
+    },
+    "road.fd_lo_stop.fd_tr_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 39
+    },
+    "road.fd_tr_stop.fd_yt_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 29
+    },
+    "road.fd_lo_stop.fd_mi_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 55
+    },
+    "road.fd_ev_r00.fd_yt_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 85
+    },
+    "road.fd_ev_r00.fd_sm_r00": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 36
+    },
+    "road.fd_ca_r00.fd_sm_r00": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 78
+    },
+    "road.fd_av_stop.fd_sm_r00": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 38
+    },
+    "road.fd_av_stop.fd_su_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 26
+    },
+    "road.fd_fe_stop.fd_su_stop": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/caravans.json",
+      "fare": 46
+    },
+    "riding.fd_ll_hire_stable.fd_wd_hire_stable": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/horses.json",
+      "fare": 72
+    },
+    "riding.fd_ll_hire_stable.fd_nw_high_stable": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/horses.json",
+      "fare": 76
+    },
+    "coastal.fd_nw_ext01.fd_wd_ext00": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/coastal_services.json",
+      "fare": 38
+    },
+    "coastal.fd_ls_coast_pier.fd_nw_ext01": {
+      "flow": "sink",
+      "repeatable": true,
+      "used_in": "game/data/transport/coastal_services.json",
+      "fare": 44
+    }
+  },
+  "quests": {
+    "quest.museum_visit": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/museum_visit.py:perform (inleveren)",
+      "quest_stage": "museum:guided_visit"
+    },
+    "academy_cover:request": {
+      "reward": 11,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/academy_cover.py:academy_cover:request",
+      "quest_stage": "academy_cover:request"
+    },
+    "academy_cover:plan": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/academy_cover.py:academy_cover:plan",
+      "quest_stage": "academy_cover:plan"
+    },
+    "academy_cover:publish": {
+      "reward": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/academy_cover.py:academy_cover:publish",
+      "quest_stage": "academy_cover:publish"
+    },
+    "adbar:entry": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_chain.py:adbar:entry",
+      "quest_stage": "adbar:entry"
+    },
+    "adbar:freight": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_chain.py:adbar:freight",
+      "quest_stage": "adbar:freight"
+    },
+    "adbar:report": {
+      "reward": 31,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_chain.py:adbar:report",
+      "quest_stage": "adbar:report"
+    },
+    "adbar_echoes:track": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_echoes.py:adbar_echoes:track",
+      "quest_stage": "adbar_echoes:track"
+    },
+    "adbar_echoes:lamp": {
+      "reward": 21,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_echoes.py:adbar_echoes:lamp",
+      "quest_stage": "adbar_echoes:lamp"
+    },
+    "adbar_iron_door:shift": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_iron_door.py:adbar_iron_door:shift",
+      "quest_stage": "adbar_iron_door:shift"
+    },
+    "adbar_iron_door:witness": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_iron_door.py:adbar_iron_door:witness",
+      "quest_stage": "adbar_iron_door:witness"
+    },
+    "adbar_iron_door:notice": {
+      "reward": 28,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_iron_door.py:adbar_iron_door:notice",
+      "quest_stage": "adbar_iron_door:notice"
+    },
+    "adbar_iron_door:archive": {
+      "reward": 32,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_iron_door.py:adbar_iron_door:archive",
+      "quest_stage": "adbar_iron_door:archive"
+    },
+    "adbar_kitchen:request": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_kitchen.py:adbar_kitchen:request",
+      "quest_stage": "adbar_kitchen:request"
+    },
+    "adbar_kitchen:plan": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_kitchen.py:adbar_kitchen:plan",
+      "quest_stage": "adbar_kitchen:plan"
+    },
+    "adbar_kitchen:message": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_kitchen.py:adbar_kitchen:message",
+      "quest_stage": "adbar_kitchen:message"
+    },
+    "adbar_halls:door": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_residents.py:adbar_halls:door",
+      "quest_stage": "adbar_halls:door"
+    },
+    "adbar_halls:storage": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_residents.py:adbar_halls:storage",
+      "quest_stage": "adbar_halls:storage"
+    },
+    "adbar_halls:notice": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_residents.py:adbar_halls:notice",
+      "quest_stage": "adbar_halls:notice"
+    },
+    "adbar_lamp:pick": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_tool_loan.py:adbar_lamp:pick",
+      "quest_stage": "adbar_lamp:pick"
+    },
+    "adbar_lamp:read": {
+      "reward": 23,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_tool_loan.py:adbar_lamp:read",
+      "quest_stage": "adbar_lamp:read"
+    },
+    "adbar_lamp:return": {
+      "reward": 28,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/adbar_tool_loan.py:adbar_lamp:return",
+      "quest_stage": "adbar_lamp:return"
+    },
+    "quest.archive_editing": {
+      "reward": 30,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/archive_editing.py:REWARD",
+      "quest_stage": "archive:silverymoon"
+    },
+    "audit:waterdeep_hours": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/audit_quests.py:audit:waterdeep_hours",
+      "quest_stage": "audit:waterdeep_hours"
+    },
+    "audit:harbor_disclosure": {
+      "reward": 36,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/audit_quests.py:audit:harbor_disclosure",
+      "quest_stage": "audit:harbor_disclosure"
+    },
+    "awning_market:meeting": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/awning_market.py:awning_market:meeting",
+      "quest_stage": "awning_market:meeting"
+    },
+    "awning_market:width": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/awning_market.py:awning_market:width",
+      "quest_stage": "awning_market:width"
+    },
+    "quest.civic_access": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/civic_access.py:REWARD",
+      "quest_stage": "civic:waterdeep_access"
+    },
+    "civic_receipt:intake": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/civic_receipt.py:civic_receipt:intake",
+      "quest_stage": "civic_receipt:intake"
+    },
+    "civic_receipt:channel": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/civic_receipt.py:civic_receipt:channel",
+      "quest_stage": "civic_receipt:channel"
+    },
+    "civic_receipt:status": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/civic_receipt.py:civic_receipt:status",
+      "quest_stage": "civic_receipt:status"
+    },
+    "coastal_dispatch.depot.reward": {
+      "reward": 85,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/coastal_dispatch.py:depot",
+      "quest_stage": "dispatch:coastal"
+    },
+    "coastal_dispatch.omleiding.reward": {
+      "reward": 120,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/coastal_dispatch.py:omleiding",
+      "quest_stage": "dispatch:coastal"
+    },
+    "coast_handoff:choice": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/coastal_handoff.py:coast_handoff:choice",
+      "quest_stage": "coast_handoff:choice"
+    },
+    "coast_handoff:receipt": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/coastal_handoff.py:coast_handoff:receipt",
+      "quest_stage": "coast_handoff:receipt"
+    },
+    "quest.courier_round": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/courier_round.py:REWARD",
+      "quest_stage": "work:waterdeep_courier"
+    },
+    "quest.delivery_correction": {
+      "reward": 30,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/delivery_correction.py:REWARD",
+      "quest_stage": "civic:delivery_correction"
+    },
+    "quest.dock_cart": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/dock_cart.py:REWARD",
+      "quest_stage": "dock_cart:dispatch"
+    },
+    "dock_permit:signature": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/dock_permit.py:dock_permit:signature",
+      "quest_stage": "dock_permit:signature"
+    },
+    "dock_permit:sequence": {
+      "reward": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/dock_permit.py:dock_permit:sequence",
+      "quest_stage": "dock_permit:sequence"
+    },
+    "dock_permit:lobby": {
+      "reward": 31,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/dock_permit.py:dock_permit:lobby",
+      "quest_stage": "dock_permit:lobby"
+    },
+    "dock_permit:disposition": {
+      "reward": 39,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/dock_permit.py:dock_permit:disposition",
+      "quest_stage": "dock_permit:disposition"
+    },
+    "everyday:directions": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:directions",
+      "quest_stage": "everyday:directions"
+    },
+    "everyday:appointment": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:appointment",
+      "quest_stage": "everyday:appointment"
+    },
+    "everyday:market": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:market",
+      "quest_stage": "everyday:market"
+    },
+    "everyday:mixup": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:mixup",
+      "quest_stage": "everyday:mixup"
+    },
+    "everyday:venue": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:venue",
+      "quest_stage": "everyday:venue"
+    },
+    "everyday:road_offer": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:road_offer",
+      "quest_stage": "everyday:road_offer"
+    },
+    "everyday:hall_notice": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/everyday_quests.py:everyday:hall_notice",
+      "quest_stage": "everyday:hall_notice"
+    },
+    "exhibition_loan:intake": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:intake",
+      "quest_stage": "exhibition_loan:intake"
+    },
+    "exhibition_loan:permission": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:permission",
+      "quest_stage": "exhibition_loan:permission"
+    },
+    "exhibition_loan:packing": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:packing",
+      "quest_stage": "exhibition_loan:packing"
+    },
+    "exhibition_loan:register": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:register",
+      "quest_stage": "exhibition_loan:register"
+    },
+    "exhibition_loan:caption": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:caption",
+      "quest_stage": "exhibition_loan:caption"
+    },
+    "exhibition_loan:handover": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/exhibition_loan.py:exhibition_loan:handover",
+      "quest_stage": "exhibition_loan:handover"
+    },
+    "felbarr_memory:copy": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/felbarr_memorial.py:felbarr_memory:copy",
+      "quest_stage": "felbarr_memory:copy"
+    },
+    "felbarr_memory:waybill": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/felbarr_memorial.py:felbarr_memory:waybill",
+      "quest_stage": "felbarr_memory:waybill"
+    },
+    "felbarr_memory:shelter": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/felbarr_memorial.py:felbarr_memory:shelter",
+      "quest_stage": "felbarr_memory:shelter"
+    },
+    "felbarr_memory:compare": {
+      "reward": 33,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/felbarr_memorial.py:felbarr_memory:compare",
+      "quest_stage": "felbarr_memory:compare"
+    },
+    "felbarr_memory:inscription": {
+      "reward": 45,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/felbarr_memorial.py:felbarr_memory:inscription",
+      "quest_stage": "felbarr_memory:inscription"
+    },
+    "gray_harbor:receipt": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/gray_harbor_chain.py:gray_harbor:receipt",
+      "quest_stage": "gray_harbor:receipt"
+    },
+    "gray_harbor:handling": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/gray_harbor_chain.py:gray_harbor:handling",
+      "quest_stage": "gray_harbor:handling"
+    },
+    "gray_harbor:message": {
+      "reward": 38,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/gray_harbor_chain.py:gray_harbor:message",
+      "quest_stage": "gray_harbor:message"
+    },
+    "guild_courier:receipt": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_courier:receipt",
+      "quest_stage": "guild_courier:receipt"
+    },
+    "guild_courier:case": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_courier:case",
+      "quest_stage": "guild_courier:case"
+    },
+    "guild_courier:relay": {
+      "reward": 54,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_courier:relay",
+      "quest_stage": "guild_courier:relay"
+    },
+    "guild_merchant:quote": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_merchant:quote",
+      "quest_stage": "guild_merchant:quote"
+    },
+    "guild_merchant:kit": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_merchant:kit",
+      "quest_stage": "guild_merchant:kit"
+    },
+    "guild_merchant:caravan": {
+      "reward": 54,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_merchant:caravan",
+      "quest_stage": "guild_merchant:caravan"
+    },
+    "guild_scholar:request": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_scholar:request",
+      "quest_stage": "guild_scholar:request"
+    },
+    "guild_scholar:copy": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_scholar:copy",
+      "quest_stage": "guild_scholar:copy"
+    },
+    "guild_scholar:exhibit": {
+      "reward": 54,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/guild_work.py:guild_scholar:exhibit",
+      "quest_stage": "guild_scholar:exhibit"
+    },
+    "harbor_charge:authority": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/harbor_second_charge.py:harbor_charge:authority",
+      "quest_stage": "harbor_charge:authority"
+    },
+    "harbor_charge:pressure": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/harbor_second_charge.py:harbor_charge:pressure",
+      "quest_stage": "harbor_charge:pressure"
+    },
+    "harbor_charge:distribution": {
+      "reward": 36,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/harbor_second_charge.py:harbor_charge:distribution",
+      "quest_stage": "harbor_charge:distribution"
+    },
+    "high_captain_commitment:cargo": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/high_captain_commitment.py:high_captain_commitment:cargo",
+      "quest_stage": "high_captain_commitment:cargo"
+    },
+    "high_captain_commitment:berth": {
+      "reward": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/high_captain_commitment.py:high_captain_commitment:berth",
+      "quest_stage": "high_captain_commitment:berth"
+    },
+    "high_captain_commitment:acceptance": {
+      "reward": 32,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/high_captain_commitment.py:high_captain_commitment:acceptance",
+      "quest_stage": "high_captain_commitment:acceptance"
+    },
+    "highroad:signs": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/highroad_chain.py:highroad:signs",
+      "quest_stage": "highroad:signs"
+    },
+    "highroad:detour": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/highroad_chain.py:highroad:detour",
+      "quest_stage": "highroad:detour"
+    },
+    "highroad:bridge": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/highroad_chain.py:highroad:bridge",
+      "quest_stage": "highroad:bridge"
+    },
+    "highroad:report": {
+      "reward": 28,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/highroad_chain.py:highroad:report",
+      "quest_stage": "highroad:report"
+    },
+    "housing:report": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/housing_quest.py:housing:report",
+      "quest_stage": "housing:report"
+    },
+    "housing:book": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/housing_quest.py:housing:book",
+      "quest_stage": "housing:book"
+    },
+    "housing:update": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/housing_quest.py:housing:update",
+      "quest_stage": "housing:update"
+    },
+    "housing:access": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/housing_quest.py:housing:access",
+      "quest_stage": "housing:access"
+    },
+    "housing:finish": {
+      "reward": 23,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/housing_quest.py:housing:finish",
+      "quest_stage": "housing:finish"
+    },
+    "institution_tasks.schoolbericht.reward": {
+      "reward": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/institution_tasks.py:schoolbericht",
+      "quest_stage": "lesson:schoolbericht"
+    },
+    "institution_tasks.catalogus.reward": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/institution_tasks.py:catalogus",
+      "quest_stage": "lesson:catalogus"
+    },
+    "joiners_passage:repair": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/joiners_passage.py:joiners_passage:repair",
+      "quest_stage": "joiners_passage:repair"
+    },
+    "joiners_passage:notice": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/joiners_passage.py:joiners_passage:notice",
+      "quest_stage": "joiners_passage:notice"
+    },
+    "quest.library_recommendation": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/library_recommendation.py:REWARD",
+      "quest_stage": "library:reading_advice"
+    },
+    "listening_survey:count": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/listening_survey.py:listening_survey:count",
+      "quest_stage": "listening_survey:count"
+    },
+    "listening_survey:compare": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/listening_survey.py:listening_survey:compare",
+      "quest_stage": "listening_survey:compare"
+    },
+    "listening_survey:publish": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/listening_survey.py:listening_survey:publish",
+      "quest_stage": "listening_survey:publish"
+    },
+    "approaches:brother": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/local_approaches.py:approaches:brother",
+      "quest_stage": "approaches:brother"
+    },
+    "approaches:pass_on": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/local_approaches.py:approaches:pass_on",
+      "quest_stage": "approaches:pass_on"
+    },
+    "approaches:willows": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/local_approaches.py:approaches:willows",
+      "quest_stage": "approaches:willows"
+    },
+    "approaches:oak": {
+      "reward": 11,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/local_approaches.py:approaches:oak",
+      "quest_stage": "approaches:oak"
+    },
+    "lower_city:permit": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/lower_city_stall.py:lower_city:permit",
+      "quest_stage": "lower_city:permit"
+    },
+    "lower_city:notice": {
+      "reward": 30,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/lower_city_stall.py:lower_city:notice",
+      "quest_stage": "lower_city:notice"
+    },
+    "luskan_apprentice:check": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/luskan_apprentice.py:luskan_apprentice:check",
+      "quest_stage": "luskan_apprentice:check"
+    },
+    "luskan_apprentice:repair": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/luskan_apprentice.py:luskan_apprentice:repair",
+      "quest_stage": "luskan_apprentice:repair"
+    },
+    "market_allocation:receipt": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/market_allocation.py:market_allocation:receipt",
+      "quest_stage": "market_allocation:receipt"
+    },
+    "market_allocation:plan": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/market_allocation.py:market_allocation:plan",
+      "quest_stage": "market_allocation:plan"
+    },
+    "quest.museum_counts": {
+      "reward": 26,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/museum_counts.py:REWARD",
+      "quest_stage": "research:waterdeep_counts"
+    },
+    "local_lives:rehearse": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_and_markets.py:local_lives:rehearse",
+      "quest_stage": "local_lives:rehearse"
+    },
+    "local_lives:perform": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_and_markets.py:local_lives:perform",
+      "quest_stage": "local_lives:perform"
+    },
+    "local_lives:luskan_meal": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_and_markets.py:local_lives:luskan_meal",
+      "quest_stage": "local_lives:luskan_meal"
+    },
+    "local_lives:leilon_table": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_and_markets.py:local_lives:leilon_table",
+      "quest_stage": "local_lives:leilon_table"
+    },
+    "rehearsal:needs": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_meeting.py:rehearsal:needs",
+      "quest_stage": "rehearsal:needs"
+    },
+    "rehearsal:venue": {
+      "reward": 21,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_meeting.py:rehearsal:venue",
+      "quest_stage": "rehearsal:venue"
+    },
+    "rehearsal:update": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_meeting.py:rehearsal:update",
+      "quest_stage": "rehearsal:update"
+    },
+    "rehearsal:announce": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/music_meeting.py:rehearsal:announce",
+      "quest_stage": "rehearsal:announce"
+    },
+    "neighbourhood_lesson:arrival": {
+      "reward": 8,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/neighbourhood_lesson.py:neighbourhood_lesson:arrival",
+      "quest_stage": "neighbourhood_lesson:arrival"
+    },
+    "neighbourhood_lesson:activity": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/neighbourhood_lesson.py:neighbourhood_lesson:activity",
+      "quest_stage": "neighbourhood_lesson:activity"
+    },
+    "neighbourhood_lesson:update": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/neighbourhood_lesson.py:neighbourhood_lesson:update",
+      "quest_stage": "neighbourhood_lesson:update"
+    },
+    "neighbourhood_lesson:guest": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/neighbourhood_lesson.py:neighbourhood_lesson:guest",
+      "quest_stage": "neighbourhood_lesson:guest"
+    },
+    "northern_everyday:water": {
+      "reward": 7,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/northern_everyday.py:northern_everyday:water",
+      "quest_stage": "northern_everyday:water"
+    },
+    "northern_everyday:threshold": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/northern_everyday.py:northern_everyday:threshold",
+      "quest_stage": "northern_everyday:threshold"
+    },
+    "northern_everyday:proofboard": {
+      "reward": 11,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/northern_everyday.py:northern_everyday:proofboard",
+      "quest_stage": "northern_everyday:proofboard"
+    },
+    "ordinary:contact": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/ordinary_lives.py:ordinary:contact",
+      "quest_stage": "ordinary:contact"
+    },
+    "ordinary:invitation": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/ordinary_lives.py:ordinary:invitation",
+      "quest_stage": "ordinary:invitation"
+    },
+    "ordinary:paw": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/ordinary_lives.py:ordinary:paw",
+      "quest_stage": "ordinary:paw"
+    },
+    "ordinary:dog_home": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/ordinary_lives.py:ordinary:dog_home",
+      "quest_stage": "ordinary:dog_home"
+    },
+    "rauvin_access:choice": {
+      "reward": 11,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/rauvin_access.py:rauvin_access:choice",
+      "quest_stage": "rauvin_access:choice"
+    },
+    "rauvin_access:marker": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/rauvin_access.py:rauvin_access:marker",
+      "quest_stage": "rauvin_access:marker"
+    },
+    "rauvin_access:notice": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/rauvin_access.py:rauvin_access:notice",
+      "quest_stage": "rauvin_access:notice"
+    },
+    "regional_tasks.afhaalbericht.reward": {
+      "reward": 28,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/regional_tasks.py:afhaalbericht",
+      "quest_stage": "lesson:afhaalbericht"
+    },
+    "regional_tasks.vrachtbrief.reward": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/regional_tasks.py:vrachtbrief",
+      "quest_stage": "lesson:vrachtbrief"
+    },
+    "reopening_residents:announcement": {
+      "reward": 17,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/reopening_residents.py:reopening_residents:announcement",
+      "quest_stage": "reopening_residents:announcement"
+    },
+    "reopening_residents:inspection": {
+      "reward": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/reopening_residents.py:reopening_residents:inspection",
+      "quest_stage": "reopening_residents:inspection"
+    },
+    "reopening_residents:proof": {
+      "reward": 30,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/reopening_residents.py:reopening_residents:proof",
+      "quest_stage": "reopening_residents:proof"
+    },
+    "reopening_residents:next": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/reopening_residents.py:reopening_residents:next",
+      "quest_stage": "reopening_residents:next"
+    },
+    "quest.repair_coordination": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/repair_coordination.py:REWARD",
+      "quest_stage": "repair:neverwinter"
+    },
+    "repair_record:status": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/repair_record.py:repair_record:status",
+      "quest_stage": "repair_record:status"
+    },
+    "repair_record:dispatch": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/repair_record.py:repair_record:dispatch",
+      "quest_stage": "repair_record:dispatch"
+    },
+    "riverwater:address": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/riverward_water.py:riverwater:address",
+      "quest_stage": "riverwater:address"
+    },
+    "riverwater:schedule": {
+      "reward": 21,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/riverward_water.py:riverwater:schedule",
+      "quest_stage": "riverwater:schedule"
+    },
+    "riverwater:publish": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/riverward_water.py:riverwater:publish",
+      "quest_stage": "riverwater:publish"
+    },
+    "routebook:copies": {
+      "reward": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:copies",
+      "quest_stage": "routebook:copies"
+    },
+    "routebook:field": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:field",
+      "quest_stage": "routebook:field"
+    },
+    "routebook:copying": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:copying",
+      "quest_stage": "routebook:copying"
+    },
+    "routebook:audience": {
+      "reward": 21,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:audience",
+      "quest_stage": "routebook:audience"
+    },
+    "routebook:revision": {
+      "reward": 28,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:revision",
+      "quest_stage": "routebook:revision"
+    },
+    "routebook:publish": {
+      "reward": 36,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/routebook_quest.py:routebook:publish",
+      "quest_stage": "routebook:publish"
+    },
+    "sailmakers_trial:entrance": {
+      "reward": 8,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sailmakers_trial.py:sailmakers_trial:entrance",
+      "quest_stage": "sailmakers_trial:entrance"
+    },
+    "sailmakers_trial:shift": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sailmakers_trial.py:sailmakers_trial:shift",
+      "quest_stage": "sailmakers_trial:shift"
+    },
+    "sailmakers_trial:limits": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sailmakers_trial.py:sailmakers_trial:limits",
+      "quest_stage": "sailmakers_trial:limits"
+    },
+    "sailmakers_trial:reference": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sailmakers_trial.py:sailmakers_trial:reference",
+      "quest_stage": "sailmakers_trial:reference"
+    },
+    "river_ferry:choice": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_ferry.py:river_ferry:choice",
+      "quest_stage": "river_ferry:choice"
+    },
+    "southbank_music:loan": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_music.py:southbank_music:loan",
+      "quest_stage": "southbank_music:loan"
+    },
+    "southbank_music:return": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_music.py:southbank_music:return",
+      "quest_stage": "southbank_music:return"
+    },
+    "study:room": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_study.py:study:room",
+      "quest_stage": "study:room"
+    },
+    "study:booking": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_study.py:study:booking",
+      "quest_stage": "study:booking"
+    },
+    "study:access": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/silverymoon_study.py:study:access",
+      "quest_stage": "study:access"
+    },
+    "stable_care:arrival": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/stable_care.py:stable_care:arrival",
+      "quest_stage": "stable_care:arrival"
+    },
+    "stable_hire:offer": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/stable_hire.py:stable_hire:offer",
+      "quest_stage": "stable_hire:offer"
+    },
+    "stable_hire:return": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/stable_hire.py:stable_hire:return",
+      "quest_stage": "stable_hire:return"
+    },
+    "sundabar_table:site": {
+      "reward": 13,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sundabar_table.py:sundabar_table:site",
+      "quest_stage": "sundabar_table:site"
+    },
+    "sundabar_table:bread": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/sundabar_table.py:sundabar_table:bread",
+      "quest_stage": "sundabar_table:bread"
+    },
+    "unsealed_letter:arrival": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/unsealed_letter.py:unsealed_letter:arrival",
+      "quest_stage": "unsealed_letter:arrival"
+    },
+    "unsealed_letter:request": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/unsealed_letter.py:unsealed_letter:request",
+      "quest_stage": "unsealed_letter:request"
+    },
+    "unsealed_letter:voice": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/unsealed_letter.py:unsealed_letter:voice",
+      "quest_stage": "unsealed_letter:voice"
+    },
+    "unsealed_letter:circulation": {
+      "reward": 38,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/unsealed_letter.py:unsealed_letter:circulation",
+      "quest_stage": "unsealed_letter:circulation"
+    },
+    "waiting_time_study:read": {
+      "reward": 10,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/waiting_time_study.py:waiting_time_study:read",
+      "quest_stage": "waiting_time_study:read"
+    },
+    "waiting_time_study:calculate": {
+      "reward": 14,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/waiting_time_study.py:waiting_time_study:calculate",
+      "quest_stage": "waiting_time_study:calculate"
+    },
+    "waiting_time_study:check": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/waiting_time_study.py:waiting_time_study:check",
+      "quest_stage": "waiting_time_study:check"
+    },
+    "waiting_time_study:publish": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/waiting_time_study.py:waiting_time_study:publish",
+      "quest_stage": "waiting_time_study:publish"
+    },
+    "witness:missed": {
+      "reward": 18,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:missed",
+      "quest_stage": "witness:missed"
+    },
+    "witness:copies": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:copies",
+      "quest_stage": "witness:copies"
+    },
+    "witness:consent": {
+      "reward": 24,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:consent",
+      "quest_stage": "witness:consent"
+    },
+    "witness:pressure": {
+      "reward": 27,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:pressure",
+      "quest_stage": "witness:pressure"
+    },
+    "witness:authority": {
+      "reward": 23,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:authority",
+      "quest_stage": "witness:authority"
+    },
+    "witness:resolution": {
+      "reward": 35,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/witness_quest.py:witness:resolution",
+      "quest_stage": "witness:resolution"
+    },
+    "workshop:loan": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/workshop_chain.py:workshop:loan",
+      "quest_stage": "workshop:loan"
+    },
+    "workshop:return": {
+      "reward": 16,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/workshop_chain.py:workshop:return",
+      "quest_stage": "workshop:return"
+    },
+    "workshop:reopen": {
+      "reward": 29,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/workshop_chain.py:workshop:reopen",
+      "quest_stage": "workshop:reopen"
+    },
+    "marches_south:room": {
+      "reward": 22,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/story/marches_south.py:marches_south:room",
+      "quest_stage": "marches_south:room"
+    },
+    "marches_south:help": {
+      "reward": 19,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/story/marches_south.py:marches_south:help",
+      "quest_stage": "marches_south:help"
+    },
+    "marches:shelter": {
+      "reward": 12,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/story/silver_marches.py:marches:shelter",
+      "quest_stage": "marches:shelter"
+    },
+    "marches:lead": {
+      "reward": 15,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/story/silver_marches.py:marches:lead",
+      "quest_stage": "marches:lead"
+    },
+    "foundation.contract.reward": {
+      "reward": 110,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/engine/foundation.py:reward",
+      "quest_stage": "contract:caravan"
+    },
+    "lesson:dossier": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/foundation.py",
+      "reward": 30,
+      "quest_stage": "lesson:dossier"
+    },
+    "class_action.aanlegplaats": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/class_actions.py:Action aanlegplaats",
+      "reward": 8,
+      "quest_stage": "dispatch:coastal"
+    },
+    "class_action.kopie": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/class_actions.py:Action kopie",
+      "reward": 8,
+      "quest_stage": "civic:delivery_correction"
+    },
+    "class_action.wachttijd": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/class_actions.py:Action wachttijd",
+      "reward": 8,
+      "quest_stage": "dock_cart:dispatch"
+    },
+    "class_action.toegang": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/class_actions.py:Action toegang",
+      "reward": 8,
+      "quest_stage": "repair:neverwinter"
+    },
+    "class_action.viool": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/class_actions.py:Action viool",
+      "reward": 8,
+      "quest_stage": "southbank_music:return"
+    },
+    "awning_market:publish": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/awning_market.py:awning_market:publish",
+      "reward": 34,
+      "quest_stage": "awning_market:publish"
+    },
+    "community_key:door": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/community_key.py:community_key:door",
+      "reward": 4,
+      "quest_stage": "community_key:door"
+    },
+    "crate:label": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/crate_inquiry.py:crate:label",
+      "reward": 18,
+      "quest_stage": "crate:label"
+    },
+    "crate:handover": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/crate_inquiry.py:crate:handover",
+      "reward": 24,
+      "quest_stage": "crate:handover"
+    },
+    "crate:report": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/crate_inquiry.py:crate:report",
+      "reward": 34,
+      "quest_stage": "crate:report"
+    },
+    "medium:billing:counts": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:billing:counts",
+      "reward": 23,
+      "quest_stage": "medium:billing:counts"
+    },
+    "medium:billing:terms": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:billing:terms",
+      "reward": 23,
+      "quest_stage": "medium:billing:terms"
+    },
+    "medium:billing:reply": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:billing:reply",
+      "reward": 23,
+      "quest_stage": "medium:billing:reply"
+    },
+    "medium:notice:public": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:notice:public",
+      "reward": 23,
+      "quest_stage": "medium:notice:public"
+    },
+    "medium:notice:arrival": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:notice:arrival",
+      "reward": 23,
+      "quest_stage": "medium:notice:arrival"
+    },
+    "medium:notice:revision": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:notice:revision",
+      "reward": 23,
+      "quest_stage": "medium:notice:revision"
+    },
+    "medium:passage:needs": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:passage:needs",
+      "reward": 23,
+      "quest_stage": "medium:passage:needs"
+    },
+    "medium:passage:choice": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:passage:choice",
+      "reward": 23,
+      "quest_stage": "medium:passage:choice"
+    },
+    "medium:passage:separate": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:passage:separate",
+      "reward": 23,
+      "quest_stage": "medium:passage:separate"
+    },
+    "medium:detail:tag": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:detail:tag",
+      "reward": 23,
+      "quest_stage": "medium:detail:tag"
+    },
+    "medium:detail:question": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:detail:question",
+      "reward": 23,
+      "quest_stage": "medium:detail:question"
+    },
+    "medium:detail:match": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:detail:match",
+      "reward": 23,
+      "quest_stage": "medium:detail:match"
+    },
+    "medium:access:scope": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:access:scope",
+      "reward": 23,
+      "quest_stage": "medium:access:scope"
+    },
+    "medium:access:practice": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:access:practice",
+      "reward": 23,
+      "quest_stage": "medium:access:practice"
+    },
+    "medium:access:confirmation": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/medium_quests.py:medium:access:confirmation",
+      "reward": 23,
+      "quest_stage": "medium:access:confirmation"
+    },
+    "river_ferry:notice": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/silverymoon_ferry.py:river_ferry:notice",
+      "reward": 20,
+      "quest_stage": "river_ferry:notice"
+    },
+    "stable_care:change": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/quests/stable_care.py:stable_care:change",
+      "reward": 21,
+      "quest_stage": "stable_care:change"
+    },
+    "marches:adbar_offer": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_adbar.py:marches:adbar_offer",
+      "reward": 24,
+      "quest_stage": "marches:adbar_offer"
+    },
+    "marches:adbar_handoff": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_adbar.py:marches:adbar_handoff",
+      "reward": 28,
+      "quest_stage": "marches:adbar_handoff"
+    },
+    "marches:lotte": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_coast.py:marches:lotte",
+      "reward": 22,
+      "quest_stage": "marches:lotte"
+    },
+    "marches:luskan": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_coast.py:marches:luskan",
+      "reward": 24,
+      "quest_stage": "marches:luskan"
+    },
+    "marches:trial": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_council.py:marches:trial",
+      "reward": 25,
+      "quest_stage": "marches:trial"
+    },
+    "marches:decision": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_council.py:marches:decision",
+      "reward": 40,
+      "quest_stage": "marches:decision"
+    },
+    "marches:felbarr_truth": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_felbarr.py:marches:felbarr_truth",
+      "reward": 30,
+      "quest_stage": "marches:felbarr_truth"
+    },
+    "marches:felbarr_terms": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_felbarr.py:marches:felbarr_terms",
+      "reward": 26,
+      "quest_stage": "marches:felbarr_terms"
+    },
+    "marches:mara_closure": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_felbarr.py:marches:mara_closure",
+      "reward": 20,
+      "quest_stage": "marches:mara_closure"
+    },
+    "marches:workshop": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_inland.py:marches:workshop",
+      "reward": 26,
+      "quest_stage": "marches:workshop"
+    },
+    "marches:crossing": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_inland.py:marches:crossing",
+      "reward": 17,
+      "quest_stage": "marches:crossing"
+    },
+    "marches:refuge": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_inland.py:marches:refuge",
+      "reward": 21,
+      "quest_stage": "marches:refuge"
+    },
+    "marches:silverymoon": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_siege.py:marches:silverymoon",
+      "reward": 23,
+      "quest_stage": "marches:silverymoon"
+    },
+    "marches:sundabar": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/story/marches_siege.py:marches:sundabar",
+      "reward": 31,
+      "quest_stage": "marches:sundabar"
+    },
+    "case:verdwijning": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 42,
+      "quest_stage": "case:verdwijning"
+    },
+    "case:vrijspraak": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 46,
+      "quest_stage": "case:vrijspraak"
+    },
+    "case:kruid": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 34,
+      "quest_stage": "case:kruid"
+    },
+    "case:overstroming": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 44,
+      "quest_stage": "case:overstroming"
+    },
+    "case:brug": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 43,
+      "quest_stage": "case:brug"
+    },
+    "case:paard": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 41,
+      "quest_stage": "case:paard"
+    },
+    "case:karavaan": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 46,
+      "quest_stage": "case:karavaan"
+    },
+    "case:vergunning": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 45,
+      "quest_stage": "case:vergunning"
+    },
+    "case:plantenadvies": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 42,
+      "quest_stage": "case:plantenadvies"
+    },
+    "case:steunbalk": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 47,
+      "quest_stage": "case:steunbalk"
+    },
+    "case:havenrekening": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 53,
+      "quest_stage": "case:havenrekening"
+    },
+    "case:maanbrug": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/data/narrative_cases.json",
+      "reward": 48,
+      "quest_stage": "case:maanbrug"
+    },
+    "medium.default_reward": {
+      "reward": 23,
+      "flow": "parameter",
+      "used_in": "game/quests/medium_quests.py:stage",
+      "repeatable": false,
+      "note": "Default construction value. The individual authored stages have their own entries."
+    }
+  },
+  "wages": {
+    "careers.base_pay": {
+      "pay": 25,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/engine/careers.py:BASE_PAY"
+    },
+    "careers.skilled_pay": {
+      "pay": 30,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/engine/careers.py:SKILLED_PAY"
+    },
+    "careers.repeat_pay": {
+      "pay": 12,
+      "repeatable": true,
+      "flow": "source",
+      "used_in": "game/engine/careers.py:REPEAT_PAY"
+    },
+    "careers.recovery_pay": {
+      "pay": 20,
+      "repeatable": true,
+      "flow": "source",
+      "used_in": "game/engine/careers.py:RECOVERY_PAY"
+    }
+  },
+  "other": {
+    "coastal_dispatch.depot.budget": {
+      "amount": 50,
+      "repeatable": true,
+      "flow": "parameter",
+      "used_in": "game/quests/coastal_dispatch.py:depot",
+      "note": "Eligibility ceiling for the relevant travel quote."
+    },
+    "coastal_dispatch.omleiding.budget": {
+      "amount": 75,
+      "repeatable": true,
+      "flow": "parameter",
+      "used_in": "game/quests/coastal_dispatch.py:omleiding",
+      "note": "Eligibility ceiling for the relevant travel quote."
+    },
+    "harbor_order.fee": {
+      "amount": 20,
+      "repeatable": false,
+      "flow": "source",
+      "used_in": "game/quests/harbor_order.py:FEE",
+      "quest_stage": "trade:baldurs_gate",
+      "note": "Paid along with the reimbursed value of the cargo."
+    },
+    "owned_mount.stable_fee": {
+      "amount": 12,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/quests/owned_mount.py:STABLE_FEE"
+    },
+    "advancement.switch_fee": {
+      "amount": 75,
+      "repeatable": true,
+      "flow": "sink",
+      "used_in": "game/engine/advancement.py:SWITCH_FEE"
+    },
+    "careers.travel_fund": {
+      "amount": 90,
+      "repeatable": true,
+      "flow": "parameter",
+      "used_in": "game/engine/careers.py:TRAVEL_FUND"
+    },
+    "reward_perks.caravan_discount": {
+      "amount": 25,
+      "repeatable": true,
+      "flow": "parameter",
+      "used_in": "game/engine/reward_perks.py:CARAVAN_DISCOUNT",
+      "unit": "percent"
+    },
+    "reward_perks.shop_discount": {
+      "amount": 25,
+      "repeatable": true,
+      "flow": "parameter",
+      "used_in": "game/engine/reward_perks.py:SHOP_DISCOUNT",
+      "unit": "percent"
+    },
+    "new_character.starting_wallet": {
+      "flow": "source",
+      "repeatable": false,
+      "used_in": "game/engine/foundation.py",
+      "amount": 300
+    },
+    "loan.adbar_lamp_loan.deposit": {
+      "flow": "both",
+      "repeatable": true,
+      "used_in": "game/data/placements/loans.json",
+      "amount": 12,
+      "note": "Refunded when the borrower returns the lamp."
+    },
+    "wallet.maximum": {
+      "amount": 1000000,
+      "flow": "parameter",
+      "used_in": "game/engine/foundation.py:clean",
+      "repeatable": false,
+      "note": "Wallet normalization cap."
+    },
+    "recovery.notice_threshold": {
+      "amount": 20,
+      "flow": "parameter",
+      "used_in": "game/terminal.py:look",
+      "repeatable": false,
+      "note": "Wallet threshold for showing the fare-recovery hint."
+    },
+    "dock_cart.quote.afhalen": {
+      "amount": 12,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/quests/dock_cart.py:PLANS",
+      "quest_stage": "dock_cart:dispatch",
+      "note": "Reference amount recorded in the dispatch decision."
+    },
+    "dock_cart.quote.bezorgen": {
+      "amount": 17,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/quests/dock_cart.py:PLANS",
+      "quest_stage": "dock_cart:dispatch",
+      "note": "Reference amount recorded in the dispatch decision."
+    }
+  }
+}

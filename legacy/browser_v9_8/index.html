@@ -1,0 +1,39 @@
+<!doctype html><html lang="nl-BE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>De Taalreiziger — Vlaamse MUD</title><link rel="stylesheet" href="style.css"></head><body class="select-character">
+<section id="character-gate" class="character-gate" hidden aria-label="Kies je personage">
+  <h1>DE TAALREIZIGER</h1>
+  <p>Wie gaat op avontuur? · Choose your character</p>
+  <form id="load-character-form" autocomplete="off"><label for="character-name">Bestaand personage / Existing character</label><input id="character-name" placeholder="Typ de naam van je personage" required><button type="submit">Laden / Load</button></form>
+  <div id="character-list"></div>
+  <details id="new-character-panel"><summary>Nieuw personage maken / Create new character</summary>
+   <form id="new-character-form" autocomplete="off"><label>Naam / Name<input id="new-character-name" maxlength="60" required></label>
+   <label>Geslacht / Gender<select id="new-character-gender"><option value="unspecified">Niet opgegeven / Not specified</option><option value="female">Vrouw / Female</option><option value="male">Man / Male</option><option value="nonbinary">Non-binair / Non-binary</option></select></label>
+   <button type="submit">Begin het avontuur / Start adventure</button></form>
+  </details>
+  <p id="character-gate-error" role="alert" aria-live="polite"></p>
+  <small>Elke speler heeft zijn eigen opslagbestand. Bij twijfel: maak eerst een back-up van saves/.</small>
+</section>
+<header><div><strong>DE TAALREIZIGER</strong><small>Een tekst-MUD om Belgisch Nederlands te oefenen · offline</small></div><div id="stats"></div></header>
+<nav id="tabs" aria-label="Optional tools" hidden>
+  <button class="primary" data-view="world">← Avontuur</button>
+  <span id="nav-context">Lees · Praat · Verken</span>
+  <details class="tool-drawer"><summary>☰ Menu / Mijn spullen</summary>
+    <div class="tool-groups">
+      <div><strong>Je personage</strong><button data-view="character">Personagefiche</button><button data-view="bag">Inventaris & magische uitrusting</button><button data-view="quests">Opdrachten</button><button data-view="saves">Personages & saves</button></div>
+      <div><strong>Leren</strong><button data-view="sentences">Zinnen bouwen</button><button data-view="practice">Woordenschat oefenen</button><button data-view="school">Peuter- & kleuterschool</button><button data-view="help">Woordenboek & grammatica</button></div>
+      <div><strong>De wereld</strong><button data-view="map">Reizen / kaart</button><button data-view="atlas">Wereldatlas</button><button data-view="stories">Verhalen</button><button data-view="encounters">Gesprekken</button></div>
+    </div>
+    <details id="region-list"><summary>Alle regio’s (optioneel)</summary><div id="areas"></div></details>
+  </details>
+</nav>
+<details class="reader-wrap"><summary>📖 Begrijp je iets niet? · Woordhulp</summary><div class="reader-toolbar"><label for="reader-query">Selecteer een woord in de tekst of typ het hier</label><input id="reader-query" placeholder="Woord, werkwoord of zin" aria-label="Nederlandse tekst om uit te leggen"><button id="reader-explain">Leg uit / Explain</button><button id="reader-selection">Gebruik selectie</button><button id="reader-notebook">Mijn woorden</button></div></details><section id="reader-result" class="reader-result" hidden aria-live="polite"></section>
+<main><section id="view" aria-live="polite"></section></main>
+<section id="mud-console" aria-label="Typ je MUD-commando" class="mud-console">
+  <div id="mud-status" class="mud-status" aria-live="off"></div>
+  <form id="main-command-form" autocomplete="off"><label for="main-command"><small>Typ een commando en druk op Enter</small></label><div class="mud-command-row"><input id="main-command" autocomplete="off" spellcheck="false" placeholder="kijk · noord · praat · vertaal kamer · help" aria-label="Commando voor het avontuur"><button type="submit">↵</button></div></form>
+  <div id="mud-response" class="mud-response" aria-live="polite"></div>
+  <details class="command-cheats"><summary>Hulp bij commando's (?)</summary><p><code>kijk</code> beschrijf kamer · <code>praat</code> gesprek · <code>neem</code> voorwerp · <code>noord/zuid/oost/west</code> bewegen · <code>ga naar [uitgang]</code> reizen · <code>oefen</code> quiz · <code>zinnen</code> zinsbouw · <code>school</code> schoolsituaties · <code>atlas</code> wereldkaart · <code>inventaris</code> spullen · <code>personage</code> karakter · <code>uitrusting</code> magische voorwerpen · <code>woordenboek</code> taalhulp · <code>antwoord [tekst]</code> antwoord op oefening · <code>tips aan/uit</code> · <code>pluk appel</code> · <code>drink</code> · <code>vertaal kamer</code> (A1/A2) · <code>vertaal zin ...</code> · <code>vertaal woord</code> · <code>tijd</code> kalender · <code>weer</code> weerbericht · <code>wacht 2</code> twee uur wachten · <code>slaap</code> acht uur slapen · <code>help</code> deze lijst.</p><p>Gebruik ↑/↓ in het invoerveld voor eerder getypte commando's. Typ <code>?</code> voor hulp. Typ menu als je liever de optionele menu’s gebruikt.</p></details>
+</section>
+
+<footer><span>Typ <code>help</code> voor commando’s · <code>menu</code> voor optionele hulpmiddelen · <code>terug</code> naar je kamer.</span><details><summary>Geavanceerd / reset</summary><button id="reset">Nieuw spel (wist voortgang)</button><p>Commando’s: kijk, praat, neem, noord, zuid, oost, west, oefen, kaart, atlas.</p></details></footer>
+<script src="data.js"></script><script src="story_data.js"></script><script src="encounters.js"></script><script src="school_data.js"></script><script src="expeditions.js"></script><script src="wilderness.js"></script>
+<script src="room_prose.js"></script><script src="quality_data.js"></script><script src="quality_story.js"></script><script src="noun_lexicon.js"></script><script src="sentence_models.js"></script><script src="answer_quality.js"></script><script src="game.js"></script></body></html>

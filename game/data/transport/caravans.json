@@ -1,0 +1,167 @@
+{
+  "stops": {
+    "fd_df_stop": "Daggerford",
+    "fd_wd_stop": "Waterdeep",
+    "fd_nw_stop": "Neverwinter",
+    "fd_ls_stop": "Luskan",
+    "fd_ll_stop": "Leilon",
+    "fd_am_stop": "Amphail",
+    "fd_tr_stop": "Triboar",
+    "fd_yt_stop": "Yartar",
+    "fd_lo_stop": "Longsaddle",
+    "fd_mi_stop": "Mirabar",
+    "fd_bg_r00": "Baldur's Gate",
+    "fd_sm_r00": "Silverymoon",
+    "fd_ca_r00": "Citadel Adbar",
+    "fd_ev_r00": "Everlund",
+    "fd_av_stop": "Auvandell",
+    "fd_su_stop": "Sundabar",
+    "fd_fe_stop": "Citadel Felbarr"
+  },
+  "legs": [
+    {
+      "endpoints": [
+        "fd_df_stop",
+        "fd_wd_stop"
+      ],
+      "hours": 42,
+      "price": "economy:road.fd_df_stop.fd_wd_stop"
+    },
+    {
+      "endpoints": [
+        "fd_df_stop",
+        "fd_bg_r00"
+      ],
+      "hours": 240,
+      "price": "economy:road.fd_bg_r00.fd_df_stop"
+    },
+    {
+      "endpoints": [
+        "fd_wd_stop",
+        "fd_nw_stop"
+      ],
+      "hours": 48,
+      "price": "economy:road.fd_nw_stop.fd_wd_stop"
+    },
+    {
+      "endpoints": [
+        "fd_wd_stop",
+        "fd_ll_stop"
+      ],
+      "hours": 30,
+      "price": "economy:road.fd_ll_stop.fd_wd_stop"
+    },
+    {
+      "endpoints": [
+        "fd_nw_stop",
+        "fd_ls_stop"
+      ],
+      "hours": 36,
+      "price": "economy:road.fd_ls_stop.fd_nw_stop"
+    },
+    {
+      "endpoints": [
+        "fd_wd_stop",
+        "fd_am_stop"
+      ],
+      "hours": 60,
+      "price": "economy:road.fd_am_stop.fd_wd_stop"
+    },
+    {
+      "endpoints": [
+        "fd_nw_stop",
+        "fd_ll_stop"
+      ],
+      "hours": 32,
+      "price": "economy:road.fd_ll_stop.fd_nw_stop"
+    },
+    {
+      "endpoints": [
+        "fd_am_stop",
+        "fd_tr_stop"
+      ],
+      "hours": 90,
+      "price": "economy:road.fd_am_stop.fd_tr_stop"
+    },
+    {
+      "endpoints": [
+        "fd_tr_stop",
+        "fd_lo_stop"
+      ],
+      "hours": 74,
+      "price": "economy:road.fd_lo_stop.fd_tr_stop"
+    },
+    {
+      "endpoints": [
+        "fd_tr_stop",
+        "fd_yt_stop"
+      ],
+      "hours": 38,
+      "price": "economy:road.fd_tr_stop.fd_yt_stop"
+    },
+    {
+      "endpoints": [
+        "fd_lo_stop",
+        "fd_mi_stop"
+      ],
+      "hours": 98,
+      "price": "economy:road.fd_lo_stop.fd_mi_stop"
+    },
+    {
+      "endpoints": [
+        "fd_yt_stop",
+        "fd_ev_r00"
+      ],
+      "hours": 225,
+      "price": "economy:road.fd_ev_r00.fd_yt_stop"
+    },
+    {
+      "endpoints": [
+        "fd_ev_r00",
+        "fd_sm_r00"
+      ],
+      "hours": 38,
+      "price": "economy:road.fd_ev_r00.fd_sm_r00"
+    },
+    {
+      "endpoints": [
+        "fd_sm_r00",
+        "fd_ca_r00"
+      ],
+      "hours": 190,
+      "price": "economy:road.fd_ca_r00.fd_sm_r00"
+    },
+    {
+      "endpoints": [
+        "fd_sm_r00",
+        "fd_av_stop"
+      ],
+      "hours": 40,
+      "price": "economy:road.fd_av_stop.fd_sm_r00"
+    },
+    {
+      "endpoints": [
+        "fd_av_stop",
+        "fd_su_stop"
+      ],
+      "hours": 24,
+      "price": "economy:road.fd_av_stop.fd_su_stop"
+    },
+    {
+      "endpoints": [
+        "fd_su_stop",
+        "fd_fe_stop"
+      ],
+      "hours": 55,
+      "price": "economy:road.fd_fe_stop.fd_su_stop"
+    }
+  ],
+  "default_destinations": {
+    "fd_wd_stop": "fd_nw_stop",
+    "fd_nw_stop": "fd_wd_stop",
+    "fd_df_stop": "fd_wd_stop",
+    "fd_ls_stop": "fd_nw_stop",
+    "fd_ll_stop": "fd_wd_stop",
+    "fd_am_stop": "fd_wd_stop"
+  }
+}

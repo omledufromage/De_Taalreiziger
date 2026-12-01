@@ -1,0 +1,2141 @@
+{
+  "area": {
+    "id": 44,
+    "name": "Baldur's Gate",
+    "level": "A1–B1",
+    "theme": "Grote stad aan de Chionthar",
+    "grammar": "begrijpen en beslissen",
+    "districts": [
+      "fd_bg_centrum",
+      "fd_bg_tweede_oever"
+    ],
+    "rooms": [
+      "fd_bg_r00",
+      "fd_bg_r01",
+      "fd_bg_r02",
+      "fd_bg_r03",
+      "fd_bg_r04",
+      "fd_bg_r05",
+      "fd_bg_r06",
+      "fd_bg_r07",
+      "fd_bg_r08",
+      "fd_bg_r09",
+      "fd_bg_r10",
+      "fd_bg_r11",
+      "fd_bg_r12",
+      "fd_bg_r13",
+      "fd_bg_r14",
+      "fd_bg_r15",
+      "fd_bg_goods_counter",
+      "fd_bg_receiving_pier",
+      "fd_bg_ledger_office",
+      "fd_bg_checking_bench",
+      "fd_bg_carrier_window",
+      "fd_bg_message_shelf",
+      "fd_bg_linen_rack",
+      "fd_bg_old_records",
+      "fd_bg_permit_desk",
+      "fd_bg_stall_square",
+      "fd_bg_form_gallery",
+      "fd_bg_resident_notice",
+      "fd_bg_temple_porch",
+      "fd_bg_signwriters_alcove",
+      "everyday_bg_checkout",
+      "everyday_bg_receipt",
+      "medium_billing_counts",
+      "medium_billing_counts_source",
+      "medium_billing_terms",
+      "medium_billing_terms_source",
+      "medium_billing_reply",
+      "medium_billing_reply_source",
+      "bg_trial_intake",
+      "bg_trial_sign",
+      "bg_trial_visitors",
+      "bg_trial_goods",
+      "bg_trial_planner",
+      "bg_trial_roster",
+      "bg_trial_supervisor",
+      "bg_trial_agreement",
+      "bg_trial_reference",
+      "bg_trial_work_log",
+      "bg_trial_dispatch",
+      "fd_bg_awning_desk",
+      "fd_bg_awning_ledger",
+      "fd_bg_awning_stall",
+      "marches_baldurs_gate_family_room"
+    ],
+    "hub": "fd_bg_r00"
+  },
+  "districts": [
+    {
+      "id": "fd_bg_centrum",
+      "area": 44,
+      "name": "De Bovenstad",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_bg_r00",
+        "fd_bg_r01",
+        "fd_bg_r02",
+        "fd_bg_r03",
+        "fd_bg_r04",
+        "fd_bg_r05",
+        "fd_bg_r06",
+        "fd_bg_r07",
+        "everyday_bg_checkout",
+        "everyday_bg_receipt",
+        "medium_billing_counts",
+        "medium_billing_counts_source",
+        "fd_bg_awning_desk",
+        "fd_bg_awning_ledger",
+        "fd_bg_awning_stall"
+      ],
+      "hub": "fd_bg_r00"
+    },
+    {
+      "id": "fd_bg_tweede_oever",
+      "area": 44,
+      "name": "De Benedenstad",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_bg_r08",
+        "fd_bg_r09",
+        "fd_bg_r10",
+        "fd_bg_r11",
+        "fd_bg_r12",
+        "fd_bg_r13",
+        "fd_bg_r14",
+        "fd_bg_r15",
+        "fd_bg_goods_counter",
+        "fd_bg_receiving_pier",
+        "fd_bg_ledger_office",
+        "fd_bg_checking_bench",
+        "fd_bg_carrier_window",
+        "fd_bg_message_shelf",
+        "fd_bg_linen_rack",
+        "fd_bg_old_records",
+        "fd_bg_permit_desk",
+        "fd_bg_stall_square",
+        "fd_bg_form_gallery",
+        "fd_bg_resident_notice",
+        "fd_bg_temple_porch",
+        "fd_bg_signwriters_alcove",
+        "medium_billing_terms",
+        "medium_billing_terms_source",
+        "medium_billing_reply",
+        "medium_billing_reply_source",
+        "bg_trial_intake",
+        "bg_trial_sign",
+        "bg_trial_visitors",
+        "bg_trial_goods",
+        "bg_trial_planner",
+        "bg_trial_roster",
+        "bg_trial_supervisor",
+        "bg_trial_agreement",
+        "bg_trial_reference",
+        "bg_trial_work_log",
+        "bg_trial_dispatch",
+        "marches_baldurs_gate_family_room"
+      ],
+      "hub": "fd_bg_r00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_bg_r00",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 0,
+      "name": "De karavaanpoort",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r00",
+      "npc": "Reisleider Marn",
+      "intro": "Bij de toegang tot de stad staan wagens uit het noorden te wachten. Een medewerker vergelijkt bestemmingen met de reisbrieven en laat voetgangers eerst passeren.",
+      "focus": [
+        {
+          "nl": "het doorgangsregister",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "oost": "fd_bg_r01",
+        "zuid": "fd_bg_r04",
+        "zuidelijke route naar daggerford": "walk_south_oever"
+      },
+      "quests": [],
+      "dialogue": "Waar wil je naartoe reizen, en wanneer wil je aankomen?",
+      "feature": null,
+      "npc_description": "Marn draagt een donkere mantel en een stevige reistas. Hij houdt het vertrekregister dicht bij zich en vraagt iedere reiziger de bestemming te bevestigen.",
+      "walk_minutes": {
+        "zuidelijke route naar daggerford": 60
+      }
+    },
+    {
+      "id": "fd_bg_r01",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 1,
+      "name": "Het plein van aankomst",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r01",
+      "npc": "",
+      "intro": "Reizigers uit Daggerford bekijken het grote stadsplan. Een markering toont waar de haven begint en welke straat uitsluitend voor voetgangers is opengesteld.",
+      "focus": [
+        {
+          "nl": "het stadsplan",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r00",
+        "oost": "fd_bg_r02",
+        "zuid": "fd_bg_r05"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r02",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 2,
+      "name": "De doorgang naar de bovenstad",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r02",
+      "npc": "",
+      "intro": "Een brede trap leidt naar een hoger gelegen stadsdeel. Bij de toegang hangt een bericht over het gebruik van de doorgang tijdens de drukke markturen.",
+      "focus": [
+        {
+          "nl": "het toegangsbericht",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r01",
+        "oost": "fd_bg_r03",
+        "zuid": "fd_bg_r06",
+        "noord": "fd_bg_awning_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r03",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 3,
+      "name": "Het uitkijkpunt boven de rivier",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r03",
+      "npc": "",
+      "intro": "Vanaf de stenen rand zie je de Chionthar en de benedenstad. Een gids wijst aan welke steigers voor passagiers worden gebruikt en welke voor vracht.",
+      "focus": [
+        {
+          "nl": "de havenkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r02",
+        "zuid": "fd_bg_r07"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r04",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 4,
+      "name": "De overdekte handelsmarkt",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        },
+        {
+          "nl": "per stuk",
+          "en": "per item"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r04",
+      "npc": "Marktvrouw Zara",
+      "intro": "Zara hangt twee stalen stof naast haar prijslijst. Het katoen voelt licht aan; op het gladde zeildoek blijven een paar druppels liggen. Onder het afdak telt ze hoeveel doeken ze nog kan verkopen.",
+      "focus": [
+        {
+          "nl": "de prijslijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_bg_r00",
+        "oost": "fd_bg_r05",
+        "zuid": "fd_bg_r08",
+        "west": "everyday_bg_checkout"
+      },
+      "quests": [],
+      "dialogue": "Kijk naar de prijs per stuk. De lijst zegt hoeveel katoenen doeken en hoeveel zeildoeken ik vandaag nog heb.",
+      "feature": null,
+      "npc_description": "Zara draagt een eenvoudige rode schort en veegt haar prijslijst schoon. Ze vergelijkt hoeveelheden voordat ze een klant een prijs voorstelt."
+    },
+    {
+      "id": "fd_bg_r05",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 5,
+      "name": "Het gildekantoor",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r05",
+      "npc": "Gildeklerk Otto",
+      "intro": "Een medewerker sorteert werkverzoeken volgens dringendheid. Naast de balie ligt een voorbeeldformulier waarin opdrachtgever, plaats en gewenste datum afzonderlijk ingevuld moeten worden.",
+      "focus": [
+        {
+          "nl": "het opdrachtformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r04",
+        "noord": "fd_bg_r01",
+        "oost": "fd_bg_r06",
+        "zuid": "fd_bg_r09"
+      },
+      "quests": [],
+      "dialogue": "Vertel mij eerst welke opdracht je hebt begrepen.",
+      "feature": null,
+      "npc_description": "Otto heeft kort bruin haar en draagt een net vest. Hij schrijft opdrachten op afzonderlijke kaarten zodat klanten geen datums verwisselen."
+    },
+    {
+      "id": "fd_bg_r06",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 6,
+      "name": "De wachtruimte bij de tol",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r06",
+      "npc": "",
+      "intro": "Kooplieden wachten met verzegelde kisten op inspectie. Een lijst verduidelijkt wanneer een heffing geldt en wanneer een leverancier eerst aanvullende gegevens moet tonen. Het losse heffingsbriefje ligt naast het officiële bord. Op dat bord is plaats voor een tariefbericht.",
+      "focus": [
+        {
+          "nl": "het tolreglement",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r05",
+        "noord": "fd_bg_r02",
+        "oost": "fd_bg_r07",
+        "zuid": "fd_bg_r10"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r07",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 7,
+      "name": "Het archief van de haven",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r07",
+      "npc": "",
+      "intro": "In een koele kamer staan boeken met aankomsttijden van schepen. Twee registers gebruiken verschillende woorden voor dezelfde losplaats; een archivaris noteert de verschillen. Een afschrift van het havenbesluit over de heffing ligt op de schrijftafel.",
+      "focus": [
+        {
+          "nl": "het aankomstboek",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r06",
+        "noord": "fd_bg_r03",
+        "zuid": "fd_bg_r11",
+        "oost": "medium_billing_counts"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r08",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 8,
+      "name": "Het bureau voor handelsklachten",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r08",
+      "npc": "Bemiddelaar Selma",
+      "intro": "Een baliemedewerker neemt een klacht aan over een betwiste opslagrekening. Ze vraagt de bezoeker twee documenten te vergelijken voordat een bedrag kan worden terugbetaald. Achter Selma liggen de stukken van de nieuwe heffingsklacht apart.",
+      "focus": [
+        {
+          "nl": "het klachtenformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_bg_r04",
+        "oost": "fd_bg_r09",
+        "zuid": "fd_bg_r12",
+        "naar het kantoor van de rederij": "fd_bg_r10",
+        "naar het magazijn van de getuige": "fd_bg_r11"
+      },
+      "quests": [],
+      "dialogue": "Er is onenigheid over een extra opslagkost. Wil je de twee bronnen onderzoeken?",
+      "feature": null,
+      "npc_description": "Selma draagt een grijze jas en heeft een map met klachten bij zich. Ze luistert beide partijen uit en onderstreept alleen uitspraken die met een document kunnen worden gecontroleerd."
+    },
+    {
+      "id": "fd_bg_r09",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 9,
+      "name": "De kade voor passagiers",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "het afdak",
+          "en": "canopy"
+        },
+        {
+          "nl": "waterdicht",
+          "en": "waterproof"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r09",
+      "npc": "Kadebediende Liv",
+      "intro": "Aan het einde van de kade ligt een stapel kratten onder een afdak. Liv zet een natte kist opzij. Aan haar balie hangt een bestelbriefje voor twee plekken waar de voorraad moet worden afgedekt. Liv houdt nog eens halt bij de plek waar de schipper over zijn losbeurt werd aangesproken.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_r08",
+        "noord": "fd_bg_r05",
+        "oost": "fd_bg_r10",
+        "zuid": "fd_bg_r13"
+      },
+      "quests": [],
+      "dialogue": "Lees het bestelbriefje. Aan de buitenkade is het materiaal belangrijk, want daar kan het nat worden.",
+      "feature": null,
+      "npc_description": "Liv draagt een korte wasjas met witte strepen op de mouwen. Ze drukt een hoek van het bestelbriefje vast met een houten klem, zodat het papier niet wegwaait."
+    },
+    {
+      "id": "fd_bg_r10",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 10,
+      "name": "Het kantoor van de rederij",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r10",
+      "npc": "Boekhouder Floris",
+      "intro": "In de scheepsadministratie bewaart een klerk een afschrift van de afgesproken laadkosten. De datum op het contract lijkt niet overeen te komen met die op de rekening.",
+      "focus": [
+        {
+          "nl": "het vrachtcontract",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r09",
+        "noord": "fd_bg_r06",
+        "oost": "fd_bg_r11",
+        "zuid": "fd_bg_r14",
+        "terug naar het bureau voor handelsklachten": "fd_bg_r08"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar het contract; de prijs staat er letterlijk in.",
+      "feature": null,
+      "npc_description": "Floris draagt een leren schoudertas en heeft inktvlekken op zijn vingers. Hij laat bezoekers de contractdatum zelf terugzoeken."
+    },
+    {
+      "id": "fd_bg_r11",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 11,
+      "name": "Het magazijn van de getuige",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r11",
+      "npc": "Magazijnchef Dana",
+      "intro": "Een opzichter controleert de lijst met werkelijk geleverde zakken. Ze heeft de getallen eigenhandig genoteerd en kan uitleggen waar een toeslag vandaan zou moeten komen.",
+      "focus": [
+        {
+          "nl": "de opslaglijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r10",
+        "noord": "fd_bg_r07",
+        "zuid": "fd_bg_r15",
+        "terug naar het bureau voor handelsklachten": "fd_bg_r08",
+        "oost": "medium_billing_terms"
+      },
+      "quests": [],
+      "dialogue": "Ik kan vertellen wat wij daadwerkelijk hebben ontvangen.",
+      "feature": null,
+      "npc_description": "Dana heeft opgerolde hemdsmouwen en schrijft de aantallen op een plank. Ze telt de zakken voordat zij een levering bevestigt."
+    },
+    {
+      "id": "fd_bg_r12",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 12,
+      "name": "De trap naar de benedenstad",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r12",
+      "npc": "",
+      "intro": "De smalle trap is druk door reizigers met bagage. Een houten bord vraagt mensen met zware lasten om voorrang te geven aan wie van boven naar beneden loopt.",
+      "focus": [
+        {
+          "nl": "het voorrangsbord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_bg_r08",
+        "oost": "fd_bg_r13",
+        "west": "medium_billing_reply"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r13",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 13,
+      "name": "De werkplaats van de zeilmaker",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de raming",
+          "en": "estimate"
+        },
+        {
+          "nl": "het zeildoek",
+          "en": "canvas"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r13",
+      "npc": "Zeilmaker Remy",
+      "intro": "Aan de werkbank trekt Remy een losse draad uit een zeil. Onder een schaar ligt het herstelbriefje. Hij maakt plaats voor de raming die Liv gevraagd heeft.",
+      "focus": [
+        {
+          "nl": "het herstelbriefje",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r12",
+        "noord": "fd_bg_r09",
+        "oost": "fd_bg_r14",
+        "zuid": "fd_bg_goods_counter"
+      },
+      "quests": [],
+      "dialogue": "Liv wil vooraf weten hoeveel doeken je gaat leveren en hoeveel ze samen kosten. Haal haar bestelling op aan de kade.",
+      "feature": null,
+      "npc_description": "Remy draagt een leren vingerhoed om de dikke draad door het doek te duwen. Hij schuift de schaar opzij en legt een leeg kladblaadje klaar voor de raming."
+    },
+    {
+      "id": "fd_bg_r14",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 14,
+      "name": "De openbare waterplaats",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r14",
+      "npc": "",
+      "intro": "Buurtbewoners vullen kruiken bij een stenen pomp. Een eenvoudige mededeling legt uit wanneer onderhoud plaatsvindt en bij welke andere pomp men dan water kan halen.",
+      "focus": [
+        {
+          "nl": "de onderhoudsmededeling",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r13",
+        "noord": "fd_bg_r10",
+        "oost": "fd_bg_r15",
+        "zuid": "fd_bg_permit_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_r15",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 15,
+      "name": "Het rustige binnenhof",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_bg_r15",
+      "npc": "Naaister Tess",
+      "intro": "Tussen hoge huizen ligt een kleine openbare tuin met banken. Twee bewoners bespreken hoe de buurt de doorgang veilig kan houden voor kinderen en oudere bezoekers. Onder een platte steen ligt een omslag voor de schipper, met de naam van Nine-Fingers Keene. Aan de zuidkant staat een deur naar de kamer waar Tess werkt.",
+      "focus": [
+        {
+          "nl": "het buurtplan",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_bg_r14",
+        "noord": "fd_bg_r11",
+        "oost": "fd_bg_temple_porch",
+        "zuid": "marches_baldurs_gate_family_room"
+      },
+      "quests": [],
+      "dialogue": "Ik wil ruimte maken voor wie hier aankomt. Vraag me gerust wat ik met de kamer kan doen.",
+      "feature": null,
+      "npc_description": "Tess is een halfork die jassen herstelt. Ze telt de gaten langs een mouw en kijkt waar nog een knoop past.",
+      "npc_ancestry": "halfork"
+    },
+    {
+      "id": "fd_bg_goods_counter",
+      "name": "Het loket voor goederenontvangst",
+      "area": 44,
+      "pos": 16,
+      "district": "fd_bg_tweede_oever",
+      "level": "A2",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "het ontvangstregister",
+          "en": "receiving register"
+        },
+        {
+          "nl": "het bestelblad",
+          "en": "order sheet"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_goods_counter",
+      "intro": "Mina zit achter een toonbank met vier houten nummers. Nummer vier ligt naast een bestelblad. Door het raam zie je wie er op de loskade wacht.",
+      "npc": "Loketbediende Mina",
+      "npc_description": "Mina rolt haar mouwen op. Ze houdt een telsteen tegen de regel waar ze schrijft.",
+      "dialogue": "Bekijk het bestelblad en vergelijk het met de bon op de loskade. Dan weet ik wat ik in het register moet schrijven.",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "noord": "fd_bg_r13",
+        "zuid": "fd_bg_receiving_pier",
+        "west": "fd_bg_ledger_office"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_receiving_pier",
+      "name": "De loskade voor textiel",
+      "area": 44,
+      "pos": 17,
+      "district": "fd_bg_tweede_oever",
+      "level": "A2",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "de ontvangstbon",
+          "en": "delivery receipt"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_receiving_pier",
+      "intro": "Naast de trap ligt een stapel lege houten latten. Onder een afdak staat een plank met ontvangstbonnen. Wind van de rivier tilt de hoekjes op.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "noord": "fd_bg_goods_counter",
+        "west": "fd_bg_checking_bench"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_ledger_office",
+      "name": "Het voorraadkantoor",
+      "area": 44,
+      "pos": 18,
+      "district": "fd_bg_tweede_oever",
+      "level": "B1",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "het opslagregister",
+          "en": "storage log"
+        },
+        {
+          "nl": "de opslagafspraak",
+          "en": "storage policy"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_ledger_office",
+      "intro": "Bij de deur hangt een kaartje met de opslagafspraak. Elias schuift zijn kruk achteruit om de doorgang vrij te maken. Aan zijn voeten ligt een rol bindtouw.",
+      "npc": "Voorraadbeheerder Elias",
+      "npc_description": "Elias zet zijn bril op zijn hoofd als hij naar de opslagruimte kijkt.",
+      "dialogue": "Het register vertelt waar de rollen liggen. Onderzoek eerst de opslagafspraak. Yara weet hoe ze zijn aangekomen.",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "oost": "fd_bg_goods_counter",
+        "zuid": "fd_bg_checking_bench",
+        "west": "fd_bg_carrier_window",
+        "noord": "fd_bg_linen_rack"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_checking_bench",
+      "name": "De controlebank",
+      "area": 44,
+      "pos": 19,
+      "district": "fd_bg_tweede_oever",
+      "level": "B1",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "het stuk verpakkingspapier",
+          "en": "piece of wrapping paper"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_checking_bench",
+      "intro": "Yara spreidt een stuk verpakkingspapier over de bank. Het droge linnen ligt op een lat naast haar elleboog. Onder de bank staat een lege mand.",
+      "npc": "Controleur Yara",
+      "npc_description": "Yara heeft korte nagels en houdt haar handen plat om de stof niet te kreuken.",
+      "dialogue": "Vraag me wat ik bij de vijfde rol heb gezien.",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "noord": "fd_bg_ledger_office",
+        "oost": "fd_bg_receiving_pier",
+        "west": "fd_bg_message_shelf"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_carrier_window",
+      "name": "Het loket van de vervoerder",
+      "area": 44,
+      "pos": 20,
+      "district": "fd_bg_tweede_oever",
+      "level": "B2",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "het berichtenregister",
+          "en": "message log"
+        },
+        {
+          "nl": "het leveringsbericht",
+          "en": "delivery message"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_carrier_window",
+      "intro": "Lotte laat een strook papier onder het gewicht op de toonbank uitsteken. Daarop staat het laatste bericht van de vervoerder. Het register ligt open bij de datum.",
+      "npc": "Correspondent Lotte",
+      "npc_description": "Lotte legt haar pen neer zodra iemand aan het loket een vraag stelt.",
+      "dialogue": "Ik wil precies weten wat ik kan vragen. De voorwaarden liggen in de berichtenkamer.",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "oost": "fd_bg_ledger_office",
+        "zuid": "fd_bg_message_shelf",
+        "noord": "fd_bg_old_records"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_message_shelf",
+      "name": "De berichtenkamer",
+      "area": 44,
+      "pos": 21,
+      "district": "fd_bg_tweede_oever",
+      "level": "B2",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "de voorwaarden",
+          "en": "terms"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_message_shelf",
+      "intro": "Op een lessenaar liggen de voorwaarden naast een dichtgevouwen brief. Twee bakjes houden nieuwe en afgehandelde berichten uit elkaar.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "noord": "fd_bg_carrier_window",
+        "oost": "fd_bg_checking_bench"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_linen_rack",
+      "name": "Het droge rek",
+      "area": 44,
+      "pos": 22,
+      "district": "fd_bg_tweede_oever",
+      "level": "A2",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "het etiket",
+          "en": "label"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_linen_rack",
+      "intro": "De onderste plank hangt een handbreedte boven de stenen vloer. Een leeg vak is afgezet met een koord. Aan het koord zit een papieren etiket.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "zuid": "fd_bg_ledger_office"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_old_records",
+      "name": "De kast voor oude havenstukken",
+      "area": 44,
+      "pos": 23,
+      "district": "fd_bg_tweede_oever",
+      "level": "B1",
+      "theme": "Leveringen in de Benedenstad",
+      "grammar": "feiten vergelijken en voorwaarden toepassen",
+      "words": [
+        {
+          "nl": "de historische notitie",
+          "en": "historical note"
+        }
+      ],
+      "verb": {
+        "base": "ontvangen",
+        "present": "ontvang",
+        "past": "ontving",
+        "participle": "ontvangen"
+      },
+      "item": "item_fd_bg_old_records",
+      "intro": "In de onderste lade liggen oudere havenstukken. Een kaartje helpt bezoekers een jaartal en een naam terug te vinden. De inkt op het kaartje is nog goed leesbaar.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "focus": [],
+      "quests": [],
+      "exits": {
+        "zuid": "fd_bg_carrier_window"
+      },
+      "feature": null
+    },
+    {
+      "id": "fd_bg_permit_desk",
+      "name": "Het loket voor tijdelijke kramen",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 24,
+      "level": "A2",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_permit_desk",
+      "npc": "Bakker Lina",
+      "intro": "Lina houdt haar aanvraag opgerold onder haar arm. Bij de muur staat een tafeltje om formulieren in te vullen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_bg_r14",
+        "zuid": "fd_bg_stall_square",
+        "oost": "fd_bg_form_gallery"
+      },
+      "quests": [],
+      "dialogue": "Ik wil hier brood verkopen. Vraag me over de kraam, dan vertel ik je hoeveel plaats ik nodig heb.",
+      "feature": null,
+      "npc_description": "Lina draagt een wit schort. In haar linkerhand houdt ze een plat brood."
+    },
+    {
+      "id": "fd_bg_stall_square",
+      "name": "Het kraamplein",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 25,
+      "level": "A2",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "de plaatsen",
+          "en": "spaces"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_stall_square",
+      "npc": "",
+      "intro": "Witte strepen geven de grenzen van drie vakken aan. Naast elk vak staat een houten paaltje met een letter.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_bg_permit_desk",
+        "zuid": "bg_trial_intake",
+        "west": "bg_trial_visitors"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_form_gallery",
+      "name": "De gang met voorbeeldformulieren",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 26,
+      "level": "A1",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "het formulier",
+          "en": "form"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_form_gallery",
+      "npc": "",
+      "intro": "Aan twee koorden hangen oude formulieren. Op elk blad staat bovenaan een naam. Een lege bak is voor nieuwe formulieren.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_permit_desk",
+        "oost": "fd_bg_resident_notice"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_resident_notice",
+      "name": "Het bewonersbord bij de tempelsteiger",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 27,
+      "level": "B1",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "het buurtbericht",
+          "en": "neighbourhood notice"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_resident_notice",
+      "npc": "",
+      "intro": "Naast de vergunning hangt een leeg houten bord. Verderop tussen de huizen hoor je een kar over de stenen rijden.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_form_gallery",
+        "noord": "fd_bg_temple_porch",
+        "oost": "fd_bg_signwriters_alcove"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_bg_temple_porch",
+      "name": "De openbare ingang van de tempelsteiger",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 28,
+      "level": "B1",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "het bericht van Allandra",
+          "en": "Allandra’s notice"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_temple_porch",
+      "npc": "Allandra Grey",
+      "intro": "Vanaf de keien zie je de lange steiger van het Waterkoninginnenhuis. Een bericht hangt onder een afdak. Voetgangers lopen tussen twee paaltjes door. Allandra Grey staat bij de ingang, waar ze de wachtende bezoekers kan aanspreken.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_r15",
+        "zuid": "fd_bg_resident_notice"
+      },
+      "quests": [],
+      "dialogue": "Ik spreek hier voor de tempel. Voor tarieven moet je bij de haven zijn.",
+      "feature": null,
+      "npc_description": "Allandra Grey leidt de dienst in het Waterkoninginnenhuis. Zij heeft toezicht op de steiger."
+    },
+    {
+      "id": "fd_bg_signwriters_alcove",
+      "name": "De nis van de letterschilder",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 29,
+      "level": "A2",
+      "theme": "Buurtleven en marktkramen",
+      "grammar": "voorwaarden en wijzigingen beschrijven",
+      "words": [
+        {
+          "nl": "het proefbord",
+          "en": "sample sign"
+        }
+      ],
+      "verb": {
+        "base": "blijven",
+        "present": "blijft",
+        "past": "bleef",
+        "participle": "gebleven"
+      },
+      "item": "item_fd_bg_signwriters_alcove",
+      "npc": "",
+      "intro": "Kleine borden leunen tegen de muur. Op een proefbord staan twee korte zinnen. Er ligt een schoon penseel naast.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_resident_notice",
+        "zuid": "bg_trial_dispatch"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "everyday_bg_checkout",
+      "name": "De betaalbalie aan de markt",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 30,
+      "level": "A2",
+      "theme": "Een regel op de rekening",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het boodschappenbriefje",
+          "en": "shopping list"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_bg_checkout",
+      "npc": "Verkoper Bora",
+      "npc_description": "Bora legt drie appels naast elkaar en zoekt plaats om het kasboek open te leggen.",
+      "dialogue": "Je kunt het kasticket aan de leestafel vergelijken met je bestelling.",
+      "intro": "Onder een houten bak met brood ligt een boodschappenbriefje. Achter de betaalbalie staan twee lege manden.",
+      "exits": {
+        "oost": "fd_bg_r04",
+        "west": "everyday_bg_receipt"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_bg_receipt",
+      "name": "De leestafel naast de kraam",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 31,
+      "level": "A2",
+      "theme": "Een regel op de rekening",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het kasticket",
+          "en": "receipt"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_bg_receipt",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een klein gewicht houdt de hoek van het kasticket op de tafel. De cijfers zijn duidelijk leesbaar.",
+      "exits": {
+        "oost": "everyday_bg_checkout"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_counts",
+      "name": "De telbalie bij het havenarchief",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 32,
+      "level": "A2",
+      "theme": "Een telling per opslagvak",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het telblad",
+          "en": "count sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_counts",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een rij lege telstroken ligt aan de rand van de toonbank. De twee vakletters staan op aparte stukken hout.",
+      "exits": {
+        "west": "fd_bg_r07",
+        "oost": "medium_billing_counts_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_counts_source",
+      "name": "De nis met afschriften",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 33,
+      "level": "A2",
+      "theme": "Een telling per opslagvak",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de voorlopige rekening",
+          "en": "provisional invoice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_counts_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan een koperen klem hangt een afschrift van de rekening. De hoeveelheid is omlijnd.",
+      "exits": {
+        "west": "medium_billing_counts"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_terms",
+      "name": "Het depotloket voor rechtzettingen",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 34,
+      "level": "B1",
+      "theme": "Een tegenvoorstel aan de balie",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het schriftelijke bezwaar",
+          "en": "written objection"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_terms",
+      "npc": "Kassier Aya",
+      "npc_description": "Aya draait de kassa van zich weg voordat ze naar je voorstel luistert.",
+      "dialogue": "Lees de regels bij de kassa en doe dan een voorstel.",
+      "intro": "Bij het lage loket staat een afgesloten geldkist. Aya heeft naast de kist ruimte gelaten voor een schriftelijk bezwaar.",
+      "exits": {
+        "west": "fd_bg_r11",
+        "oost": "medium_billing_terms_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_terms_source",
+      "name": "De kasnis",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 35,
+      "level": "B1",
+      "theme": "Een tegenvoorstel aan de balie",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de kasregel",
+          "en": "cash desk rules"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_terms_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de kasnis hangt een smal blad naast twee haken. De regel over tegoed staat onder de openingsuren.",
+      "exits": {
+        "west": "medium_billing_terms"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_reply",
+      "name": "De berichtbalie bij de benedenstad",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 36,
+      "level": "B1",
+      "theme": "De rechtzetting aan de juiste persoon",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het verzoek van de leverancier",
+          "en": "supplier request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_reply",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Links van het loket staan twee lege mappen. Op één map staat duidelijk dat ze alleen voor een geadresseerde is.",
+      "exits": {
+        "terug naar de weg": "fd_bg_r12",
+        "oost": "medium_billing_reply_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_billing_reply_source",
+      "name": "Het rek met uitgaande post",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 37,
+      "level": "B1",
+      "theme": "De rechtzetting aan de juiste persoon",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de twee adressen",
+          "en": "two destinations"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_billing_reply_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een smalle richel scheidt het rek voor de openbare teksten van de individuele brieven.",
+      "exits": {
+        "west": "medium_billing_reply"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_intake",
+      "name": "Het aanmeldloket van de zeilmakers",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2258,
+      "level": "A1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een doel noemen met voor",
+      "words": [
+        {
+          "nl": "de aanmeldkaart",
+          "en": "registration card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_intake",
+      "npc": "Elin",
+      "npc_description": "Elin draagt een gele omslagdoek. Ze houdt de gesp van haar tas vast.",
+      "dialogue": "Dag! Ik kom hier voor het eerst. Wil je me helpen met de ingang?",
+      "intro": "Elin staat bij het lage loket. Ze heeft een lege tas bij zich. Ten westen zie je een boog met een bord.",
+      "exits": {
+        "noord": "fd_bg_stall_square",
+        "west": "bg_trial_sign"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_sign",
+      "name": "De boog met de twee ingangen",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2259,
+      "level": "A1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "noord en zuid onderscheiden",
+      "words": [
+        {
+          "nl": "het ingangsbord",
+          "en": "entrance sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_sign",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Boven de boog hangt een bord. De deur aan de noordkant heeft een handvat. De deur aan de zuidkant is breed.",
+      "exits": {
+        "oost": "bg_trial_intake",
+        "noord": "bg_trial_visitors",
+        "zuid": "bg_trial_goods"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_visitors",
+      "name": "De ontvangstbank achter de noorddeur",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2260,
+      "level": "A1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een richting lezen",
+      "words": [
+        {
+          "nl": "de ontvangstbank",
+          "en": "reception bench"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_visitors",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast de noorddeur staat een houten bank. Op de wand wijst een pijl naar het afsprakenloket in het westen. Ten oosten ligt het kraamplein.",
+      "exits": {
+        "zuid": "bg_trial_sign",
+        "oost": "fd_bg_stall_square",
+        "west": "bg_trial_planner"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_goods",
+      "name": "De wachtstrook voor zeilgoed",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2261,
+      "level": "A2",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een bestemming onderscheiden van een wachtplek",
+      "words": [
+        {
+          "nl": "de wachtstreep",
+          "en": "waiting line"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_goods",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een kar wacht naast de rode streep. De wielen raken de muur bijna. Door de korte gang aan de westkant kijkt de planner vanaf de roosternis of de doorgang vrij is.",
+      "exits": {
+        "noord": "bg_trial_sign",
+        "west": "bg_trial_roster"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_planner",
+      "name": "Het afsprakenloket van de zeilwerkplaats",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2262,
+      "level": "A2",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "begintijd en eindtijd met van en tot",
+      "words": [
+        {
+          "nl": "de afsprakenkaart",
+          "en": "appointment card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_planner",
+      "npc": "Adriaan",
+      "npc_description": "Adriaan draagt smalle zilverkleurige ringen om twee vingers.",
+      "dialogue": "Vraag me over de proefdag. Dan geef ik Elins vrije uren en de mogelijke taken.",
+      "intro": "Adriaan houdt een werkkaart naast een lijst met namen. De werkplaats is vanuit het loket te horen. Rechts van zijn hand ligt een leeg vak voor een tweede afspraak.",
+      "exits": {
+        "oost": "bg_trial_visitors",
+        "zuid": "bg_trial_roster",
+        "west": "bg_trial_supervisor"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_roster",
+      "name": "De roosternis van de zeilwerkplaats",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2263,
+      "level": "A2",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een bestaande inschrijving herkennen",
+      "words": [
+        {
+          "nl": "het proefrooster",
+          "en": "trial schedule"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_roster",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een vel papier hangt laag aan de plank, zodat Adriaan het vanaf het afsprakenloket kan pakken. Op het proefrooster staan de uren onder elkaar.",
+      "exits": {
+        "noord": "bg_trial_planner",
+        "oost": "bg_trial_goods"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_supervisor",
+      "name": "De hoek van de ploegbaas",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2264,
+      "level": "B1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een vraag onderscheiden van een toezegging",
+      "words": [
+        {
+          "nl": "het ploegbericht",
+          "en": "crew message"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_supervisor",
+      "npc": "Mora",
+      "npc_description": "Een witte krijtlijn loopt over de broek van Mora. Ze draagt twee opgerolde mouwen.",
+      "dialogue": "Vraag me over een extra vraag. Dan leg ik uit wie er aan de kade verwacht wordt.",
+      "intro": "Mora heeft haar stoel zo gedraaid dat ze zowel de meetlat als de doorgang ziet. Aan een haak naast haar hangt een kaart met een verzoek van de kade.",
+      "exits": {
+        "oost": "bg_trial_planner",
+        "noord": "bg_trial_agreement",
+        "west": "bg_trial_reference"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_agreement",
+      "name": "De zeilbank met de taakafspraak",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2265,
+      "level": "B1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "grens van een afspraak formuleren",
+      "words": [
+        {
+          "nl": "de taakafspraak",
+          "en": "task agreement"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_agreement",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder de punt van een meetlat ligt een gevouwen stuk papier. De afspraak is op de achterkant geschreven. Ernaast legt de ploegbaas afgewerkte stroken opzij.",
+      "exits": {
+        "zuid": "bg_trial_supervisor"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_reference",
+      "name": "Het referentieloket van de zeilmakers",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2266,
+      "level": "B2",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "prestatie met een bron staven",
+      "words": [
+        {
+          "nl": "het proefverslag",
+          "en": "trial report"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_reference",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee klemmen liggen klaar op het loket. De ene houdt het verslag op de plaats, de andere is voor een afgewerkt stuk. Achter het loket liggen briefjes met dezelfde datum.",
+      "exits": {
+        "oost": "bg_trial_supervisor",
+        "zuid": "bg_trial_work_log",
+        "west": "bg_trial_dispatch"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_work_log",
+      "name": "De kastenrij met de werkverslagen",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2267,
+      "level": "B2",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "uitsluiten wat iemand anders deed",
+      "words": [
+        {
+          "nl": "de richtlijn",
+          "en": "guideline"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_work_log",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De onderste kast bevat korte verslagen per datum. In het midden hangt de richtlijn op ooghoogte. De vakken voor nog te verzenden stukken staan leeg.",
+      "exits": {
+        "noord": "bg_trial_reference"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "bg_trial_dispatch",
+      "name": "De verzendnis bij de letterschilder",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2268,
+      "level": "B1",
+      "theme": "Afspraken in de zeilwerkplaats",
+      "grammar": "een melding als voltooid herkennen",
+      "words": [
+        {
+          "nl": "het verzendregister",
+          "en": "dispatch register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afspreken",
+        "present": "spreek af",
+        "past": "sprak af",
+        "participle": "afgesproken"
+      },
+      "item": "item_bg_trial_dispatch",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op het blad liggen een stuk bindgaren en een opgevouwen omslag. Uit het noorden klinkt de kwast van de letterschilder tegen een waterpot.",
+      "exits": {
+        "oost": "bg_trial_reference",
+        "noord": "fd_bg_signwriters_alcove"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_bg_awning_desk",
+      "name": "Het loket onder de luifel",
+      "level": "A2",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 2374,
+      "theme": "Een plaats aanvragen en een doorgang vrijhouden",
+      "grammar": "Een afspraak lezen en een minimummaat respecteren",
+      "words": [
+        {
+          "nl": "de afspraakkaart voor de kraam",
+          "en": "stall appointment card"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_fd_bg_awning_desk",
+      "npc": "Loketmedewerker Hanne",
+      "npc_description": "Hanne houdt de hoek van een formulier onder een gladde steen. Ze wijst de volgende bezoeker naar de tweede bank.",
+      "dialogue": "Met een kraambon meld je je bij mij. Kijk eerst op het kaartje hoe laat je aan de beurt bent.",
+      "intro": "De bestaande doorgang loopt achter je naar de straat. Voor de balie staan twee lage banken. De luifel houdt de wachtenden droog.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_bg_r02",
+        "noord": "fd_bg_awning_ledger",
+        "oost": "fd_bg_awning_stall"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_bg_awning_ledger",
+      "name": "De archiefnis voor kraamafspraken",
+      "level": "B1",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 2375,
+      "theme": "Een plaats aanvragen en een doorgang vrijhouden",
+      "grammar": "Een afspraak lezen en een minimummaat respecteren",
+      "words": [
+        {
+          "nl": "het eerdere meetblad",
+          "en": "earlier measurement sheet"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_fd_bg_awning_ledger",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Dunne geponste bladen hangen aan een ijzerdraad. Het oudste meetblad zit tussen twee stijve kartonnen vellen. Aan de deur zit een smal rooster waardoor je de loketbel hoort.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_bg_awning_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_bg_awning_stall",
+      "name": "De kraamplaats naast het loket",
+      "level": "B1",
+      "area": 44,
+      "district": "fd_bg_centrum",
+      "pos": 2376,
+      "theme": "Een plaats aanvragen en een doorgang vrijhouden",
+      "grammar": "Een afspraak lezen en een minimummaat respecteren",
+      "words": [
+        {
+          "nl": "de herziene strook",
+          "en": "revised strip"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_fd_bg_awning_stall",
+      "npc": "Marktopzichter Nienke",
+      "npc_description": "Nienke schuift een losse krat terug achter de streep en kijkt of een rolwagen nog door kan.",
+      "dialogue": "De gestempelde strook geeft de doorgangsmaat. Typ prijzen om te zien wat er bij de toegewezen kraam verkocht wordt.",
+      "intro": "Een krijtstreep langs de voet van de luifel laat ruimte tussen de kraam en de muur. Een kleine toonbank past net binnen de lijn. Aan een paal hangt een gestempelde papierstrook.",
+      "focus": [],
+      "exits": {
+        "west": "fd_bg_awning_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "marches_baldurs_gate_family_room",
+      "area": 44,
+      "district": "fd_bg_tweede_oever",
+      "pos": 2387,
+      "name": "De kleine werkkamer naast het binnenhof",
+      "level": "A2",
+      "theme": "Samen eten en ergens slapen",
+      "grammar": "een aanbod in tijd begrenzen",
+      "words": [
+        {
+          "nl": "de knoop",
+          "en": "button"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_marches_baldurs_gate_family_room",
+      "npc": "Juna",
+      "intro": "Een werktafel staat tussen twee stoelen. Tegen de achterwand ligt een smal bed. Door de open deur zie je het binnenhof.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_bg_r15"
+      },
+      "quests": [],
+      "dialogue": "We zijn samen aangekomen. Als je wilt helpen, vraag maar wat we nodig hebben.",
+      "feature": null,
+      "npc_description": "Juna is een gnoom. Haar dochter zit dicht tegen haar aan. Als Juna opstaat, pakt haar dochter haar hand.",
+      "npc_ancestry": "gnoom"
+    }
+  ]
+}

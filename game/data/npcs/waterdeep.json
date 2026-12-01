@@ -1,0 +1,17 @@
+{
+  "mandendrager_marrit": {
+    "npc": "Mandendrager Marrit",
+    "npc_description": "Marrit heeft kort donker haar en bruine ogen. Aan haar arm hangt een stapel lege manden.",
+    "npc_pronoun": "zij",
+    "npc_short_name": "Marrit",
+    "npc_manner": "vriendelijk",
+    "dialogue": "Ik haal lege manden op bij de werkpost en breng ze terug naar de stadspoort. Op de markt rust ik even uit.",
+    "level": "A2",
+    "stops": [
+      {"room": "fd_wd_gate", "minutes": 35},
+      {"room": "fd_wd_market", "minutes": 35},
+      {"room": "fd_wd_guild", "minutes": 40},
+      {"room": "fd_wd_market", "minutes": 50}
+    ]
+  }
+}

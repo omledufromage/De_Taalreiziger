@@ -1,0 +1,22 @@
+{
+  "module": "transit",
+  "texts": {
+    "entry_room_return": "transit_{key}_arrive",
+    "practice_print": "{number}. {option}",
+    "practice_print_2": "Typ onderweg voorbeeld voor een schrijfmodel of verder om door te reizen.",
+    "practice_print_3": "Deze oefening is beschikbaar tijdens een reis met verken.",
+    "practice_print_4": "Typ onderweg voorbeeld voor schrijfoefening of verder om door te reizen.",
+    "practice_print_5": "Bekijk eerst de twee bronnen. Gebruik kaart en onderzoek <voorwerp>.",
+    "practice_print_6": "Typ onderweg antwoord <nummer>.",
+    "practice_print_7": "Kies een nummer van 1 tot 3. Typ onderweg om de keuzes te lezen.",
+    "practice_print_8": "Schrijf voor jezelf een kort bericht over de afspraak of instructie.",
+    "practice_print_9": "Beantwoord eerst de leesvraag om een voorbeeldbericht te zien.",
+    "practice_assessment_limits": "reading choice only; grammar and writing are self-review",
+    "practice_print_10_message": "{value} Probeer opnieuw met onderweg.",
+    "practice_print_11_message": "Voorbeeld: {value}"
+  },
+  "answers": {},
+  "feedback": {
+    "practice_result": "verified factual choice"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "module": "silver_marches",
+  "title": "Wie komt er deze keer?",
+  "texts": {
+    "city": "Neverwinter, Waterdeep, Luskan, Mirabar, Everlund, Silverymoon, Sundabar, Citadel Adbar en Citadel Felbarr",
+    "arrival": "De twee kinderen komen via het achterpad aan. Tessel geeft hun een droge deken.",
+    "port_permission": "Mara geeft je toestemming om bij Lotte naar haar broer te vragen. Haar familiebrief blijft privé.",
+    "port_public": "Mara geeft je toestemming om de naam van haar broer aan de havenwerkers te vragen. Haar familiebrief blijft privé.",
+    "local_scene_return": "Op de lage weg staat water tot aan de onderkant van het hek.",
+    "local_scene_return_2": "Bij de werkruimte hangen twee natte jassen te drogen. Binnen delen de kinderen een deken.",
+    "local_scene_return_3": "Mara bergt haar familiebrief op. “Kom je bij me terug als je iets weet?”",
+    "local_scene_return_4": "Marit wijst naar de weg landinwaarts. “Laat iets weten als je hen vindt.”",
+    "local_scene_return_5": "Op het lage hek zie je nog hoe hoog het water stond. De kinderen wachten droog in de werkruimte.",
+    "local_scene_return_6": "Een havenwerker wacht bij de trossen. Typ praat havenwerker over de reiziger.",
+    "observe_print": "Je hebt het verhaal van de havenwerker genoteerd. Lotte vat het samen zonder iets over Mara te zeggen.",
+    "perform_print": "Felbarr heeft hier niet met een nieuwe Liga ingestemd. Kies het pact of plaatselijke hulp.",
+    "observe_print_2": "Praat hier verder als Mara je om hulp met haar zoektocht heeft gevraagd.",
+    "stages_1_title": "Droog aan de overkant",
+    "stages_1_goal": "Buurtwerker Tessel vraagt welke weg de twee kinderen samen naar de droge werkruimte kunnen nemen.",
+    "stages_1_prompt": "Typ quest antwoord <achterpad/bocht> <samen/apart>.",
+    "stages_1_followup": "Mara staat bij het achterpad. Vraag haar waarom ze bij de werf is gebleven.",
+    "stages_1_location": "Het werkterras in Neverwinter",
+    "stages_2_title": "Wat mag ik verder vragen?",
+    "stages_2_goal": "Mara vraagt wat Rein werkelijk weet en met wie je in Waterdeep kunt praten.",
+    "stages_2_prompt": "Typ quest antwoord <lotte/havenwerkers> <gehoord/gezien> <brief prive/brief delen>.",
+    "stages_2_followup": "Rein noemt de kade in Waterdeep. Volg het spoor naar de openbare informatiebalie in Waterdeep.",
+    "stages_2_location": "Het open achterpad langs de werf in Neverwinter",
+    "stages_sources_1_text": "Mare: “De lage bocht bij de rivier staat onder water. Het achterpad ligt hoger. Vanaf het bewonersloket ga je naar het oosten. Aan het eind van het pad ga je naar het noorden.”",
+    "stages_sources_1_location": "De bank van de schrijnwerker",
+    "stages_sources_1_english": "Mare says the lower bend by the river is flooded and the back path is higher. Go east from the residents’ desk, then turn north at the end of the path.",
+    "1_sources_2_text": "Mara: “De twee kinderen wachten bij het bewonersloket. Ze willen samen blijven. In de werkruimte aan het terras is plaats voor hen, maar iemand moet hun zeggen waar ze langs kunnen.”",
+    "1_sources_2_location": "Het open achterpad langs de werf",
+    "1_sources_2_english": "Mara says the two children are waiting at the residents’ desk and want to stay together. There is room in the workshop by the terrace. Someone needs to show them which way to go.",
+    "stages_1_writing_prompt": "Leg de kinderen in twee korte zinnen uit hoe ze samen naar de droge werkruimte gaan.",
+    "stages_1_writing_checklist": "Begin bij het bewonersloket. Noem de twee richtingen en zeg dat ze samen blijven.",
+    "stages_1_writing_model": "Ga samen naar het oosten en volg het hoge achterpad. Sla aan het einde linksaf naar het noorden. Daar is het werkterras.",
+    "2_sources_1_text": "Mara: “Mijn broer Jelle Veld bleef in Sundabar toen ik vertrok. Hij schreef me één keer. Je mag zijn naam noemen als je rondvraagt, maar laat de brief bij mij. Als je liever eerst alleen Lotte spreekt, is dat ook goed.”",
+    "stages_sources_2_text": "Rein: “Ik hoorde bij de kade dat Lotte na de oorlog met iemand uit Sundabar heeft gevaren. Ik heb hem zelf nooit gezien. Lotte werkt nu aan het loket bij de kade in Waterdeep.”",
+    "stages_sources_2_location": "De doorgang langs de rivier bij de kustboot",
+    "stages_2_writing_prompt": "Formuleer een korte vraag aan de persoon of groep die je wilt spreken. Deel alleen wat Mara toestaat.",
+    "stages_2_writing_checklist": "Vraag wat de ander zelf heeft gezien of gehoord. Houd de familiebrief buiten het gesprek.",
+    "2_writing_model_1": "Lotte, heb jij zelf iemand uit Sundabar ontmoet die Jelle Veld heette?",
+    "stages_writing_model_2": "Heeft iemand hier na de oorlog een reiziger uit Sundabar ontmoet die Jelle Veld heette?",
+    "stages_writing_vocabulary_1": "het achterpad",
+    "writing_vocabulary_1_2": "path behind the buildings",
+    "writing_vocabulary_2_1": "onder water staan",
+    "1_writing_vocabulary_2": "be flooded",
+    "writing_vocabulary_3_1": "samen blijven",
+    "writing_vocabulary_3_2": "stay together",
+    "2_writing_vocabulary_1": "iets van iemand horen",
+    "writing_vocabulary_1_2_2": "hear something from someone",
+    "writing_vocabulary_2_1_2": "zelf gezien",
+    "stages_writing_vocabulary_2": "seen firsthand",
+    "writing_vocabulary_3_1_2": "privé houden",
+    "writing_vocabulary_3_2_2": "keep private",
+    "perform_print_3_message": "Met Mara’s toestemming kun je ook naar de kade van het Dokkwartier: {PUBLIC_QUESTION}."
+  },
+  "answers": {
+    "stages_1_answers": [
+      "achterpad samen",
+      "via het achterpad samen",
+      "via het hoge achterpad samen"
+    ],
+    "stages_2_answers": [
+      "lotte gehoord brief prive",
+      "lotte gehoord brief blijft prive"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "havenwerkers gehoord brief prive",
+      "havenwerkers gehoord brief blijft prive"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Mare zegt welke weg droog is. Wat zegt Mara over samen of apart lopen?",
+    "stages_2_feedback": "Wie heeft de reiziger zelf gezien? Mara wil de brief houden, ook als je breder rondvraagt."
+  }
+}

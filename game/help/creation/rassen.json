@@ -1,0 +1,37 @@
+{
+  "title": [
+    "RASSEN",
+    "ANCESTRIES"
+  ],
+  "intro": [
+    "Je ras geeft je personage een afkomst. Het geeft geen spelvoordeel.",
+    "Ancestry gives your character a background. It gives no gameplay advantage."
+  ],
+  "entries": [
+    [
+      "mens",
+      "Stel je bijvoorbeeld een reiziger voor uit een dorp of een grote stad.",
+      "For example, imagine a traveller from a village or a large city."
+    ],
+    [
+      "elf",
+      "Denk aan een band met een bos, een stad of een oude familietraditie.",
+      "Think of a connection to a forest, a city or an old family tradition."
+    ],
+    [
+      "dwerg",
+      "Citadel Adbar is een voorbeeld van een dwergenstad in de bergen.",
+      "Citadel Adbar is an example of a dwarven city in the mountains."
+    ],
+    [
+      "halfling",
+      "Je kunt bijvoorbeeld uit een dorp, een stadswijk of een reizend gezin komen.",
+      "You might come from a village, an urban neighbourhood or a travelling family."
+    ],
+    [
+      "gnoom",
+      "Bedenk bijvoorbeeld een thuis bij een werkplaats, een bibliotheek of een markt.",
+      "Imagine a home near a workshop, a library or a market."
+    ]
+  ]
+}

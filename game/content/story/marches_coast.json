@@ -1,0 +1,56 @@
+{
+  "module": "marches_coast",
+  "texts": {
+    "port_handoff": "Lotte wijst je naar de steiger in Luskan. Daar kun je naar de noordelijke groep vragen.",
+    "inland_lead": "Marit tekent de weg naar Mirabar op een los stukje papier. Over de groep heeft ze geen nieuwer bericht.",
+    "public_source": "Havenwerker: “Ik hielp in Luskan de trossen vastmaken. Ik sprak met Jelle Veld toen hij van Lottes boot kwam. Hij vroeg naar een droge jas voor een vader met een kind. Ik heb hem na die ochtend niet meer gezien.”",
+    "lotte_text": "Lotte: “Ik bracht een groep uit Sundabar naar Luskan. Een van hen stelde zich aan mij voor als Jelle Veld. Hij gaf zijn droge jas aan een man met een kind. Ik zag hem van boord gaan. Daarna ben ik omgekeerd.”",
+    "nele_text": "Nele: “Lotte is na die reis naar Waterdeep teruggekeerd. De brief die bij de volgende vaart aankwam, kwam van de steigerbediende in Luskan. De boot vertrok daarvandaan leeg. Ik heb de passagiers nooit ontmoet.”",
+    "nele_location": "Het kantoor voor zeetransport in Waterdeep",
+    "marit_text": "Marit: “Een paar reizigers wilden in Luskan blijven, maar die vader met zijn kind niet. Ik bracht hen tot aan de wagen naar Mirabar. De man die hun zijn jas gaf, ging mee. Of hij daar is gebleven, weet ik niet.”",
+    "jelle_text": "Jelle: “Ik heet zelf Jelle Dijk. Je bedoelt waarschijnlijk de man die zijn jas weggaf. Ik hoorde dat sommigen verder naar Mirabar wilden. Zelf stond ik op een andere steiger toen de groep aankwam.”",
+    "jelle_location": "De stenen zeekade in Luskan",
+    "stages_return_1": "Aan welke steiger zag je hem?",
+    "stages_return_1_2": "Volg de reis van de groep uit Sundabar. Stel vast wie de reiziger echt heeft gezien en waar dat was.",
+    "stages_return_1_3": "Typ quest antwoord <lotte/havenwerker/nele> <waterdeep/luskan> <zelf gezien/van horen zeggen>.",
+    "stages_return_1_4": "De ooggetuige was bij het uitstappen. Nele kent de reis via het kantoor. Welke ooggetuige heb jij gesproken?",
+    "stages_return_1_5": "Vraag bij de aanlegsteiger in Luskan naar de groep uit Sundabar.",
+    "stages_return_1_6": "De openbare informatiebalie in Waterdeep",
+    "stages_return_2": "Verder dan de kade",
+    "stages_return_2_2": "Marit en Jelle hebben elk maar een deel van het verhaal. Bepaal waar je verder kunt zoeken zonder meer te beweren dan zij weten.",
+    "stages_return_2_3": "Typ quest antwoord <luskan/mirabar> <marit/jelle> <onderweg/gebleven>.",
+    "stages_return_2_4": "Wie zag de groep bij de wagen? Een reisrichting vertelt je nog niet waar iemand bleef.",
+    "stages_return_2_5": "Mirabar is het volgende spoor. Dit hoofdstuk eindigt hier bij de steiger.",
+    "stages_return_2_6": "De aanlegsteiger voor de kustvaart in Luskan",
+    "public_tip_print": "De havenwerker bindt de boot vast. Voor een vertrouwelijke vraag kun je bij Lotte terecht.",
+    "public_tip_print_2": "Je hebt Lottes eigen verhaal al. Hou in je antwoord bij wie je eerst sprak.",
+    "return_1_writing_prompt": "Zeg aan Mara wie iemand met haar broers naam zag en waar. Laat open wat je nog niet weet.",
+    "return_1_writing_checklist": "Noem de persoon die je sprak, Luskan en één open vraag. Deel de familiebrief niet.",
+    "return_1_writing_model": "Ik heb iemand gesproken die Jelle in Luskan van boord zag gaan. Ik weet nog niet waar hij daarna bleef.",
+    "return_2_writing_prompt": "Vertel Mara wat Marit zeker weet en wat ze niet kan bevestigen.",
+    "return_2_writing_checklist": "Noem hoe Marit het weet en maak onderscheid tussen vertrekken en ergens blijven.",
+    "return_2_writing_model": "Marit zag de groep bij de wagen naar Mirabar. Ze weet niet of Jelle daar is gebleven.",
+    "return_writing_vocabulary_1": "van boord gaan",
+    "writing_vocabulary_1_2": "get off the boat",
+    "writing_vocabulary_2_1": "de ooggetuige",
+    "1_writing_vocabulary_2": "eyewitness",
+    "2_writing_vocabulary_1": "waarschijnlijk",
+    "writing_vocabulary_1_2_2": "probably",
+    "writing_vocabulary_2_1_2": "ergens blijven",
+    "return_writing_vocabulary_2": "stay somewhere",
+    "writing_vocabulary_3_1": "onderweg",
+    "writing_vocabulary_3_2": "on the way"
+  },
+  "answers": {
+    "stages_return_1_7_answers": [
+      "lotte luskan zelf gezien",
+      "lotte in luskan zelf gezien",
+      "havenwerker luskan zelf gezien"
+    ],
+    "stages_return_2_1_answers": [
+      "mirabar marit onderweg",
+      "naar mirabar marit onderweg"
+    ]
+  },
+  "feedback": {}
+}

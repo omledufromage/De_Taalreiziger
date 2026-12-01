@@ -1,0 +1,19 @@
+{
+  "module": "marches_ride",
+  "texts": {
+    "show_print": "  {value} ↔ {value_2}",
+    "handle_print": "Je kunt over {hours} {unit} weer met een hulpwagen mee.",
+    "handle_print_2": "  {value} — {hours} uur, 0 koperstukken.",
+    "ride": "rit opvangkaart",
+    "local_scene_return": "Plaats op een hulpwagen? Typ verzameling rit opvangkaart.",
+    "show_print_2": "Op de genoemde gewone wegen kun je eens per zeven speldagen gratis meerijden.",
+    "show_print_3": "Typ verzameling rit opvangkaart bij een van die haltes.",
+    "handle_print_3": "Je hebt de opvangkaart nog niet verdiend. Rond de gesprekken in Everlund af.",
+    "handle_print_4": "Je bent al onderweg. Typ verder om die reis af te maken.",
+    "handle_print_5": "Hier houdt geen hulpwagen uit jouw afspraak halt. Typ verzameling opvangkaart voor de wegen.",
+    "handle_print_6": "Kies een bestemming met verzameling rit opvangkaart <stad>.",
+    "handle_print_7": "Er staat vanaf deze halte geen hulpwagen naar die plaats op de kaart."
+  },
+  "answers": {},
+  "feedback": {}
+}

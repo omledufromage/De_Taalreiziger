@@ -1,0 +1,17 @@
+{
+  "title": [
+    "GA <uitgang>",
+    "GO <exit>"
+  ],
+  "notes": [
+    [
+      "Gebruik kaart voor de uitgangen. Typ oost om van het dorpsplein naar Waterdeep te gaan. Met n, z, o en w ga je in een windrichting.",
+      "Use kaart to see the exits. Type oost to go from the village square to Waterdeep. Use n, z, o or w to move in a compass direction."
+    ]
+  ],
+  "related": [
+    "kijk",
+    "kaart",
+    "reisplan <stad>"
+  ]
+}

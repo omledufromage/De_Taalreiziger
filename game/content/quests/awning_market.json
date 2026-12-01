@@ -1,0 +1,79 @@
+{
+  "module": "awning_market",
+  "title": "Een kraam onder de luifel",
+  "texts": {
+    "city": "Baldur’s Gate",
+    "stages_1_title": "Aan welk loket hoort deze bon?",
+    "stages_1_goal": "Adviseer de bezoeker waar en wanneer die een plaats kan vragen.",
+    "stages_1_prompt": "Typ quest antwoord <luifel/tol> <11.00/13.00>.",
+    "stages_1_followup": "Lees in de archiefnis hoe breed de doorgang bij de luifel moet blijven.",
+    "stages_1_location": "Het loket onder de luifel",
+    "stages_2_title": "Hoeveel ruimte moet vrij blijven?",
+    "stages_2_goal": "Hanne wil weten welke breedte en hoeveel kramen de recente regeling toestaat.",
+    "stages_2_prompt": "Typ quest antwoord <90/120> <een/twee kraam>.",
+    "stages_2_followup": "Vergelijk de twee passende aanvragen aan het loket onder de luifel.",
+    "stages_2_location": "De archiefnis voor kraamafspraken",
+    "stages_3_title": "Welke kraam krijgt de plek?",
+    "stages_3_goal": "Kies voor klein herstelwerk of voor vervanging van afdekking. Maak er een openbare toewijzing van.",
+    "stages_3_prompt": "Typ quest antwoord <katoen herstelwerk/zeildoek afdekking> <120 vrij>.",
+    "stages_3_followup": "Bij de kraam onder de luifel kun je nu prijzen vragen. De gekozen handelaar heeft eigen voorraad.",
+    "stages_3_location": "Het loket onder de luifel",
+    "stages_sources_1_text": "Donderdag 11.00 uur. Meld je aan bij het loket onder de luifel met je oude kraambon. Het loket bij de tol helpt alleen met betalingen van de haven.",
+    "1_sources_2_text": "Ik heb mijn oude kraambon bij me. Ik wil een plaats voor mijn kraam vragen. Ik hoef geen havengeld te betalen.",
+    "1_sources_2_location": "de wachtruimte bij de tol, ten zuiden van de doorgang",
+    "2_sources_1_location": "de kraamplaats naast het loket",
+    "stages_sources_2_text": "Eerder concept zonder stempel: laat 90 centimeter vrij. De marktopzichter vroeg om een bredere doorgang zodat een rolwagen en een voetganger elkaar kunnen kruisen. Het concept is vervangen.",
+    "stages_2_writing_prompt": "Verbeter een bord waarop nog “90 centimeter” staat.",
+    "stages_2_writing_checklist": "Noem de vereiste breedte en zeg hoeveel kramen tegelijk mogen staan.",
+    "stages_2_writing_model": "Laat 120 centimeter van de doorgang vrij. Onder de luifel mag maar één kraam staan.",
+    "3_sources_1_text": "Katoenhandelaar: ik laat 130 centimeter vrij en verkoop katoenen doek aan bewoners die kleren herstellen. Zeildoekhandelaar: ik laat 120 centimeter vrij en verkoop zeildoek aan mensen die hun afdekking moeten vervangen.",
+    "3_sources_2_text": "Beide aanvragers voldoen. Wijs de ene plek toe aan degene die jouw gekozen behoefte dient. Vermeld publiek dat de vrije doorgang minstens 120 centimeter blijft.",
+    "3_sources_2_location": "de archiefnis voor kraamafspraken",
+    "stages_3_writing_prompt": "Schrijf een kort bericht aan bewoners en handelaars.",
+    "stages_3_writing_checklist": "Noem de gekozen kraam en vermeld dat de doorgang minimaal 120 centimeter vrij blijft.",
+    "2_sources_1_text": "”",
+    "3_writing_model_1": "De katoenkraam krijgt de plek voor klein herstelwerk. Laat minstens 120 centimeter vrij.",
+    "3_writing_model_2": "De zeildoekkraam krijgt de plek voor vervanging van afdekking. Laat minstens 120 centimeter vrij.",
+    "2_sources_1_text_2": "Laatste herziening, met stempel: “",
+    "2_writing_vocabulary_1": "herzien",
+    "writing_vocabulary_1_2": "to revise",
+    "writing_vocabulary_2_1": "minstens",
+    "stages_writing_vocabulary_2": "at least",
+    "writing_vocabulary_3_1": "de doorgang",
+    "writing_vocabulary_3_2": "passage",
+    "3_writing_vocabulary_1": "toewijzen",
+    "writing_vocabulary_1_2_2": "to allocate",
+    "writing_vocabulary_2_1_2": "de afdekking",
+    "3_writing_vocabulary_2": "cover",
+    "writing_vocabulary_3_1_2": "vrijhouden",
+    "writing_vocabulary_3_2_2": "to keep clear"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "luifel 11.00",
+      "luifel om 11.00",
+      "luifel 11 uur"
+    ],
+    "stages_2_answers": [
+      "120 een kraam",
+      "120 één kraam",
+      "120 cm een kraam",
+      "120 centimeter één kraam"
+    ],
+    "stages_3_answers": [
+      "katoen herstelwerk 120 vrij",
+      "katoenen doek herstelwerk 120 vrij"
+    ],
+    "stages_3_alternatives_1_answers": [
+      "zeildoek afdekking 120 vrij",
+      "zeildoekkraam afdekking 120 vrij"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Zoek het loket dat over kramen gaat. Lees het tijdstip op de afspraakkaart.",
+    "stages_1_result": "Hanne wijst de bezoeker naar het loket onder de luifel om 11.00 uur.",
+    "stages_2_feedback": "Kijk welk blad is herzien en gestempeld. Welke breedte staat er, en voor hoeveel kramen is plaats?",
+    "stages_2_result": "Hanne legt 120 centimeter vrije doorgang en één kraam vast in het register.",
+    "stages_3_feedback": "Welke kraam dient jouw gekozen behoefte? Geef de minimummaat uit het besluit, ook als een kraam meer ruimte laat."
+  }
+}

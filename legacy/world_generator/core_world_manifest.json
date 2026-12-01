@@ -1,0 +1,18 @@
+{
+  "regions": 33,
+  "subregions": 132,
+  "rooms": 2112,
+  "objectives": 4389,
+  "verbs": 72,
+  "rules": 28,
+  "levels": {
+    "A1": 320,
+    "A2": 384,
+    "B1": 448,
+    "B2": 320,
+    "C1": 128
+  },
+  "expedition_regions": 8,
+  "expedition_subregions": 32,
+  "expedition_rooms": 512
+}

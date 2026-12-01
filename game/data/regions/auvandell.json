@@ -1,0 +1,144 @@
+{
+  "area": {
+    "id": 49,
+    "name": "Auvandell",
+    "level": "A1–B1",
+    "theme": "Het dorp aan de voet van de pas",
+    "grammar": "instructies lezen en bronnen beoordelen",
+    "districts": [
+      "fd_av_village"
+    ],
+    "rooms": [
+      "fd_av_stop",
+      "fd_av_beekbank",
+      "fd_av_rest"
+    ],
+    "hub": "fd_av_stop"
+  },
+  "districts": [
+    {
+      "id": "fd_av_village",
+      "area": 49,
+      "name": "Het dorp aan de beek",
+      "level": "A1–B1",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_av_stop",
+        "fd_av_beekbank",
+        "fd_av_rest"
+      ],
+      "hub": "fd_av_stop"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_av_stop",
+      "name": "De halte beneden de bergpas",
+      "area": 49,
+      "district": "fd_av_village",
+      "pos": 2346,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_av_stop",
+      "npc": "Voerster Nele",
+      "npc_description": "Nele houdt de eerste en laatste etappe uit elkaar terwijl reizigers hun bagage neerzetten.",
+      "dialogue": "De weg loopt verder naar Sundabar. Wie naar Silverymoon wil, gaat terug door de pas.",
+      "intro": "Na de bochten van de pas wordt de weg vlakker. Lage muren houden de wagens aan één kant. Een paal wijst terug naar Silverymoon. Aan de kant van de beek hangt een afschrift van een oud reisblad.",
+      "exits": {
+        "zuid": "fd_av_beekbank",
+        "oost": "fd_av_rest",
+        "bergpas naar silverymoon": "walk_felbarr_pass",
+        "silver road naar sundabar": "walk_felbarr_vale"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "bergpas naar silverymoon": 600,
+        "silver road naar sundabar": 2760
+      }
+    },
+    {
+      "id": "fd_av_beekbank",
+      "name": "De beekbank van Auvandell",
+      "area": 49,
+      "district": "fd_av_village",
+      "pos": 2347,
+      "level": "B1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "instructies en herinneringen vergelijken",
+      "words": [
+        {
+          "nl": "de vouw",
+          "en": "fold"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_av_beekbank",
+      "npc": "Meren",
+      "npc_description": "Meren is een gnoom uit Auvandell. Tegen de bank leunt een stok met een brede houten knop. Meren hield haar vaders reisblad bij toen de nodige papieren opnieuw werden verzameld.",
+      "dialogue": "Mijn vader wist waar hij de kist zag vertrekken. Voor het vervolg las ik zijn aantekeningen. Je kunt me ook vragen naar Sundabar.",
+      "intro": "De bank staat tegen een droog gestapelde muur. Meren houdt een gevouwen blad in haar jaszak. Bij de beek is het stil genoeg om de woorden op het papier hardop te lezen.",
+      "exits": {
+        "noord": "fd_av_stop",
+        "noordoost": "fd_av_rest"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "gnoom"
+    },
+    {
+      "id": "fd_av_rest",
+      "name": "Het afdak bij de dorpsoven",
+      "area": 49,
+      "district": "fd_av_village",
+      "pos": 2348,
+      "level": "A1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "vragen naar plaats en hoeveelheid",
+      "words": [
+        {
+          "nl": "de kruik",
+          "en": "jug"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_av_rest",
+      "npc": "Bakker Veerle",
+      "npc_description": "Veerle snijdt een brood in tweeën en legt beide helften op een schone plank.",
+      "dialogue": "Hier kun je brood en water kopen. Zet je tas maar daar.",
+      "intro": "Het lage afdak ruikt naar warm brood. Naast de oven staat een kruik water. Wie uit de pas komt, kan de tas even op de plank leggen. Veerle houdt één van de bekers apart. Op de halte hangt een briefje voor de reizigers.",
+      "exits": {
+        "west": "fd_av_stop",
+        "zuidwest": "fd_av_beekbank"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

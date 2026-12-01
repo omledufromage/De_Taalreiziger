@@ -1,0 +1,62 @@
+{
+  "module": "marches_siege",
+  "texts": {
+    "relief_result": "Ana geeft je de naam van Runa in Sundabar. “Vraag haar wat ze zelf heeft meegemaakt.”",
+    "sundabar_private": "Runa maakt bij de binnenpoort plaats voor de volgende groep. Over Jelle praat ze alleen met Mara.",
+    "sundabar_shared": "Runa zet bij de oude oven een bank klaar voor de volgende groep. Over Jelle praat ze alleen met Mara.",
+    "local_scene_return": "Bij de oude oven staat een bank klaar. Eske heeft er een droge doek op gelegd.",
+    "local_scene_return_2": "Bij de binnenpoort houdt Runa een droge plek vrij voor de volgende groep.",
+    "stages_return_1": "De hulp die niet aankwam",
+    "stages_return_1_2": "Ana wil naar Sundabar terug om te luisteren. Stel eerst vast vanaf welk moment ze zegt dat ze meteen handelde.",
+    "stages_return_1_3": "Typ quest antwoord <sein/aanval> <wachttijd bekend/wachttijd onbekend>.",
+    "stages_return_1_4": "Ana spreekt over haar vertrek na het sein. Weet iemand van hen wanneer het wachten in Sundabar begon?",
+    "stages_return_1_5": "Ga via Auvandell naar het uitwisselingsloket van Sundabar.",
+    "stages_return_1_6": "De zuidelijke oever in Silverymoon",
+    "stages_return_2": "Waar ze bleven wachten",
+    "stages_return_2_2": "Luister naar Runa en Eske. Vergelijk hun concrete ervaring met die van Ana. Kies waar Runa komende bezoekers kan ontvangen.",
+    "stages_return_2_3": "Typ quest antwoord <allebei/eentje> <felbarr/adbar> <binnenpoort/oven>.",
+    "stages_return_2_4": "Kan Ana snel vertrokken zijn terwijl Runa al lang wachtte? Waar ging Jelle hulp zoeken?",
+    "stages_return_2_5": "Volg de herinnering naar de dwergenwachten. Vraag in Adbar eerst wat de vesting zelf kan bijdragen.",
+    "stages_return_2_6": "Het uitwisselingsloket van Sundabar",
+    "observe_print_spoken_line": "Meren: “Sommige reizigers wilden na de oorlog snel weer naar huis. Anderen bleven hier eerst bij de oven. Als je naar de oude poort gaat, blijf dan op de vrijgemaakte strook.”",
+    "stages_return_1_text": "Ana: “Toen ik het sein kreeg, ben ik meteen vertrokken. Ik reed met de groep die voorraad bij de stad moest brengen. Bij de buitenmuur waren sommige straten al verloren. Wat er in de andere wijken gebeurde, zag ik niet.”",
+    "return_1_2_text": "Ilse: “Ik stond in Silverymoon op wacht. Toen het besluit viel, heb ik het sein doorgegeven. Ik weet niet hoelang mensen in Sundabar toen al op hulp wachtten.”",
+    "return_1_2_location": "Het lokaal van de stadswacht in Silverymoon",
+    "return_1_writing_prompt": "Vat Ana’s ervaring voor Runa samen en stel haar een open vraag.",
+    "return_1_writing_checklist": "Noem wanneer Ana vertrok en laat de wachttijd open. Geef Runa ruimte om haar eigen ervaring te beschrijven.",
+    "return_1_writing_model": "Ana vertrok zodra ze het sein kreeg. Hoe lang wachtte jij toen al?",
+    "return_2_1_text": "Runa: “Ik wachtte bij de oven tot de mensen binnen verder konden. Toen ik eindelijk ruiters zag, was de straat al onbegaanbaar. Dat spreekt Ana’s verhaal niet tegen. In die tijd hield ik met Jelle een plek vrij voor wie weg moest.”",
+    "stages_return_2_text": "Eske: “Aan die twee ronde stenen herken je de oven. Ik stond hier toen Jelle met de laatste groep langskwam. Hij zei dat hij de volgende wacht van Felbarr ging zoeken. Ik weet niet of hij hen vond.”",
+    "stages_return_2_location": "De oude oven aan de openbare strook in Sundabar",
+    "return_2_writing_prompt": "Leg iemand uit hoe de twee herinneringen samen waar kunnen zijn.",
+    "return_2_writing_checklist": "Noem het vertrek na het sein en het voorafgaande wachten. Zeg wat Eske over Jelle zag, met een voorbehoud.",
+    "return_2_writing_model": "Ana vertrok meteen na het sein. Runa wachtte toen al. Eske zag Jelle hulp zoeken richting Felbarr, maar weet niet of hij daar aankwam.",
+    "return_writing_vocabulary_1": "het sein",
+    "writing_vocabulary_1_2": "signal",
+    "writing_vocabulary_2_1": "zodra",
+    "1_writing_vocabulary_2": "as soon as",
+    "writing_vocabulary_3_1": "wachten op",
+    "writing_vocabulary_3_2": "wait for",
+    "2_writing_vocabulary_1": "onbegaanbaar",
+    "writing_vocabulary_1_2_2": "impassable",
+    "writing_vocabulary_2_1_2": "iets tegenspreken",
+    "return_writing_vocabulary_2": "contradict something",
+    "writing_vocabulary_3_1_2": "voorafgaan aan",
+    "writing_vocabulary_3_2_2": "precede"
+  },
+  "answers": {
+    "stages_return_1_7_answers": [
+      "sein wachttijd onbekend",
+      "na het sein wachttijd onbekend"
+    ],
+    "stages_return_2_1_answers": [
+      "allebei felbarr binnenpoort",
+      "allebei naar felbarr binnenpoort"
+    ],
+    "return_2_alternatives_1_answers": [
+      "allebei felbarr oven",
+      "allebei naar felbarr oven"
+    ]
+  },
+  "feedback": {}
+}

@@ -1,0 +1,36 @@
+{
+  "module": "community_key",
+  "texts": {
+    "stage_title": "De sleutel van het buurthuis",
+    "stage_goal": "Je helpt vandaag aan de werktafel. De medewerker wil weten welke sleutel je nodig hebt en waarom je die mag gebruiken.",
+    "stage_prompt": "Welke sleutel vraag je en waarom? Typ bijvoorbeeld quest antwoord <kleur> <reden>.",
+    "stage_followup": "Ga naar de zijdoorgang. Typ ontgrendel zijdeur en daarna open zijdeur. De hoofdingang blijft vrij.",
+    "stage_location": "Het informatiepunt in het buurthuis",
+    "stage_sources_1_text": "De hoofdingang is voor iedereen open. De zijdeur is op slot. Wie materiaal naar de werktafel brengt, mag de sleutel lenen.",
+    "stage_sources_1_location": "bij de hoofdingang van het buurthuis",
+    "stage_sources_2_text": "De blauwe sleutel past op de zijdeur. De groene sleutel is alleen voor de berging.",
+    "stage_sources_2_location": "aan het informatiepunt",
+    "stage_vocabulary_1": "de hoofdingang",
+    "stage_vocabulary_1_2": "main entrance",
+    "stage_vocabulary_2_1": "de zijdeur",
+    "stage_vocabulary_2": "side door",
+    "stage_vocabulary_3_1": "de sleutel",
+    "stage_vocabulary_3_2": "key",
+    "stage_vocabulary_4_1": "op slot",
+    "stage_vocabulary_4_2": "locked",
+    "stage_vocabulary_5_1": "lenen",
+    "stage_vocabulary_5_2": "to borrow"
+  },
+  "answers": {
+    "stage_answers": [
+      "blauw materiaal naar de werktafel",
+      "blauwe sleutel materiaal naar de werktafel",
+      "blauw omdat ik materiaal naar de werktafel breng",
+      "de blauwe sleutel omdat ik materiaal naar de werktafel breng"
+    ]
+  },
+  "feedback": {
+    "stage_feedback": "Lees op het openingsbord wie een sleutel mag lenen. Zoek op het uitgiftebriefje de kleur voor de zijdeur.",
+    "stage_result": "De medewerker geeft je de blauwe sleutel van de zijdeur."
+  }
+}

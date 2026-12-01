@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 22,
+    "name": "Opinie en Argumentatie",
+    "level": "B2",
+    "theme": "Debat, abstracte teksten en redeneren",
+    "grammar": "concessie; inversie; bijzinnen",
+    "districts": [
+      "d22_0",
+      "d22_1",
+      "d22_2",
+      "d22_3"
+    ],
+    "rooms": [
+      "r22_0_0",
+      "r22_0_1",
+      "r22_0_2",
+      "r22_0_3",
+      "r22_0_4",
+      "r22_0_5",
+      "r22_0_6",
+      "r22_0_7",
+      "r22_0_8",
+      "r22_0_9",
+      "r22_0_10",
+      "r22_0_11",
+      "r22_0_12",
+      "r22_0_13",
+      "r22_0_14",
+      "r22_0_15",
+      "r22_1_0",
+      "r22_1_1",
+      "r22_1_2",
+      "r22_1_3",
+      "r22_1_4",
+      "r22_1_5",
+      "r22_1_6",
+      "r22_1_7",
+      "r22_1_8",
+      "r22_1_9",
+      "r22_1_10",
+      "r22_1_11",
+      "r22_1_12",
+      "r22_1_13",
+      "r22_1_14",
+      "r22_1_15",
+      "r22_2_0",
+      "r22_2_1",
+      "r22_2_2",
+      "r22_2_3",
+      "r22_2_4",
+      "r22_2_5",
+      "r22_2_6",
+      "r22_2_7",
+      "r22_2_8",
+      "r22_2_9",
+      "r22_2_10",
+      "r22_2_11",
+      "r22_2_12",
+      "r22_2_13",
+      "r22_2_14",
+      "r22_2_15",
+      "r22_3_0",
+      "r22_3_1",
+      "r22_3_2",
+      "r22_3_3",
+      "r22_3_4",
+      "r22_3_5",
+      "r22_3_6",
+      "r22_3_7",
+      "r22_3_8",
+      "r22_3_9",
+      "r22_3_10",
+      "r22_3_11",
+      "r22_3_12",
+      "r22_3_13",
+      "r22_3_14",
+      "r22_3_15"
+    ],
+    "hub": "r22_0_0"
+  },
+  "districts": [
+    {
+      "id": "d22_0",
+      "area": 22,
+      "name": "Redeneren",
+      "level": "B2",
+      "grammar": "concessie; inversie; bijzinnen",
+      "rooms": [
+        "r22_0_0",
+        "r22_0_1",
+        "r22_0_2",
+        "r22_0_3",
+        "r22_0_4",
+        "r22_0_5",
+        "r22_0_6",
+        "r22_0_7",
+        "r22_0_8",
+        "r22_0_9",
+        "r22_0_10",
+        "r22_0_11",
+        "r22_0_12",
+        "r22_0_13",
+        "r22_0_14",
+        "r22_0_15"
+      ],
+      "hub": "r22_0_0"
+    },
+    {
+      "id": "d22_1",
+      "area": 22,
+      "name": "Perspectieven",
+      "level": "B2",
+      "grammar": "concessie; inversie; bijzinnen",
+      "rooms": [
+        "r22_1_0",
+        "r22_1_1",
+        "r22_1_2",
+        "r22_1_3",
+        "r22_1_4",
+        "r22_1_5",
+        "r22_1_6",
+        "r22_1_7",
+        "r22_1_8",
+        "r22_1_9",
+        "r22_1_10",
+        "r22_1_11",
+        "r22_1_12",
+        "r22_1_13",
+        "r22_1_14",
+        "r22_1_15"
+      ],
+      "hub": "r22_1_0"
+    },
+    {
+      "id": "d22_2",
+      "area": 22,
+      "name": "Discussie",
+      "level": "B2",
+      "grammar": "concessie; inversie; bijzinnen",
+      "rooms": [
+        "r22_2_0",
+        "r22_2_1",
+        "r22_2_2",
+        "r22_2_3",
+        "r22_2_4",
+        "r22_2_5",
+        "r22_2_6",
+        "r22_2_7",
+        "r22_2_8",
+        "r22_2_9",
+        "r22_2_10",
+        "r22_2_11",
+        "r22_2_12",
+        "r22_2_13",
+        "r22_2_14",
+        "r22_2_15"
+      ],
+      "hub": "r22_2_0"
+    },
+    {
+      "id": "d22_3",
+      "area": 22,
+      "name": "Conclusies",
+      "level": "B2",
+      "grammar": "concessie; inversie; bijzinnen",
+      "rooms": [
+        "r22_3_0",
+        "r22_3_1",
+        "r22_3_2",
+        "r22_3_3",
+        "r22_3_4",
+        "r22_3_5",
+        "r22_3_6",
+        "r22_3_7",
+        "r22_3_8",
+        "r22_3_9",
+        "r22_3_10",
+        "r22_3_11",
+        "r22_3_12",
+        "r22_3_13",
+        "r22_3_14",
+        "r22_3_15"
+      ],
+      "hub": "r22_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r22_0_0",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 0,
+      "name": "De ontvangsthal — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_0",
+      "npc": "Debatleider Sofie",
+      "intro": "In het denklokaal vergelijken deelnemers argumenten en bewijzen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_0_4",
+        "oost": "r22_0_1",
+        "volgende wijk": "r22_1_0",
+        "vorige regio": "r21_0_0",
+        "volgende regio": "r23_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Sofie heeft donkerbruine krullen en een opvallend rechte houding. Ze trekt één wenkbrauw op als ze nadenkt."
+    },
+    {
+      "id": "r22_0_1",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 1,
+      "name": "Het mededelingenbord — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_0_5",
+        "west": "r22_0_0",
+        "oost": "r22_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_2",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 2,
+      "name": "De studietafel — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_0_6",
+        "west": "r22_0_1",
+        "oost": "r22_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_3",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 3,
+      "name": "De stille gang — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_0_7",
+        "west": "r22_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_4",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 4,
+      "name": "De demonstratieplek — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_0",
+        "zuid": "r22_0_8",
+        "oost": "r22_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_5",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 5,
+      "name": "De werkbank — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_1",
+        "zuid": "r22_0_9",
+        "west": "r22_0_4",
+        "oost": "r22_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_6",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 6,
+      "name": "Het vragenloket — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_2",
+        "zuid": "r22_0_10",
+        "west": "r22_0_5",
+        "oost": "r22_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_7",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 7,
+      "name": "De binnenruimte — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_3",
+        "zuid": "r22_0_11",
+        "west": "r22_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_8",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 8,
+      "name": "De leeszaal — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_8",
+      "npc": "Yassin Maes",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_4",
+        "zuid": "r22_0_12",
+        "oost": "r22_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r22_0_9",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 9,
+      "name": "Het depot — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_5",
+        "zuid": "r22_0_13",
+        "west": "r22_0_8",
+        "oost": "r22_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_10",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 10,
+      "name": "De bespreektafel — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_6",
+        "zuid": "r22_0_14",
+        "west": "r22_0_9",
+        "oost": "r22_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_11",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 11,
+      "name": "De doorgang — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_7",
+        "zuid": "r22_0_15",
+        "west": "r22_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_12",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 12,
+      "name": "De collegezaal — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_8",
+        "oost": "r22_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_13",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 13,
+      "name": "De oefenruimte — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_9",
+        "west": "r22_0_12",
+        "oost": "r22_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_14",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 14,
+      "name": "Het documentatiepunt — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_10",
+        "west": "r22_0_13",
+        "oost": "r22_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_0_15",
+      "area": 22,
+      "district": "d22_0",
+      "pos": 15,
+      "name": "De observatieruimte — Redeneren",
+      "level": "B2",
+      "theme": "Redeneren",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de stelling",
+          "en": "claim"
+        },
+        {
+          "nl": "de premisse",
+          "en": "premise"
+        },
+        {
+          "nl": "de gevolgtrekking",
+          "en": "inference"
+        },
+        {
+          "nl": "het tegenargument",
+          "en": "counterargument"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "het verschil",
+          "en": "difference"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r22_0_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het denklokaal vergelijken deelnemers argumenten en bewijzen.",
+      "focus": [
+        {
+          "nl": "het voorbehoud",
+          "en": "reservation"
+        },
+        {
+          "nl": "de aanname",
+          "en": "assumption"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        }
+      ],
+      "exits": {
+        "noord": "r22_0_11",
+        "west": "r22_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_0",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 0,
+      "name": "De ontvangsthal — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_0",
+      "npc": "Debatleider Sofie",
+      "intro": "In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_1_4",
+        "oost": "r22_1_1",
+        "vorige wijk": "r22_0_0",
+        "volgende wijk": "r22_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Sofie heeft donkerbruine krullen en een opvallend rechte houding. Ze trekt één wenkbrauw op als ze nadenkt."
+    },
+    {
+      "id": "r22_1_1",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 1,
+      "name": "Het mededelingenbord — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_1_5",
+        "west": "r22_1_0",
+        "oost": "r22_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_2",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 2,
+      "name": "De studietafel — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_1_6",
+        "west": "r22_1_1",
+        "oost": "r22_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_3",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 3,
+      "name": "De stille gang — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_1_7",
+        "west": "r22_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_4",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 4,
+      "name": "De demonstratieplek — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_0",
+        "zuid": "r22_1_8",
+        "oost": "r22_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_5",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 5,
+      "name": "De werkbank — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_1",
+        "zuid": "r22_1_9",
+        "west": "r22_1_4",
+        "oost": "r22_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_6",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 6,
+      "name": "Het vragenloket — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_2",
+        "zuid": "r22_1_10",
+        "west": "r22_1_5",
+        "oost": "r22_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_7",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 7,
+      "name": "De binnenruimte — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_3",
+        "zuid": "r22_1_11",
+        "west": "r22_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_8",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 8,
+      "name": "De leeszaal — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_8",
+      "npc": "Thomas Jacobs",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_4",
+        "zuid": "r22_1_12",
+        "oost": "r22_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r22_1_9",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 9,
+      "name": "Het depot — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_5",
+        "zuid": "r22_1_13",
+        "west": "r22_1_8",
+        "oost": "r22_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_10",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 10,
+      "name": "De bespreektafel — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_6",
+        "zuid": "r22_1_14",
+        "west": "r22_1_9",
+        "oost": "r22_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_11",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 11,
+      "name": "De doorgang — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_7",
+        "zuid": "r22_1_15",
+        "west": "r22_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_12",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 12,
+      "name": "De collegezaal — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_8",
+        "oost": "r22_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_13",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 13,
+      "name": "De oefenruimte — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_9",
+        "west": "r22_1_12",
+        "oost": "r22_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_14",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 14,
+      "name": "Het documentatiepunt — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_10",
+        "west": "r22_1_13",
+        "oost": "r22_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_1_15",
+      "area": 22,
+      "district": "d22_1",
+      "pos": 15,
+      "name": "De observatieruimte — Perspectieven",
+      "level": "B2",
+      "theme": "Perspectieven",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "belief"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "de voorkeur",
+          "en": "preference"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        },
+        {
+          "nl": "de ervaring",
+          "en": "experience"
+        },
+        {
+          "nl": "de overweging",
+          "en": "consideration"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r22_1_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de leesruimte liggen teksten die hetzelfde onderwerp anders benaderen.",
+      "focus": [
+        {
+          "nl": "de overeenkomst",
+          "en": "similarity"
+        },
+        {
+          "nl": "de context",
+          "en": "context"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "position"
+        }
+      ],
+      "exits": {
+        "noord": "r22_1_11",
+        "west": "r22_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_0",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 0,
+      "name": "De ontvangsthal — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_0",
+      "npc": "Debatleider Sofie",
+      "intro": "Tijdens het debat luisteren sprekers naar elkaars standpunten. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_2_4",
+        "oost": "r22_2_1",
+        "vorige wijk": "r22_1_0",
+        "volgende wijk": "r22_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Sofie heeft donkerbruine krullen en een opvallend rechte houding. Ze trekt één wenkbrauw op als ze nadenkt."
+    },
+    {
+      "id": "r22_2_1",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 1,
+      "name": "Het mededelingenbord — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_2_5",
+        "west": "r22_2_0",
+        "oost": "r22_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_2",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 2,
+      "name": "De studietafel — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_2_6",
+        "west": "r22_2_1",
+        "oost": "r22_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_3",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 3,
+      "name": "De stille gang — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_2_7",
+        "west": "r22_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_4",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 4,
+      "name": "De demonstratieplek — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_0",
+        "zuid": "r22_2_8",
+        "oost": "r22_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_5",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 5,
+      "name": "De werkbank — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_1",
+        "zuid": "r22_2_9",
+        "west": "r22_2_4",
+        "oost": "r22_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_6",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 6,
+      "name": "Het vragenloket — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_2",
+        "zuid": "r22_2_10",
+        "west": "r22_2_5",
+        "oost": "r22_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_7",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 7,
+      "name": "De binnenruimte — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_3",
+        "zuid": "r22_2_11",
+        "west": "r22_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_8",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 8,
+      "name": "De leeszaal — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_8",
+      "npc": "Kobe Wouters",
+      "intro": "In de leeszaal maken studenten aantekeningen. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_4",
+        "zuid": "r22_2_12",
+        "oost": "r22_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r22_2_9",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 9,
+      "name": "Het depot — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_5",
+        "zuid": "r22_2_13",
+        "west": "r22_2_8",
+        "oost": "r22_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_10",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 10,
+      "name": "De bespreektafel — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_6",
+        "zuid": "r22_2_14",
+        "west": "r22_2_9",
+        "oost": "r22_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_11",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 11,
+      "name": "De doorgang — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_7",
+        "zuid": "r22_2_15",
+        "west": "r22_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_12",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 12,
+      "name": "De collegezaal — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_8",
+        "oost": "r22_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_13",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 13,
+      "name": "De oefenruimte — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_9",
+        "west": "r22_2_12",
+        "oost": "r22_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_14",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 14,
+      "name": "Het documentatiepunt — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_10",
+        "west": "r22_2_13",
+        "oost": "r22_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_2_15",
+      "area": 22,
+      "district": "d22_2",
+      "pos": 15,
+      "name": "De observatieruimte — Discussie",
+      "level": "B2",
+      "theme": "Discussie",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "statement"
+        },
+        {
+          "nl": "de interruptie",
+          "en": "interruption"
+        },
+        {
+          "nl": "het overleg",
+          "en": "discussion"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de reactie",
+          "en": "response"
+        },
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        },
+        {
+          "nl": "de vraagstelling",
+          "en": "question formulation"
+        },
+        {
+          "nl": "de argumentatie",
+          "en": "argumentation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r22_2_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Tijdens het debat luisteren sprekers naar elkaars standpunten.",
+      "focus": [
+        {
+          "nl": "de toelichting",
+          "en": "explanation"
+        },
+        {
+          "nl": "de consensus",
+          "en": "consensus"
+        },
+        {
+          "nl": "de twijfel",
+          "en": "doubt"
+        }
+      ],
+      "exits": {
+        "noord": "r22_2_11",
+        "west": "r22_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_0",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_0",
+      "npc": "Debatleider Sofie",
+      "intro": "Aan het einde van de bijeenkomst formuleert de groep een conclusie. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_3_4",
+        "oost": "r22_3_1",
+        "vorige wijk": "r22_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Sofie heeft donkerbruine krullen en een opvallend rechte houding. Ze trekt één wenkbrauw op als ze nadenkt."
+    },
+    {
+      "id": "r22_3_1",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_3_5",
+        "west": "r22_3_0",
+        "oost": "r22_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_2",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 2,
+      "name": "De studietafel — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_3_6",
+        "west": "r22_3_1",
+        "oost": "r22_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_3",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 3,
+      "name": "De stille gang — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "zuid": "r22_3_7",
+        "west": "r22_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_4",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_0",
+        "zuid": "r22_3_8",
+        "oost": "r22_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_5",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 5,
+      "name": "De werkbank — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_1",
+        "zuid": "r22_3_9",
+        "west": "r22_3_4",
+        "oost": "r22_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_6",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 6,
+      "name": "Het vragenloket — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_2",
+        "zuid": "r22_3_10",
+        "west": "r22_3_5",
+        "oost": "r22_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_7",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 7,
+      "name": "De binnenruimte — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_3",
+        "zuid": "r22_3_11",
+        "west": "r22_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_8",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 8,
+      "name": "De leeszaal — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_8",
+      "npc": "Robin Goossens",
+      "intro": "In de leeszaal maken studenten aantekeningen. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_4",
+        "zuid": "r22_3_12",
+        "oost": "r22_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Een overtuigend argument vraagt niet alleen voorbeelden, maar ook controleerbare redenen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r22_3_9",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 9,
+      "name": "Het depot — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_5",
+        "zuid": "r22_3_13",
+        "west": "r22_3_8",
+        "oost": "r22_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_10",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 10,
+      "name": "De bespreektafel — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_6",
+        "zuid": "r22_3_14",
+        "west": "r22_3_9",
+        "oost": "r22_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_11",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 11,
+      "name": "De doorgang — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_7",
+        "zuid": "r22_3_15",
+        "west": "r22_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_12",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 12,
+      "name": "De collegezaal — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_8",
+        "oost": "r22_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r22_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_13",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 13,
+      "name": "De oefenruimte — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_9",
+        "west": "r22_3_12",
+        "oost": "r22_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_14",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_10",
+        "west": "r22_3_13",
+        "oost": "r22_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r22_3_15",
+      "area": 22,
+      "district": "d22_3",
+      "pos": 15,
+      "name": "De observatieruimte — Conclusies",
+      "level": "B2",
+      "theme": "Conclusies",
+      "grammar": "concessie; inversie; bijzinnen",
+      "words": [
+        {
+          "nl": "de samenvatting",
+          "en": "summary"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het besluit",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het verband",
+          "en": "connection"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "het voorbeeld",
+          "en": "example"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r22_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Aan het einde van de bijeenkomst formuleert de groep een conclusie.",
+      "focus": [
+        {
+          "nl": "de uitzondering",
+          "en": "exception"
+        },
+        {
+          "nl": "de regel",
+          "en": "rule"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "noord": "r22_3_11",
+        "west": "r22_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r22_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r22_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

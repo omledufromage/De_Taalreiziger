@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 19,
+    "name": "Geld en Consument",
+    "level": "B1",
+    "theme": "Kopen, betalen en klachten",
+    "grammar": "conditioneel; formele taal",
+    "districts": [
+      "d19_0",
+      "d19_1",
+      "d19_2",
+      "d19_3"
+    ],
+    "rooms": [
+      "r19_0_0",
+      "r19_0_1",
+      "r19_0_2",
+      "r19_0_3",
+      "r19_0_4",
+      "r19_0_5",
+      "r19_0_6",
+      "r19_0_7",
+      "r19_0_8",
+      "r19_0_9",
+      "r19_0_10",
+      "r19_0_11",
+      "r19_0_12",
+      "r19_0_13",
+      "r19_0_14",
+      "r19_0_15",
+      "r19_1_0",
+      "r19_1_1",
+      "r19_1_2",
+      "r19_1_3",
+      "r19_1_4",
+      "r19_1_5",
+      "r19_1_6",
+      "r19_1_7",
+      "r19_1_8",
+      "r19_1_9",
+      "r19_1_10",
+      "r19_1_11",
+      "r19_1_12",
+      "r19_1_13",
+      "r19_1_14",
+      "r19_1_15",
+      "r19_2_0",
+      "r19_2_1",
+      "r19_2_2",
+      "r19_2_3",
+      "r19_2_4",
+      "r19_2_5",
+      "r19_2_6",
+      "r19_2_7",
+      "r19_2_8",
+      "r19_2_9",
+      "r19_2_10",
+      "r19_2_11",
+      "r19_2_12",
+      "r19_2_13",
+      "r19_2_14",
+      "r19_2_15",
+      "r19_3_0",
+      "r19_3_1",
+      "r19_3_2",
+      "r19_3_3",
+      "r19_3_4",
+      "r19_3_5",
+      "r19_3_6",
+      "r19_3_7",
+      "r19_3_8",
+      "r19_3_9",
+      "r19_3_10",
+      "r19_3_11",
+      "r19_3_12",
+      "r19_3_13",
+      "r19_3_14",
+      "r19_3_15"
+    ],
+    "hub": "r19_0_0"
+  },
+  "districts": [
+    {
+      "id": "d19_0",
+      "area": 19,
+      "name": "Verzekering",
+      "level": "B1",
+      "grammar": "conditioneel; formele taal",
+      "rooms": [
+        "r19_0_0",
+        "r19_0_1",
+        "r19_0_2",
+        "r19_0_3",
+        "r19_0_4",
+        "r19_0_5",
+        "r19_0_6",
+        "r19_0_7",
+        "r19_0_8",
+        "r19_0_9",
+        "r19_0_10",
+        "r19_0_11",
+        "r19_0_12",
+        "r19_0_13",
+        "r19_0_14",
+        "r19_0_15"
+      ],
+      "hub": "r19_0_0"
+    },
+    {
+      "id": "d19_1",
+      "area": 19,
+      "name": "Consumentenrecht",
+      "level": "B1",
+      "grammar": "conditioneel; formele taal",
+      "rooms": [
+        "r19_1_0",
+        "r19_1_1",
+        "r19_1_2",
+        "r19_1_3",
+        "r19_1_4",
+        "r19_1_5",
+        "r19_1_6",
+        "r19_1_7",
+        "r19_1_8",
+        "r19_1_9",
+        "r19_1_10",
+        "r19_1_11",
+        "r19_1_12",
+        "r19_1_13",
+        "r19_1_14",
+        "r19_1_15"
+      ],
+      "hub": "r19_1_0"
+    },
+    {
+      "id": "d19_2",
+      "area": 19,
+      "name": "Budget",
+      "level": "B1",
+      "grammar": "conditioneel; formele taal",
+      "rooms": [
+        "r19_2_0",
+        "r19_2_1",
+        "r19_2_2",
+        "r19_2_3",
+        "r19_2_4",
+        "r19_2_5",
+        "r19_2_6",
+        "r19_2_7",
+        "r19_2_8",
+        "r19_2_9",
+        "r19_2_10",
+        "r19_2_11",
+        "r19_2_12",
+        "r19_2_13",
+        "r19_2_14",
+        "r19_2_15"
+      ],
+      "hub": "r19_2_0"
+    },
+    {
+      "id": "d19_3",
+      "area": 19,
+      "name": "Belastingen",
+      "level": "B1",
+      "grammar": "conditioneel; formele taal",
+      "rooms": [
+        "r19_3_0",
+        "r19_3_1",
+        "r19_3_2",
+        "r19_3_3",
+        "r19_3_4",
+        "r19_3_5",
+        "r19_3_6",
+        "r19_3_7",
+        "r19_3_8",
+        "r19_3_9",
+        "r19_3_10",
+        "r19_3_11",
+        "r19_3_12",
+        "r19_3_13",
+        "r19_3_14",
+        "r19_3_15"
+      ],
+      "hub": "r19_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r19_0_0",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 0,
+      "name": "De ingang — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_0",
+      "npc": "Adviseur Raf",
+      "intro": "Bij de verzekeraar bespreekt een klant welke schade gedekt is. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_0_4",
+        "oost": "r19_0_1",
+        "volgende wijk": "r19_1_0",
+        "vorige regio": "r18_0_0",
+        "volgende regio": "r20_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Raf heeft een smal gezicht en kort kastanjebruin haar. Zijn bril heeft een donker montuur."
+    },
+    {
+      "id": "r19_0_1",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_0_5",
+        "west": "r19_0_0",
+        "oost": "r19_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_2",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 2,
+      "name": "De zitruimte — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_0_6",
+        "west": "r19_0_1",
+        "oost": "r19_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_3",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        },
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_0_7",
+        "west": "r19_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_4",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_0",
+        "zuid": "r19_0_8",
+        "oost": "r19_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_5",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 5,
+      "name": "De werktafel — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_1",
+        "zuid": "r19_0_9",
+        "west": "r19_0_4",
+        "oost": "r19_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_6",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 6,
+      "name": "Het loket — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        },
+        {
+          "nl": "de polis",
+          "en": "policy"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_2",
+        "zuid": "r19_0_10",
+        "west": "r19_0_5",
+        "oost": "r19_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_7",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 7,
+      "name": "De binnenplaats — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_3",
+        "zuid": "r19_0_11",
+        "west": "r19_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_8",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 8,
+      "name": "De leesplek — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_8",
+      "npc": "Yassin Vermeulen",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_4",
+        "zuid": "r19_0_12",
+        "oost": "r19_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Yassin heeft dik donker haar en bruine ogen. Zijn linkerwenkbrauw heeft een smal streepje."
+    },
+    {
+      "id": "r19_0_9",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 9,
+      "name": "De berging — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_5",
+        "zuid": "r19_0_13",
+        "west": "r19_0_8",
+        "oost": "r19_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_10",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_6",
+        "zuid": "r19_0_14",
+        "west": "r19_0_9",
+        "oost": "r19_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_11",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_7",
+        "zuid": "r19_0_15",
+        "west": "r19_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_12",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 12,
+      "name": "De kleine zaal — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_8",
+        "oost": "r19_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_13",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 13,
+      "name": "De oefenplek — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        },
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_9",
+        "west": "r19_0_12",
+        "oost": "r19_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_14",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 14,
+      "name": "De advieshoek — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_10",
+        "west": "r19_0_13",
+        "oost": "r19_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_0_15",
+      "area": 19,
+      "district": "d19_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Verzekering",
+      "level": "B1",
+      "theme": "Verzekering",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de polis",
+          "en": "policy"
+        },
+        {
+          "nl": "de premie",
+          "en": "premium"
+        },
+        {
+          "nl": "de schade",
+          "en": "damage"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "claim"
+        },
+        {
+          "nl": "de dekking",
+          "en": "coverage"
+        },
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de uitsluiting",
+          "en": "exclusion"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r19_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Bij de verzekeraar bespreekt een klant welke schade gedekt is.",
+      "focus": [
+        {
+          "nl": "het risico",
+          "en": "risk"
+        },
+        {
+          "nl": "de vergoeding",
+          "en": "compensation"
+        },
+        {
+          "nl": "de verzekeraar",
+          "en": "insurer"
+        }
+      ],
+      "exits": {
+        "noord": "r19_0_11",
+        "west": "r19_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_0",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 0,
+      "name": "De ingang — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_0",
+      "npc": "Adviseur Raf",
+      "intro": "In het informatiepunt krijgen consumenten uitleg over hun rechten. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_1_4",
+        "oost": "r19_1_1",
+        "vorige wijk": "r19_0_0",
+        "volgende wijk": "r19_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Welke oplossing zou je voorstellen?",
+      "npc_description": "Raf heeft een smal gezicht en kort kastanjebruin haar. Zijn bril heeft een donker montuur."
+    },
+    {
+      "id": "r19_1_1",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_1_5",
+        "west": "r19_1_0",
+        "oost": "r19_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_2",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 2,
+      "name": "De zitruimte — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_1_6",
+        "west": "r19_1_1",
+        "oost": "r19_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_3",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_1_7",
+        "west": "r19_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_4",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_0",
+        "zuid": "r19_1_8",
+        "oost": "r19_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_5",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 5,
+      "name": "De werktafel — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_1",
+        "zuid": "r19_1_9",
+        "west": "r19_1_4",
+        "oost": "r19_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_6",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 6,
+      "name": "Het loket — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_2",
+        "zuid": "r19_1_10",
+        "west": "r19_1_5",
+        "oost": "r19_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_7",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 7,
+      "name": "De binnenplaats — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_3",
+        "zuid": "r19_1_11",
+        "west": "r19_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_8",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 8,
+      "name": "De leesplek — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_8",
+      "npc": "Thomas De Smet",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_4",
+        "zuid": "r19_1_12",
+        "oost": "r19_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Welke oplossing zou je voorstellen?",
+      "npc_description": "Thomas is slank gebouwd en heeft kort blond haar. Zijn wenkbrauwen zijn opvallend donker."
+    },
+    {
+      "id": "r19_1_9",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 9,
+      "name": "De berging — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_5",
+        "zuid": "r19_1_13",
+        "west": "r19_1_8",
+        "oost": "r19_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_10",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_6",
+        "zuid": "r19_1_14",
+        "west": "r19_1_9",
+        "oost": "r19_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_11",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_7",
+        "zuid": "r19_1_15",
+        "west": "r19_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_12",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 12,
+      "name": "De kleine zaal — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_8",
+        "oost": "r19_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_13",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 13,
+      "name": "De oefenplek — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_9",
+        "west": "r19_1_12",
+        "oost": "r19_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_14",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 14,
+      "name": "De advieshoek — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_10",
+        "west": "r19_1_13",
+        "oost": "r19_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_1_15",
+      "area": 19,
+      "district": "d19_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Consumentenrecht",
+      "level": "B1",
+      "theme": "Consumentenrecht",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de garantie",
+          "en": "warranty"
+        },
+        {
+          "nl": "het aankoopbewijs",
+          "en": "proof of purchase"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "de retour",
+          "en": "return"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        },
+        {
+          "nl": "de terugbetaling",
+          "en": "refund"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "terugbrengen",
+        "present": "breng terug",
+        "past": "bracht terug",
+        "participle": "teruggebracht"
+      },
+      "item": "item_r19_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het informatiepunt krijgen consumenten uitleg over hun rechten.",
+      "focus": [
+        {
+          "nl": "de vervanging",
+          "en": "replacement"
+        },
+        {
+          "nl": "de klantendienst",
+          "en": "customer service"
+        },
+        {
+          "nl": "de overeenkomst",
+          "en": "agreement"
+        }
+      ],
+      "exits": {
+        "noord": "r19_1_11",
+        "west": "r19_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_0",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 0,
+      "name": "De ingang — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_0",
+      "npc": "Adviseur Raf",
+      "intro": "Aan de keukentafel worden inkomsten en uitgaven op een rij gezet. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_2_4",
+        "oost": "r19_2_1",
+        "vorige wijk": "r19_1_0",
+        "volgende wijk": "r19_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Raf heeft een smal gezicht en kort kastanjebruin haar. Zijn bril heeft een donker montuur."
+    },
+    {
+      "id": "r19_2_1",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 1,
+      "name": "Het informatiepunt — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_2_5",
+        "west": "r19_2_0",
+        "oost": "r19_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_2",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 2,
+      "name": "De zitruimte — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_2_6",
+        "west": "r19_2_1",
+        "oost": "r19_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_3",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 3,
+      "name": "De zijdoorgang — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        },
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_2_7",
+        "west": "r19_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_4",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 4,
+      "name": "De hoek bij het raam — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_0",
+        "zuid": "r19_2_8",
+        "oost": "r19_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_5",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 5,
+      "name": "De werktafel — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_1",
+        "zuid": "r19_2_9",
+        "west": "r19_2_4",
+        "oost": "r19_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_6",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 6,
+      "name": "Het loket — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        },
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_2",
+        "zuid": "r19_2_10",
+        "west": "r19_2_5",
+        "oost": "r19_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_7",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 7,
+      "name": "De binnenplaats — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_3",
+        "zuid": "r19_2_11",
+        "west": "r19_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_8",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 8,
+      "name": "De leesplek — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_8",
+      "npc": "Kobe Dubois",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_4",
+        "zuid": "r19_2_12",
+        "oost": "r19_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r19_2_9",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 9,
+      "name": "De berging — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_5",
+        "zuid": "r19_2_13",
+        "west": "r19_2_8",
+        "oost": "r19_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_10",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_6",
+        "zuid": "r19_2_14",
+        "west": "r19_2_9",
+        "oost": "r19_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_11",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 11,
+      "name": "De verbindingsgang — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_7",
+        "zuid": "r19_2_15",
+        "west": "r19_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_12",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 12,
+      "name": "De kleine zaal — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_8",
+        "oost": "r19_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_13",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 13,
+      "name": "De oefenplek — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        },
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_9",
+        "west": "r19_2_12",
+        "oost": "r19_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_14",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 14,
+      "name": "De advieshoek — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_10",
+        "west": "r19_2_13",
+        "oost": "r19_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_2_15",
+      "area": 19,
+      "district": "d19_2",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Budget",
+      "level": "B1",
+      "theme": "Budget",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de inkomsten",
+          "en": "income"
+        },
+        {
+          "nl": "de uitgaven",
+          "en": "expenses"
+        },
+        {
+          "nl": "het budget",
+          "en": "budget"
+        },
+        {
+          "nl": "de besparing",
+          "en": "saving"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "het spaargeld",
+          "en": "savings"
+        },
+        {
+          "nl": "de schuld",
+          "en": "debt"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r19_2_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Aan de keukentafel worden inkomsten en uitgaven op een rij gezet.",
+      "focus": [
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        }
+      ],
+      "exits": {
+        "noord": "r19_2_11",
+        "west": "r19_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_0",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 0,
+      "name": "De ingang — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_0",
+      "npc": "Adviseur Raf",
+      "intro": "In het belastingkantoor helpt een medewerker bij een aangifte. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_3_4",
+        "oost": "r19_3_1",
+        "vorige wijk": "r19_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Raf heeft een smal gezicht en kort kastanjebruin haar. Zijn bril heeft een donker montuur."
+    },
+    {
+      "id": "r19_3_1",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 1,
+      "name": "Het informatiepunt — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_3_5",
+        "west": "r19_3_0",
+        "oost": "r19_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_2",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 2,
+      "name": "De zitruimte — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_3_6",
+        "west": "r19_3_1",
+        "oost": "r19_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_3",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 3,
+      "name": "De zijdoorgang — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        }
+      ],
+      "exits": {
+        "zuid": "r19_3_7",
+        "west": "r19_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_4",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 4,
+      "name": "De hoek bij het raam — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_0",
+        "zuid": "r19_3_8",
+        "oost": "r19_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_5",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 5,
+      "name": "De werktafel — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_1",
+        "zuid": "r19_3_9",
+        "west": "r19_3_4",
+        "oost": "r19_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_6",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 6,
+      "name": "Het loket — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_2",
+        "zuid": "r19_3_10",
+        "west": "r19_3_5",
+        "oost": "r19_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_7",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 7,
+      "name": "De binnenplaats — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_3",
+        "zuid": "r19_3_11",
+        "west": "r19_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_8",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 8,
+      "name": "De leesplek — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_4",
+        "zuid": "r19_3_12",
+        "oost": "r19_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Lees eerst de voorwaarden: niet elke verzekering dekt dezelfde schade. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r19_3_9",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 9,
+      "name": "De berging — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_5",
+        "zuid": "r19_3_13",
+        "west": "r19_3_8",
+        "oost": "r19_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_10",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_6",
+        "zuid": "r19_3_14",
+        "west": "r19_3_9",
+        "oost": "r19_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_11",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 11,
+      "name": "De verbindingsgang — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_7",
+        "zuid": "r19_3_15",
+        "west": "r19_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_12",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 12,
+      "name": "De kleine zaal — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_8",
+        "oost": "r19_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r19_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_13",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 13,
+      "name": "De oefenplek — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        },
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_9",
+        "west": "r19_3_12",
+        "oost": "r19_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_14",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 14,
+      "name": "De advieshoek — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_10",
+        "west": "r19_3_13",
+        "oost": "r19_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r19_3_15",
+      "area": 19,
+      "district": "d19_3",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Belastingen",
+      "level": "B1",
+      "theme": "Belastingen",
+      "grammar": "conditioneel; formele taal",
+      "words": [
+        {
+          "nl": "de belasting",
+          "en": "tax"
+        },
+        {
+          "nl": "de aangifte",
+          "en": "declaration"
+        },
+        {
+          "nl": "de aftrek",
+          "en": "deduction"
+        },
+        {
+          "nl": "de bijdrage",
+          "en": "contribution"
+        },
+        {
+          "nl": "het inkomen",
+          "en": "income"
+        },
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "de ontvangst",
+          "en": "receipt"
+        },
+        {
+          "nl": "de termijn",
+          "en": "deadline"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": "item_r19_3_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het belastingkantoor helpt een medewerker bij een aangifte.",
+      "focus": [
+        {
+          "nl": "de zelfstandige",
+          "en": "self-employed person"
+        },
+        {
+          "nl": "de onderneming",
+          "en": "company"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        }
+      ],
+      "exits": {
+        "noord": "r19_3_11",
+        "west": "r19_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r19_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r19_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

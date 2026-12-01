@@ -1,0 +1,50 @@
+{
+  "module": "joiners_passage",
+  "title": "Een korte weg voor de bewoners",
+  "texts": {
+    "city": "Neverwinter",
+    "exit": "door de bewonerspoort",
+    "stages_1_title": "Een sluitlat voor de bewonerspoort",
+    "stages_1_goal": "Bewoners kunnen via het pad langs het prikbord naar het loket. Mare wil de kortere doorgang herstellen. Lees haar herstelbon en de labels om de juiste lat voor de kleine poort te vinden.",
+    "stages_1_prompt": "Typ quest antwoord <a/b/c> <lengte> <droog/nat>.",
+    "stages_1_followup": "Vraag bij Liese welke doorgang na de controle open mag. De bewoners kunnen nog langs het prikbord.",
+    "stages_1_location": "De bank van de schrijnwerker in Neverwinter",
+    "stages_2_title": "Welke poort mag open?",
+    "stages_2_goal": "Liese vraagt om de oude melding door een duidelijke aanwijzing voor voetgangers te vervangen.",
+    "stages_2_prompt": "Typ quest antwoord <kleine/brede> <voetgangers/wagens> <brede/kleine> dicht.",
+    "stages_2_followup": "Gebruik ga door de bewonerspoort tussen de werkbank en het loket. De weg langs het prikbord blijft open.",
+    "stages_2_location": "Het bewonersloket bij de werf in Neverwinter",
+    "stages_sources_1_text": "Vervang de gebarsten lat van de kleine poort. Gebruik een droge lat van 80 centimeter. De lat van de brede werfpoort is 100 centimeter en hoort bij een andere klus.",
+    "1_sources_2_text": "Vak A: 80 centimeter, nat. Vak B: 80 centimeter, droog. Vak C: 100 centimeter, droog.",
+    "1_sources_2_location": "de sorteerplaats ten oosten van Mare’s werkbank",
+    "2_sources_1_text": "Oude melding: “Beide poorten blijven dicht tot na de controle. Ga zolang via het prikbord.”",
+    "stages_sources_2_text": "Laatste controle, ondertekend door Ine: de kleine poort tussen de werkbank en het bewonersloket mag weer open voor voetgangers. De brede werfpoort blijft dicht zolang de ploeg er materiaal opslaat.",
+    "stages_sources_2_location": "het werfkantoor bij de ingang van het hersteldistrict",
+    "stages_2_writing_prompt": "Schrijf een korte aanwijzing voor bewoners die te voet naar het loket willen.",
+    "stages_2_writing_checklist": "Noem de open doorgang, voor wie die bedoeld is en welke poort gesloten blijft.",
+    "stages_2_writing_model": "Ga te voet door de kleine bewonerspoort naar het loket. De brede werfpoort blijft gesloten.",
+    "2_writing_vocabulary_1": "de sluitlat",
+    "writing_vocabulary_1_2": "latch bar",
+    "writing_vocabulary_2_1": "zolang",
+    "stages_writing_vocabulary_2": "as long as",
+    "writing_vocabulary_3_1": "de voetganger",
+    "writing_vocabulary_3_2": "pedestrian"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "b 80 droog",
+      "vak b 80 droog",
+      "b 80 centimeter droog"
+    ],
+    "stages_2_answers": [
+      "kleine voetgangers brede dicht",
+      "kleine poort voetgangers brede poort dicht"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Lees tegelijk de lengte en de staat van de lat. Een droge lat kan nog te lang zijn.",
+    "stages_1_result": "Mare gebruikt de droge lat van 80 centimeter uit vak B. De kleine poort sluit weer.",
+    "stages_2_feedback": "Gebruik de laatste ondertekende controle en benoem beide poorten. Voor wie is de kleine poort vrij?",
+    "stages_2_result": "De bewonerspoort is open voor voetgangers. De brede werfpoort blijft dicht."
+  }
+}

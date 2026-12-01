@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 13,
+    "name": "Weer en Seizoenen",
+    "level": "A2",
+    "theme": "Weerberichten en seizoenen",
+    "grammar": "toekomst; vergelijkingen",
+    "districts": [
+      "d13_0",
+      "d13_1",
+      "d13_2",
+      "d13_3"
+    ],
+    "rooms": [
+      "r13_0_0",
+      "r13_0_1",
+      "r13_0_2",
+      "r13_0_3",
+      "r13_0_4",
+      "r13_0_5",
+      "r13_0_6",
+      "r13_0_7",
+      "r13_0_8",
+      "r13_0_9",
+      "r13_0_10",
+      "r13_0_11",
+      "r13_0_12",
+      "r13_0_13",
+      "r13_0_14",
+      "r13_0_15",
+      "r13_1_0",
+      "r13_1_1",
+      "r13_1_2",
+      "r13_1_3",
+      "r13_1_4",
+      "r13_1_5",
+      "r13_1_6",
+      "r13_1_7",
+      "r13_1_8",
+      "r13_1_9",
+      "r13_1_10",
+      "r13_1_11",
+      "r13_1_12",
+      "r13_1_13",
+      "r13_1_14",
+      "r13_1_15",
+      "r13_2_0",
+      "r13_2_1",
+      "r13_2_2",
+      "r13_2_3",
+      "r13_2_4",
+      "r13_2_5",
+      "r13_2_6",
+      "r13_2_7",
+      "r13_2_8",
+      "r13_2_9",
+      "r13_2_10",
+      "r13_2_11",
+      "r13_2_12",
+      "r13_2_13",
+      "r13_2_14",
+      "r13_2_15",
+      "r13_3_0",
+      "r13_3_1",
+      "r13_3_2",
+      "r13_3_3",
+      "r13_3_4",
+      "r13_3_5",
+      "r13_3_6",
+      "r13_3_7",
+      "r13_3_8",
+      "r13_3_9",
+      "r13_3_10",
+      "r13_3_11",
+      "r13_3_12",
+      "r13_3_13",
+      "r13_3_14",
+      "r13_3_15"
+    ],
+    "hub": "r13_0_0"
+  },
+  "districts": [
+    {
+      "id": "d13_0",
+      "area": 13,
+      "name": "Regen en wind",
+      "level": "A2",
+      "grammar": "toekomst; vergelijkingen",
+      "rooms": [
+        "r13_0_0",
+        "r13_0_1",
+        "r13_0_2",
+        "r13_0_3",
+        "r13_0_4",
+        "r13_0_5",
+        "r13_0_6",
+        "r13_0_7",
+        "r13_0_8",
+        "r13_0_9",
+        "r13_0_10",
+        "r13_0_11",
+        "r13_0_12",
+        "r13_0_13",
+        "r13_0_14",
+        "r13_0_15"
+      ],
+      "hub": "r13_0_0"
+    },
+    {
+      "id": "d13_1",
+      "area": 13,
+      "name": "Zomer",
+      "level": "A2",
+      "grammar": "toekomst; vergelijkingen",
+      "rooms": [
+        "r13_1_0",
+        "r13_1_1",
+        "r13_1_2",
+        "r13_1_3",
+        "r13_1_4",
+        "r13_1_5",
+        "r13_1_6",
+        "r13_1_7",
+        "r13_1_8",
+        "r13_1_9",
+        "r13_1_10",
+        "r13_1_11",
+        "r13_1_12",
+        "r13_1_13",
+        "r13_1_14",
+        "r13_1_15"
+      ],
+      "hub": "r13_1_0"
+    },
+    {
+      "id": "d13_2",
+      "area": 13,
+      "name": "Winter",
+      "level": "A2",
+      "grammar": "toekomst; vergelijkingen",
+      "rooms": [
+        "r13_2_0",
+        "r13_2_1",
+        "r13_2_2",
+        "r13_2_3",
+        "r13_2_4",
+        "r13_2_5",
+        "r13_2_6",
+        "r13_2_7",
+        "r13_2_8",
+        "r13_2_9",
+        "r13_2_10",
+        "r13_2_11",
+        "r13_2_12",
+        "r13_2_13",
+        "r13_2_14",
+        "r13_2_15"
+      ],
+      "hub": "r13_2_0"
+    },
+    {
+      "id": "d13_3",
+      "area": 13,
+      "name": "Weerbericht",
+      "level": "A2",
+      "grammar": "toekomst; vergelijkingen",
+      "rooms": [
+        "r13_3_0",
+        "r13_3_1",
+        "r13_3_2",
+        "r13_3_3",
+        "r13_3_4",
+        "r13_3_5",
+        "r13_3_6",
+        "r13_3_7",
+        "r13_3_8",
+        "r13_3_9",
+        "r13_3_10",
+        "r13_3_11",
+        "r13_3_12",
+        "r13_3_13",
+        "r13_3_14",
+        "r13_3_15"
+      ],
+      "hub": "r13_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r13_0_0",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 0,
+      "name": "Het begin van het pad — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_0",
+      "npc": "Meteoroloog Eva",
+      "intro": "Onder donkere wolken trekt de wind door de straat. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_0_4",
+        "oost": "r13_0_1",
+        "volgende wijk": "r13_1_0",
+        "vorige regio": "r12_0_0",
+        "volgende regio": "r14_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Heb je dat al eens meegemaakt?",
+      "npc_description": "Eva heeft zwart haar met een witte lok bij haar voorhoofd. Haar ogen zijn lichtbruin."
+    },
+    {
+      "id": "r13_0_1",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 1,
+      "name": "De wegwijzer — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_0_5",
+        "west": "r13_0_0",
+        "oost": "r13_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_2",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 2,
+      "name": "De open plek — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_0_6",
+        "west": "r13_0_1",
+        "oost": "r13_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_3",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 3,
+      "name": "Het zijpad — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        },
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_0_7",
+        "west": "r13_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_4",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 4,
+      "name": "De oude boom — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_0",
+        "zuid": "r13_0_8",
+        "oost": "r13_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_5",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 5,
+      "name": "De gevallen stam — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_1",
+        "zuid": "r13_0_9",
+        "west": "r13_0_4",
+        "oost": "r13_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_6",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 6,
+      "name": "De waterkant — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        },
+        {
+          "nl": "de regen",
+          "en": "rain"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_2",
+        "zuid": "r13_0_10",
+        "west": "r13_0_5",
+        "oost": "r13_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_7",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 7,
+      "name": "De beschutte plek — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_3",
+        "zuid": "r13_0_11",
+        "west": "r13_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_8",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 8,
+      "name": "Het vogelpad — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_8",
+      "npc": "Yassin Vermeulen",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_4",
+        "zuid": "r13_0_12",
+        "oost": "r13_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Heb je dat al eens meegemaakt?",
+      "npc_description": "Yassin heeft dik donker haar en bruine ogen. Zijn linkerwenkbrauw heeft een smal streepje."
+    },
+    {
+      "id": "r13_0_9",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 9,
+      "name": "De bosrand — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_5",
+        "zuid": "r13_0_13",
+        "west": "r13_0_8",
+        "oost": "r13_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bosrand. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_10",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 10,
+      "name": "Het dierenpaadje — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_6",
+        "zuid": "r13_0_14",
+        "west": "r13_0_9",
+        "oost": "r13_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_11",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 11,
+      "name": "De splitsing — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_7",
+        "zuid": "r13_0_15",
+        "west": "r13_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_12",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 12,
+      "name": "De lichte helling — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_8",
+        "oost": "r13_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_13",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 13,
+      "name": "De bloemenstrook — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        },
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_9",
+        "west": "r13_0_12",
+        "oost": "r13_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_14",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 14,
+      "name": "De informatiepaal — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_10",
+        "west": "r13_0_13",
+        "oost": "r13_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_0_15",
+      "area": 13,
+      "district": "d13_0",
+      "pos": 15,
+      "name": "Het uitzicht — Regen en wind",
+      "level": "A2",
+      "theme": "Regen en wind",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de regen",
+          "en": "rain"
+        },
+        {
+          "nl": "de wind",
+          "en": "wind"
+        },
+        {
+          "nl": "de bui",
+          "en": "shower"
+        },
+        {
+          "nl": "de storm",
+          "en": "storm"
+        },
+        {
+          "nl": "de wolk",
+          "en": "cloud"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        },
+        {
+          "nl": "de donder",
+          "en": "thunder"
+        },
+        {
+          "nl": "de regenboog",
+          "en": "rainbow"
+        }
+      ],
+      "verb": {
+        "base": "komen",
+        "present": "kom",
+        "past": "kwam",
+        "participle": "gekomen"
+      },
+      "item": "item_r13_0_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Onder donkere wolken trekt de wind door de straat.",
+      "focus": [
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de plas",
+          "en": "puddle"
+        },
+        {
+          "nl": "de bliksem",
+          "en": "lightning"
+        }
+      ],
+      "exits": {
+        "noord": "r13_0_11",
+        "west": "r13_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_0",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 0,
+      "name": "Het begin van het pad — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_0",
+      "npc": "Meteoroloog Eva",
+      "intro": "Op een warme zomerdag zoeken mensen schaduw bij de bomen. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_1_4",
+        "oost": "r13_1_1",
+        "vorige wijk": "r13_0_0",
+        "volgende wijk": "r13_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Wat is er gisteren gebeurd?",
+      "npc_description": "Eva heeft zwart haar met een witte lok bij haar voorhoofd. Haar ogen zijn lichtbruin."
+    },
+    {
+      "id": "r13_1_1",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 1,
+      "name": "De wegwijzer — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_1_5",
+        "west": "r13_1_0",
+        "oost": "r13_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_2",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 2,
+      "name": "De open plek — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_1_6",
+        "west": "r13_1_1",
+        "oost": "r13_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_3",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 3,
+      "name": "Het zijpad — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        },
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_1_7",
+        "west": "r13_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_4",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 4,
+      "name": "De oude boom — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_0",
+        "zuid": "r13_1_8",
+        "oost": "r13_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_5",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 5,
+      "name": "De gevallen stam — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_1",
+        "zuid": "r13_1_9",
+        "west": "r13_1_4",
+        "oost": "r13_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_6",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 6,
+      "name": "De waterkant — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        },
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_2",
+        "zuid": "r13_1_10",
+        "west": "r13_1_5",
+        "oost": "r13_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_7",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 7,
+      "name": "De beschutte plek — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_3",
+        "zuid": "r13_1_11",
+        "west": "r13_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_8",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 8,
+      "name": "Het vogelpad — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_8",
+      "npc": "Thomas De Smet",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_4",
+        "zuid": "r13_1_12",
+        "oost": "r13_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Wat is er gisteren gebeurd?",
+      "npc_description": "Thomas is slank gebouwd en heeft kort blond haar. Zijn wenkbrauwen zijn opvallend donker."
+    },
+    {
+      "id": "r13_1_9",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 9,
+      "name": "De bosrand — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_5",
+        "zuid": "r13_1_13",
+        "west": "r13_1_8",
+        "oost": "r13_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bosrand. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_10",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 10,
+      "name": "Het dierenpaadje — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_6",
+        "zuid": "r13_1_14",
+        "west": "r13_1_9",
+        "oost": "r13_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_11",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 11,
+      "name": "De splitsing — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_7",
+        "zuid": "r13_1_15",
+        "west": "r13_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_12",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 12,
+      "name": "De lichte helling — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_8",
+        "oost": "r13_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_13",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 13,
+      "name": "De bloemenstrook — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        },
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_9",
+        "west": "r13_1_12",
+        "oost": "r13_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_14",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 14,
+      "name": "De informatiepaal — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_10",
+        "west": "r13_1_13",
+        "oost": "r13_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_1_15",
+      "area": 13,
+      "district": "d13_1",
+      "pos": 15,
+      "name": "Het uitzicht — Zomer",
+      "level": "A2",
+      "theme": "Zomer",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de zomer",
+          "en": "summer"
+        },
+        {
+          "nl": "de zon",
+          "en": "sun"
+        },
+        {
+          "nl": "de hitte",
+          "en": "heat"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "de zonnebril",
+          "en": "sunglasses"
+        },
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        },
+        {
+          "nl": "de temperatuur",
+          "en": "temperature"
+        },
+        {
+          "nl": "het terras",
+          "en": "terrace"
+        }
+      ],
+      "verb": {
+        "base": "zitten",
+        "present": "zit",
+        "past": "zat",
+        "participle": "gezeten"
+      },
+      "item": "item_r13_1_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Op een warme zomerdag zoeken mensen schaduw bij de bomen.",
+      "focus": [
+        {
+          "nl": "de zonnecrème",
+          "en": "sunscreen"
+        },
+        {
+          "nl": "de vakantie",
+          "en": "holiday"
+        },
+        {
+          "nl": "het strand",
+          "en": "beach"
+        }
+      ],
+      "exits": {
+        "noord": "r13_1_11",
+        "west": "r13_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_0",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 0,
+      "name": "Het begin van het pad — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_0",
+      "npc": "Meteoroloog Eva",
+      "intro": "In de winter ligt er rijm op het gras en is de lucht koud. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_2_4",
+        "oost": "r13_2_1",
+        "vorige wijk": "r13_1_0",
+        "volgende wijk": "r13_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Waarmee kan ik je helpen?",
+      "npc_description": "Eva heeft zwart haar met een witte lok bij haar voorhoofd. Haar ogen zijn lichtbruin."
+    },
+    {
+      "id": "r13_2_1",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 1,
+      "name": "De wegwijzer — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_2_5",
+        "west": "r13_2_0",
+        "oost": "r13_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_2",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 2,
+      "name": "De open plek — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_2_6",
+        "west": "r13_2_1",
+        "oost": "r13_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_3",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 3,
+      "name": "Het zijpad — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_2_7",
+        "west": "r13_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_4",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 4,
+      "name": "De oude boom — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_0",
+        "zuid": "r13_2_8",
+        "oost": "r13_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_5",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 5,
+      "name": "De gevallen stam — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_1",
+        "zuid": "r13_2_9",
+        "west": "r13_2_4",
+        "oost": "r13_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_6",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 6,
+      "name": "De waterkant — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "de winter",
+          "en": "winter"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_2",
+        "zuid": "r13_2_10",
+        "west": "r13_2_5",
+        "oost": "r13_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_7",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 7,
+      "name": "De beschutte plek — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_3",
+        "zuid": "r13_2_11",
+        "west": "r13_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_8",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 8,
+      "name": "Het vogelpad — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_8",
+      "npc": "Kobe Dubois",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_4",
+        "zuid": "r13_2_12",
+        "oost": "r13_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Waarmee kan ik je helpen?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r13_2_9",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 9,
+      "name": "De bosrand — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_5",
+        "zuid": "r13_2_13",
+        "west": "r13_2_8",
+        "oost": "r13_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_10",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 10,
+      "name": "Het dierenpaadje — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_6",
+        "zuid": "r13_2_14",
+        "west": "r13_2_9",
+        "oost": "r13_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_11",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 11,
+      "name": "De splitsing — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_7",
+        "zuid": "r13_2_15",
+        "west": "r13_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_12",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 12,
+      "name": "De lichte helling — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_8",
+        "oost": "r13_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_13",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 13,
+      "name": "De bloemenstrook — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_9",
+        "west": "r13_2_12",
+        "oost": "r13_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_14",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 14,
+      "name": "De informatiepaal — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_10",
+        "west": "r13_2_13",
+        "oost": "r13_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_2_15",
+      "area": 13,
+      "district": "d13_2",
+      "pos": 15,
+      "name": "Het uitzicht — Winter",
+      "level": "A2",
+      "theme": "Winter",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de winter",
+          "en": "winter"
+        },
+        {
+          "nl": "de sneeuw",
+          "en": "snow"
+        },
+        {
+          "nl": "het ijs",
+          "en": "ice"
+        },
+        {
+          "nl": "de vorst",
+          "en": "frost"
+        },
+        {
+          "nl": "de muts",
+          "en": "hat"
+        },
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        },
+        {
+          "nl": "de koude",
+          "en": "cold"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "verb": {
+        "base": "staan",
+        "present": "sta",
+        "past": "stond",
+        "participle": "gestaan"
+      },
+      "item": "item_r13_2_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. In de winter ligt er rijm op het gras en is de lucht koud.",
+      "focus": [
+        {
+          "nl": "de sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de sneeuwman",
+          "en": "snowman"
+        }
+      ],
+      "exits": {
+        "noord": "r13_2_11",
+        "west": "r13_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_0",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_0",
+      "npc": "Meteoroloog Eva",
+      "intro": "In het weerstation volgen medewerkers de voorspellingen op een scherm. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_3_4",
+        "oost": "r13_3_1",
+        "vorige wijk": "r13_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Wat ga je nu doen?",
+      "npc_description": "Eva heeft zwart haar met een witte lok bij haar voorhoofd. Haar ogen zijn lichtbruin."
+    },
+    {
+      "id": "r13_3_1",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_3_5",
+        "west": "r13_3_0",
+        "oost": "r13_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_2",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 2,
+      "name": "De studietafel — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_3_6",
+        "west": "r13_3_1",
+        "oost": "r13_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_3",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 3,
+      "name": "De stille gang — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de avond",
+          "en": "evening"
+        },
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        }
+      ],
+      "exits": {
+        "zuid": "r13_3_7",
+        "west": "r13_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_4",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_0",
+        "zuid": "r13_3_8",
+        "oost": "r13_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_5",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 5,
+      "name": "De werkbank — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_1",
+        "zuid": "r13_3_9",
+        "west": "r13_3_4",
+        "oost": "r13_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_6",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 6,
+      "name": "Het vragenloket — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        },
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_2",
+        "zuid": "r13_3_10",
+        "west": "r13_3_5",
+        "oost": "r13_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_7",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 7,
+      "name": "De binnenruimte — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_3",
+        "zuid": "r13_3_11",
+        "west": "r13_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_8",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 8,
+      "name": "De leeszaal — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_4",
+        "zuid": "r13_3_12",
+        "oost": "r13_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Volgens het weerbericht gaat het vanmiddag regenen. Heb je een jas bij je? Wat ga je nu doen?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r13_3_9",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 9,
+      "name": "Het depot — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_5",
+        "zuid": "r13_3_13",
+        "west": "r13_3_8",
+        "oost": "r13_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_10",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 10,
+      "name": "De bespreektafel — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_6",
+        "zuid": "r13_3_14",
+        "west": "r13_3_9",
+        "oost": "r13_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_11",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 11,
+      "name": "De doorgang — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_7",
+        "zuid": "r13_3_15",
+        "west": "r13_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_12",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 12,
+      "name": "De collegezaal — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_8",
+        "oost": "r13_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r13_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_13",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 13,
+      "name": "De oefenruimte — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de avond",
+          "en": "evening"
+        },
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_9",
+        "west": "r13_3_12",
+        "oost": "r13_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_14",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_10",
+        "west": "r13_3_13",
+        "oost": "r13_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r13_3_15",
+      "area": 13,
+      "district": "d13_3",
+      "pos": 15,
+      "name": "De observatieruimte — Weerbericht",
+      "level": "A2",
+      "theme": "Weerbericht",
+      "grammar": "toekomst; vergelijkingen",
+      "words": [
+        {
+          "nl": "de voorspelling",
+          "en": "forecast"
+        },
+        {
+          "nl": "de graad",
+          "en": "degree"
+        },
+        {
+          "nl": "de neerslag",
+          "en": "precipitation"
+        },
+        {
+          "nl": "de kans",
+          "en": "chance"
+        },
+        {
+          "nl": "de windrichting",
+          "en": "wind direction"
+        },
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        },
+        {
+          "nl": "de ochtend",
+          "en": "morning"
+        },
+        {
+          "nl": "de avond",
+          "en": "evening"
+        }
+      ],
+      "verb": {
+        "base": "weten",
+        "present": "weet",
+        "past": "wist",
+        "participle": "geweten"
+      },
+      "item": "item_r13_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het weerstation volgen medewerkers de voorspellingen op een scherm.",
+      "focus": [
+        {
+          "nl": "de mist",
+          "en": "fog"
+        },
+        {
+          "nl": "de lucht",
+          "en": "sky"
+        },
+        {
+          "nl": "het klimaat",
+          "en": "climate"
+        }
+      ],
+      "exits": {
+        "noord": "r13_3_11",
+        "west": "r13_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r13_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r13_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

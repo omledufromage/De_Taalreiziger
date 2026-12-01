@@ -1,0 +1,423 @@
+{
+  "area": {
+    "id": 37,
+    "name": "Luskan",
+    "level": "A1–B1",
+    "theme": "Stedelijke handel en communicatie",
+    "grammar": "informatie begrijpen en vergelijken",
+    "districts": [
+      "fd_luskan"
+    ],
+    "rooms": [
+      "fd_ls_gate",
+      "fd_ls_market",
+      "fd_ls_guild",
+      "fd_ls_manifest",
+      "fd_ls_stop",
+      "fd_ls_quay",
+      "fd_case_ls_registry",
+      "fd_case_ls_warehouse",
+      "fd_case_ls_start",
+      "fd_ls_coast_pier"
+    ],
+    "hub": "fd_ls_gate"
+  },
+  "districts": [
+    {
+      "id": "fd_luskan",
+      "area": 37,
+      "name": "Het stadscentrum",
+      "level": "A1–B1",
+      "grammar": "instructies en tijdsaanduidingen",
+      "rooms": [
+        "fd_ls_gate",
+        "fd_ls_market",
+        "fd_ls_guild",
+        "fd_ls_manifest",
+        "fd_ls_stop",
+        "fd_ls_quay",
+        "fd_case_ls_registry",
+        "fd_case_ls_warehouse",
+        "fd_case_ls_start",
+        "fd_ls_coast_pier"
+      ],
+      "hub": "fd_ls_gate"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_ls_gate",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2202,
+      "name": "De noordelijke stadspoort",
+      "level": "A1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_gate",
+      "npc": "Poortwachter Bram",
+      "intro": "Door de stenen poort hoor je de markt van Luskan. Aan de straatkant hangt een bord met pijlen naar de haven en het goederenloket. Een viskar draait langs de wachtpost.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ls_quay",
+        "zuid": "fd_ls_market",
+        "oost": "fd_ls_stop"
+      },
+      "quests": [],
+      "dialogue": "De haven ligt in het westen. Voor vrachtdocumenten ga je naar het loket.",
+      "npc_description": "Bram is een breedgeschouderde man met een korte baard en een versleten leren jas. Hij houdt de doorgang vrij voor de karren."
+    },
+    {
+      "id": "fd_ls_market",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2203,
+      "name": "De havenmarkt",
+      "level": "A1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_market",
+      "npc": "Marktvrouw Elin",
+      "intro": "Vishandelaren staan naast kramen met brood en appels. De geur van zout water hangt tussen de marktkleden. Aan twee kanten van Elins kraam liggen ongelijke stapels vrachtlabels.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ls_gate",
+        "oost": "fd_ls_guild"
+      },
+      "quests": [],
+      "dialogue": "De prijzen staan op het bord. Je kunt hier ook een rugzak kopen.",
+      "npc_description": "Elin draagt een wollen muts en een blauw schort. Ze weegt appels zorgvuldig en legt de prijzen in grote letters neer."
+    },
+    {
+      "id": "fd_ls_guild",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2204,
+      "name": "Het vrachtloket",
+      "level": "B1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_guild",
+      "npc": "Vrachtmeester Arno",
+      "intro": "Bij het vrachtloket liggen verzendformulieren en ontvangstbewijzen. De medewerker controleert of de informatie op beide documenten overeenkomt. Naast het ontvangstenboek ligt de toezegging van Baram over de vis.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ls_market",
+        "zuid": "fd_ls_manifest"
+      },
+      "quests": [],
+      "dialogue": "Een verkeerd gewicht of een ontbrekende naam kan een zending vertragen.",
+      "npc_description": "Arno draagt een nette donkere jas en een bril met een metalen montuur. Hij legt de formulieren op datum en vergelijkt de handtekeningen."
+    },
+    {
+      "id": "fd_ls_manifest",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2205,
+      "name": "De vrachttafel",
+      "level": "B1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_manifest",
+      "npc": "Klerk Dina",
+      "intro": "Op een lange tafel liggen twee vrachtdocumenten met verschillende leveringsvoorwaarden. De juiste keuze hangt af van het gewicht en de uiterste aankomstdatum. Dina houdt het antwoord van Kurth en de vertrekinstructie voor de afzender bij de stukken van de visploeg.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ls_guild"
+      },
+      "quests": [],
+      "dialogue": "Lees beide vrachtbrieven voordat je zegt welke verzending mogelijk is.",
+      "npc_description": "Dina heeft gevlochten donker haar en draagt een lichtgrijze blouse. Ze volgt elke regel met de punt van haar potlood."
+    },
+    {
+      "id": "fd_ls_stop",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2206,
+      "name": "De noordelijke karavaanhalte",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_stop",
+      "npc": "Koetsier Leen",
+      "intro": "Aan de rand van de stad staan karren klaar voor de weg naar Neverwinter. De voerman vraagt reizigers de gekozen dienst te bevestigen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ls_gate",
+        "hoge weg naar neverwinter": "walk_north_lu"
+      },
+      "quests": [],
+      "dialogue": "Vergelijk de prijzen en reistijden voordat je een kaartje koopt.",
+      "npc_description": "Leen draagt een lichtbruine reismantel en een brede hoed. Ze bindt een leren riem om de bagage en telt de reizigers.",
+      "walk_minutes": {
+        "hoge weg naar neverwinter": 60
+      }
+    },
+    {
+      "id": "fd_ls_quay",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2207,
+      "name": "De stenen zeekade",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_ls_quay",
+      "npc": "Havenwerker Jelle",
+      "intro": "De boten liggen aan stevige palen vast. Een havenarbeider legt uit welke goederen vandaag mogen worden ingeladen. Jelle kijkt of er bij plek vier al een bevestiging hangt.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ls_gate",
+        "onderzoek vrijspraak": "fd_case_ls_start",
+        "noord": "fd_ls_coast_pier"
+      },
+      "quests": [],
+      "dialogue": "Voor goederen heb je een correcte vrachtbrief nodig.",
+      "npc_description": "Jelle heeft een donkerblauwe muts en een jas met natte mouwen. Hij controleert touwen en wijst naar het laadgebied."
+    },
+    {
+      "id": "fd_case_ls_registry",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2210,
+      "name": "Het veerregister",
+      "level": "B1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_ls_registry",
+      "npc": "Schipper Aaf",
+      "intro": "Aan de aanlegsteiger ligt het register van het veer. Naast de tafel hangt een bel.",
+      "focus": [],
+      "exits": {
+        "terug naar het onderzoeksloket": "fd_case_ls_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "npc_description": "Aaf draagt een wollen muts en een donkerblauwe jas. Ze controleert iedere naam voordat iemand aan boord gaat.",
+      "feature": null
+    },
+    {
+      "id": "fd_case_ls_warehouse",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2211,
+      "name": "Het magazijnkantoor",
+      "level": "B1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_ls_warehouse",
+      "npc": "Magazijnbediende Fer",
+      "intro": "Het kantoor ruikt naar hout en inkt. Het incidentverslag ligt naast een stapel rekeningen.",
+      "focus": [],
+      "exits": {
+        "terug naar het onderzoeksloket": "fd_case_ls_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "npc_description": "Fer heeft een vlek inkt op zijn mouw. Hij sorteert facturen en houdt het magazijnboek bij.",
+      "feature": null
+    },
+    {
+      "id": "fd_case_ls_start",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2217,
+      "name": "Het onderzoeksloket",
+      "level": "B1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_ls_start",
+      "npc": "Haveninspecteur Mira",
+      "intro": "Bij het onderzoeksloket vergelijkt een inspecteur twee registers. Een beschuldiging mag niet op geruchten alleen berusten.",
+      "focus": [],
+      "exits": {
+        "spoor vrijspraak 1": "fd_case_ls_registry",
+        "spoor vrijspraak 2": "fd_case_ls_warehouse",
+        "terug naar de stenen zeekade": "fd_ls_quay"
+      },
+      "quests": [],
+      "dialogue": "Vertel wat je uit de bronnen kunt afleiden. Controleer alle gegevens vóór je een conclusie trekt.",
+      "npc_description": "Mira heeft een donker vest en een map met verklaringen. Ze luistert rustig en noteert tegenstrijdige tijdstippen.",
+      "feature": null
+    },
+    {
+      "id": "fd_ls_coast_pier",
+      "name": "De aanlegsteiger voor de kustvaart in Luskan",
+      "area": 37,
+      "district": "fd_luskan",
+      "pos": 2381,
+      "level": "A2",
+      "theme": "Varen langs de kust en een brief doorgeven",
+      "grammar": "Tarieven vergelijken en een ontvangst bevestigen",
+      "words": [
+        {
+          "nl": "de aanlegsteiger",
+          "en": "landing pier"
+        },
+        {
+          "nl": "de kustvaart",
+          "en": "coastal service"
+        }
+      ],
+      "verb": {
+        "base": "doorgeven",
+        "present": "geef door",
+        "past": "gaf door",
+        "participle": "doorgegeven"
+      },
+      "item": "item_fd_ls_coast_pier",
+      "npc": "Steigerbediende Marit",
+      "npc_description": "Marit is een dwerg uit Luskan. Ze bindt haar jas dicht met een lang koord. Ze legt een rol touw op het ontvangstboek om de bladzijden tegen de wind op hun plaats te houden.",
+      "dialogue": "Voor de kustboot naar Neverwinter typ je routes. Handbrieven registreer ik hier aan de steiger.",
+      "intro": "Het dek veert licht onder je voeten. Steigerbediende Marit kijkt toe hoe passagiers hun tassen van de boot naar de weg dragen. In een smalle nis staat de lessenaar voor brieven die de volgende bode meeneemt.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ls_quay"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    }
+  ]
+}

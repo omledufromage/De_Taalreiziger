@@ -1,0 +1,18 @@
+{
+  "title": [
+    "VOORWERPEN MEENEMEN",
+    "PICK UP OBJECTS"
+  ],
+  "entries": [
+    [
+      "neem stek",
+      "Vraag om een toegelaten gekweekte stek als dat past bij de opdracht.",
+      "Request a permitted cultivated cutting when justified"
+    ],
+    [
+      "neem [voorwerp]",
+      "Neem een voorwerp mee dat je mag oppakken.",
+      "Pick up an actual portable object"
+    ]
+  ]
+}

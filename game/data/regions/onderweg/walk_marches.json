@@ -1,0 +1,1216 @@
+{
+  "district": {
+    "id": "walk_marches",
+    "area": 48,
+    "name": "De noordelijke rivieren en bergwegen te voet",
+    "level": "A2–B1",
+    "grammar": "richtingen en plaatselijke instructies",
+    "rooms": [
+      "walk_moor_rail",
+      "walk_moor_grass",
+      "walk_moor_damp",
+      "walk_moor_ev",
+      "walk_rauvin_flat",
+      "walk_rauvin_trees",
+      "walk_rauvin_bend",
+      "walk_rauvin_sm",
+      "walk_pass_bank",
+      "walk_pass_rise",
+      "walk_pass_lee",
+      "walk_pass_ca",
+      "medium_access_scope",
+      "medium_access_scope_source",
+      "walk_rauvin_stand",
+      "walk_rauvin_lodge",
+      "walk_rauvin_access_fork",
+      "walk_rauvin_access_steps",
+      "walk_rauvin_access_join",
+      "walk_rauvin_ramp_start",
+      "walk_rauvin_ramp_passage",
+      "walk_rauvin_ramp_bench",
+      "walk_rauvin_ramp_approach",
+      "walk_rauvin_service_rack",
+      "walk_rauvin_access_desk",
+      "walk_rauvin_access_table",
+      "walk_rauvin_access_board",
+      "walk_felbarr_pass",
+      "walk_felbarr_vale",
+      "walk_felbarr_redrun",
+      "marches_rauvin_refuge"
+    ],
+    "hub": "walk_moor_rail"
+  },
+  "rooms": [
+    {
+      "id": "walk_moor_rail",
+      "name": "De lange vlonder voorbij de natte berm",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 78,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het vlonderbericht",
+          "en": "boardwalk notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_moor_rail",
+      "intro": "Op twee plaatsen zijn de planken donkerder door regen. Aan de kant van het water loopt een lage leuning.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "fd_yt_stop",
+        "oost": "walk_moor_grass"
+      },
+      "walk_minutes": {
+        "west": 40,
+        "oost": 8966
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_moor_grass",
+      "name": "De open grasrug met de lage meetpaal",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 79,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de grasrugwijzer",
+          "en": "ridge marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_moor_grass",
+      "intro": "Een dunne paal verdwijnt bijna tussen het gras. Boven op de rug kun je de kromming van de weg goed zien.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_moor_rail",
+        "oost": "walk_moor_damp"
+      },
+      "walk_minutes": {
+        "west": 8966,
+        "oost": 8966
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_moor_damp",
+      "name": "Het afdak bij de doorweekte grensstrook",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 80,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het afdakbericht",
+          "en": "shelter notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_moor_damp",
+      "intro": "Druppels vallen van het dak in een smalle greppel. Binnen is er genoeg ruimte voor twee mensen met bagage. De droge grasrug ligt aan je westkant. Aan de oostkant houdt het pad naar Everlund de buitenste palen aan.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_moor_grass",
+        "oost": "walk_moor_ev"
+      },
+      "walk_minutes": {
+        "west": 8966,
+        "oost": 8968
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_moor_ev",
+      "name": "Het pad bij de buitenste palen van Everlund",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 81,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de halteplaat",
+          "en": "arrival sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_moor_ev",
+      "intro": "Na een bocht staan de palen dichter op elkaar. Het pad wordt vlakker tussen het gras en het eerste erf.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_moor_damp",
+        "oost": "fd_ev_r00"
+      },
+      "walk_minutes": {
+        "west": 8968,
+        "oost": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_flat",
+      "name": "De vlakke strook buiten Everlund",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 82,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de rivierpijl",
+          "en": "riverside arrow"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_flat",
+      "intro": "Het water ligt lager dan het pad. Een kleine steenrij loopt aan de landkant langs de bocht.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "fd_ev_r00",
+        "noordoost": "walk_rauvin_trees"
+      },
+      "walk_minutes": {
+        "zuidwest": 40,
+        "noordoost": 1486
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_trees",
+      "name": "Het voetspoor door het oeverbos",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 83,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de bomenkaart",
+          "en": "woodland route map"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_trees",
+      "intro": "De grond is donker onder de bomen. De lichte stukken op de stammen vallen op langs het pad.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "walk_rauvin_flat",
+        "noordoost": "walk_rauvin_stand"
+      },
+      "walk_minutes": {
+        "zuidwest": 1486,
+        "noordoost": 350
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_bend",
+      "name": "De hoge bocht boven de Rauvin",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 84,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het bochtbord",
+          "en": "bend sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_bend",
+      "intro": "Door de opening tussen twee struiken zie je het water snel langs een steen stromen. Het pad blijft ruim boven de oever.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noordoost": "walk_rauvin_sm",
+        "zuidwest": "walk_rauvin_access_join",
+        "noord": "walk_rauvin_access_desk"
+      },
+      "walk_minutes": {
+        "noordoost": 1488,
+        "zuidwest": 551
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_sm",
+      "name": "De voetstrook bij de buitenpoort",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 85,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het poortbericht",
+          "en": "gate notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_sm",
+      "intro": "De strook achter de greppel is al verhard. Voor de overgang liggen platte stenen naast elkaar.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "walk_rauvin_bend",
+        "noordoost": "fd_sm_r00"
+      },
+      "walk_minutes": {
+        "zuidwest": 1488,
+        "noordoost": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_pass_bank",
+      "name": "De laatste bermbank buiten de stad",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 86,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het vertrekbord",
+          "en": "trailhead notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_pass_bank",
+      "intro": "De bank kijkt uit op stijgende grond. Aan de voet van de berm loopt de weg nog breed door. Op deze hoogte splitst de weg. De bordjes wijzen naar de Silver Road en de route naar Adbar.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "fd_sm_r00",
+        "noordoost": "walk_pass_rise",
+        "silver road naar auvandell": "walk_felbarr_pass"
+      },
+      "walk_minutes": {
+        "zuidwest": 40,
+        "noordoost": 7566,
+        "silver road naar auvandell": 4160
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_pass_rise",
+      "name": "Het stenen zigzagpad boven de vlakte",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 87,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de klimplaat",
+          "en": "ascent sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_pass_rise",
+      "intro": "Elke bocht heeft een lage rij platte stenen. In de binnenste bochten kun je buiten het midden van het pad wachten.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "walk_pass_bank",
+        "noordoost": "walk_pass_lee"
+      },
+      "walk_minutes": {
+        "zuidwest": 7566,
+        "noordoost": 7566
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_pass_lee",
+      "name": "Het beschutte wachtvak langs de kam",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 88,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het beschuttingsbericht",
+          "en": "shelter notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_pass_lee",
+      "intro": "De wind wordt zwakker zodra je onder de rand van de kam staat. Een vlak stuk steen ligt op zithoogte.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "walk_pass_rise",
+        "noordoost": "walk_pass_ca",
+        "oost": "medium_access_scope"
+      },
+      "walk_minutes": {
+        "zuidwest": 7566,
+        "noordoost": 7568
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_pass_ca",
+      "name": "De voetstrook voor de bergpoort",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 89,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het bezoekersbord",
+          "en": "visitor sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_pass_ca",
+      "intro": "Voor de vestingpoort wordt het pad breder. Een strook ruwe steen loopt tot naast de wachtplaats voor reizigers.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuidwest": "walk_pass_lee",
+        "noordoost": "fd_ca_r00"
+      },
+      "walk_minutes": {
+        "zuidwest": 7568,
+        "noordoost": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_scope",
+      "name": "Het informatiepunt aan het beschutte wachtvak",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 96,
+      "level": "A2",
+      "theme": "Waar is het pasje geldig?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het bezoekerspasje",
+          "en": "visitor pass"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_scope",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een ruitje beschermt de afdruk van een bezoekerspasje tegen de wind. Tussen de stenen onder het ruitje is plek om even te wachten.",
+      "exits": {
+        "west": "walk_pass_lee",
+        "oost": "medium_access_scope_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_scope_source",
+      "name": "De wegwijzernis aan de bergroute",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 97,
+      "level": "A2",
+      "theme": "Waar is het pasje geldig?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de twee pijlen",
+          "en": "two arrows"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_scope_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee uitgesneden pijlen zitten op een vlakke plaat. De linkse pijl wijst naar het bord bij de poort.",
+      "exits": {
+        "west": "medium_access_scope"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_stand",
+      "name": "Het meetpunt na het oeverbos",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2311,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een volgende halte lokaliseren",
+      "words": [
+        {
+          "nl": "de meetpaal",
+          "en": "way marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_stand",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de berm steekt een paal met een ingekerfde streep. Hier wijkt het pad van de bomen af. Langs het open veld loopt de weg naar de schuilplaats.",
+      "exits": {
+        "zuidwest": "walk_rauvin_trees",
+        "oost": "walk_rauvin_lodge"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "zuidwest": 350,
+        "oost": 380
+      }
+    },
+    {
+      "id": "walk_rauvin_lodge",
+      "name": "De schuilplaats bij de Rauvin",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2312,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "mogelijkheden afwegen met zonder en binnen",
+      "words": [
+        {
+          "nl": "de groepskaart",
+          "en": "group route card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_lodge",
+      "npc": "Hedda",
+      "npc_description": "Hedda trekt met krijt een kruisje op haar eigen wandelkaart. Ze draagt een wollen muts.",
+      "dialogue": "Vraag me over de groep. We zoeken een route die we allemaal kunnen nemen.",
+      "intro": "Onder een kort afdak ligt een rij natte jassen op een bank. Hedda telt de plaatsen onder het dak. De weg naar de splitsing loopt verder naar het oosten.",
+      "exits": {
+        "west": "walk_rauvin_stand",
+        "oost": "walk_rauvin_access_fork"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 380,
+        "oost": 170
+      }
+    },
+    {
+      "id": "walk_rauvin_access_fork",
+      "name": "De splitsing van het hellingpad en de trap",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2313,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een vergelijking tussen tijden lezen",
+      "words": [
+        {
+          "nl": "het padenbord",
+          "en": "path sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_fork",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het verharde pad loopt aan de oostkant met een flauwe helling omhoog. Naar het noorden staan de eerste stenen treden. Het padenbord staat midden tussen de twee uitgangen.",
+      "exits": {
+        "west": "walk_rauvin_lodge",
+        "noord": "walk_rauvin_access_steps",
+        "oost": "walk_rauvin_ramp_start"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 170,
+        "noord": 15,
+        "oost": 10
+      },
+      "stairs_exits": [
+        "noord"
+      ]
+    },
+    {
+      "id": "walk_rauvin_access_steps",
+      "name": "De stenen trap naar de hoge bocht",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2314,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "treden en leuning aanwijzen",
+      "words": [
+        {
+          "nl": "de leuning",
+          "en": "railing"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_steps",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee korte stukken trap volgen de rand van een rots. De eerste treden zijn breed. Bij de laatste trede buigt het pad naar het oosten, naar de samenkomst.",
+      "exits": {
+        "zuid": "walk_rauvin_access_fork",
+        "oost": "walk_rauvin_access_join"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "zuid": 15,
+        "oost": 20
+      },
+      "stairs_exits": [
+        "zuid",
+        "oost"
+      ]
+    },
+    {
+      "id": "walk_rauvin_access_join",
+      "name": "De samenkomst van de twee paden",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2315,
+      "level": "B1",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een aanwijzing beperken tot de juiste plek",
+      "words": [
+        {
+          "nl": "de onderhoudsregel",
+          "en": "maintenance note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_join",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De stenen trap komt uit het westen. Het hellingpad bereikt dezelfde rand vanuit het zuiden. De weg naar de noordelijke bocht loopt hoger langs de waterkant. Aan de noordkant staat het ontvangsthuis met de deur naar het pad.",
+      "exits": {
+        "west": "walk_rauvin_access_steps",
+        "zuid": "walk_rauvin_ramp_approach",
+        "noordoost": "walk_rauvin_bend",
+        "noord": "marches_rauvin_refuge"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 20,
+        "noordoost": 551,
+        "zuid": 10
+      },
+      "stairs_exits": [
+        "west"
+      ]
+    },
+    {
+      "id": "walk_rauvin_ramp_start",
+      "name": "Het brede begin van het hellingpad",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2316,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een richting zonder trede beschrijven",
+      "words": [
+        {
+          "nl": "de boordsteen",
+          "en": "edge stone"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_ramp_start",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De weg buigt langzaam met de helling mee. Een rij lage stenen houdt de zachte aarde buiten het pad. Verder naar het oosten zie je een opening tussen de struiken.",
+      "exits": {
+        "west": "walk_rauvin_access_fork",
+        "oost": "walk_rauvin_ramp_passage"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 10,
+        "oost": 10
+      }
+    },
+    {
+      "id": "walk_rauvin_ramp_passage",
+      "name": "De doorgang langs de struiken",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2317,
+      "level": "B1",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een plaats met een doorgang verbinden",
+      "words": [
+        {
+          "nl": "de doorgangsplank",
+          "en": "passage marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_ramp_passage",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De takken zijn los van elkaar gebonden, zodat er ruimte overblijft in het midden. Naast het oostelijke pad ligt een vlak stuk grond met een bank.",
+      "exits": {
+        "west": "walk_rauvin_ramp_start",
+        "oost": "walk_rauvin_ramp_bench"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 10,
+        "oost": 12
+      }
+    },
+    {
+      "id": "walk_rauvin_ramp_bench",
+      "name": "De bank voor de gele bocht",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2318,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een herkenningspunt gebruiken",
+      "words": [
+        {
+          "nl": "de rustbank",
+          "en": "resting bench"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_ramp_bench",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bank staat buiten de doorgang op twee brede stenen. Op de leuning is net genoeg plaats voor een hand. In het oosten zie je een paal met twee markeringen.",
+      "exits": {
+        "west": "walk_rauvin_ramp_passage",
+        "oost": "walk_rauvin_ramp_approach"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 12,
+        "oost": 8
+      }
+    },
+    {
+      "id": "walk_rauvin_ramp_approach",
+      "name": "Het bochtenbord na de rustbank",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2319,
+      "level": "B1",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een kleur en referentiepunt met een afslag verbinden",
+      "words": [
+        {
+          "nl": "het bochtenbord",
+          "en": "turn sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_ramp_approach",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een gele pijl wijst omhoog naar de samenkomst in het noorden. Op een lager plankje wijst een grijze pijl naar het oosten. Op het dienstpad is achter een hek een opslagrek te zien.",
+      "exits": {
+        "west": "walk_rauvin_ramp_bench",
+        "noord": "walk_rauvin_access_join",
+        "oost": "walk_rauvin_service_rack"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "west": 8,
+        "noord": 10
+      }
+    },
+    {
+      "id": "walk_rauvin_service_rack",
+      "name": "Het opslagrek aan het dienstpad",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2320,
+      "level": "A2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "waar een pad ophoudt herkennen",
+      "words": [
+        {
+          "nl": "het opslagrek",
+          "en": "storage rack"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_service_rack",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het pad stopt aan de rand van een rek met twee planken. Een kleine opening aan de westkant geeft zicht op het bord met de grijze en de gele pijl.",
+      "exits": {
+        "west": "walk_rauvin_ramp_approach"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_access_desk",
+      "name": "De wegwijzersbalie boven de Rauvin",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2321,
+      "level": "B2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "per lezer de juiste details kiezen",
+      "words": [
+        {
+          "nl": "het uitgiftebriefje",
+          "en": "release note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_desk",
+      "npc": "Aaf",
+      "npc_description": "Aaf draagt een smalle leren riem om haar jas en houdt een houten letter tussen twee vingers.",
+      "dialogue": "Vraag me over de ontvangers. Ik wil dat ieder bericht past bij de mensen die het lezen.",
+      "intro": "Aaf legt een breed stuk hout naast een smalle envelop. De schrijftafel ligt achter de noordelijke deur. Vanaf de balie kan ze in het oosten de klemmen van het openbare bord tellen.",
+      "exits": {
+        "zuid": "walk_rauvin_bend",
+        "noord": "walk_rauvin_access_table",
+        "oost": "walk_rauvin_access_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_access_table",
+      "name": "De schrijftafel van de wegwijzersbalie",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2322,
+      "level": "B2",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een algemene en een gerichte instructie onderscheiden",
+      "words": [
+        {
+          "nl": "de tekstwijzer",
+          "en": "message guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_table",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een vel ligt tussen twee klosjes zodat het niet oprolt. In de bovenhoek staat een getekende envelop. De zuidelijke deur gaat terug naar de balie.",
+      "exits": {
+        "zuid": "walk_rauvin_access_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_rauvin_access_board",
+      "name": "Het openbare routebord bij de hoge bocht",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2323,
+      "level": "B1",
+      "theme": "Wegwijzen langs de Rauvin",
+      "grammar": "een gekozen routebericht lezen",
+      "words": [
+        {
+          "nl": "het routebord",
+          "en": "public route board"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_rauvin_access_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het bord staat zo gedraaid dat je de tekst vanuit het westen kunt lezen. In een houten houder ernaast is plaats voor een brief die iemand later kan ophalen.",
+      "exits": {
+        "west": "walk_rauvin_access_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_felbarr_pass",
+      "name": "De bergrug boven Auvandell",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2367,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de bergrug",
+          "en": "mountain ridge"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_walk_felbarr_pass",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Uit de bocht zie je eerst de daken beneden. De koude wind komt langs de kale rug omhoog. Aan de lijzijde van een steen wacht een reiziger tot een tegenligger voorbij is.",
+      "exits": {
+        "terug naar de bermbank": "walk_pass_bank",
+        "afdaling naar auvandell": "fd_av_stop"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "terug naar de bermbank": 4160,
+        "afdaling naar auvandell": 600
+      }
+    },
+    {
+      "id": "walk_felbarr_vale",
+      "name": "De landweg voor Sundabar",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2368,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "het grind",
+          "en": "gravel"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_walk_felbarr_vale",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het pad ligt tussen gras en resten van een lage stenen muur. De weg naar Sundabar is opgevuld met grind. Voor de herstelde muur is een vlakke strook in het hoge gras te zien.",
+      "exits": {
+        "terug naar auvandell": "fd_av_stop",
+        "aankomststrook van sundabar": "fd_su_stop"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "terug naar auvandell": 2760,
+        "aankomststrook van sundabar": 120
+      }
+    },
+    {
+      "id": "walk_felbarr_redrun",
+      "name": "Het pad langs de Redrun",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2369,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de oever",
+          "en": "riverbank"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_walk_felbarr_redrun",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het water loopt onder de rand van het pad in ondiepe geulen. Na een helling komt de muur van Felbarr in zicht. Op het natte deel liggen platte stenen waarop je stevig kunt staan.",
+      "exits": {
+        "terug naar sundabar": "fd_su_stop",
+        "halte van felbarr": "fd_fe_stop"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "terug naar sundabar": 6240,
+        "halte van felbarr": 360
+      }
+    },
+    {
+      "id": "marches_rauvin_refuge",
+      "name": "Het ontvangsthuis aan de Rauvin",
+      "area": 48,
+      "district": "walk_marches",
+      "pos": 2383,
+      "level": "A2–B1",
+      "theme": "Aankomen en samen uitrusten",
+      "grammar": "een voorstel doen en toestemming vragen",
+      "words": [
+        {
+          "nl": "de kachel",
+          "en": "stove"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_marches_rauvin_refuge",
+      "npc": "Gastvrouw Nemi",
+      "npc_description": "Nemi is een halfling uit Everlund. Ze schuift twee stoelen naar elkaar en veegt water bij de voordeur weg.",
+      "dialogue": "Kom gerust binnen. Laat de ruimte bij de deur vrij, zodat anderen ook binnen kunnen komen.",
+      "intro": "Licht valt door twee kleine ramen op een brede tafel. Tegen de muur staat een kachel. De vloer vlak bij de deur is nog nat.",
+      "exits": {
+        "zuid": "walk_rauvin_access_join"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "halfling"
+    }
+  ]
+}

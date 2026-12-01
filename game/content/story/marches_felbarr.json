@@ -1,0 +1,96 @@
+{
+  "module": "marches_felbarr",
+  "texts": {
+    "private_truth": "Bera vraagt je Mara rechtstreeks en in alle rust te spreken. Ze houdt het verhaal buiten de openbare gedenksteen.",
+    "trial": "Tithmel wil één gezamenlijke proef aan de openbare weg overwegen. Morinn wil pas over de Liga praten nadat die proef is gelukt.",
+    "local": "Felbarr belooft rechtstreeks onderdak aan reizigers. Tithmel geeft daarvoor toestemming; Morinn laat de vraag over de Liga open.",
+    "listen": "Mara blijft nog even bij het achterpad. Ze vraagt je het verhaal alleen aan haar te vertellen.",
+    "meet": "Mara wil Hilde later zelf ontmoeten. Ze vraagt je tot dan niets buiten de familie te vertellen.",
+    "pause": "Mara vraagt om tijd voor zichzelf. Ze zal laten weten wanneer ze verder wil praten.",
+    "stages_return_1": "Wat Eske niet kon weten",
+    "stages_return_1_2": "Zoek uit welke gebeurtenis Bera heeft gezien en wat alleen Hilde kan vertellen. De familie krijgt het nieuws eerst zelf.",
+    "stages_return_1_3": "Typ quest antwoord <voor/na> <bera/hilde> <prive/openbaar>.",
+    "stages_return_1_4": "Bera zag de aankomst. Wie was er later bij Jelle? Aan wie is dit nieuws eerst gericht?",
+    "stages_return_1_5": "In de binnenplaats kun je ook vragen wat Felbarr bereid is te doen voor nieuwe reizigers.",
+    "stages_return_1_6": "De bank voor familieverhalen in Felbarr",
+    "stages_return_2": "Hoe ver wil Felbarr gaan?",
+    "stages_return_2_2": "Geef beide posities door. Spreek alleen af wat vandaag binnen de aangegeven grenzen kan.",
+    "stages_return_2_3": "Typ quest antwoord <proef/onderdak> <liga later/lid nu>.",
+    "stages_return_2_4": "Tithmel biedt twee beperkte bijdragen. Wanneer wil Morinn pas over de Liga praten?",
+    "stages_return_2_5": "Je kunt Mara privé spreken in Neverwinter met quest spoor mara. Als je eerst naar Everlund gaat, blijft haar gesprek beschikbaar.",
+    "stages_return_2_6": "De binnenplaats voor ontvangst in Felbarr",
+    "stages_return_3": "Wanneer jij eraan toe bent",
+    "stages_return_3_2": "Vertel Mara alleen wat ze nu wil weten en geef haar de keuze hoe ze verdergaat.",
+    "stages_return_3_3": "Typ quest antwoord <overleefd/omgekomen bij de val> <luisteren/ontmoeten/pauze>.",
+    "stages_return_3_4": "Jelle was na de val nog bij de wacht in Felbarr. Geef Mara ruimte om zelf te bepalen wat volgt.",
+    "stages_return_3_5": "Mara kiest haar eigen moment. In Everlund kun je bij Sander nagaan hoe de hulp is aangekomen.",
+    "stages_return_3_6": "Het open achterpad langs de werf in Neverwinter",
+    "observe_print_spoken_line": "Mara: “Laat me eerst zelf kiezen wanneer ik verder wil praten.”",
+    "stages_return_1_text": "Bera: “Na de val van Sundabar kwam Jelle Veld met twee kinderen bij de wacht aan. Ik zag hen samen binnenkomen. Daar heeft hij ons gevraagd eerst voor de kinderen te zorgen.”",
+    "return_1_2_text": "Hilde: “Jelle hielp de kinderen uit hun natte kleren. Later werd hij zelf ziek. Ik was bij hem toen hij stierf. Dat gebeurde hier, na de val van Sundabar.”",
+    "return_1_2_location": "De stille kamer bij de familieverhalen",
+    "return_1_writing_prompt": "Bereid een korte opening voor het gesprek met Mara voor.",
+    "return_1_writing_checklist": "Begin rustig. Zeg dat je twee mensen hebt gesproken en bied haar ruimte om zelf te kiezen wanneer ze wil luisteren.",
+    "return_1_writing_model": "Mara, ik heb mensen gesproken die Jelle hebben gekend. Wil je nu horen wat zij mij verteld hebben?",
+    "return_2_1_text": "Tithmel: “Vraag me nu niet om een terugkeer naar Luruar. Ik kan mensen opvangen, of één proef aan de openbare weg toestaan. Ik wijs zelf iemand aan die erbij blijft.”",
+    "return_2_1_location": "De spreekbank van koningin Tithmel",
+    "stages_return_2_text": "Morinn liet je dit doorgeven: “Ik ben bereid later over de Liga te praten, als de anderen tijdens een echte proef doen wat ze hebben beloofd. Een plaats om te rusten mogen we inmiddels aanbieden.”",
+    "stages_return_2_location": "Het stenenarchief van Felbarr",
+    "return_2_writing_prompt": "Leg aan een reiziger uit wat Felbarr nu aanbiedt en wat nog besproken moet worden.",
+    "return_2_writing_checklist": "Verwar een bereidheid om verder te praten niet met toestemming om toe te treden.",
+    "return_3_1_text": "Mara: “Zeg eerst of hij de val heeft overleefd. De rest wil ik misschien vandaag horen. Of ik praat later liever zelf met Hilde. Misschien heb ik gewoon wat tijd nodig.”",
+    "return_3_2_text": "Op de bank is plaats voor twee mensen. De muur houdt het geluid van de werf tegen. Hier kun je wachten tot Mara zelf het gesprek wil voortzetten.",
+    "return_3_writing_prompt": "Schrijf hoe je Mara ruimte geeft om haar eigen keuze te maken.",
+    "return_3_writing_checklist": "Noem alleen het bevestigde feit dat ze nu wil weten. Bied tijd aan zonder druk uit te oefenen.",
+    "observe_print_spoken_line_2": "Mara: “Ik wil Hilde graag zelf ontmoeten. Zeg haar alleen dat ik kom als het haar ook past.”",
+    "observe_print": "Je vertelt Mara wat Hilde zelf zag: Jelle stierf in Felbarr, nadat hij de kinderen in veiligheid had gebracht.",
+    "2_writing_model_1": "Felbarr wil één proef aan de openbare weg overwegen. Over een nieuwe Liga praten we pas na de proef.",
+    "return_writing_model_2": "Felbarr wil reizigers rechtstreeks onderdak geven. Het heeft nog niet met een nieuwe Liga ingestemd.",
+    "3_writing_model_1": "Hij kwam na de val in Felbarr aan. Wil je nu rustig horen wat Hilde mij vertelde?",
+    "3_writing_model_2": "Hij kwam na de val in Felbarr aan. Als je het wilt, kan ik je in contact brengen met Hilde.",
+    "return_writing_model_3": "Hij kwam na de val in Felbarr aan. We kunnen later verder praten, wanneer jij eraan toe bent.",
+    "observe_print_spoken_line_3": "Mara: “Vandaag wil ik even alleen zijn. Dank je dat je mijn keuze respecteert.”",
+    "observe_print_spoken_line_4": "Mara: “Dank je. Ik wou dat hij nog leefde. Maar nu weet ik tenminste dat hij niet alleen was.”",
+    "return_writing_vocabulary_1": "iemand rechtstreeks spreken",
+    "writing_vocabulary_1_2": "speak to someone directly",
+    "writing_vocabulary_2_1": "in alle rust",
+    "1_writing_vocabulary_2": "without being rushed",
+    "2_writing_vocabulary_1": "bereid zijn",
+    "writing_vocabulary_1_2_2": "be willing",
+    "writing_vocabulary_2_1_2": "instemmen met",
+    "return_writing_vocabulary_2": "agree to",
+    "writing_vocabulary_3_1": "rechtstreeks",
+    "writing_vocabulary_3_2": "directly",
+    "3_writing_vocabulary_1": "eraan toe zijn",
+    "writing_vocabulary_1_2_3": "be ready for it",
+    "writing_vocabulary_2_1_3": "in contact brengen met",
+    "3_writing_vocabulary_2": "put in touch with"
+  },
+  "answers": {
+    "stages_return_1_7_answers": [
+      "na hilde prive",
+      "na de val hilde prive"
+    ],
+    "stages_return_2_1_answers": [
+      "proef liga later",
+      "een proef liga later"
+    ],
+    "stages_return_3_1_answers": [
+      "overleefd luisteren",
+      "de val overleefd luisteren"
+    ],
+    "return_2_alternatives_1_answers": [
+      "onderdak liga later",
+      "rechtstreeks onderdak liga later"
+    ],
+    "return_3_alternatives_1_answers": [
+      "overleefd ontmoeten",
+      "de val overleefd ontmoeten"
+    ],
+    "3_alternatives_2_1_answers": [
+      "overleefd pauze",
+      "de val overleefd pauze"
+    ]
+  },
+  "feedback": {}
+}

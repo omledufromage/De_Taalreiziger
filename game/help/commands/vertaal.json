@@ -1,0 +1,23 @@
+{
+  "title": [
+    "TAALHULP RAADPLEGEN",
+    "GET LANGUAGE HELP"
+  ],
+  "entries": [
+    [
+      "vertaal kamer",
+      "Lees een Engelse kamertekst op A1 of A2 waar die beschikbaar is.",
+      "English room translation for A1/A2 (where verified)"
+    ],
+    [
+      "vertaal zin <tekst>",
+      "Vertaal een bekende zin of krijg beperkte woordhulp.",
+      "Translate a known phrase / show limited word hints"
+    ],
+    [
+      "vertaal <woord>",
+      "Zoek een Nederlands woord of een bekende werkwoordsvorm op.",
+      "Look up a Dutch word or known verb"
+    ]
+  ]
+}

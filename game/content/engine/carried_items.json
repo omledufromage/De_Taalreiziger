@@ -1,0 +1,29 @@
+{
+  "module": "carried_items",
+  "texts": {
+    "show_inventory_print": "Inventaris · Losse plaatsen {value}/{LIMIT}",
+    "show_inventory_print_2": "  {position}. {label}",
+    "inspect_print": "Je hebt er {count}.",
+    "inspect_print_2": "Je bekijkt {label}",
+    "inspect_print_3": "Engels: {description}.",
+    "inspect_print_4": "bekijk {i}. {label}",
+    "show_inventory_print_3": "Geld:",
+    "show_inventory_print_4": "koperstukken",
+    "show_inventory_print_5": "  Je draagt geen voorwerpen.",
+    "inspect_print_5": "Typ bekijk <naam> of bekijk <nummer>.",
+    "entries": "brandende fakkel",
+    "entries_2": "de brandende fakkel",
+    "inspect_print_6": "Dat nummer staat niet in je inventaris.",
+    "entries_detail": "Je hebt deze lamp geleend.",
+    "entries_detail_2": "Je kunt de speld gebruiken om een tweede specialisatie te kiezen.",
+    "inspect_print_9": "Je hebt geen sleutelring. Kijk bij de winkel op de markt.",
+    "inspect_print_10": "Je hebt geen rugzak. Op de markt kun je er een kopen.",
+    "inspect_print_11": " · ",
+    "show_inventory_print_8_message": "Proviand: één klaar {strip_article}.",
+    "show_inventory_print_9_message": "Geleend: {ITEM_NAME}.",
+    "inspect_print_7_message": "Welk voorwerp bedoel je? {value}",
+    "inspect_print_8_message": "{value}{tags}."
+  },
+  "answers": {},
+  "feedback": {}
+}

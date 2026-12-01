@@ -1,0 +1,56 @@
+{
+  "module": "workshop_chain",
+  "title": "Samen aan de werkbank",
+  "texts": {
+    "city": "Neverwinter",
+    "stages_1_title": "Een hamer lenen",
+    "stages_1_goal": "Help Elin een kleine hamer te lenen voor het werk aan de bank.",
+    "stages_1_prompt": "Vraag om de juiste hamer. Typ quest antwoord <nummer>.",
+    "stages_1_followup": "De volgende opdracht is in het uitleenkantoor, ten oosten van de uitleenbalie.",
+    "stages_1_location": "De uitleenbalie bij het materiaaldepot",
+    "stages_2_title": "Een tijd om terug te brengen",
+    "stages_2_goal": "Spreek met Joris af wanneer de werkploeg de gereserveerde hamer terugbrengt.",
+    "stages_2_prompt": "Kies een tijd waarop je de hamer kunt terugbrengen. Typ quest antwoord <dag> <uur>.",
+    "stages_2_followup": "De volgende opdracht is in de werkzaal, ten noorden van het uitleenkantoor.",
+    "stages_2_location": "Het uitleenkantoor",
+    "stages_3_title": "Een bericht voor de werkzaal",
+    "stages_3_goal": "Vervang bij Aïda het oude bericht. Geef aan welke bank vrijgegeven is en waarom de andere dichtblijft.",
+    "stages_3_prompt": "Typ quest antwoord <a/b> <reden waarom de andere bank dichtblijft>.",
+    "stages_3_followup": "Je hebt Samen aan de werkbank afgerond.",
+    "stages_3_location": "De werkzaal van de buurt",
+    "stages_3_self_check": "Schrijf eventueel zelf twee zinnen: wat blijft dicht, en waarom? Vergelijk met het voorstel. Dit is een zelfcheck.",
+    "stages_sources_1_text": "Elin: “We hebben een kleine hamer nodig. Welke kleine hamer kunnen we lenen?”",
+    "1_sources_2_text": "Leenlijst: de kleine hamer 1 — uitgeleend; de kleine hamer 2 — vrij; de grote hamer 3 — vrij.",
+    "2_sources_1_text": "Openingsuren: woensdag van 9 tot 12 uur en van 15 tot 16 uur. Donderdag van 9 tot 12 uur. Terugbrengen kan op het hele uur, vóór sluitingstijd.",
+    "stages_sources_2_text": "Joris: “De ploeg gebruikt hamer 2 woensdag tot 14 uur. De volgende ploeg heeft hem donderdag om 9 uur nodig. Breng hem vóór die tijd terug.”",
+    "3_sources_1_text": "Controlerapport: werkbank A is hersteld, maar wiebelt nog. De bank blijft buiten gebruik tot de controle klaar is. Werkbank B is goedgekeurd.",
+    "3_sources_2_text": "Aïda: “De hamer is volgens afspraak terug. De zaal kan open. Op het oude bord staat nog dat beide banken dicht zijn. Wat kunnen we nu veilig aankondigen?”"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "2",
+      "hamer 2",
+      "de kleine hamer 2",
+      "ik wil hamer 2 lenen"
+    ],
+    "stages_2_answers": [
+      "woensdag 15",
+      "woensdag om 15 uur",
+      "woensdag 15:00"
+    ],
+    "stages_3_answers": [
+      "b wiebelt",
+      "b controle",
+      "b bank a wiebelt",
+      "b omdat bank a nog wiebelt"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Kijk welke kleine hamer vrij is. Een uitgeleende hamer is bij iemand anders.",
+    "stages_1_result": "Kleine hamer 2 is voor de werkploeg gereserveerd.",
+    "stages_2_feedback": "Kijk wanneer de ploeg klaar is en wanneer de balie open is. Donderdag om 9 uur is al te laat.",
+    "stages_2_result": "Hamer 2 gaat woensdag om 15 uur terug naar de balie. De afspraak is genoteerd.",
+    "stages_3_feedback": "Schep duidelijkheid over beide banken. Controleer welke bank is goedgekeurd en welke nog op controle wacht.",
+    "stages_3_result": "Werkbank B mag weer gebruikt worden. Werkbank A blijft dicht omdat ze nog wiebelt en opnieuw gecontroleerd moet worden."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "module": "river_ferry",
+  "texts": {
+    "handle_print": "Je vaart {minutes} minuten naar de {name}. Betaald: {fare} koperstukken.",
+    "handle_print_2": "Overzetboot naar de {name} · {fare} koperstukken · {minutes} minuten.",
+    "handle_print_3": "Typ vaar {name}.",
+    "handle_print_4": "Vanaf hier vaart de boot alleen naar de {name}. Typ vaar {name_2}.",
+    "landings": "Noordoever",
+    "landings_2": "Zuidoever",
+    "handle_print_5": "Voor reizigers met handbagage. Een kar of paard gaat over land. De brug is gratis.",
+    "handle_print_6": "Ga naar een veersteiger in Silverymoon voordat je de overzetboot neemt.",
+    "handle_print_7": "Je hebt niet genoeg geld voor het veer. Je kunt gratis over de brug. Volg de stadsuitgangen naar de Maanbrug.",
+    "handle_print_8": "De veerman neemt je veerbon aan."
+  },
+  "answers": {},
+  "feedback": {}
+}

@@ -1,0 +1,1256 @@
+{
+  "area": {
+    "id": 42,
+    "name": "Longsaddle",
+    "level": "A1–B1",
+    "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+    "grammar": "begrijpen, vergelijken en verantwoord uitleggen",
+    "districts": [
+      "fd_lo_centrum",
+      "fd_lo_omgeving"
+    ],
+    "rooms": [
+      "fd_lo_r00",
+      "fd_lo_r01",
+      "fd_lo_r02",
+      "fd_lo_r03",
+      "fd_lo_r04",
+      "fd_lo_r05",
+      "fd_lo_r06",
+      "fd_lo_r07",
+      "fd_lo_r08",
+      "fd_lo_r09",
+      "fd_lo_r10",
+      "fd_lo_r11",
+      "fd_lo_r12",
+      "fd_lo_r13",
+      "fd_lo_r14",
+      "fd_lo_r15",
+      "fd_lo_r16",
+      "fd_lo_r17",
+      "fd_lo_r18",
+      "fd_lo_r19",
+      "fd_lo_r20",
+      "fd_lo_r21",
+      "fd_lo_r22",
+      "fd_lo_r23",
+      "fd_lo_r24",
+      "fd_lo_stop"
+    ],
+    "hub": "fd_lo_r02"
+  },
+  "districts": [
+    {
+      "id": "fd_lo_centrum",
+      "area": 42,
+      "name": "Het dorpshart",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_lo_r00",
+        "fd_lo_r01",
+        "fd_lo_r02",
+        "fd_lo_r03",
+        "fd_lo_r04",
+        "fd_lo_r05",
+        "fd_lo_r06",
+        "fd_lo_r07",
+        "fd_lo_r08",
+        "fd_lo_r09",
+        "fd_lo_r10",
+        "fd_lo_r11",
+        "fd_lo_r12",
+        "fd_lo_r13",
+        "fd_lo_r14",
+        "fd_lo_stop"
+      ],
+      "hub": "fd_lo_r02"
+    },
+    {
+      "id": "fd_lo_omgeving",
+      "area": 42,
+      "name": "De hoeven en natuurpaden",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_lo_r15",
+        "fd_lo_r16",
+        "fd_lo_r17",
+        "fd_lo_r18",
+        "fd_lo_r19",
+        "fd_lo_r20",
+        "fd_lo_r21",
+        "fd_lo_r22",
+        "fd_lo_r23",
+        "fd_lo_r24"
+      ],
+      "hub": "fd_lo_r30"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_lo_r00",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 0,
+      "name": "Het pad naar de dorpsweide",
+      "level": "A1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r00",
+      "npc": "",
+      "intro": "Langs een lage haag lopen schapen rustig te grazen. Een bord vraagt bezoekers de poort na het passeren weer te sluiten.",
+      "focus": [
+        {
+          "nl": "het poortbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r05",
+        "oost": "fd_lo_r01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r01",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 1,
+      "name": "De kleine waterput",
+      "level": "A1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r01",
+      "npc": "",
+      "intro": "Midden op het erf staat een put met een stevige houten deksel. Een emmer hangt aan een haak, buiten bereik van de spelende kinderen.",
+      "focus": [
+        {
+          "nl": "de waterput",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r06",
+        "west": "fd_lo_r00",
+        "oost": "fd_lo_r02"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r02",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 2,
+      "name": "Het kruispunt bij de oude boom",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r02",
+      "npc": "Gids Noor",
+      "intro": "Twee landwegen komen samen bij een grote boom. Een wegwijzer maakt duidelijk welke richting naar het dorp en welke naar de noordelijke hoeven leidt.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r07",
+        "west": "fd_lo_r01",
+        "oost": "fd_lo_r03",
+        "noord": "fd_lo_stop"
+      },
+      "quests": [],
+      "dialogue": "Zoek je de weg naar Mirabar of wil je eerst in het dorp overnachten?",
+      "feature": null,
+      "npc_description": "Noor heeft kort, donker haar en draagt een gebreide muts. Ze controleert het weerbericht voordat ze mensen de noordelijke route aanbeveelt."
+    },
+    {
+      "id": "fd_lo_r03",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 3,
+      "name": "Het schoolhuis op het erf",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r03",
+      "npc": "",
+      "intro": "Achter een open raam leest een leerling een kort bericht over een excursie. De docent vraagt aan iedereen om de verzamelplaats en het uur zorgvuldig te noteren.",
+      "focus": [
+        {
+          "nl": "het excursiebericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r08",
+        "west": "fd_lo_r02",
+        "oost": "fd_lo_r04"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r04",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 4,
+      "name": "De stal met nieuwe voederbakken",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r04",
+      "npc": "",
+      "intro": "Een stalhulp legt vers hooi in de bakken. Aan de muur hangt een schema voor de dieren die tijdelijk een aangepast dieet krijgen.",
+      "focus": [
+        {
+          "nl": "het voerschema",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r09",
+        "west": "fd_lo_r03"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r05",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 5,
+      "name": "De keuken van de herberg",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r05",
+      "npc": "",
+      "intro": "De kok zet een pan soep op tafel en vraagt welke gasten een maaltijd zonder vlees nodig hebben. Een lijst met ingrediënten ligt naast het brood.",
+      "focus": [
+        {
+          "nl": "de ingrediëntenlijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r00",
+        "zuid": "fd_lo_r10",
+        "oost": "fd_lo_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r06",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 6,
+      "name": "Het kleine bruggetje",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r06",
+      "npc": "",
+      "intro": "Onder het bruggetje loopt na een regenbui helder water. Een lat met gekleurde strepen geeft aan wanneer het pad wegens hoogwater wordt afgesloten.",
+      "focus": [
+        {
+          "nl": "de meetlat",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r01",
+        "zuid": "fd_lo_r11",
+        "west": "fd_lo_r05",
+        "oost": "fd_lo_r07"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r07",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 7,
+      "name": "De boerenmarkt",
+      "level": "A1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r07",
+      "npc": "Boerin Sanne",
+      "intro": "Op lage tafels liggen kaas, eieren en groenten uit de omgeving. Een briefje vermeldt welke producten vandaag nog vers zijn en welke worden afgeprijsd.",
+      "focus": [
+        {
+          "nl": "het marktbriefje",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r02",
+        "zuid": "fd_lo_r12",
+        "west": "fd_lo_r06",
+        "oost": "fd_lo_r08"
+      },
+      "quests": [],
+      "dialogue": "Alle producten liggen op de markt. Vraag gerust naar de prijs per stuk.",
+      "feature": null,
+      "npc_description": "Sanne draagt een eenvoudige wollen rok en heeft aarde aan haar handen. Ze wijst klanten vriendelijk op de oogstdatum van de groenten."
+    },
+    {
+      "id": "fd_lo_r08",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 8,
+      "name": "De werkpost voor buurtklussen",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r08",
+      "npc": "Vrijwilliger Jef",
+      "intro": "Bewoners hangen kleine hulpvragen aan een houten bord. Iemand zoekt een timmerman; een ander heeft ondersteuning nodig bij het dragen van water.",
+      "focus": [
+        {
+          "nl": "het klusjesbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r03",
+        "zuid": "fd_lo_r13",
+        "west": "fd_lo_r07",
+        "oost": "fd_lo_r09"
+      },
+      "quests": [],
+      "dialogue": "Welke klus wil je doen? Lees eerst de afspraken op het bord.",
+      "feature": null,
+      "npc_description": "Jef is een mens uit Longsaddle. Achter zijn oor zit een klein potlood. Als iemand een losse plank meldt, vraagt hij eerst hoe breed die ongeveer is.",
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "fd_lo_r09",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 9,
+      "name": "De rustige slaapzaal",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r09",
+      "npc": "",
+      "intro": "Voor de gasten staan houten kisten onder de bedden. Een tekst op de deur vraagt iedereen na negen uur het geluid te beperken.",
+      "focus": [
+        {
+          "nl": "de huisregel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r04",
+        "zuid": "fd_lo_r14",
+        "west": "fd_lo_r08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r10",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 10,
+      "name": "De kruidenwinkel",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r10",
+      "npc": "",
+      "intro": "In gedroogde bundels hangen munt en tijm aan het plafond. Een winkelier legt uit dat kruiden uit de keuken niet automatisch geneesmiddelen zijn.",
+      "focus": [
+        {
+          "nl": "de kruidentabel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r05",
+        "zuid": "fd_lo_r15",
+        "oost": "fd_lo_r11"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r11",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 11,
+      "name": "Het voorleeshoekje",
+      "level": "A1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r11",
+      "npc": "",
+      "intro": "In een nis liggen boeken met grote letters voor beginnende lezers. Een bladwijzer helpt kinderen onthouden op welke bladzijde ze waren gebleven.",
+      "focus": [
+        {
+          "nl": "de bladwijzer",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r06",
+        "zuid": "fd_lo_r16",
+        "west": "fd_lo_r10",
+        "oost": "fd_lo_r12"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r12",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 12,
+      "name": "De spreekkamer van de dorpsraad",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r12",
+      "npc": "Raadsvrouw Lotte",
+      "intro": "Een vrijwilliger vraagt bewoners welke problemen het dringendst zijn. Op tafel ligt een verslag van de vorige vergadering, met drie openstaande afspraken.",
+      "focus": [
+        {
+          "nl": "het vergaderverslag",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r07",
+        "zuid": "fd_lo_r17",
+        "west": "fd_lo_r11",
+        "oost": "fd_lo_r13",
+        "naar de kleine apotheekkast": "fd_lo_r16",
+        "naar de consultatieplek voor planten": "fd_lo_r18"
+      },
+      "quests": [],
+      "dialogue": "Er is verwarring over een plantenadvies. Kun je de twee berichten vergelijken?",
+      "feature": null,
+      "npc_description": "Lotte heeft grijs haar in een vlecht en draagt een donker vest. Ze onderbreekt een gesprek om zorgvuldig naar een klacht te luisteren."
+    },
+    {
+      "id": "fd_lo_r13",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 13,
+      "name": "De ontmoetingsruimte",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r13",
+      "npc": "",
+      "intro": "Mensen delen hier nieuws over ziekte, herstel en hulp voor oudere buren. Een affiche legt uit waar je een vertrouwelijk gesprek kunt aanvragen.",
+      "focus": [
+        {
+          "nl": "de informatieaffiche",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r08",
+        "zuid": "fd_lo_r18",
+        "west": "fd_lo_r12",
+        "oost": "fd_lo_r14"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r14",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 14,
+      "name": "De werkbank van de timmerman",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r14",
+      "npc": "",
+      "intro": "Een timmerman meet een korte plank voordat hij begint te zagen. Hij controleert of er voldoende ruimte is voor mensen om veilig langs te lopen.",
+      "focus": [
+        {
+          "nl": "de meetstok",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r09",
+        "zuid": "fd_lo_r19",
+        "west": "fd_lo_r13"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r15",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 15,
+      "name": "Het pad langs de hooivelden",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r15",
+      "npc": "",
+      "intro": "Het pad loopt tussen twee droge velden. Een boer heeft er een kaart opgehangen waarop de tijdelijke omweg tijdens het oogsten staat.",
+      "focus": [
+        {
+          "nl": "de omwegkaart",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r10",
+        "zuid": "fd_lo_r20",
+        "oost": "fd_lo_r16"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_lo_r16",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 16,
+      "name": "De kleine apotheekkast",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r16",
+      "npc": "Apotheker Inez",
+      "intro": "Achter glas staan potten met duidelijke etiketten. Een waarschuwing vermeldt dat een onbekende plant niet zonder deskundig advies gebruikt mag worden.",
+      "focus": [
+        {
+          "nl": "het waarschuwingsetiket",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r11",
+        "zuid": "fd_lo_r21",
+        "west": "fd_lo_r15",
+        "oost": "fd_lo_r17",
+        "terug naar de spreekkamer van de dorpsraad": "fd_lo_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar het etiket. Zonder juiste identificatie geef ik geen advies.",
+      "feature": null,
+      "npc_description": "Inez draagt een schoon linnen schort en schrijft de namen van planten volledig uit. Ze vraagt bij elk advies eerst waar de plant vandaan komt."
+    },
+    {
+      "id": "fd_lo_r17",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 17,
+      "name": "De stille schuur",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r17",
+      "npc": "",
+      "intro": "Op de vloer ligt schoon stro klaar voor een ziek dier. Een verzorgster houdt een schrift bij met de uren waarop het dier water krijgt.",
+      "focus": [
+        {
+          "nl": "het verzorgingsschrift",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r12",
+        "zuid": "fd_lo_r22",
+        "west": "fd_lo_r16",
+        "oost": "fd_lo_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r18",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 18,
+      "name": "De consultatieplek voor planten",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r18",
+      "npc": "Tuinier David",
+      "intro": "Een tuinier vergelijkt afbeeldingen van twee planten die op elkaar lijken. Een kaart waarschuwt dat kleur alleen onvoldoende is om een plant veilig te herkennen.",
+      "focus": [
+        {
+          "nl": "de determinatiekaart",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r13",
+        "zuid": "fd_lo_r23",
+        "west": "fd_lo_r17",
+        "oost": "fd_lo_r19",
+        "terug naar de spreekkamer van de dorpsraad": "fd_lo_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar de herkenning: een kleur alleen zegt niet genoeg.",
+      "feature": null,
+      "npc_description": "David heeft een groene jas met zakken vol etiketten. Hij vergelijkt bladeren en bloemen voordat hij een plant op naam brengt."
+    },
+    {
+      "id": "fd_lo_r19",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 19,
+      "name": "Het omheinde moestuintje",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r19",
+      "npc": "",
+      "intro": "In de moestuin staan kleine bordjes met de namen van groenten. Een open vak is gereserveerd voor planten die eerst in een pot moeten groeien.",
+      "focus": [
+        {
+          "nl": "het plantbordje",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r14",
+        "zuid": "fd_lo_r24",
+        "west": "fd_lo_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_lo_r20",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 20,
+      "name": "De bloeiende berm",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r20",
+      "npc": "",
+      "intro": "Wilde bloemen groeien naast een smal wandelpad. Een natuurwachter vraagt bezoekers geen planten uit de grond te trekken en de vogels niet te verstoren.",
+      "focus": [
+        {
+          "nl": "het natuurbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r15",
+        "oost": "fd_lo_r21"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_lo_r21",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 21,
+      "name": "De vochtige boomrand",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r21",
+      "npc": "",
+      "intro": "Onder een rij bomen is de grond zacht en vochtig. Een plank over een modderige plek helpt wandelaars hun schoenen droog te houden.",
+      "focus": [
+        {
+          "nl": "de loopplank",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r16",
+        "west": "fd_lo_r20",
+        "oost": "fd_lo_r22"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_lo_r22",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 22,
+      "name": "De uitkijk bij de heide",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r22",
+      "npc": "",
+      "intro": "Vanaf een heuvel zie je een paar verspreide boerderijen. Een tekening laat het verschil zien tussen de veilige wandelroute en het terrein waar dieren grazen.",
+      "focus": [
+        {
+          "nl": "de routekaart",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r17",
+        "west": "fd_lo_r21",
+        "oost": "fd_lo_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_lo_r23",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 23,
+      "name": "De oude graanschuur",
+      "level": "B1",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r23",
+      "npc": "",
+      "intro": "De deuren van de schuur staan open voor controle. Op de muur hangt een lijst van voorraden die eerst tegen vocht moeten worden beschermd.",
+      "focus": [
+        {
+          "nl": "de voorraadlijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r18",
+        "west": "fd_lo_r22",
+        "oost": "fd_lo_r24"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_r24",
+      "area": 42,
+      "district": "fd_lo_omgeving",
+      "pos": 24,
+      "name": "De noordelijke rustplaats",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_lo_r24",
+      "npc": "",
+      "intro": "Onder een houten afdak staan banken voor reizigers. Een wegwijzer toont de richting naar Mirabar en waarschuwt dat de weg verderop heuvelachtiger wordt.",
+      "focus": [
+        {
+          "nl": "het rustplaatsbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_lo_r19",
+        "west": "fd_lo_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_lo_stop",
+      "area": 42,
+      "district": "fd_lo_centrum",
+      "pos": 25,
+      "name": "De halte aan de Lange Weg",
+      "level": "A2",
+      "theme": "Platteland, gezondheid, natuur en duidelijke adviezen",
+      "grammar": "reistijden, voorwaarden en routes lezen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "reizen",
+        "present": "reis",
+        "past": "reisde",
+        "participle": "gereisd"
+      },
+      "item": "item_fd_lo_stop",
+      "npc": "Koetsier Reza",
+      "intro": "Bij de noordelijke uitgang van Longsaddle verzamelen koetsiers de bagage voor ritten naar Triboar en Mirabar. Op het bord staat dat voetgangers hun route zelf moeten plannen; een karavaanrit vervangt niet het lokale wandelpad.",
+      "focus": [
+        {
+          "nl": "het vertrekbord",
+          "en": "departure board"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_lo_r02",
+        "lange weg naar triboar": "walk_fields_lo",
+        "lange weg naar mirabar": "walk_ore_mist"
+      },
+      "quests": [],
+      "dialogue": "De rit naar Mirabar is langer dan die naar Triboar. Controleer je bestemming.",
+      "feature": null,
+      "npc_description": "Reza heeft een donkere mantel en stevige schoenen. Hij bekijkt zowel de staat van de weg als de hoeveelheid bagage voor hij vertrekt.",
+      "walk_minutes": {
+        "lange weg naar triboar": 60,
+        "lange weg naar mirabar": 40
+      }
+    }
+  ]
+}

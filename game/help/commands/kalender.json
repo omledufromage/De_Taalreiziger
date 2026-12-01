@@ -1,0 +1,139 @@
+{
+  "title": [
+    "DE KALENDER VAN HARPTOS",
+    "THE CALENDAR OF HARPTOS"
+  ],
+  "intro": [
+    "Typ datum om de datum, het seizoen en de uren van zonsopgang en zonsondergang te zien.",
+    "Type datum to see today’s date, season, sunrise and sunset."
+  ],
+  "sections": [
+    {
+      "title": [
+        "Jaartelling en datum",
+        "Years and dates"
+      ],
+      "entries": [
+        [
+          "DR",
+          "Dalereckoning. In het jaar 1 DR werd de Standing Stone opgericht voor het verbond tussen de inwoners van de Dalelands en de elfen van Cormanthor.",
+          "Dalereckoning. Year 1 DR marks the raising of the Standing Stone to commemorate the pact between the people of the Dalelands and the elves of Cormanthor."
+        ],
+        [
+          "4 Alturiak 1490 DR",
+          "De vierde dag van Alturiak in het jaar 1490 DR. Op deze datum begint het avontuur, enkele jaren na de oorlog om de Zilvermarsen.",
+          "The fourth day of Alturiak in 1490 DR. The adventure starts on this date, a few years after the War of the Silver Marches."
+        ],
+        [
+          "365 / 366",
+          "Een gewoon jaar telt 365 dagen. In een schrikkeljaar telt het 366 dagen.",
+          "A regular year has 365 days. A leap year has 366."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Maanden in volgorde",
+        "Months in order"
+      ],
+      "entries": [
+        [
+          "1–4",
+          "Hammer, Alturiak, Ches, Tarsakh.",
+          "Hammer, Alturiak, Ches, Tarsakh."
+        ],
+        [
+          "5–8",
+          "Mirtul, Kythorn, Flamerule, Eleasis.",
+          "Mirtul, Kythorn, Flamerule, Eleasis."
+        ],
+        [
+          "9–12",
+          "Eleint, Marpenoth, Uktar, Nightal.",
+          "Eleint, Marpenoth, Uktar, Nightal."
+        ],
+        [
+          "30 dagen / 30 days",
+          "Elke maand heeft 30 dagen, verdeeld over drie periodes van tien dagen. 14 Ches is de vierde dag van de tweede periode.",
+          "Each month has 30 days, divided into three tendays. 14 Ches is the fourth day of the second tenday."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Feestdagen tussen de maanden",
+        "Festivals between months"
+      ],
+      "entries": [
+        [
+          "Midwinter",
+          "Na 30 Hammer.",
+          "After 30 Hammer."
+        ],
+        [
+          "Greengrass",
+          "Na 30 Tarsakh.",
+          "After 30 Tarsakh."
+        ],
+        [
+          "Midsummer",
+          "Na 30 Flamerule.",
+          "After 30 Flamerule."
+        ],
+        [
+          "Shieldmeet",
+          "Om de vier jaar, direct na Midsummer. De eerstvolgende valt in 1492 DR.",
+          "Every four years, immediately after Midsummer. The next one from the start of the game falls in 1492 DR."
+        ],
+        [
+          "Highharvestide",
+          "Na 30 Eleint.",
+          "After 30 Eleint."
+        ],
+        [
+          "Feast of the Moon",
+          "Na 30 Uktar.",
+          "After 30 Uktar."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Seizoenen en daglicht in het spel",
+        "Seasons and daylight in the game"
+      ],
+      "entries": [
+        [
+          "08:00–17:00",
+          "Winter, vanaf Midwinter.",
+          "Winter, beginning at Midwinter."
+        ],
+        [
+          "06:30–19:30",
+          "Lente, vanaf Greengrass.",
+          "Spring, beginning at Greengrass."
+        ],
+        [
+          "05:00–22:00",
+          "Zomer, vanaf Midsummer.",
+          "Summer, beginning at Midsummer."
+        ],
+        [
+          "07:00–18:30",
+          "Herfst, vanaf 1 Uktar.",
+          "Autumn, beginning on 1 Uktar."
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    [
+      "Op onverlichte plekken buiten wordt het donker zodra de zon ondergaat.",
+      "Unlit outdoor locations grow dark at sunset."
+    ]
+  ],
+  "related": [
+    "datum",
+    "licht"
+  ]
+}

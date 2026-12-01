@@ -1,0 +1,16 @@
+{
+  "module": "roaming_npcs",
+  "texts": {
+    "movement_return": "{name} loopt naar het {value}.",
+    "movement_return_2": "{name} komt uit het {value} aangelopen.",
+    "load_routes_location": "{name}: NPC {key}",
+    "load_routes": "{location}: duplicate NPC ID",
+    "load_routes_2": "{location}: missing name, description, dialogue, or level",
+    "load_routes_3": "{location}: at least two route stops are needed",
+    "load_routes_4": "{location}: a stop needs an existing room and positive minutes",
+    "load_routes_5": "{location}: {start} to {finish} needs an open local compass passage",
+    "load_routes_6": "*.json"
+  },
+  "answers": {},
+  "feedback": {}
+}

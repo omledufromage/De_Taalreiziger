@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 15,
+    "name": "Reizen en Verblijf",
+    "level": "B1",
+    "theme": "Op reis, hotel en reserveringen",
+    "grammar": "bijzinnen; verleden tijden",
+    "districts": [
+      "d15_0",
+      "d15_1",
+      "d15_2",
+      "d15_3"
+    ],
+    "rooms": [
+      "r15_0_0",
+      "r15_0_1",
+      "r15_0_2",
+      "r15_0_3",
+      "r15_0_4",
+      "r15_0_5",
+      "r15_0_6",
+      "r15_0_7",
+      "r15_0_8",
+      "r15_0_9",
+      "r15_0_10",
+      "r15_0_11",
+      "r15_0_12",
+      "r15_0_13",
+      "r15_0_14",
+      "r15_0_15",
+      "r15_1_0",
+      "r15_1_1",
+      "r15_1_2",
+      "r15_1_3",
+      "r15_1_4",
+      "r15_1_5",
+      "r15_1_6",
+      "r15_1_7",
+      "r15_1_8",
+      "r15_1_9",
+      "r15_1_10",
+      "r15_1_11",
+      "r15_1_12",
+      "r15_1_13",
+      "r15_1_14",
+      "r15_1_15",
+      "r15_2_0",
+      "r15_2_1",
+      "r15_2_2",
+      "r15_2_3",
+      "r15_2_4",
+      "r15_2_5",
+      "r15_2_6",
+      "r15_2_7",
+      "r15_2_8",
+      "r15_2_9",
+      "r15_2_10",
+      "r15_2_11",
+      "r15_2_12",
+      "r15_2_13",
+      "r15_2_14",
+      "r15_2_15",
+      "r15_3_0",
+      "r15_3_1",
+      "r15_3_2",
+      "r15_3_3",
+      "r15_3_4",
+      "r15_3_5",
+      "r15_3_6",
+      "r15_3_7",
+      "r15_3_8",
+      "r15_3_9",
+      "r15_3_10",
+      "r15_3_11",
+      "r15_3_12",
+      "r15_3_13",
+      "r15_3_14",
+      "r15_3_15"
+    ],
+    "hub": "r15_0_0"
+  },
+  "districts": [
+    {
+      "id": "d15_0",
+      "area": 15,
+      "name": "Luchthaven",
+      "level": "B1",
+      "grammar": "bijzinnen; verleden tijden",
+      "rooms": [
+        "r15_0_0",
+        "r15_0_1",
+        "r15_0_2",
+        "r15_0_3",
+        "r15_0_4",
+        "r15_0_5",
+        "r15_0_6",
+        "r15_0_7",
+        "r15_0_8",
+        "r15_0_9",
+        "r15_0_10",
+        "r15_0_11",
+        "r15_0_12",
+        "r15_0_13",
+        "r15_0_14",
+        "r15_0_15"
+      ],
+      "hub": "r15_0_0"
+    },
+    {
+      "id": "d15_1",
+      "area": 15,
+      "name": "Hotel",
+      "level": "B1",
+      "grammar": "bijzinnen; verleden tijden",
+      "rooms": [
+        "r15_1_0",
+        "r15_1_1",
+        "r15_1_2",
+        "r15_1_3",
+        "r15_1_4",
+        "r15_1_5",
+        "r15_1_6",
+        "r15_1_7",
+        "r15_1_8",
+        "r15_1_9",
+        "r15_1_10",
+        "r15_1_11",
+        "r15_1_12",
+        "r15_1_13",
+        "r15_1_14",
+        "r15_1_15"
+      ],
+      "hub": "r15_1_0"
+    },
+    {
+      "id": "d15_2",
+      "area": 15,
+      "name": "Openbaar vervoer",
+      "level": "B1",
+      "grammar": "bijzinnen; verleden tijden",
+      "rooms": [
+        "r15_2_0",
+        "r15_2_1",
+        "r15_2_2",
+        "r15_2_3",
+        "r15_2_4",
+        "r15_2_5",
+        "r15_2_6",
+        "r15_2_7",
+        "r15_2_8",
+        "r15_2_9",
+        "r15_2_10",
+        "r15_2_11",
+        "r15_2_12",
+        "r15_2_13",
+        "r15_2_14",
+        "r15_2_15"
+      ],
+      "hub": "r15_2_0"
+    },
+    {
+      "id": "d15_3",
+      "area": 15,
+      "name": "Toeristische dienst",
+      "level": "B1",
+      "grammar": "bijzinnen; verleden tijden",
+      "rooms": [
+        "r15_3_0",
+        "r15_3_1",
+        "r15_3_2",
+        "r15_3_3",
+        "r15_3_4",
+        "r15_3_5",
+        "r15_3_6",
+        "r15_3_7",
+        "r15_3_8",
+        "r15_3_9",
+        "r15_3_10",
+        "r15_3_11",
+        "r15_3_12",
+        "r15_3_13",
+        "r15_3_14",
+        "r15_3_15"
+      ],
+      "hub": "r15_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r15_0_0",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 0,
+      "name": "De ingang — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_0",
+      "npc": "Reisagent Leen",
+      "intro": "In de vertrekhal van de luchthaven rollen koffers over de vloer. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_0_4",
+        "oost": "r15_0_1",
+        "volgende wijk": "r15_1_0",
+        "vorige regio": "r14_0_0",
+        "volgende regio": "r16_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Leen heeft groene ogen en kort blond haar met een schuine pony. De bril heeft een blauw montuur."
+    },
+    {
+      "id": "r15_0_1",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_0_5",
+        "west": "r15_0_0",
+        "oost": "r15_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_2",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 2,
+      "name": "De zitruimte — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_0_6",
+        "west": "r15_0_1",
+        "oost": "r15_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_3",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_0_7",
+        "west": "r15_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_4",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_0",
+        "zuid": "r15_0_8",
+        "oost": "r15_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_5",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 5,
+      "name": "De werktafel — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_1",
+        "zuid": "r15_0_9",
+        "west": "r15_0_4",
+        "oost": "r15_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_6",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 6,
+      "name": "Het loket — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_2",
+        "zuid": "r15_0_10",
+        "west": "r15_0_5",
+        "oost": "r15_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_7",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 7,
+      "name": "De binnenplaats — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_3",
+        "zuid": "r15_0_11",
+        "west": "r15_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_8",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 8,
+      "name": "De leesplek — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_8",
+      "npc": "Lotte Claes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_4",
+        "zuid": "r15_0_12",
+        "oost": "r15_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r15_0_9",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 9,
+      "name": "De berging — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_5",
+        "zuid": "r15_0_13",
+        "west": "r15_0_8",
+        "oost": "r15_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_10",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_6",
+        "zuid": "r15_0_14",
+        "west": "r15_0_9",
+        "oost": "r15_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_11",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_7",
+        "zuid": "r15_0_15",
+        "west": "r15_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_12",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 12,
+      "name": "De kleine zaal — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_8",
+        "oost": "r15_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_13",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 13,
+      "name": "De oefenplek — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_9",
+        "west": "r15_0_12",
+        "oost": "r15_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_14",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 14,
+      "name": "De advieshoek — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_10",
+        "west": "r15_0_13",
+        "oost": "r15_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_0_15",
+      "area": 15,
+      "district": "d15_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Luchthaven",
+      "level": "B1",
+      "theme": "Luchthaven",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de luchthaven",
+          "en": "airport"
+        },
+        {
+          "nl": "de vlucht",
+          "en": "flight"
+        },
+        {
+          "nl": "de gate",
+          "en": "gate"
+        },
+        {
+          "nl": "de bagage",
+          "en": "luggage"
+        },
+        {
+          "nl": "de instapkaart",
+          "en": "boarding pass"
+        },
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        },
+        {
+          "nl": "het vertrek",
+          "en": "departure"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r15_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de vertrekhal van de luchthaven rollen koffers over de vloer.",
+      "focus": [
+        {
+          "nl": "de veiligheidscontrole",
+          "en": "security check"
+        },
+        {
+          "nl": "de douane",
+          "en": "customs"
+        },
+        {
+          "nl": "de aankomst",
+          "en": "arrival"
+        }
+      ],
+      "exits": {
+        "noord": "r15_0_11",
+        "west": "r15_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_0",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 0,
+      "name": "De ingang — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_0",
+      "npc": "Reisagent Leen",
+      "intro": "Aan het hotelonthaal ontvangt een medewerker nieuwe gasten. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_1_4",
+        "oost": "r15_1_1",
+        "vorige wijk": "r15_0_0",
+        "volgende wijk": "r15_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Welke oplossing zou je voorstellen?",
+      "npc_description": "Leen heeft groene ogen en kort blond haar met een schuine pony. De bril heeft een blauw montuur."
+    },
+    {
+      "id": "r15_1_1",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_1_5",
+        "west": "r15_1_0",
+        "oost": "r15_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_2",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 2,
+      "name": "De zitruimte — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_1_6",
+        "west": "r15_1_1",
+        "oost": "r15_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_3",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        },
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_1_7",
+        "west": "r15_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_4",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_0",
+        "zuid": "r15_1_8",
+        "oost": "r15_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_5",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 5,
+      "name": "De werktafel — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_1",
+        "zuid": "r15_1_9",
+        "west": "r15_1_4",
+        "oost": "r15_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_6",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 6,
+      "name": "Het loket — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        },
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_2",
+        "zuid": "r15_1_10",
+        "west": "r15_1_5",
+        "oost": "r15_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_7",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 7,
+      "name": "De binnenplaats — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_3",
+        "zuid": "r15_1_11",
+        "west": "r15_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_8",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 8,
+      "name": "De leesplek — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_8",
+      "npc": "Milan Willems",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_4",
+        "zuid": "r15_1_12",
+        "oost": "r15_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Welke oplossing zou je voorstellen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r15_1_9",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 9,
+      "name": "De berging — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_5",
+        "zuid": "r15_1_13",
+        "west": "r15_1_8",
+        "oost": "r15_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_10",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_6",
+        "zuid": "r15_1_14",
+        "west": "r15_1_9",
+        "oost": "r15_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_11",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_7",
+        "zuid": "r15_1_15",
+        "west": "r15_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_12",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 12,
+      "name": "De kleine zaal — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_8",
+        "oost": "r15_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_13",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 13,
+      "name": "De oefenplek — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        },
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_9",
+        "west": "r15_1_12",
+        "oost": "r15_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_14",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 14,
+      "name": "De advieshoek — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_10",
+        "west": "r15_1_13",
+        "oost": "r15_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_1_15",
+      "area": 15,
+      "district": "d15_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Hotel",
+      "level": "B1",
+      "theme": "Hotel",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de receptie",
+          "en": "reception"
+        },
+        {
+          "nl": "de boeking",
+          "en": "booking"
+        },
+        {
+          "nl": "de kamer",
+          "en": "room"
+        },
+        {
+          "nl": "de sleutelkaart",
+          "en": "keycard"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        },
+        {
+          "nl": "de gast",
+          "en": "guest"
+        },
+        {
+          "nl": "de reservering",
+          "en": "reservation"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": "item_r15_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Aan het hotelonthaal ontvangt een medewerker nieuwe gasten.",
+      "focus": [
+        {
+          "nl": "de verdieping",
+          "en": "floor"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het verblijf",
+          "en": "stay"
+        }
+      ],
+      "exits": {
+        "noord": "r15_1_11",
+        "west": "r15_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_0",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 0,
+      "name": "De toegang — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_0",
+      "npc": "Reisagent Leen",
+      "intro": "Bij de halte bekijken reizigers de dienstregeling. Een wegwijzer bij de toegang wijst naar de belangrijkste straten.",
+      "focus": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_2_4",
+        "oost": "r15_2_1",
+        "vorige wijk": "r15_1_0",
+        "volgende wijk": "r15_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Leen heeft groene ogen en kort blond haar met een schuine pony. De bril heeft een blauw montuur."
+    },
+    {
+      "id": "r15_2_1",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 1,
+      "name": "Het straatbord — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_2_5",
+        "west": "r15_2_0",
+        "oost": "r15_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_2",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 2,
+      "name": "Het bankje — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_2_6",
+        "west": "r15_2_1",
+        "oost": "r15_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_3",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 3,
+      "name": "Het zijstraatje — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_2_7",
+        "west": "r15_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijstraatje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_4",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 4,
+      "name": "De winkelruit — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_0",
+        "zuid": "r15_2_8",
+        "oost": "r15_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_5",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 5,
+      "name": "De kraamtafel — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_1",
+        "zuid": "r15_2_9",
+        "west": "r15_2_4",
+        "oost": "r15_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_6",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 6,
+      "name": "De halte — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de tram",
+          "en": "tram"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_2",
+        "zuid": "r15_2_10",
+        "west": "r15_2_5",
+        "oost": "r15_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de halte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_7",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 7,
+      "name": "Het binnenplein — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_3",
+        "zuid": "r15_2_11",
+        "west": "r15_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_8",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 8,
+      "name": "De boekenstand — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_8",
+      "npc": "Yassin Maes",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_4",
+        "zuid": "r15_2_12",
+        "oost": "r15_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r15_2_9",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 9,
+      "name": "Het achterpoortje — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_5",
+        "zuid": "r15_2_13",
+        "west": "r15_2_8",
+        "oost": "r15_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_10",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 10,
+      "name": "De ontmoetingsplek — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_6",
+        "zuid": "r15_2_14",
+        "west": "r15_2_9",
+        "oost": "r15_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_11",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 11,
+      "name": "De doorgang — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_7",
+        "zuid": "r15_2_15",
+        "west": "r15_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_12",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 12,
+      "name": "Het rustige hoekje — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_8",
+        "oost": "r15_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_13",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 13,
+      "name": "De activiteitenplek — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_9",
+        "west": "r15_2_12",
+        "oost": "r15_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_14",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 14,
+      "name": "Het infobord — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_10",
+        "west": "r15_2_13",
+        "oost": "r15_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_2_15",
+      "area": 15,
+      "district": "d15_2",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Openbaar vervoer",
+      "level": "B1",
+      "theme": "Openbaar vervoer",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de tram",
+          "en": "tram"
+        },
+        {
+          "nl": "de metro",
+          "en": "metro"
+        },
+        {
+          "nl": "de bus",
+          "en": "bus"
+        },
+        {
+          "nl": "de overstap",
+          "en": "transfer"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        },
+        {
+          "nl": "de conducteur",
+          "en": "conductor"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r15_2_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Bij de halte bekijken reizigers de dienstregeling.",
+      "focus": [
+        {
+          "nl": "de verbinding",
+          "en": "connection"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "het abonnement",
+          "en": "pass"
+        }
+      ],
+      "exits": {
+        "noord": "r15_2_11",
+        "west": "r15_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_0",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 0,
+      "name": "De ingang — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_0",
+      "npc": "Reisagent Leen",
+      "intro": "In het toeristisch kantoor worden wandelroutes op een kaart aangeduid. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_3_4",
+        "oost": "r15_3_1",
+        "vorige wijk": "r15_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Leen heeft groene ogen en kort blond haar met een schuine pony. De bril heeft een blauw montuur."
+    },
+    {
+      "id": "r15_3_1",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 1,
+      "name": "Het informatiepunt — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_3_5",
+        "west": "r15_3_0",
+        "oost": "r15_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_2",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 2,
+      "name": "De zitruimte — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_3_6",
+        "west": "r15_3_1",
+        "oost": "r15_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_3",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 3,
+      "name": "De zijdoorgang — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        },
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        }
+      ],
+      "exits": {
+        "zuid": "r15_3_7",
+        "west": "r15_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_4",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 4,
+      "name": "De hoek bij het raam — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_0",
+        "zuid": "r15_3_8",
+        "oost": "r15_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_5",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 5,
+      "name": "De werktafel — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_1",
+        "zuid": "r15_3_9",
+        "west": "r15_3_4",
+        "oost": "r15_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_6",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 6,
+      "name": "Het loket — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        },
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_2",
+        "zuid": "r15_3_10",
+        "west": "r15_3_5",
+        "oost": "r15_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_7",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 7,
+      "name": "De binnenplaats — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_3",
+        "zuid": "r15_3_11",
+        "west": "r15_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_8",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 8,
+      "name": "De leesplek — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_4",
+        "zuid": "r15_3_12",
+        "oost": "r15_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je de aansluiting mist, kun je aan het loket een andere route vragen. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r15_3_9",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 9,
+      "name": "De berging — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_5",
+        "zuid": "r15_3_13",
+        "west": "r15_3_8",
+        "oost": "r15_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_10",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_6",
+        "zuid": "r15_3_14",
+        "west": "r15_3_9",
+        "oost": "r15_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_11",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 11,
+      "name": "De verbindingsgang — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_7",
+        "zuid": "r15_3_15",
+        "west": "r15_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_12",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 12,
+      "name": "De kleine zaal — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_8",
+        "oost": "r15_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r15_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_13",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 13,
+      "name": "De oefenplek — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        },
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_9",
+        "west": "r15_3_12",
+        "oost": "r15_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_14",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 14,
+      "name": "De advieshoek — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_10",
+        "west": "r15_3_13",
+        "oost": "r15_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r15_3_15",
+      "area": 15,
+      "district": "d15_3",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Toeristische dienst",
+      "level": "B1",
+      "theme": "Toeristische dienst",
+      "grammar": "bijzinnen; verleden tijden",
+      "words": [
+        {
+          "nl": "de bezienswaardigheid",
+          "en": "sight"
+        },
+        {
+          "nl": "de gids",
+          "en": "guide"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        },
+        {
+          "nl": "de kaart",
+          "en": "map"
+        },
+        {
+          "nl": "de rondleiding",
+          "en": "guided tour"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        },
+        {
+          "nl": "de brochure",
+          "en": "brochure"
+        },
+        {
+          "nl": "de openingstijd",
+          "en": "opening time"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_r15_3_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het toeristisch kantoor worden wandelroutes op een kaart aangeduid.",
+      "focus": [
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de inkomprijs",
+          "en": "admission price"
+        },
+        {
+          "nl": "het erfgoed",
+          "en": "heritage"
+        }
+      ],
+      "exits": {
+        "noord": "r15_3_11",
+        "west": "r15_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r15_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r15_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

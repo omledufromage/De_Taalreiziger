@@ -1,0 +1,794 @@
+{
+  "district": {
+    "id": "walk_inland",
+    "area": 48,
+    "name": "De Lange Weg en het binnenland te voet",
+    "level": "A2–B1",
+    "grammar": "richtingen en plaatselijke instructies",
+    "rooms": [
+      "walk_am_haag",
+      "walk_am_put",
+      "walk_am_stap",
+      "walk_am_am",
+      "walk_cross_h",
+      "walk_cross_v",
+      "walk_cross_k",
+      "walk_cross_tr",
+      "walk_fields_sch",
+      "walk_fields_sand",
+      "walk_fields_tree",
+      "walk_fields_lo",
+      "walk_ore_mist",
+      "walk_ore_stone",
+      "walk_ore_rest",
+      "walk_ore_mi",
+      "walk_river_trail",
+      "walk_river_bank",
+      "walk_river_wood",
+      "walk_river_yt"
+    ],
+    "hub": "walk_am_haag"
+  },
+  "rooms": [
+    {
+      "id": "walk_am_haag",
+      "name": "Het wandelspoor achter de haag",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 58,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het wandelteken",
+          "en": "walking marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_am_haag",
+      "intro": "De haag gaat bij een bocht over in een gevlochten hek. In de luwte zie je afdrukken van kleine hoeven.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_wd_stop",
+        "noord": "walk_am_put"
+      },
+      "walk_minutes": {
+        "zuid": 40,
+        "noord": 2366
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_am_put",
+      "name": "De oude pompplek aan de Lange Weg",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 59,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het kanbriefje",
+          "en": "water-jug note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_am_put",
+      "intro": "Een emmer hangt leeg aan een haak. Er staat een verzegelde kan voor wandelaars op een stenen rand.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_am_haag",
+        "noord": "walk_am_stap"
+      },
+      "walk_minutes": {
+        "zuid": 2366,
+        "noord": 2366
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_am_stap",
+      "name": "De brede stapstenen van de grasstrook",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 60,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het onderhoudsbriefje",
+          "en": "maintenance note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_am_stap",
+      "intro": "De stenen liggen vlak tegen elkaar. Naar de rand van de strook worden ze kleiner en onregelmatig.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_am_put",
+        "noord": "walk_am_am"
+      },
+      "walk_minutes": {
+        "zuid": 2366,
+        "noord": 2368
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_am_am",
+      "name": "De voetweg bij de weiden van Amphail",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 61,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het weidebord",
+          "en": "pasture sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_am_am",
+      "intro": "De eerste paarden staan ver van het hek. Aan de binnenkant loopt een strook kaal zand met sporen van hoeven.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_am_stap",
+        "noord": "fd_am_stop"
+      },
+      "walk_minutes": {
+        "zuid": 2368,
+        "noord": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_cross_h",
+      "name": "Het houten hek aan de zoom van Amphail",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 62,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de doorgangsregel",
+          "en": "access rule"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_cross_h",
+      "intro": "Een vlechtwerk van takken buigt door onder het gewicht van een zware klink. De voetgangersopening ernaast is vrij.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_am_stop",
+        "noord": "walk_cross_v"
+      },
+      "walk_minutes": {
+        "zuid": 40,
+        "noord": 3566
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_cross_v",
+      "name": "Het verhoogde spoor door de velden",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 63,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de spoorwijzer",
+          "en": "path marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_cross_v",
+      "intro": "Over de vlakte zie je waar de weg iets omhoogkomt. Twee stroken grind komen bij een houten paal samen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_cross_h",
+        "noord": "walk_cross_k"
+      },
+      "walk_minutes": {
+        "zuid": 3566,
+        "noord": 3566
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_cross_k",
+      "name": "De kijkplek onder de knotbomen",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 64,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de volgkaart",
+          "en": "route card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_cross_k",
+      "intro": "Achter een bank staan drie bomen met dikke, geknotte stammen. Onder de bank ligt een strook losse bladeren. Onder de middelste boom ligt een witte steen. Naar het zuiden daalt de weg af naar Amphail.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_cross_v",
+        "noord": "walk_cross_tr"
+      },
+      "walk_minutes": {
+        "zuid": 3566,
+        "noord": 3568
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_cross_tr",
+      "name": "De voetgangersrand bij het kruispunt",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 65,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de oversteekplaat",
+          "en": "crossing sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_cross_tr",
+      "intro": "Het wagenspoor wordt hier breder. Een kleine strook grof zand loopt buiten de bocht verder.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_cross_k",
+        "noord": "fd_tr_stop"
+      },
+      "walk_minutes": {
+        "zuid": 3568,
+        "noord": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_fields_sch",
+      "name": "De schapenbocht ten noorden van Triboar",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 66,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het kuddebericht",
+          "en": "livestock notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_fields_sch",
+      "intro": "De bocht ruikt naar nat gras. Langs een lage muur is het pad maar net breed genoeg voor twee mensen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_tr_stop",
+        "noord": "walk_fields_sand"
+      },
+      "walk_minutes": {
+        "zuid": 40,
+        "noord": 2926
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_fields_sand",
+      "name": "Het zandpad langs de oude akker",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 67,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de veldpijl",
+          "en": "field arrow"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_fields_sand",
+      "intro": "De bandensporen lopen het land op; het smalle zandpad volgt de akker tot voorbij de hoek.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_fields_sch",
+        "noord": "walk_fields_tree"
+      },
+      "walk_minutes": {
+        "zuid": 2926,
+        "noord": 2926
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_fields_tree",
+      "name": "De zitplek onder de dikke eik",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 68,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het zitbericht",
+          "en": "rest-area notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_fields_tree",
+      "intro": "Twee kleine takken hangen laag genoeg om ze met je schouder te raken. Onder de boom is een open plek met vlakke grond. Onder de eik staat een houten bank.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_fields_sand",
+        "noord": "walk_fields_lo"
+      },
+      "walk_minutes": {
+        "zuid": 2926,
+        "noord": 2928
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_fields_lo",
+      "name": "De landweg bij de kleine erven",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 69,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het erfbord",
+          "en": "farmyard sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_fields_lo",
+      "intro": "Van achter een lage muur komt het geluid van een emmer op steen. De voetweg blijft voor de muur.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_fields_tree",
+        "noord": "fd_lo_stop"
+      },
+      "walk_minutes": {
+        "zuid": 2928,
+        "noord": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_ore_mist",
+      "name": "De lage helling boven Longsaddle",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 70,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de zichtplaat",
+          "en": "visibility notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_ore_mist",
+      "intro": "Mist blijft nog tussen de laagste struiken hangen. Op het open stuk is de weg al helder.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "fd_lo_stop",
+        "noord": "walk_ore_stone"
+      },
+      "walk_minutes": {
+        "zuid": 40,
+        "noord": 3886
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_ore_stone",
+      "name": "De stapbaan langs de losse stenen",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 71,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het hellingbericht",
+          "en": "slope notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_ore_stone",
+      "intro": "Kleine stenen rollen onder je schoenen naar de binnenkant van het pad. De buitenrand is afgezet met een lage rij blokken.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_ore_mist",
+        "noord": "walk_ore_rest"
+      },
+      "walk_minutes": {
+        "zuid": 3886,
+        "noord": 3886
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_ore_rest",
+      "name": "De uitwijknis onder de rotswand",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 72,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het uitwijkteken",
+          "en": "passing-place marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_ore_rest",
+      "intro": "In de nis is ruimte om je rugzak af te zetten. Tegen de wand zie je de afdruk van een houten steun.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_ore_stone",
+        "noord": "walk_ore_mi"
+      },
+      "walk_minutes": {
+        "zuid": 3886,
+        "noord": 3888
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_ore_mi",
+      "name": "De lage aanloop naar Mirabar",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 73,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de aankomststeen",
+          "en": "arrival stone"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_ore_mi",
+      "intro": "De daling is minder steil dan de vorige stukken. Aan het einde staat een rij platte stenen op gelijke hoogte.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "zuid": "walk_ore_rest",
+        "noord": "fd_mi_stop"
+      },
+      "walk_minutes": {
+        "zuid": 3888,
+        "noord": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_river_trail",
+      "name": "De lage voetbaan ten oosten van Triboar",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 74,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de wandelpijl",
+          "en": "walking arrow"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_river_trail",
+      "intro": "Wielen hebben de natte rand platgedrukt. Het grind voor voetgangers is op het hogere deel nog zichtbaar.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "fd_tr_stop",
+        "oost": "walk_river_bank"
+      },
+      "walk_minutes": {
+        "west": 40,
+        "oost": 1486
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_river_bank",
+      "name": "De oeverbocht met de lage afrastering",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 75,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de oeverplaat",
+          "en": "riverside sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_river_bank",
+      "intro": "Aan de overkant zie je een strook licht op het water. Het smalle hek volgt de bocht zonder openingen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_river_trail",
+        "oost": "walk_river_wood"
+      },
+      "walk_minutes": {
+        "west": 1486,
+        "oost": 1486
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_river_wood",
+      "name": "Het droge paadje tussen de wilgen",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 76,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de takkenmelding",
+          "en": "branch notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_river_wood",
+      "intro": "Een tak boven het pad werd afgezaagd op schouderhoogte. De ruimte ernaast is net breed genoeg om elkaar te passeren. Aan de kant van Yartar is er net vóór de wilgen een plek om opzij te stappen.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_river_bank",
+        "oost": "walk_river_yt"
+      },
+      "walk_minutes": {
+        "west": 1486,
+        "oost": 1488
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_river_yt",
+      "name": "De verharde voetweg bij de buitenkade",
+      "area": 48,
+      "district": "walk_inland",
+      "pos": 77,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het haltebord",
+          "en": "stop sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_river_yt",
+      "intro": "Een rand van kiezels houdt op bij de eerste stenen van de voetweg. Je hoort het werk aan de kade.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "west": "walk_river_wood",
+        "oost": "fd_yt_stop"
+      },
+      "walk_minutes": {
+        "west": 1488,
+        "oost": 60
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

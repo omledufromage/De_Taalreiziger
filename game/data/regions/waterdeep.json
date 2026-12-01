@@ -1,0 +1,4192 @@
+{
+  "area": {
+    "id": 34,
+    "name": "Waterdeep",
+    "level": "A1",
+    "theme": "Handel en reizen",
+    "grammar": "vragen, vergelijken, prijzen",
+    "districts": [
+      "fd_waterdeep",
+      "fd_wd_knowledge"
+    ],
+    "rooms": [
+      "fd_wd_gate",
+      "fd_wd_market",
+      "fd_wd_guild",
+      "fd_wd_quay",
+      "fd_wd_stop",
+      "fd_wd_knowledge_court",
+      "fd_wd_language_hall",
+      "fd_wd_modern_studio",
+      "fd_wd_museum",
+      "fd_wd_memorial_gallery",
+      "fd_wd_library",
+      "fd_wd_fiction_gallery",
+      "fd_wd_study",
+      "fd_wd_ext00",
+      "fd_wd_ext01",
+      "fd_wd_ext02",
+      "fd_wd_ext03",
+      "fd_wd_ext04",
+      "fd_wd_ext05",
+      "fd_wd_ext06",
+      "fd_wd_ext07",
+      "fd_wd_ext08",
+      "fd_wd_ext09",
+      "fd_wd_civic_court",
+      "fd_wd_civic_entry",
+      "fd_wd_civic_loading",
+      "fd_wd_watch_desk",
+      "fd_wd_receiving_office",
+      "fd_wd_dock_lost_property",
+      "fd_wd_dock_cupboard",
+      "fd_wd_dock_alley",
+      "fd_wd_dock_landing",
+      "fd_wd_dock_noticeboard",
+      "fd_wd_dock_back_steps",
+      "fd_wd_dock_wash_bench",
+      "fd_wd_cart_desk",
+      "fd_wd_cart_foreman",
+      "fd_wd_cart_offers",
+      "fd_wd_cart_queue",
+      "fd_wd_cart_alley",
+      "fd_wd_cart_return",
+      "crate_wd_desk",
+      "crate_wd_archive",
+      "crate_wd_labels",
+      "everyday_wd_info",
+      "everyday_wd_map",
+      "everyday_be_desk",
+      "everyday_be_agenda",
+      "witness_wd_desk",
+      "witness_wd_lodge",
+      "witness_wd_post",
+      "housing_report",
+      "housing_report_source",
+      "housing_book",
+      "housing_book_source",
+      "housing_change",
+      "housing_change_source",
+      "housing_access",
+      "housing_access_source",
+      "housing_finish",
+      "housing_finish_source",
+      "routebook_wd_counter",
+      "routebook_wd_shelf",
+      "routebook_wd_dispatch",
+      "routebook_wd_field",
+      "routebook_wd_map",
+      "wd_paper_dock",
+      "wd_paper_inspection",
+      "wd_paper_market",
+      "wd_paper_board",
+      "loan_wd_pack",
+      "loan_wd_procedure",
+      "loan_wd_carrier_bay",
+      "loan_wd_proofs",
+      "be_receipt_intake",
+      "be_receipt_directory",
+      "be_receipt_channel",
+      "be_receipt_guide",
+      "be_receipt_reply",
+      "be_receipt_status",
+      "be_receipt_notes",
+      "be_receipt_exit",
+      "fd_wd_hire_stable",
+      "fd_wd_hire_offers",
+      "fd_wd_hire_tack",
+      "wd_wait_study_intake",
+      "wd_wait_study_times",
+      "wd_wait_study_calculate",
+      "wd_wait_study_rules",
+      "wd_wait_study_verify",
+      "wd_wait_study_control",
+      "wd_wait_study_report",
+      "wd_wait_study_brief",
+      "wd_wait_study_public",
+      "wd_wait_study_annotations",
+      "fd_wd_school_desk",
+      "fd_wd_school_notice",
+      "fd_wd_catalogue",
+      "fd_wd_reading_nook",
+      "fd_case_wd_inn",
+      "fd_case_wd_watch",
+      "fd_case_wd_start",
+      "be_academy_cover_desk",
+      "be_academy_cover_planning",
+      "ordinary_waterdeep_shared_bench"
+    ],
+    "hub": "fd_wd_gate"
+  },
+  "districts": [
+    {
+      "id": "fd_waterdeep",
+      "area": 34,
+      "name": "Het handelsgebied",
+      "level": "A1",
+      "grammar": "vragen en prijzen",
+      "rooms": [
+        "fd_wd_gate",
+        "fd_wd_market",
+        "fd_wd_guild",
+        "fd_wd_quay",
+        "fd_wd_stop",
+        "fd_wd_ext00",
+        "fd_wd_ext01",
+        "fd_wd_ext02",
+        "fd_wd_ext03",
+        "fd_wd_ext04",
+        "fd_wd_ext05",
+        "fd_wd_ext06",
+        "fd_wd_ext07",
+        "fd_wd_ext08",
+        "fd_wd_ext09",
+        "fd_wd_civic_court",
+        "fd_wd_civic_entry",
+        "fd_wd_civic_loading",
+        "fd_wd_watch_desk",
+        "fd_wd_receiving_office",
+        "fd_wd_dock_lost_property",
+        "fd_wd_dock_cupboard",
+        "fd_wd_dock_alley",
+        "fd_wd_dock_landing",
+        "fd_wd_dock_noticeboard",
+        "fd_wd_dock_back_steps",
+        "fd_wd_dock_wash_bench",
+        "fd_wd_cart_desk",
+        "fd_wd_cart_foreman",
+        "fd_wd_cart_offers",
+        "fd_wd_cart_queue",
+        "fd_wd_cart_alley",
+        "fd_wd_cart_return",
+        "crate_wd_desk",
+        "crate_wd_archive",
+        "crate_wd_labels",
+        "everyday_wd_info",
+        "everyday_wd_map",
+        "witness_wd_desk",
+        "witness_wd_lodge",
+        "witness_wd_post",
+        "routebook_wd_counter",
+        "routebook_wd_shelf",
+        "routebook_wd_dispatch",
+        "routebook_wd_field",
+        "routebook_wd_map",
+        "wd_paper_dock",
+        "wd_paper_inspection",
+        "wd_paper_market",
+        "wd_paper_board",
+        "loan_wd_pack",
+        "loan_wd_procedure",
+        "loan_wd_carrier_bay",
+        "loan_wd_proofs",
+        "fd_wd_hire_stable",
+        "fd_wd_hire_offers",
+        "fd_wd_hire_tack",
+        "fd_case_wd_inn",
+        "fd_case_wd_watch",
+        "fd_case_wd_start",
+        "ordinary_waterdeep_shared_bench"
+      ],
+      "hub": "fd_wd_gate"
+    },
+    {
+      "id": "fd_wd_knowledge",
+      "area": 34,
+      "name": "De Kenniswijk",
+      "level": "A2",
+      "grammar": "vraagzinnen en informatie begrijpen",
+      "rooms": [
+        "fd_wd_knowledge_court",
+        "fd_wd_language_hall",
+        "fd_wd_modern_studio",
+        "fd_wd_museum",
+        "fd_wd_memorial_gallery",
+        "fd_wd_library",
+        "fd_wd_fiction_gallery",
+        "fd_wd_study",
+        "everyday_be_desk",
+        "everyday_be_agenda",
+        "housing_report",
+        "housing_report_source",
+        "housing_book",
+        "housing_book_source",
+        "housing_change",
+        "housing_change_source",
+        "housing_access",
+        "housing_access_source",
+        "housing_finish",
+        "housing_finish_source",
+        "be_receipt_intake",
+        "be_receipt_directory",
+        "be_receipt_channel",
+        "be_receipt_guide",
+        "be_receipt_reply",
+        "be_receipt_status",
+        "be_receipt_notes",
+        "be_receipt_exit",
+        "wd_wait_study_intake",
+        "wd_wait_study_times",
+        "wd_wait_study_calculate",
+        "wd_wait_study_rules",
+        "wd_wait_study_verify",
+        "wd_wait_study_control",
+        "wd_wait_study_report",
+        "wd_wait_study_brief",
+        "wd_wait_study_public",
+        "wd_wait_study_annotations",
+        "fd_wd_school_desk",
+        "fd_wd_school_notice",
+        "fd_wd_catalogue",
+        "fd_wd_reading_nook",
+        "be_academy_cover_desk",
+        "be_academy_cover_planning"
+      ],
+      "hub": "fd_wd_knowledge_court"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_wd_gate",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 0,
+      "name": "De stadspoort",
+      "level": "A1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_wd_gate",
+      "npc": "Bewaker Joren",
+      "intro": "Bij de stadspoort staan reizigers te wachten. Een wegwijzer wijst naar de markt en de haven. De wachters groeten de bezoekers.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "west": "r0_0_0",
+        "oost": "fd_wd_market",
+        "noord": "fd_wd_stop",
+        "zuid": "fd_wd_knowledge_court"
+      },
+      "quests": [],
+      "dialogue": "Welkom in Waterdeep. De markt ligt naar het oosten. Zoek je een winkel of de karavaanhalte?",
+      "feature": null,
+      "npc_description": "Joren is een lange man met een bruine jas en stevige laarzen. Hij houdt zijn hand op de poortlijst en controleert rustig wie de stad binnenkomt.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Joren",
+      "npc_register": "je",
+      "npc_manner": "formeel"
+    },
+    {
+      "id": "fd_wd_market",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 0,
+      "name": "De markt",
+      "level": "A1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_wd_market",
+      "npc": "Koopvrouw Linde",
+      "intro": "Op de markt verkoopt een koopvrouw brood, appels, drinkwater en rugzakken. Op een bord staan de prijzen. Je kunt hier kopen en verkopen.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_gate",
+        "oost": "fd_wd_guild"
+      },
+      "quests": [],
+      "dialogue": "Goedendag! De prijzen staan op het bord. Vraag gerust wat iets kost.",
+      "feature": null,
+      "npc_description": "Linde heeft donker krullend haar en draagt een groen schort over een lichte blouse. Ze rangschikt appels in een houten kist en telt het wisselgeld nauwkeurig.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Linde",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_wd_guild",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 0,
+      "name": "De werkpost",
+      "level": "A2",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_wd_guild",
+      "npc": "Koerier Bas",
+      "intro": "Een medewerker zoekt hulp bij eenvoudige opdrachten. Hij geeft duidelijke instructies en betaalt zodra je de informatie juist hebt begrepen.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_market",
+        "zuid": "fd_wd_quay"
+      },
+      "quests": [],
+      "dialogue": "Wil je een opdracht uitvoeren? Lees eerst goed wat de klant vraagt. Voor de wijkbalie heb ik twee zendingen. Ik leg je uit hoe je de juiste bezorgwijze kiest.",
+      "feature": null,
+      "npc_description": "Bas draagt een versleten blauwe mantel en een tas met papieren. Hij bekijkt de bestellingen, schrijft de adressen op en vraagt reizigers om hulp.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Bas",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_wd_quay",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 0,
+      "name": "De oude kade",
+      "level": "A2",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_wd_quay",
+      "npc": "Schipper Mara",
+      "intro": "Langs het water liggen schepen en kleine boten. Tussen de stenen van de kade zie je een oude munt glinsteren.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "noord": "fd_wd_guild",
+        "west": "fd_wd_stop",
+        "onderzoek verdwijning": "fd_case_wd_start",
+        "zuid": "fd_wd_ext00"
+      },
+      "quests": [],
+      "dialogue": "De boten blijven vandaag aan de kade. Voor Neverwinter kun je bij de karavaanhalte informeren.",
+      "feature": null,
+      "npc_description": "Mara heeft kort grijs haar en draagt een dikke wollen trui. Ze controleert de touwen van een kleine boot en kijkt geregeld naar de wind boven het water.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Mara",
+      "npc_register": "je",
+      "npc_manner": "nors"
+    },
+    {
+      "id": "fd_wd_stop",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 0,
+      "name": "De karavaanhalte",
+      "level": "A2",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_fd_wd_stop",
+      "npc": "Handelaarster Ilse",
+      "intro": "Bij de halte vergelijkt een koopvrouw twee karavanen. De gewone karavaan is goedkoper, maar doet er langer over. Vraag naar de opdracht of lees de routes.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_wd_gate",
+        "oost": "fd_wd_quay",
+        "hoge weg naar leilon": "walk_hoge_wd_fence",
+        "handelsweg naar daggerford": "walk_trade_vijver",
+        "lange weg naar amphail": "walk_am_haag",
+        "west": "fd_wd_hire_stable"
+      },
+      "quests": [],
+      "dialogue": "Mijn pakket moet binnen drie dagen aankomen. Kun jij de twee aanbiedingen vergelijken?",
+      "feature": null,
+      "npc_description": "Ilse is een vrouw van middelbare leeftijd met een rode omslagdoek. Ze houdt een stapel offertes vast en vergelijkt de vertrekuren met het bezorgadres.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Ilse",
+      "npc_register": "je",
+      "npc_manner": "druk",
+      "walk_minutes": {
+        "hoge weg naar leilon": 30,
+        "handelsweg naar daggerford": 40,
+        "lange weg naar amphail": 40
+      }
+    },
+    {
+      "id": "fd_wd_knowledge_court",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 0,
+      "name": "Het Kennisplein",
+      "level": "A1",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_knowledge_court",
+      "npc": "Wegwijzer Nora",
+      "intro": "Achter de stadspoort ligt een rustig plein. Drie gebouwen staan rond een ronde waterput: het Huis van de Taal, het Museum van Herinneringen en de Verhalenbibliotheek. Op elk gebouw hangt een duidelijk bord.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_gate",
+        "zuid": "fd_wd_language_hall",
+        "west": "fd_wd_museum",
+        "oost": "fd_wd_library"
+      },
+      "quests": [],
+      "dialogue": "Zoek je een moderne oefensituatie, een historische tentoonstelling of een verhaal? Lees eerst de borden en kies dan het juiste gebouw.",
+      "npc_description": "Nora draagt een groene mantel en stevige laarzen. Met een krijtje schrijft ze namen van gebouwen op een bord. Ze kijkt geregeld of bezoekers de weg begrijpen.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Nora",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_wd_language_hall",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 1,
+      "name": "Het Huis van de Taal",
+      "level": "A1",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_language_hall",
+      "npc": "Taalcoach Lien",
+      "intro": "In de hal staan tafels met folders en eenvoudige plattegronden. Achter twee deuren worden situaties uit het dagelijks leven geoefend. Hier stap je een leerruimte binnen, niet een andere straat in Faerûn.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_knowledge_court",
+        "zuid": "fd_wd_modern_studio",
+        "oost": "fd_wd_study",
+        "leerwereld 14": "r13_0_0",
+        "leerwereld 15": "r14_0_0",
+        "leerwereld 16": "r15_0_0",
+        "leerwereld 17": "r16_0_0",
+        "leerwereld 18": "r17_0_0",
+        "leerwereld 19": "r18_0_0",
+        "leerwereld 20": "r19_0_0",
+        "leerwereld 22": "r21_0_0",
+        "leerwereld 23": "r22_0_0"
+      },
+      "quests": [],
+      "dialogue": "Je kunt hier alledaags Nederlands oefenen. De deuren leiden naar leersituaties; ze stellen geen echte reis in Faerûn voor. Wil je een pakje leren afhalen? Lees het oefenbericht in de folderkast.",
+      "npc_description": "Lien heeft kort bruin haar en draagt een lichte trui. Ze ordent kaartjes met veelgebruikte zinnen en luistert aandachtig naar vragen van bezoekers."
+    },
+    {
+      "id": "fd_wd_modern_studio",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2,
+      "name": "De Belgische oefenstudio",
+      "level": "A2",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_modern_studio",
+      "npc": "Begeleider Sam",
+      "intro": "In deze studio zie je een schoolbalie, een dokterswachtkamer en een loket van de gemeente. De ruimtes zijn oefenomgevingen voor hedendaags Belgisch Nederlands. De borden vermelden welke onderwerpen je achter elke deur vindt.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_language_hall",
+        "leerwereld 2": "r1_0_0",
+        "leerwereld 3": "r2_0_0",
+        "leerwereld 4": "r3_0_0",
+        "leerwereld 5": "r4_0_0",
+        "leerwereld 6": "r5_0_0",
+        "leerwereld 7": "r6_0_0",
+        "leerwereld 8": "r7_0_0",
+        "leerwereld 9": "r8_0_0",
+        "leerwereld 11": "r10_0_0",
+        "leerwereld 12": "r11_0_0",
+        "leerwereld 13": "r12_0_0",
+        "zuid": "fd_wd_school_desk",
+        "oost": "everyday_be_desk",
+        "west": "housing_report"
+      },
+      "quests": [],
+      "dialogue": "Een afspraak maken, een brief begrijpen of een vraag stellen: wat wil je vandaag oefenen? De doorgangen brengen je naar bestaande leerruimtes. Op het informatiebord staan de uren van het oefenloket voor pakjes.",
+      "npc_description": "Sam heeft een bril en een blauwe trui. Hij legt een reeks afsprakenkaarten op volgorde en wijst bezoekers op de openingstijden van de oefenloketten.",
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "fd_wd_museum",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 3,
+      "name": "Het Museum van Herinneringen",
+      "level": "A2",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_museum",
+      "npc": "Conservator Ada",
+      "intro": "De brede museumhal ruikt naar hout en papier. De tentoonstellingen behandelen geschiedenis aan de hand van brieven, kaarten en getuigenissen. De gebeurtenissen zijn hier leermateriaal; het museum is geen tijdmachine. Naast de ingang hangt een bezoekbord.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_wd_knowledge_court",
+        "zuid": "fd_wd_memorial_gallery"
+      },
+      "quests": [],
+      "dialogue": "Lees eerst de herkomst en de datum van een document. Een verhaal uit de Eerste Wereldoorlog is niet hetzelfde als een verslag uit de Tweede Wereldoorlog.",
+      "npc_description": "Ada heeft grijs haar dat ze achter haar oren steekt. Ze draagt een donker vest en witte handschoenen wanneer ze documenten verplaatst.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Ada",
+      "npc_register": "je",
+      "npc_manner": "formeel"
+    },
+    {
+      "id": "fd_wd_memorial_gallery",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 4,
+      "name": "De Zaal van Getuigenissen",
+      "level": "B1",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_memorial_gallery",
+      "npc": "Archivaris Ivo",
+      "intro": "Naast drie vitrines staan zitbanken. In een vitrine liggen kopieën van brieven uit de jaren 1914–1918; verderop worden documenten uit 1939–1945 getoond. Bij elk fragment staat de periode, de plaats en de bron vermeld.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_museum",
+        "leerwereld 25": "r24_0_0",
+        "leerwereld 29": "r28_0_0",
+        "leerwereld 30": "r29_0_0"
+      },
+      "quests": [],
+      "dialogue": "Vergelijk wat een getuige zelf zag met wat iemand later over die gebeurtenis schreef. Noteer de datum en controleer de bron. Ik hield voor het atelier een telling bij. Je kunt met mij over de telling praten.",
+      "npc_description": "Ivo draagt een donkergrijze jas met ruime zakken. Hij neemt aantekeningen met een vulpen en spreekt langzaam wanneer hij gebeurtenissen op een tijdlijn uitlegt.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Ivo",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_wd_library",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 5,
+      "name": "De Verhalenbibliotheek",
+      "level": "A2",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_library",
+      "npc": "Bibliothecaris Noor",
+      "intro": "Hoge boekenkasten omringen een leestafel. Sommige boeken openen een verbeeldingswereld; andere bevatten gewone verhalen. Een boekdeur is een leeservaring, geen haven of weg naar een echte stad. Bij het uitleenregister is een bord voor leesadvies.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_knowledge_court",
+        "zuid": "fd_wd_fiction_gallery",
+        "leerwereld 24": "r23_0_0"
+      },
+      "quests": [],
+      "dialogue": "Wil je een verhaal lezen of naar een fictieve wereld gaan? Kies een boek en kijk welke taalvaardigheid erbij hoort.",
+      "npc_description": "Noor heeft een lange vlecht en draagt een donker vest. Ze plaatst dunne leeswijzers tussen boeken en schrijft titels in een uitleenregister."
+    },
+    {
+      "id": "fd_wd_fiction_gallery",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 6,
+      "name": "De Zaal van Verbeelde Werelden",
+      "level": "B1",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_fiction_gallery",
+      "npc": "Verteller Mira",
+      "intro": "De zaal bevat vier leesnissen. Een sterrenkaart, een getekende toverschool, een neonverlichte stadsfoto en een kaart uit een oud fantasyverhaal zijn duidelijk gemarkeerd als fictie. Bij elke nis staat een korte leesopdracht.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_library",
+        "leerwereld 26": "r25_0_0",
+        "leerwereld 27": "r26_0_0",
+        "leerwereld 28": "r27_0_0",
+        "leerwereld 33": "r32_0_0",
+        "oost": "fd_wd_catalogue"
+      },
+      "quests": [],
+      "dialogue": "De verhalen spelen zich niet allemaal in Faerûn af. Gebruik de leesnissen om beschrijvingen, aanwijzingen en dialogen te oefenen.",
+      "npc_description": "Mira heeft sproeten en een rode sjaal. Ze maakt schetsen van personages en laat de bezoekers eerst de inhoudsopgave lezen."
+    },
+    {
+      "id": "fd_wd_study",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 7,
+      "name": "Het Onderzoeksatelier",
+      "level": "B1",
+      "theme": "kennis, geschiedenis en hedendaagse taal",
+      "grammar": "informatie zoeken en gerichte vragen stellen",
+      "words": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de klant",
+          "en": "customer"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "object_fd_wd_study",
+      "npc": "Onderzoeker Esra",
+      "intro": "Op werktafels liggen grafieken, rekenvoorbeelden en boeken over natuurwetenschappen. De onderzoekers vergelijken gegevens en bespreken hoe je conclusies zorgvuldig formuleert. De meetlijst met de wachttijden van het infoloket hangt bij het verslagrek.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_language_hall",
+        "leerwereld 10": "r9_0_0",
+        "leerwereld 21": "r20_0_0",
+        "leerwereld 31": "r30_0_0",
+        "leerwereld 32": "r31_0_0",
+        "noord": "wd_wait_study_intake",
+        "zuid": "wd_wait_study_public"
+      },
+      "quests": [],
+      "dialogue": "Wat is de vraag, welke gegevens heb je en wat kun je daaruit afleiden? Een goede uitleg vermeldt ook wat je nog niet weet. Wil je een bijschrift schrijven? Onderzoek de grafiek en vraag naar de telmethode.",
+      "npc_description": "Esra draagt een donkere broek en een linnen overhemd. Ze houdt een potlood achter haar oor en controleert telkens de labels van haar grafieken.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Esra",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk"
+    },
+    {
+      "id": "fd_wd_school_desk",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2192,
+      "name": "De schoolbalie",
+      "level": "A2",
+      "theme": "hedendaagse communicatie",
+      "grammar": "informatie uit instructies toepassen",
+      "words": [
+        {
+          "nl": "het secretariaat",
+          "en": "school office"
+        },
+        {
+          "nl": "de afwezigheid",
+          "en": "absence"
+        },
+        {
+          "nl": "het formulier",
+          "en": "form"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "object_fd_wd_school_desk",
+      "npc": "Secretaris Elias",
+      "intro": "Achter het loket staan formulieren voor afwezigheden. Een medewerker controleert of alle noodzakelijke gegevens zijn doorgegeven. De oefensituatie stelt een hedendaagse Belgische school voor; ze speelt zich niet af in het middeleeuwse Waterdeep.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_modern_studio",
+        "oost": "fd_wd_school_notice",
+        "west": "be_academy_cover_desk"
+      },
+      "quests": [],
+      "dialogue": "Een ziek kind meld je tijdig af. Lees eerst het bericht in de naastgelegen oefenruimte; daarna help ik je met het formulier.",
+      "npc_description": "Elias draagt een grijs hemd en een naambadge. Hij houdt een register open en kijkt na of de naam en de klas op iedere melding staan.",
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "fd_wd_school_notice",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2193,
+      "name": "Het schoolbericht",
+      "level": "B1",
+      "theme": "hedendaagse communicatie",
+      "grammar": "informatie uit instructies toepassen",
+      "words": [
+        {
+          "nl": "het schoolbericht",
+          "en": "school notice"
+        },
+        {
+          "nl": "het doktersattest",
+          "en": "medical certificate"
+        },
+        {
+          "nl": "de directie",
+          "en": "school management"
+        }
+      ],
+      "verb": {
+        "base": "verwittigen",
+        "present": "verwittig",
+        "past": "verwittigde",
+        "participle": "verwittigd"
+      },
+      "item": "object_fd_wd_school_notice",
+      "npc": "Leerkracht Ines",
+      "intro": "Op een prikbord hangt een duidelijk schoolbericht. Ernaast ligt een oefenkaart over Mila, een leerling uit klas 2B. De opdracht vraagt je de procedure te begrijpen, niet een los grammaticaantwoord te raden.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_school_desk",
+        "oost": "be_receipt_exit"
+      },
+      "quests": [],
+      "dialogue": "Wanneer meld je een afwezigheid, en wie moet je verwittigen? Lees de volledige instructie vóór je beslist.",
+      "npc_description": "Ines draagt een gestreepte trui en houdt een map met schoolberichten vast. Ze wijst de woorden vóór en meer dan aan zonder het antwoord te geven.",
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "fd_wd_catalogue",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2194,
+      "name": "De boekencatalogus",
+      "level": "A2",
+      "theme": "literair lezen en informatie vergelijken",
+      "grammar": "voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de catalogus",
+          "en": "catalogue"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "de uitleenvoorwaarde",
+          "en": "borrowing condition"
+        }
+      ],
+      "verb": {
+        "base": "lenen",
+        "present": "leen",
+        "past": "leende",
+        "participle": "geleend"
+      },
+      "item": "object_fd_wd_catalogue",
+      "npc": "Catalogusmedewerker Ravi",
+      "intro": "Op de tafel liggen drie cataloguskaarten. Het aantal bladzijden, de moeilijkheidsgraad en de uitleenvoorwaarden verschillen. De vraag van een lezer hangt naast de kaarten.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_wd_reading_nook",
+        "west": "fd_wd_fiction_gallery"
+      },
+      "quests": [],
+      "dialogue": "Je hoeft niet het mooiste boek te kiezen, maar het boek dat aan de vraag van de lezer voldoet. Lees alle voorwaarden.",
+      "npc_description": "Ravi heeft kort krullend haar en draagt een lichtbruin vest. Hij ordent cataloguskaarten op onderwerp en controleert welke boeken uitgeleend zijn."
+    },
+    {
+      "id": "fd_wd_reading_nook",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2195,
+      "name": "De stille leeshoek",
+      "level": "A2",
+      "theme": "literair lezen en informatie vergelijken",
+      "grammar": "voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de leeshoek",
+          "en": "reading corner"
+        },
+        {
+          "nl": "de leeswijzer",
+          "en": "bookmark or reading guide"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "object_fd_wd_reading_nook",
+      "npc": "Leesbegeleider Lotte",
+      "intro": "Naast het raam staat een ronde tafel met leenvoorwaarden in grote letters. Er liggen eenvoudige boeken klaar om in te kijken. Wie een boek wil lenen, gaat terug naar de bibliothecaris.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_catalogue"
+      },
+      "quests": [],
+      "dialogue": "Je mag hier rustig lezen. Als je een boek mee wilt nemen, kijk dan eerst naar de uitleenvoorwaarden in de catalogus.",
+      "npc_description": "Lotte draagt een donkergroene sjaal en heeft een notitieboek in haar hand. Ze legt leeswijzers klaar voor bezoekers die moeilijke woorden willen onthouden."
+    },
+    {
+      "id": "fd_case_wd_inn",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2208,
+      "name": "De herberg aan de kade",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_wd_inn",
+      "npc": "Herbergier Roos",
+      "intro": "In de herberg hangt de geur van vers brood. Het gastenregister ligt open naast een kop thee.",
+      "focus": [],
+      "exits": {
+        "terug naar het bureau voor vermiste reizigers": "fd_case_wd_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "feature": null,
+      "npc_description": "Roos draagt een geruite sjaal en heeft een potlood achter haar oor. Ze legt haar gastenboek open op de balie."
+    },
+    {
+      "id": "fd_case_wd_watch",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2209,
+      "name": "De oude uitkijktoren",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_wd_watch",
+      "npc": "Wachter Ilse",
+      "intro": "Vanaf de toren zie je schepen langs de kade. Een wachtverslag ligt op een houten lessenaar.",
+      "focus": [],
+      "exits": {
+        "terug naar het bureau voor vermiste reizigers": "fd_case_wd_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "feature": null,
+      "npc_description": "Ilse heeft een regenjas en een korte vlecht. Ze houdt bij wie de toren betreedt en verlaat."
+    },
+    {
+      "id": "fd_case_wd_start",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2216,
+      "name": "Het bureau voor vermiste reizigers",
+      "level": "B1",
+      "theme": "Handel en reizen",
+      "grammar": "vragen en vergelijken",
+      "words": [],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "fixture_fd_case_wd_start",
+      "npc": "Havenmeester Nola",
+      "intro": "Aan een houten bureau worden meldingen van vermiste reizigers gecontroleerd. Nola wil eerst nagaan wat getuigen daadwerkelijk hebben gezien. Naast het dossier ligt een vak voor het vervolgbericht.",
+      "focus": [],
+      "exits": {
+        "spoor verdwijning 1": "fd_case_wd_inn",
+        "spoor verdwijning 2": "fd_case_wd_watch",
+        "terug naar de oude kade": "fd_wd_quay"
+      },
+      "quests": [],
+      "dialogue": "Vertel wat je uit de bronnen kunt afleiden. Controleer alle gegevens vóór je een conclusie trekt.",
+      "feature": null,
+      "npc_description": "Nola heeft een lichte jas en een versleten notitieboek. Ze registreert meldingen en stelt vragen zonder direct conclusies te trekken."
+    },
+    {
+      "id": "fd_wd_ext00",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 200,
+      "name": "De kade van het Dokkwartier",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext00",
+      "npc": "",
+      "intro": "Papieren vrachtlabels hangen aan een touw boven de kade. Bij de aanlegsteiger legt een matroos een loopplank klaar voor de kustboot naar Neverwinter. Aan een paal hangen twee lijnen om een boot vast te maken.",
+      "focus": [
+        {
+          "nl": "het aankomstformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_wd_quay",
+        "oost": "fd_wd_ext01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null
+    },
+    {
+      "id": "fd_wd_ext01",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 201,
+      "name": "Het kantoor voor zeetransport",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext01",
+      "npc": "Loketbediende Nele",
+      "intro": "Naast het loket hangt een lijst met tarieven. Op de vensterbank ligt een verzegeld bericht voor de herstelploeg in Neverwinter. Naast de tarievenlijst ligt ook de ontvangstbon van de papierlevering. Nele bewaart het kadeformulier in een apart vak.",
+      "focus": [
+        {
+          "nl": "de havenkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext00",
+        "oost": "fd_wd_ext02",
+        "zuid": "fd_wd_cart_desk",
+        "noord": "wd_paper_dock"
+      },
+      "quests": [],
+      "dialogue": "Kun je een bericht bezorgen? De herstelploeg in Neverwinter wacht erop. Kijk eerst welke afvaart past.",
+      "feature": null,
+      "npc_description": "Nele heeft haar mouwen opgestroopt. Ze vergelijkt de prijs op een vrachtbrief met het tarief aan de muur."
+    },
+    {
+      "id": "fd_wd_ext02",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 202,
+      "name": "De straat van de touwslagers",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext02",
+      "npc": "",
+      "intro": "In de smalle straat hangt touw te drogen tussen de huizen. Een werkplaats geeft op een bord aan welke lengte en dikte voor een bestelling nodig zijn.",
+      "focus": [
+        {
+          "nl": "het bestelbord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext01",
+        "oost": "fd_wd_ext03"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_ext03",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 203,
+      "name": "Het kleine havenziekenhuis",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext03",
+      "npc": "",
+      "intro": "Bij de ingang staan mensen te wachten om een lichte verwonding te laten verzorgen. Een bericht legt uit wanneer onmiddellijke hulp nodig is.",
+      "focus": [
+        {
+          "nl": "het informatieblad",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext02",
+        "oost": "fd_wd_ext04",
+        "zuid": "fd_wd_cart_return"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_ext04",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 204,
+      "name": "De binnenplaats van de pakhuizen",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext04",
+      "npc": "",
+      "intro": "Achter de pakhuizen wordt een beschadigde kist apart gezet. Een voorman schrijft op welk nummer de leverancier moet vermelden bij een klacht. Een brief van het schippersgilde gaat van hand tot hand.",
+      "focus": [
+        {
+          "nl": "het schadeformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext03",
+        "oost": "fd_wd_ext05",
+        "zuid": "fd_wd_dock_lost_property",
+        "noord": "crate_wd_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_ext05",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 205,
+      "name": "De openbare informatiebalie",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de openingstijden",
+          "en": "opening hours"
+        },
+        {
+          "nl": "de doorgang",
+          "en": "passage"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext05",
+      "npc": "Loketmedewerker Lotte",
+      "intro": "Lotte draait het bord met de openingstijden naar de straat. Op de balie liggen kaarten voor bezoekers die van de haven naar de handelswijk willen. Aan het uiteinde van de balie liggen het openbare kaderegister en een notitie van Jalester Silvermane.",
+      "focus": [
+        {
+          "nl": "de openingstijden",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext04",
+        "oost": "fd_wd_ext06",
+        "zuid": "loan_wd_pack"
+      },
+      "quests": [],
+      "dialogue": "Zoek je de handelswijk? Ga hier naar het oosten. Je komt langs het plein en de school. Na de school zie je de doorgang naar de handelswijk. Als je een zending bij je hebt, praat dan met mij over de bezorging.",
+      "feature": null,
+      "npc_description": "Lotte is een mens uit de havenbuurt. Op haar vest zit een gele speld. Met haar duim houdt ze het stadskaartje open op de hoek van de handelswijk. Vroeger werkte ze soms op de kustboot.",
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "fd_wd_ext06",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 206,
+      "name": "Het plein van de ambachtslieden",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext06",
+      "npc": "",
+      "intro": "Tussen de werkplaatsen staan voorbeelden van verschillende materialen. Een verkoper beschrijft waarom het ene materiaal steviger is maar meer onderhoud vraagt.",
+      "focus": [
+        {
+          "nl": "de materiaalkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext05",
+        "oost": "fd_wd_ext07",
+        "noord": "everyday_wd_info"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_ext07",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 207,
+      "name": "De school van de handelaars",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "per stuk",
+          "en": "each"
+        },
+        {
+          "nl": "het totaal",
+          "en": "total"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext07",
+      "npc": "Docent Imre",
+      "intro": "Op de tafel bij het raam ligt een voorbeeldrekening. Imre heeft met rood potlood een streep gezet onder het aantal stuks en met blauw onder de prijs per stuk.",
+      "focus": [
+        {
+          "nl": "de voorbeeldrekening",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext06",
+        "oost": "fd_wd_ext08",
+        "noord": "routebook_wd_counter"
+      },
+      "quests": [],
+      "dialogue": "Op deze rekening staan drie stukken zeep voor zes koperstukken per stuk. Controleer eerst het aantal. Vermenigvuldig dat dan met de prijs per stuk. Het totaal is achttien koperstukken.",
+      "feature": null,
+      "npc_description": "Op Imres vingers zit rood en blauw potlood. Hij tikt op de kolom voor de prijs per stuk en wacht tot je dezelfde regel hebt gevonden."
+    },
+    {
+      "id": "fd_wd_ext08",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 208,
+      "name": "De doorgang naar de handelswijk",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext08",
+      "npc": "",
+      "intro": "Een richtingbord wijst naar de markt en naar het havengebied. Wie een levering verwacht, moet de juiste ingang op het formulier vermelden.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext07",
+        "oost": "fd_wd_ext09",
+        "noord": "fd_wd_civic_court",
+        "zuid": "fd_wd_dock_noticeboard"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_ext09",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 209,
+      "name": "De rustige koerierstuin",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_wd_ext09",
+      "npc": "",
+      "intro": "Tussen lage bomen lezen koeriers hun nieuwe berichten door. Een bord vraagt iedereen geen namen of adressen van anderen hardop te herhalen.",
+      "focus": [
+        {
+          "nl": "het privacybericht",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_wd_ext08",
+        "oost": "witness_wd_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_civic_court",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 220,
+      "name": "De binnenplaats van de rijhuizen",
+      "level": "B1",
+      "theme": "Buurtleven en leveringen in Waterdeep",
+      "grammar": "tijdvakken en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de binnenplaats",
+          "en": "courtyard"
+        },
+        {
+          "nl": "het werkrooster",
+          "en": "work schedule"
+        }
+      ],
+      "verb": {
+        "base": "lossen",
+        "present": "los",
+        "past": "loste",
+        "participle": "gelost"
+      },
+      "item": "item_fd_wd_civic_court",
+      "npc": "Buurtbeheerder Oskar",
+      "intro": "Een goot loopt langs de klinkers naar het magazijn. Naast de deur hangt een buurtbord. Oskar heeft ruimte vrijgelaten voor het volgende werkrooster. Bij de doorgang naar de afhaalpoort hangt een apart marktbericht.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_wd_ext08",
+        "oost": "fd_wd_civic_entry",
+        "noord": "fd_wd_civic_loading",
+        "west": "wd_paper_board"
+      },
+      "quests": [],
+      "dialogue": "Ik zoek iemand die het werkrooster met de bewonersbrief wil vergelijken. Vraag naar de buurtopdracht.",
+      "feature": null,
+      "npc_description": "Oskar heeft een potlood tussen zijn vingers en een vlek van bordkrijt op zijn mouw. Hij strijkt het papier glad voor hij iets opschrijft."
+    },
+    {
+      "id": "fd_wd_civic_entry",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 221,
+      "name": "De ingang van de rijhuizen",
+      "level": "A2",
+      "theme": "Buurtleven en leveringen in Waterdeep",
+      "grammar": "tijdvakken en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de drempel",
+          "en": "threshold"
+        },
+        {
+          "nl": "de doorgang",
+          "en": "passage"
+        }
+      ],
+      "verb": {
+        "base": "lossen",
+        "present": "los",
+        "past": "loste",
+        "participle": "gelost"
+      },
+      "item": "item_fd_wd_civic_entry",
+      "npc": "Buurtbewoner Nadia",
+      "intro": "Aan de muur hangt een bewonersbrief. Nadia houdt de deur open voor iemand met een mand. Naast de drempel is weinig plaats om iets neer te zetten. Naast de rij huizen is een lage bank vrijgehouden.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_civic_court",
+        "oost": "ordinary_waterdeep_shared_bench"
+      },
+      "quests": [],
+      "dialogue": "Lees onze brief bij de ingang. Vraag mij naar de doorgang als je met een kar komt.",
+      "feature": null,
+      "npc_description": "Nadia is een tiefling. Haar bruine sjaal zit los onder de korte hoorns. Ze houdt de deur open met haar schoen zodat ze beide handen vrij heeft.",
+      "npc_ancestry": "tiefling"
+    },
+    {
+      "id": "fd_wd_civic_loading",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 222,
+      "name": "De laadplaats achter het magazijn",
+      "level": "B1",
+      "theme": "Buurtleven en leveringen in Waterdeep",
+      "grammar": "tijdvakken en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "lossen",
+          "en": "unload"
+        },
+        {
+          "nl": "de laadplaats",
+          "en": "loading area"
+        }
+      ],
+      "verb": {
+        "base": "lossen",
+        "present": "los",
+        "past": "loste",
+        "participle": "gelost"
+      },
+      "item": "item_fd_wd_civic_loading",
+      "npc": "Lader Jasmin",
+      "intro": "Op de vloer liggen plankjes om de eerste kist droog te houden. Jasmin heeft op het werkrooster twee poorten aangeduid. Een lege handkar staat tegen de muur. Jasmin heeft een strook papier bij zich waarop staat waarvoor haar ploeg getekend heeft.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_wd_civic_court",
+        "noord": "fd_wd_watch_desk"
+      },
+      "quests": [],
+      "dialogue": "Bekijk het werkrooster en vraag me naar het lossen. De ene poort is sneller, maar de andere geeft meer plaats aan passanten.",
+      "feature": null,
+      "npc_description": "Jasmin heeft op haar leren handschoenen met potlood een streep gezet. Ze zet de handkar opzij zodra iemand naar het rooster wil kijken."
+    },
+    {
+      "id": "fd_wd_watch_desk",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 223,
+      "name": "De wachtpost bij het magazijn",
+      "level": "B2",
+      "theme": "Bronnen en meldingen in Waterdeep",
+      "grammar": "indirecte rede en voorbehoud",
+      "words": [
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        }
+      ],
+      "verb": {
+        "base": "blijken",
+        "present": "blijk",
+        "past": "bleek",
+        "participle": "gebleken"
+      },
+      "item": "item_fd_wd_watch_desk",
+      "npc": "Wachtklerk Sela",
+      "intro": "Een smalle lessenaar staat tegen het raam. Op het meldingsblad is een kistnummer onderstreept. Vanuit het ontvangstlokaal hoor je een luik dichtslaan. Sela heeft het volgblad van kapitein Staget naast het geldige afschrift gelegd.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_wd_civic_loading",
+        "oost": "fd_wd_receiving_office"
+      },
+      "quests": [],
+      "dialogue": "Lees het meldingsblad. Voor deze melding wil ik eerst weten wat de getuige zelf heeft gezien.",
+      "feature": null,
+      "npc_description": "Sela draagt de kleuren van de stadswacht. Bij een wijziging zet ze de datum in de kantlijn."
+    },
+    {
+      "id": "fd_wd_receiving_office",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 224,
+      "name": "Het ontvangstlokaal",
+      "level": "B2",
+      "theme": "Bronnen en meldingen in Waterdeep",
+      "grammar": "indirecte rede en voorbehoud",
+      "words": [
+        {
+          "nl": "het ontvangstregister",
+          "en": "receiving register"
+        },
+        {
+          "nl": "weigeren",
+          "en": "to refuse"
+        }
+      ],
+      "verb": {
+        "base": "blijken",
+        "present": "blijk",
+        "past": "bleek",
+        "participle": "gebleken"
+      },
+      "item": "item_fd_wd_receiving_office",
+      "npc": "Magazijnmedewerker Roel",
+      "intro": "Op de vensterbank liggen stukken touw naast een griffel. De vakken van het ontvangstregister zijn breed genoeg om een reden voor weigering te noteren. Onder een gewicht bij het raam ligt de regeling voor wijzigingen aan een vergunning.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_watch_desk"
+      },
+      "quests": [],
+      "dialogue": "Het ontvangstregister ligt open. Vraag gerust wat ik op de binnenplaats zag.",
+      "feature": null,
+      "npc_description": "Roel heeft touwvezels aan zijn mouw. Hij leest de nummers hardop wanneer hij het register nakijkt."
+    },
+    {
+      "id": "fd_wd_dock_lost_property",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 240,
+      "name": "Het loket voor gevonden voorwerpen",
+      "level": "A2",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "het ontvangstboek",
+          "en": "intake ledger"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_lost_property",
+      "npc": "Loketbediende Hanne",
+      "intro": "Hanne zit achter een loket aan het einde van de binnenplaats. Ze draait het ontvangstboek naar zich toe. Buiten schuift een kar over de stenen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_ext04",
+        "oost": "fd_wd_dock_cupboard"
+      },
+      "quests": [],
+      "dialogue": "Zoek uit van wie de sjaal is. De beschrijving ligt in de kastkamer, ten oosten van het loket.",
+      "feature": null,
+      "npc_description": "Hanne houdt haar mouw weg van de inkt. Ze wacht tot haar pen niet meer drupt voor ze het boek aanraakt."
+    },
+    {
+      "id": "fd_wd_dock_cupboard",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 241,
+      "name": "De kastkamer van het loket",
+      "level": "A2",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "de beschrijving",
+          "en": "description"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_cupboard",
+      "npc": "",
+      "intro": "Op een lage plank ligt een doek over een gevouwen sjaal. De beschrijving zit met een houten klem aan de plank. Naast de kast is een doorgang.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_dock_lost_property",
+        "oost": "fd_wd_dock_alley"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_dock_alley",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 242,
+      "name": "De steeg achter de pakhuizen",
+      "level": "A1",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_alley",
+      "npc": "",
+      "intro": "Hier ruikt het naar natte stenen. De steeg is smal. Aan de muur hangt een kleine houten pijl.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_dock_cupboard",
+        "oost": "fd_wd_dock_landing",
+        "zuid": "fd_wd_dock_back_steps"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_dock_landing",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 243,
+      "name": "Het bordes bij de woningen",
+      "level": "A2",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "de afhaalkaart",
+          "en": "collection card"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_landing",
+      "npc": "Huisbewaarder Sef",
+      "intro": "Laarzen staan naast de deuren. Bij het raam hangt een brievenvak met een gleuf. Een kaart zit onder de rand van het vak.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_dock_alley",
+        "oost": "fd_wd_dock_noticeboard",
+        "zuid": "fd_wd_dock_wash_bench"
+      },
+      "quests": [],
+      "dialogue": "Bekijk de afhaalkaart als je een gevonden voorwerp wilt melden. Ik kan een dicht briefje bezorgen.",
+      "feature": null,
+      "npc_description": "Sef houdt zijn sleutels in één hand en schuift met de andere een natte mat tegen de muur."
+    },
+    {
+      "id": "fd_wd_dock_noticeboard",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 244,
+      "name": "Het buurtbord aan de doorgang",
+      "level": "B1",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "het buurtbord",
+          "en": "neighbourhood board"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_noticeboard",
+      "npc": "",
+      "intro": "Onder de afdakrand blijft het bord meestal droog. Onderaan hangen de huisregels. Naast de punaises ligt een strook schoon papier. Twee gebruikers hebben hun reactie op de kadeaanvraag op het buurtbord achtergelaten.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_dock_landing",
+        "noord": "fd_wd_ext08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_dock_back_steps",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 245,
+      "name": "De onderste treden van het woonblok",
+      "level": "A2",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "het tekstplaatje",
+          "en": "engraved sign"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_back_steps",
+      "npc": "",
+      "intro": "De onderste trede heeft een brede kuil van versleten steen. Hoog aan de muur zit een tekstplaatje, voorbij het opspattende water.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_dock_alley",
+        "oost": "fd_wd_dock_wash_bench"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_dock_wash_bench",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 246,
+      "name": "De bank bij de wasplaats",
+      "level": "B1",
+      "theme": "Buren en gevonden voorwerpen",
+      "grammar": "beschrijven en een verzoek formuleren",
+      "words": [
+        {
+          "nl": "het oefenbriefje",
+          "en": "practice slip"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_fd_wd_dock_wash_bench",
+      "npc": "",
+      "intro": "Twee houten emmers staan onder de bank te drogen. Op de zitting houdt een steen een oefenbriefje op zijn plaats.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_dock_landing",
+        "west": "fd_wd_dock_back_steps"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_cart_desk",
+      "name": "Het karrenloket in het Dokkwartier",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 42,
+      "level": "B1",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de verhuurbon",
+          "en": "cart hire slip"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_desk",
+      "npc": "Loketbediende Arne",
+      "intro": "Aan het loket telt een medewerker het geld voor de volgende rit. Naast zijn hand ligt een lege bon.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_ext01",
+        "oost": "fd_wd_cart_foreman",
+        "zuid": "fd_wd_cart_offers"
+      },
+      "quests": [],
+      "dialogue": "Lees wat de loods nodig heeft. Kies daarna hoe we de kisten er op tijd krijgen.",
+      "feature": null,
+      "npc_description": "Arne draagt een bruin schort met een smal borstzakje. Hij houdt de munten met zijn duim tegen."
+    },
+    {
+      "id": "fd_wd_cart_foreman",
+      "name": "De werktafel bij de loods",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 43,
+      "level": "B1",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de werkbrief",
+          "en": "work note"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_foreman",
+      "npc": "",
+      "intro": "Een lege kist staat op zijn kant. Op tafel houdt een gladde steen een brief op zijn plaats.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_cart_desk",
+        "oost": "fd_wd_cart_return",
+        "zuid": "fd_wd_cart_queue"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_cart_offers",
+      "name": "Het verhuurhok voor karren",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 44,
+      "level": "B1",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de offertes",
+          "en": "quotes"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_offers",
+      "npc": "",
+      "intro": "Drie prijskaartjes hangen aan spijkers. De verhuurder heeft bij elke prijs een tijd geschreven.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_wd_cart_desk",
+        "oost": "fd_wd_cart_queue"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_cart_queue",
+      "name": "Het wachtvak voor lege karren",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 45,
+      "level": "A1",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "het wiel",
+          "en": "wheel"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_queue",
+      "npc": "",
+      "intro": "Een klein wiel steekt uit over een witte streep. De volgende kar staat helemaal binnen het vak.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_cart_offers",
+        "noord": "fd_wd_cart_foreman",
+        "oost": "fd_wd_cart_alley"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_cart_alley",
+      "name": "De brede steeg naast de loods",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 46,
+      "level": "A2",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de pijl",
+          "en": "arrow"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_alley",
+      "npc": "",
+      "intro": "De steeg ruikt naar nat hout. Een lage pijl wijst naar de plaats waar je karren terugbrengt.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_cart_queue",
+        "noord": "fd_wd_cart_return"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_wd_cart_return",
+      "name": "De binnenplaats voor teruggebrachte karren",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 47,
+      "level": "A2",
+      "theme": "Een dienst kiezen in het Dokkwartier",
+      "grammar": "prijzen, deadlines en voorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "het afgiftebord",
+          "en": "return sign"
+        }
+      ],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_fd_wd_cart_return",
+      "npc": "",
+      "intro": "Aan de muur hangen twee touwen. Een bord vraagt om het pad tussen de paaltjes vrij te houden.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_cart_foreman",
+        "zuid": "fd_wd_cart_alley",
+        "noord": "fd_wd_ext03"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "crate_wd_desk",
+      "name": "Het dossierloket bij de pakhuizen",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 41,
+      "level": "A2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "het bericht uit triboar",
+          "en": "dossier letter"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_wd_desk",
+      "npc": "Loketbediende Roos",
+      "npc_description": "Roos heeft het gewicht op de brief gezet zodat die niet wegwaait als de buitendeur opengaat.",
+      "dialogue": "Begin bij het bericht. De brievenkast is naar het oosten en de labeltafel naar het noorden.",
+      "intro": "Een hoek van de toonbank is vrijgehouden voor brieven van buiten de stad. Het bericht uit Triboar ligt onder een stenen gewicht.",
+      "exits": {
+        "zuid": "fd_wd_ext04",
+        "oost": "crate_wd_archive",
+        "noord": "crate_wd_labels"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_wd_archive",
+      "name": "De brievenkast van het dossierloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 42,
+      "level": "A2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "de verzendomslag",
+          "en": "shipping envelope"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_wd_archive",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Uit de onderste lade steekt een omslag met twee oude vouwen. De lade sluit pas als je de omslag opzijschuift.",
+      "exits": {
+        "west": "crate_wd_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_wd_labels",
+      "name": "De labeltafel aan de achterwand",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 43,
+      "level": "A2",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "de labelindex",
+          "en": "label index"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_wd_labels",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Boven de tafel hangen koorden en een paar proeven van lakzegels. De index ligt open op de bladzijde voor Leilon.",
+      "exits": {
+        "zuid": "crate_wd_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_wd_info",
+      "name": "De ontvangstbalie bij het ambachtsplein",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 44,
+      "level": "A1",
+      "theme": "De ingang zonder trap",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het wandelkaartje",
+          "en": "walking directions card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_wd_info",
+      "npc": "Mila",
+      "npc_description": "Mila houdt een stomp potlood onder het kaartje. Ze wacht tot je klaar bent om het ingangsteken aan te wijzen.",
+      "dialogue": "Vraag me voor wie de weg bestemd is. Het toegangsplan hangt oostelijk.",
+      "intro": "Een helling voert vanaf het plein tot aan de lage kant van de toonbank. Mila houdt een blanco wandelkaartje klaar.",
+      "exits": {
+        "zuid": "fd_wd_ext06",
+        "oost": "everyday_wd_map"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_wd_map",
+      "name": "De plattegrondnis naast de ontvangstbalie",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 45,
+      "level": "A1",
+      "theme": "De ingang zonder trap",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het toegangsplan",
+          "en": "access plan"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_wd_map",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee ingangen staan op dezelfde plattegrond. Bij de ene is een trap getekend.",
+      "exits": {
+        "west": "everyday_wd_info"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_be_desk",
+      "name": "Het oefenloket voor afspraken",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 46,
+      "level": "A2",
+      "theme": "Een afspraak verplaatsen",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "de afspraakmail",
+          "en": "appointment email"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_be_desk",
+      "npc": "Baliemedewerker Lina",
+      "npc_description": "Lina draait het scherm iets naar je toe zodat je alle beschikbare uren kunt lezen.",
+      "dialogue": "Lees de mail en vergelijk de tijden met je agenda. Daarna kun je ons antwoorden.",
+      "intro": "Een scherm toont een oefenmail van een buurthuis. In de hoek staat duidelijk dat deze afspraak alleen deel uitmaakt van de oefening.",
+      "exits": {
+        "west": "fd_wd_modern_studio",
+        "oost": "everyday_be_agenda"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "everyday_be_agenda",
+      "name": "De tafel voor de oefenagenda",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 47,
+      "level": "A2",
+      "theme": "Een afspraak verplaatsen",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "de persoonlijke agenda",
+          "en": "personal diary"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_be_agenda",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op tafel ligt een weekagenda. Drie dagen hebben aantekeningen over beschikbaarheid.",
+      "exits": {
+        "west": "everyday_be_desk",
+        "oost": "be_receipt_intake"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "witness_wd_desk",
+      "name": "Het loket voor afspraken bij de koerierstuin",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 48,
+      "level": "A2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de afspraakkaart",
+          "en": "appointment card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_wd_desk",
+      "npc": "Collega Reza",
+      "npc_description": "Reza gaat op één stoel zitten en schuift de andere voorzichtig terug bij de tafel.",
+      "dialogue": "Ze is nog niet op de afspraak gekomen. In de logementsgang ligt misschien een vertrekblad.",
+      "intro": "Een tweede stoel is naar achteren geschoven. Een onbeantwoorde afspraakkaart ligt op tafel.",
+      "exits": {
+        "west": "fd_wd_ext09",
+        "oost": "witness_wd_lodge",
+        "noord": "witness_wd_post"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_wd_lodge",
+      "name": "De logementsgang bij de tuin",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 49,
+      "level": "A2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het vertrekblad",
+          "en": "departure sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_wd_lodge",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder de trap zit een laag kastje met ingeklemde papieren. Het bovenste blad heeft een kolom voor het uur.",
+      "exits": {
+        "west": "witness_wd_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_wd_post",
+      "name": "De postnis achter het afsprakenloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 50,
+      "level": "A2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het doorstuurbriefje",
+          "en": "forwarding slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_wd_post",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast de postgleuf zit een klein houten vak voor briefjes die nog moeten worden doorgestuurd. Eén briefje is naar voren geschoven.",
+      "exits": {
+        "zuid": "witness_wd_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "housing_report",
+      "name": "De oefenmeldbalie voor het gebouw",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 51,
+      "level": "A2",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "het meldformulier",
+          "en": "report form"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_report",
+      "npc": "Oefenmedewerker Selin",
+      "npc_description": "Selin wijst op de plaats waar een melding begint. Ze wacht tot je de aantekening van de bewoner hebt bekeken.",
+      "dialogue": "Vraag me gerust wat er op het formulier moet. De aantekening ligt aan de documententafel.",
+      "intro": "Een kapstok met lege haken hangt bij de meldbalie. Het oefenformulier ligt op een blad met een duidelijke vermelding dat het om een fictief gebouw gaat.",
+      "exits": {
+        "oost": "fd_wd_modern_studio",
+        "noord": "housing_report_source",
+        "west": "housing_book"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_report_source",
+      "name": "De documententafel bij de meldbalie",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 52,
+      "level": "A2",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de aantekening van de bewoner",
+          "en": "resident notes"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_report_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Tussen twee lege papieren zit een notitie in het handschrift van de fictieve bewoner.",
+      "exits": {
+        "zuid": "housing_report"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_book",
+      "name": "Het oefenloket voor onderhoudsplanning",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 53,
+      "level": "A2",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de twee offertes",
+          "en": "two offers"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_book",
+      "npc": "Planner Amir",
+      "npc_description": "Amir houdt zijn hand boven de tijden op het oefenscherm totdat je de agenda ernaast kunt leggen.",
+      "dialogue": "Sommige mensen kiezen de ochtend, anderen de namiddag. Controleer wat voor deze bewoner kan.",
+      "intro": "Op een brede plank staan twee voorbeelden van onderhoudsmails. De kantooragenda ligt dicht bij het oefenscherm.",
+      "exits": {
+        "oost": "housing_report",
+        "noord": "housing_book_source",
+        "west": "housing_change"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_book_source",
+      "name": "De agendanis van de onderhoudsplanning",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 54,
+      "level": "A2",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de agenda van de bewoner",
+          "en": "resident diary"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_book_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een weekagenda ligt open bij dinsdag. Bij drie uren zijn markeringen in de marge aangebracht.",
+      "exits": {
+        "zuid": "housing_book"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_change",
+      "name": "Het oefenloket voor gewijzigde afspraken",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 55,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de wijzigingsmail",
+          "en": "amendment email"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_change",
+      "npc": "Medewerker Jo",
+      "npc_description": "Jo opent één oefenbericht en sluit de oudere berichten zodat er geen verschillende data naast elkaar blijven staan.",
+      "dialogue": "Het bericht hoort bij je geboekte tijdvak. Lees ook hoe de bewoner moet antwoorden.",
+      "intro": "Bij het loket staat een gesloten doos voor oude berichten. Op het scherm blijft alleen de nieuwste oefenmail zichtbaar.",
+      "exits": {
+        "oost": "housing_book",
+        "noord": "housing_change_source",
+        "west": "housing_access"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_change_source",
+      "name": "De mailtafel naast het wijzigingsloket",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 56,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "het antwoordblad",
+          "en": "reply sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_change_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een leeg antwoordblad ligt naast het oefenscherm. De ruimte voor dag en tijdvak is gemarkeerd.",
+      "exits": {
+        "zuid": "housing_change"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_access",
+      "name": "De oefentafel voor toegang tot het gebouw",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 57,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "het toegangsbericht",
+          "en": "access note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_access",
+      "npc": "Oefenbegeleider Nora",
+      "npc_description": "Nora houdt het toegangsbericht vlak en schuift een tweede vraag naar je toe.",
+      "dialogue": "Lees wat de bewoner heeft afgesproken voordat je de hersteller antwoordt.",
+      "intro": "Bij de toegangstafel staat een kleine tekening van een deur. Onder de tekening ligt het schriftelijke toegangsbericht.",
+      "exits": {
+        "oost": "housing_change",
+        "noord": "housing_access_source",
+        "west": "housing_finish"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_access_source",
+      "name": "De tafel voor de aankomstvraag",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 58,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de vraag van de hersteller",
+          "en": "repair worker request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_access_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op tafel staat een klokmodel. Een briefje vraagt wie bereikbaar is als de hersteller aankomt.",
+      "exits": {
+        "zuid": "housing_access"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_finish",
+      "name": "Het oefenloket voor het eindverslag",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 59,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "het werkverslag",
+          "en": "work report"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_finish",
+      "npc": "Medewerker Sam",
+      "npc_description": "Sam legt het werkverslag open bij de laatste regel en maakt plaats voor een korte mail.",
+      "dialogue": "Vat samen wat tijdens dit bezoek is waargenomen. De beheerder vraagt ook een vervolgstap.",
+      "intro": "Op de laatste toonbank liggen twee verschillende formulieren. Het verslag van de hersteller mag je naast de notitie van de beheerder leggen.",
+      "exits": {
+        "oost": "housing_access",
+        "noord": "housing_finish_source"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "housing_finish_source",
+      "name": "De verslagnis bij het eindloket",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 60,
+      "level": "B1",
+      "theme": "Hedendaags Belgisch Nederlands: wonen en afspraken",
+      "grammar": "tijd, toestemming en vaststelling",
+      "words": [
+        {
+          "nl": "de notitie van de beheerder",
+          "en": "manager note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bevestigen",
+        "present": "bevestig",
+        "past": "bevestigde",
+        "participle": "bevestigd"
+      },
+      "item": "item_housing_finish_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Tussen twee vellen kopieerpapier zit een briefje van de beheerder. Het briefje gaat over wat de bewoner daarna kan doen.",
+      "exits": {
+        "zuid": "housing_finish"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "routebook_wd_counter",
+      "name": "Het routeboekenloket bij de handelsschool",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 61,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de uitleenkaart",
+          "en": "loan card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_wd_counter",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Achter het loket staan twee kleine kasten, één voor de gids en één voor de afschriften. Bij de gids is de plank leeg.",
+      "exits": {
+        "zuid": "fd_wd_ext07",
+        "noord": "routebook_wd_shelf",
+        "oost": "routebook_wd_dispatch",
+        "west": "routebook_wd_field"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_wd_shelf",
+      "name": "De bladnis van het routeboekenloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 62,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het werkblad",
+          "en": "working sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_wd_shelf",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een breed vel is in een open lijst geklemd. De lange tekst staat naast de korte tekst.",
+      "exits": {
+        "zuid": "routebook_wd_counter"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_wd_dispatch",
+      "name": "De terugbrengplank van het routeboekenloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 63,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het bericht van de bode",
+          "en": "messenger note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_wd_dispatch",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de plank liggen twee mapjes met plaatsnamen. Het bericht van de bode steekt uit het bovenste mapje.",
+      "exits": {
+        "west": "routebook_wd_counter"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_wd_field",
+      "name": "De meettafel bij het routeboekenloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 64,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het veldformulier",
+          "en": "field form"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_wd_field",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de meettafel liggen twee stroken papier waar je afstand en volgorde op kunt aangeven. Het veldformulier ligt ertussen.",
+      "exits": {
+        "terug naar het routeboekenloket": "routebook_wd_counter",
+        "oost": "routebook_wd_map"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_wd_map",
+      "name": "De kaartnis naast de meettafel",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 65,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de tweesprongkaart",
+          "en": "route fork map"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_wd_map",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De oude kaart is opengeklapt bij een splitsing. Naast elk stuk weg is ruimte gelaten voor een eigen aantekening.",
+      "exits": {
+        "west": "routebook_wd_field"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_paper_dock",
+      "name": "Het ontvangstloket voor papier",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2247,
+      "level": "A2",
+      "theme": "Ontvangst en verdeling van papier",
+      "grammar": "aantallen koppelen aan voorwaarden en klanten",
+      "words": [
+        {
+          "nl": "het orderregister",
+          "en": "order register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_wd_paper_dock",
+      "npc": "Roel",
+      "npc_description": "Roel draagt een leren schort met een potlood in de borstzak.",
+      "dialogue": "Ik tel wat van het schip komt. Vraag bij de droogtafel welke vellen we kunnen doorsturen.",
+      "intro": "Aan dit loket noteert Roel welk papier de markt heeft besteld. In het kantoor voor zeetransport ligt de ontvangstbon. De stapel nat papier ligt op een andere tafel.",
+      "exits": {
+        "zuid": "fd_wd_ext01",
+        "oost": "wd_paper_inspection",
+        "noord": "wd_paper_market"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_paper_inspection",
+      "name": "De droogtafel bij de kade",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2248,
+      "level": "A2",
+      "theme": "Ontvangst en verdeling van papier",
+      "grammar": "aantallen koppelen aan voorwaarden en klanten",
+      "words": [
+        {
+          "nl": "de controlekaart",
+          "en": "inspection card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_wd_paper_inspection",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het raam staat op een kier. Op de tafel liggen vellen met opgekrulde randen. Op de controlekaart staat welke vellen droog zijn.",
+      "exits": {
+        "west": "wd_paper_dock"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_paper_market",
+      "name": "Het verdeelloket voor papier",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2249,
+      "level": "B1",
+      "theme": "Ontvangst en verdeling van papier",
+      "grammar": "aantallen koppelen aan voorwaarden en klanten",
+      "words": [
+        {
+          "nl": "de verdeelkaart",
+          "en": "allocation record"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_wd_paper_market",
+      "npc": "Roza",
+      "npc_description": "Roza heeft inkt op haar vingers en draagt een linnen omslagdoek.",
+      "dialogue": "Ik moet vandaag drie klanten antwoord geven. Praat met me over voorrang als je de telling hebt afgesloten.",
+      "intro": "Roza heeft drie aanvragen naast elkaar op de toonbank gelegd. Tussen de stapels heeft ze een plek vrijgelaten voor de verdeelkaart. Bij de poort ten oosten van het loket halen de klanten hun papier op.",
+      "exits": {
+        "zuid": "wd_paper_dock",
+        "oost": "wd_paper_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_paper_board",
+      "name": "De afhaalpoort bij de handelswijk",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2250,
+      "level": "B1",
+      "theme": "Ontvangst en verdeling van papier",
+      "grammar": "aantallen koppelen aan voorwaarden en klanten",
+      "words": [
+        {
+          "nl": "de afhaallijst",
+          "en": "collection list"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_wd_paper_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Bij de poort hangt een afhaallijst waarop de klanten hun aanvraag kunnen terugvinden. Het afhaalbord ernaast laat zien wie vandaag aan de beurt is. Aan de andere kant van de poort ligt de binnenplaats van de rijhuizen.",
+      "exits": {
+        "west": "wd_paper_market",
+        "oost": "fd_wd_civic_court"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_wd_pack",
+      "name": "Het verpakkingsloket bij de openbare balie",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2284,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "verpakking en ontvangsthandeling koppelen",
+      "words": [
+        {
+          "nl": "de verpakkingskaart",
+          "en": "packing slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_wd_pack",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bovenkant van het loket is bekleed met vilt. Aan de rand staat ruimte voor een platte kist. De bode kan vanuit de zuidelijke laadnis door het loket kijken.",
+      "exits": {
+        "noord": "fd_wd_ext05",
+        "oost": "loan_wd_procedure",
+        "zuid": "loan_wd_carrier_bay"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_wd_procedure",
+      "name": "De procedurekast bij het verpakkingsloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2285,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een ontvangstvoorwaarde controleren",
+      "words": [
+        {
+          "nl": "de ontvangstprocedure",
+          "en": "receipt procedure"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_wd_procedure",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de kastdeur zit een brede leren lus. De ontvangstprocedure hangt aan de buitenkant, zodat iemand ze kan lezen zonder de kast te openen.",
+      "exits": {
+        "west": "loan_wd_pack",
+        "zuid": "loan_wd_proofs"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_wd_carrier_bay",
+      "name": "De laadnis voor platte stukken",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2286,
+      "level": "A2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "plat en opgerold van elkaar onderscheiden",
+      "words": [
+        {
+          "nl": "de platte kist",
+          "en": "flat crate"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_wd_carrier_bay",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de nis loopt een lage plank langs de achterwand. Een platte kist schuift eronder. Het verpakkingsloket ligt ten noorden van die plank.",
+      "exits": {
+        "noord": "loan_wd_pack",
+        "oost": "loan_wd_proofs"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_wd_proofs",
+      "name": "De proefdrukplank bij het drukkersloket",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2287,
+      "level": "B1",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een nummer bij een afdruk verbinden",
+      "words": [
+        {
+          "nl": "de proefdrukplank",
+          "en": "proof print shelf"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_wd_proofs",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Er hangt een lint over de rand van de plank. Boven het lint steken links en rechts twee genummerde proefdrukken uit. Via de noordelijke doorgang kom je bij de procedurekast.",
+      "exits": {
+        "noord": "loan_wd_procedure",
+        "west": "loan_wd_carrier_bay"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "be_receipt_intake",
+      "name": "Het oefenonthaal van de fictieve gemeente",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2296,
+      "level": "A2",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "een aanvraag onderscheiden van een aanvulling",
+      "words": [
+        {
+          "nl": "het afspraakbriefje",
+          "en": "appointment slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_intake",
+      "npc": "Noor",
+      "npc_description": "Noor draagt een groene regenjas en houdt een dichtgevouwen envelop in haar hand.",
+      "dialogue": "Vraag me over mijn dossier. Ik heb al een kenmerk en wil weten welke afspraak ik nodig heb.",
+      "intro": "Je speelt een fictieve situatie in een Belgisch gemeentehuis. Noor houdt een oefenbrief vast. De lijst met soorten afspraken hangt ten noorden van het onthaal.",
+      "exits": {
+        "west": "everyday_be_agenda",
+        "noord": "be_receipt_directory",
+        "oost": "be_receipt_channel"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_directory",
+      "name": "De agendawand bij het oefenonthaal",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2297,
+      "level": "A2",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "een afspraaktype begrijpen",
+      "words": [
+        {
+          "nl": "de afsprakenlijst",
+          "en": "appointment list"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_directory",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder elke afspraaknaam staat één regel uitleg. Naast de afsprakenlijst hangt een lege kalender. De deur naar het onthaal ligt aan de zuidkant.",
+      "exits": {
+        "zuid": "be_receipt_intake"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_channel",
+      "name": "Het oefenloket voor indiening",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2298,
+      "level": "B1",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "een toegelaten kanaal benoemen",
+      "words": [
+        {
+          "nl": "de indienkaart",
+          "en": "submission note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_channel",
+      "npc": "Ilse",
+      "npc_description": "Ilse draagt een smalle donkerblauwe badge met het woord oefenloket.",
+      "dialogue": "Vraag me over indienen. Ik kan twee manieren uitleggen.",
+      "intro": "Ilse draait het scherm naar het loket. Op het blad naast haar toetsenbord staat een fictief kenmerk. Ten noorden ligt de leestafel met informatie over indienen.",
+      "exits": {
+        "west": "be_receipt_intake",
+        "noord": "be_receipt_guide",
+        "oost": "be_receipt_reply"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_guide",
+      "name": "De leestafel naast het indienloket",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2299,
+      "level": "B1",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "het doel van een contactkanaal beperken",
+      "words": [
+        {
+          "nl": "de indienwijzer",
+          "en": "submission guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_guide",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een laminaat ligt open naast een lege omslag. Er zijn twee vakken met de titels document en vraag. De tafel staat aan het uiteinde van een korte gang.",
+      "exits": {
+        "zuid": "be_receipt_channel"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_reply",
+      "name": "De leestafel voor ontvangstbewijzen",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2300,
+      "level": "B2",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "ontvangst en beslissing onderscheiden",
+      "words": [
+        {
+          "nl": "het ontvangstbewijs",
+          "en": "acknowledgement of receipt"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_reply",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een oefenformulier ligt op een donkere onderlegger. Ernaast zit een leeg vak met de titel beslissing. Door de noordelijke opening zie je de documentennis.",
+      "exits": {
+        "west": "be_receipt_channel",
+        "noord": "be_receipt_status",
+        "oost": "be_receipt_notes"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_status",
+      "name": "De documentennis naast de ontvangsttafel",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2301,
+      "level": "B2",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "statuswoorden met een procedure verbinden",
+      "words": [
+        {
+          "nl": "de statuswijzer",
+          "en": "status guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_status",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de nis staat een draaikaart met drie vakken. De verlichte strook bovenaan is leesbaar vanuit de gang. De leestafel ligt direct aan de zuidkant.",
+      "exits": {
+        "zuid": "be_receipt_reply"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_notes",
+      "name": "Het bord voor afsluitende oefennotities",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2302,
+      "level": "B1",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "een samenvatting van een dossierstatus lezen",
+      "words": [
+        {
+          "nl": "de oefennotitie",
+          "en": "practice note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_notes",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een digitaal bord toont alleen de uitkomst van dit rollenspel. Rechts is plaats om de afgesproken volgende stap te lezen. De terugweg naar de schooloefening begint aan de zuidkant.",
+      "exits": {
+        "west": "be_receipt_reply",
+        "zuid": "be_receipt_exit"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "be_receipt_exit",
+      "name": "De doorgang naar de schooloefening",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2303,
+      "level": "A2",
+      "theme": "Fictieve Belgische gemeenteoefening",
+      "grammar": "een terugweg herkennen op een bord",
+      "words": [
+        {
+          "nl": "het terugwijzerbord",
+          "en": "return sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "indienen",
+        "present": "dien in",
+        "past": "diende in",
+        "participle": "ingediend"
+      },
+      "item": "item_be_receipt_exit",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder een lamp hangt een pijl naar de schooloefening in het westen. Aan de noordkant staan de slotnotities van de gemeenteoefening.",
+      "exits": {
+        "noord": "be_receipt_notes",
+        "west": "fd_wd_school_notice"
+      },
+      "quests": [],
+      "feature": null,
+      "learning_context": "modern_practice"
+    },
+    {
+      "id": "fd_wd_hire_stable",
+      "name": "De verhuurstal aan de Hoge Weg",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2304,
+      "level": "A2",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "tijd en prijs tegen voorwaarden afwegen",
+      "words": [
+        {
+          "nl": "het ritadvies",
+          "en": "travel recommendation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_fd_wd_hire_stable",
+      "npc": "Liesbeth",
+      "npc_description": "Liesbeth draagt een rood wollen polsbandje onder haar leren handschoenen.",
+      "npc_pronoun": "zij",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk",
+      "dialogue": "Vraag me over de reis. Voor een rit te paard typ je routes.",
+      "intro": "Liesbeth staat naast een smalle poort. Reizigers komen vanaf de karavaanhalte uit het oosten. De prijzen voor de paardenrit liggen in de zuidelijke hoek.",
+      "exits": {
+        "oost": "fd_wd_stop",
+        "zuid": "fd_wd_hire_offers",
+        "noord": "fd_wd_hire_tack"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_wd_hire_offers",
+      "name": "De prijzenhoek van de verhuurstal",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2305,
+      "level": "A2",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "een maximum en een uiterste duur lezen",
+      "words": [
+        {
+          "nl": "de ritprijzen",
+          "en": "ride prices"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_fd_wd_hire_offers",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een nieuw strookje zit met een houten klem aan de prijslijst vast. Op het bord staan tijden en bedragen in twee kolommen.",
+      "exits": {
+        "noord": "fd_wd_hire_stable"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_wd_hire_tack",
+      "name": "Het rek van de begeleiders",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2306,
+      "level": "A2",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "bezit en gebruik in een korte aanwijzing onderscheiden",
+      "words": [
+        {
+          "nl": "het zadelrek",
+          "en": "saddle rack"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_fd_wd_hire_tack",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De haken aan het rek zijn breed genoeg voor twee zadels naast elkaar. De begeleider houdt een vrije haak voor het zadel van de eerstvolgende rit.",
+      "exits": {
+        "zuid": "fd_wd_hire_stable"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_intake",
+      "name": "Het onderzoeksontvangstpunt",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2324,
+      "level": "A2",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een tijdstip onderscheiden van een duur",
+      "words": [
+        {
+          "nl": "de meetaantekening",
+          "en": "measurement note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_intake",
+      "npc": "Imel",
+      "npc_description": "Imel draagt een roomkleurige mouw met een donkere vlek aan de onderkant.",
+      "dialogue": "Vraag me over de telling als je wilt weten wat we hebben gemeten.",
+      "intro": "Imel schuift een smalle kaart onder een stenen gewicht. Op een tweede kaart staat wanneer de telling is begonnen. De meetlijst hangt in het atelier ten zuiden van het loket. De rekentafel ligt ten westen.",
+      "exits": {
+        "zuid": "fd_wd_study",
+        "oost": "wd_wait_study_times",
+        "west": "wd_wait_study_calculate"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_times",
+      "name": "De meettafel voor eenheden",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2325,
+      "level": "A2",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "getallen en eenheden in een lijst lezen",
+      "words": [
+        {
+          "nl": "het meetlint",
+          "en": "measuring tape"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_times",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een meetlint ligt langs de rand van de tafel. Met de maatstreepjes kun je nagaan wat een vaste eenheid betekent. Het blad met de wachttijden hangt in het Onderzoeksatelier.",
+      "exits": {
+        "west": "wd_wait_study_intake"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_calculate",
+      "name": "De rekentafel van het Onderzoeksatelier",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2326,
+      "level": "B1",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "twee maten helder benoemen",
+      "words": [
+        {
+          "nl": "het sorteerblad",
+          "en": "ordered observations"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_calculate",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De tafel heeft een rand van licht hout. Iemand heeft in het midden plaats vrijgehouden voor een geordende reeks. De kast met uitleg staat ten noorden van de tafel.",
+      "exits": {
+        "oost": "wd_wait_study_intake",
+        "noord": "wd_wait_study_rules",
+        "zuid": "wd_wait_study_verify"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_rules",
+      "name": "De kaartenkast naast de rekentafel",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2327,
+      "level": "B1",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een rekenregel in gewone taal volgen",
+      "words": [
+        {
+          "nl": "de rekenkaart",
+          "en": "calculation guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_rules",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de kast staan kaartjes in ondiepe vakken. Een klos staat op het eerste kaartje, zodat het papier niet naar binnen schuift.",
+      "exits": {
+        "zuid": "wd_wait_study_calculate"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_verify",
+      "name": "De controlekamer van de telling",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2328,
+      "level": "B2",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een vermoeden van een bevinding scheiden",
+      "words": [
+        {
+          "nl": "de telnotitie",
+          "en": "counting note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_verify",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op een tabel staat met potlood het woord fout. De schrijver heeft een vraagteken achter het woord gezet. De gespreksnis aan de westkant geeft toegang tot de medewerker die de telling nakeek.",
+      "exits": {
+        "noord": "wd_wait_study_calculate",
+        "west": "wd_wait_study_control",
+        "zuid": "wd_wait_study_report"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_control",
+      "name": "De gespreksnis met de tweede tijdkaart",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2329,
+      "level": "B2",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een onafhankelijke aantekening gebruiken",
+      "words": [
+        {
+          "nl": "de tijdkaart",
+          "en": "timing card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_control",
+      "npc": "Lea",
+      "npc_description": "Lea draagt twee smalle koperen spelden in haar schouderdoek.",
+      "dialogue": "Vraag me over de controle. Ik heb de twee notities vergeleken.",
+      "intro": "Lea haalt een smal kaartje onder een omslag vandaan. Ze houdt haar vinger op de onderste regel. De controlekamer ligt direct ten oosten van de nis.",
+      "exits": {
+        "oost": "wd_wait_study_verify"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_report",
+      "name": "De rapportredactie bij het atelier",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2330,
+      "level": "C1",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een samenvatting tot de waargenomen groep beperken",
+      "words": [
+        {
+          "nl": "de publicatienotitie",
+          "en": "publication note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_report",
+      "npc": "Edo",
+      "npc_description": "Edo draagt een fijn gevlochten riem en heeft krijt op zijn borstzak.",
+      "dialogue": "Vraag me over het bord. We moeten kiezen wat de lezer in één oogopslag ziet.",
+      "intro": "Edo heeft twee korte koppen boven elkaar op een bord geschreven. Het onderste stuk is vrijgelaten voor uitleg. In het oosten hangt het bord voor het definitieve bericht.",
+      "exits": {
+        "noord": "wd_wait_study_verify",
+        "oost": "wd_wait_study_public",
+        "zuid": "wd_wait_study_brief"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_brief",
+      "name": "De leestafel bij de rapportredactie",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2331,
+      "level": "C1",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een rapportagewijzer toepassen",
+      "words": [
+        {
+          "nl": "de publicatiewijzer",
+          "en": "publication guide"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_brief",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de tafel ligt een blad met drie randen in verschillende kleuren. De bovenste rand vermeldt wie onderzocht werd. De andere randen horen bij de kop en de uitleg.",
+      "exits": {
+        "noord": "wd_wait_study_report"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_public",
+      "name": "Het onderzoeksbord bij het atelier",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2332,
+      "level": "B2",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "een samenvatting met aantallen lezen",
+      "words": [
+        {
+          "nl": "het onderzoeksbord",
+          "en": "research board"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_public",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De houten houder heeft plaats voor drie regels tekst. Vanuit de noordelijke deur van deze ruimte keer je terug naar het atelier. Ten oosten ligt een open notitieboek.",
+      "exits": {
+        "west": "wd_wait_study_report",
+        "noord": "fd_wd_study",
+        "oost": "wd_wait_study_annotations"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "wd_wait_study_annotations",
+      "name": "De notitiestand naast het onderzoeksbord",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2333,
+      "level": "B1",
+      "theme": "Wachttijden meten en uitleggen",
+      "grammar": "gemeten waarden van een samenvatting onderscheiden",
+      "words": [
+        {
+          "nl": "het notitieboek",
+          "en": "notebook"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "meten",
+        "present": "meet",
+        "past": "mat",
+        "participle": "gemeten"
+      },
+      "item": "item_wd_wait_study_annotations",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een open boek ligt hoog genoeg om staand te lezen. In de linkermarge staat een kleine verwijzing naar het onderzoeksbord.",
+      "exits": {
+        "west": "wd_wait_study_public"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "be_academy_cover_desk",
+      "name": "De oefenbalie voor lesvervanging",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2379,
+      "level": "A2",
+      "learning_context": "modern_practice",
+      "theme": "Een leraar vervangen bij een fictieve academie",
+      "grammar": "Een uurrooster lezen en een afspraak bevestigen",
+      "words": [
+        {
+          "nl": "het bestaande lesrooster",
+          "en": "current lesson schedule"
+        }
+      ],
+      "verb": {
+        "base": "overnemen",
+        "present": "neem over",
+        "past": "nam over",
+        "participle": "overgenomen"
+      },
+      "item": "item_be_academy_cover_desk",
+      "npc": "Coördinator Leen",
+      "npc_description": "Leen schuift een tijdvak met een gele markering naar voren. Ze legt een apart vel klaar voor wie de lessen kan overnemen.",
+      "dialogue": "Zeg welke dag niet lukt en welk lesblok iemand moet overnemen. Het rooster ligt open op de balie.",
+      "intro": "Een ringmap ligt open op woensdag. Op een tweede standaard staat het rooster van de vorige week. De onderrand draagt een label “oefening”.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_wd_school_desk",
+        "noord": "be_academy_cover_planning"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "be_academy_cover_planning",
+      "name": "Het planningsbord van de oefenacademie",
+      "area": 34,
+      "district": "fd_wd_knowledge",
+      "pos": 2380,
+      "level": "B1",
+      "learning_context": "modern_practice",
+      "theme": "Een leraar vervangen bij een fictieve academie",
+      "grammar": "Een uurrooster lezen en een afspraak bevestigen",
+      "words": [
+        {
+          "nl": "de reacties van de vervangers",
+          "en": "substitutes’ replies"
+        }
+      ],
+      "verb": {
+        "base": "overnemen",
+        "present": "neem over",
+        "past": "nam over",
+        "participle": "overgenomen"
+      },
+      "item": "item_be_academy_cover_planning",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan het bord hangen drie briefjes met begin- en einduren. De namen staan in kleine vakken zodat je twee tijdvakken naast elkaar kunt leggen.",
+      "focus": [],
+      "exits": {
+        "zuid": "be_academy_cover_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ordinary_waterdeep_shared_bench",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2388,
+      "name": "De lage bank aan de rijhuizen",
+      "level": "A2",
+      "theme": "Opnieuw afspreken",
+      "grammar": "een uitnodiging formuleren",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het kopje",
+          "en": "cup"
+        }
+      ],
+      "verb": {
+        "base": "lossen",
+        "present": "los",
+        "past": "loste",
+        "participle": "gelost"
+      },
+      "item": "item_ordinary_waterdeep_shared_bench",
+      "npc": "Buurtbewoner Sanne",
+      "intro": "Onder het raam staat een bank die niet hoger komt dan je knie. Uit een open deur ruik je thee. Aan de andere kant hoor je iemand afwassen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_wd_civic_entry"
+      },
+      "quests": [],
+      "dialogue": "Vroeger kwam Nadia hier vaker zitten. Als je haar kent, vraag me daar dan eens naar.",
+      "feature": null,
+      "npc_description": "Sanne is een elf uit de rijhuizen. Ze zet haar kopje aan één kant van de tafel en laat de andere kant vrij.",
+      "npc_ancestry": "elf"
+    }
+  ]
+}

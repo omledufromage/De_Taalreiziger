@@ -1,0 +1,56 @@
+{
+  "module": "stable_hire",
+  "title": "Een paard voor één traject",
+  "texts": {
+    "stages_1_result": "De bode krijgt het aanbod voor het huurpaard: {RIDE_HOURS} uur en {RIDE_FARE} koperstukken.",
+    "stages_answers_1": "paard {RIDE_FARE} {RIDE_HOURS}",
+    "stages_1_answers_2": "huurpaard {RIDE_FARE} {RIDE_HOURS}",
+    "1_sources_2_text": "Van Waterdeep naar Leilon: begeleid paard, {RIDE_FARE} koperstukken en {RIDE_HOURS} uur. Snelle karavaan, {value} koperstukken en {value_4} uur. Reistijd vanaf elk vertrekpunt. De wandelroute is gratis maar duurt langer dan dertien uur.",
+    "stages_1_writing_model": "Het huurpaard brengt je in {RIDE_HOURS} uur naar Leilon. De rit kost {RIDE_FARE} koperstukken, dus hij past binnen je budget.",
+    "city": "Waterdeep – Leilon",
+    "stages_1_title": "Welke rit past bij beide grenzen?",
+    "stages_1_goal": "Vergelijk de echte diensten. Geef Liesbeth een advies dat binnen de tijd en het budget past.",
+    "stages_1_prompt": "Typ quest antwoord <reismiddel> <prijs> <uren>. Gebruik cijfers.",
+    "stages_1_followup": "Meld je daarna bij de verhuurstal in Leilon. Je mag te voet gaan of zelf een rit betalen.",
+    "stages_1_location": "De verhuurstal ten westen van de karavaanhalte in Waterdeep",
+    "stages_2_title": "Wie zorgt voor het paard na aankomst?",
+    "stages_2_goal": "Maak een korte bevestiging voor de bode zodat hij weet wat hij na de rit kan verwachten.",
+    "stages_2_prompt": "Typ quest antwoord <wie neemt over> <is de terugrit inbegrepen?>.",
+    "stages_2_followup": "Wie zonder koper reist, kan langs dezelfde Hoge Weg te voet terug.",
+    "stages_2_location": "De verhuurstal ten oosten van de karavaanhalte in Leilon",
+    "stages_sources_1_text": "Liesbeth: “De bode moet binnen dertien uur in Leilon zijn. Hij mag hoogstens vijfenzeventig koperstukken betalen.”",
+    "1_sources_2_location": "de prijzenhoek ten zuiden van de verhuurstal",
+    "stages_1_writing_prompt": "Schrijf de reiziger waarom deze rit binnen de afspraak past.",
+    "stages_1_writing_checklist": "Geef de tijd en prijs. Zorg dat je beide grenzen uit het verzoek respecteert.",
+    "2_sources_1_text": "Bram: “Ik neem het paard over zodra de ruiter in Leilon aankomt. Wie later terug wil, vraagt mij om een nieuwe rit.”",
+    "stages_sources_2_text": "Een ritprijs geldt alleen voor één traject. Onderweg zorgt de begeleider voor het paard. Aan het einde draagt de begeleider de zorg over aan de stalhouder. Er is geen terugrit inbegrepen.",
+    "stages_sources_2_location": "de ontvangstbank ten noorden van de stal in Leilon",
+    "stages_2_writing_prompt": "Schrijf een korte bevestiging voor iemand die denkt dat de heenrit ook een terugrit bevat.",
+    "stages_2_writing_checklist": "Noem wie het paard bij aankomst overneemt en hoe de reiziger een nieuwe terugrit afspreekt.",
+    "stages_2_writing_model": "Bram neemt het paard bij aankomst over. Wilt u later terugrijden? Boek dan een nieuwe rit bij de stal in Leilon.",
+    "stages_writing_vocabulary_1": "hoogstens",
+    "writing_vocabulary_1_2": "Dit getal of minder.",
+    "writing_vocabulary_2_1": "binnen",
+    "1_writing_vocabulary_2": "Vóór het einde van de genoemde tijd.",
+    "writing_vocabulary_3_1": "de rit",
+    "writing_vocabulary_3_2": "Een verplaatsing met vervoer.",
+    "2_writing_vocabulary_1": "inbegrepen",
+    "writing_vocabulary_1_2_2": "Onderdeel van wat al is afgesproken of betaald.",
+    "writing_vocabulary_2_1_2": "overnemen",
+    "stages_writing_vocabulary_2": "Een taak of verantwoordelijkheid van iemand anders opnemen.",
+    "writing_vocabulary_3_1_2": "het traject",
+    "writing_vocabulary_3_2_2": "Het deel van de reis tussen twee plaatsen."
+  },
+  "answers": {
+    "stages_2_answers": [
+      "stalhouder nieuwe rit",
+      "bram nieuwe rit",
+      "stalhouder terugrit apart"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Vergelijk de uren met “binnen dertien uur”. Kijk daarna of de juiste rit ook binnen het budget blijft.",
+    "stages_2_feedback": "Lees wie het paard aanneemt en wat één traject betekent wanneer je wilt terugkeren.",
+    "stages_2_result": "De bevestiging vermeldt dat de stalhouder het paard overneemt en dat de terugrit apart geboekt wordt."
+  }
+}

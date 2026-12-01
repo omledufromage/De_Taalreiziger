@@ -1,0 +1,100 @@
+{
+  "module": "housing_quest",
+  "title": "Een herstelling in het gebouw",
+  "texts": {
+    "city": "Waterdeep – Belgische oefenstudio",
+    "morning": "De beheerder boekt dinsdag van 09.00 tot 11.00 uur. De bewoner ontvangt een bevestiging.",
+    "afternoon": "De beheerder boekt dinsdag van 15.00 tot 17.00 uur. De bewoner ontvangt een bevestiging.",
+    "updates_1": "Wijziging voor de ochtendafspraak: de hersteller kan dinsdag niet komen. De eerstvolgende afspraak die openstaat is woensdag van 09.00 tot 11.00 uur.",
+    "updates_1_2": "Wijziging voor de namiddagafspraak: de hersteller kan dinsdag niet komen. De eerstvolgende afspraak die openstaat is donderdag van 15.00 tot 17.00 uur.",
+    "stages_1_title": "Een melding voor de beheerder",
+    "stages_1_goal": "Meld aan de beheerder wat je zelf hebt vastgesteld.",
+    "stages_1_prompt": "Typ quest antwoord <kraan/machine> <maandagavond/dinsdagochtend>.",
+    "stages_1_followup": "Ga west naar het planningsloket.",
+    "stages_1_location": "De oefenmeldbalie voor het gebouw",
+    "stages_1_self_check": "Formuleer een feitelijke melding. Voorbeeld: “Sinds maandagavond zie ik druppels bij de kraan boven de wasmachine.”",
+    "stages_2_title": "Een haalbaar tijdvak",
+    "stages_2_goal": "Kies een afspraak die volledig binnen de beschikbaarheid valt.",
+    "stages_2_prompt": "Typ quest antwoord <dinsdag 9-11/dinsdag 15-17>.",
+    "stages_2_followup": "Ga west naar het loket voor gewijzigde afspraken.",
+    "stages_2_location": "Het oefenloket voor onderhoudsplanning",
+    "stages_2_self_check": "Bevestig dag, beginuur en einduur. Vraag eventueel of de hersteller vooraf kan bellen.",
+    "stages_3_title": "De afspraak verandert",
+    "stages_3_goal": "Lees het bericht dat past bij de afspraak die je hebt geboekt. Bevestig alleen het actuele tijdvak.",
+    "stages_3_prompt": "Typ quest antwoord <dag> <tijdvak>. Gebruik bijvoorbeeld 9-11.",
+    "stages_3_followup": "Ga west naar de toegangstafel.",
+    "stages_3_location": "Het oefenloket voor gewijzigde afspraken",
+    "stages_3_self_check": "Schrijf een antwoord aan de werkplaats. Voorbeeld: “Bedankt voor uw bericht. Ik bevestig het nieuwe tijdvak.”",
+    "stages_4_title": "Wie opent de deur?",
+    "stages_4_goal": "Beantwoord de vraag en houd de toegangsgegevens buiten het openbare bericht.",
+    "stages_4_prompt": "Typ quest antwoord <bewoner bellen/beheerder bellen/code publiceren>.",
+    "stages_4_followup": "Ga west naar het loket voor het eindverslag.",
+    "stages_4_location": "De oefentafel voor toegang tot het gebouw",
+    "stages_4_self_check": "Schrijf een korte afspraak aan de hersteller. Voorbeeld: “Kunt u mij bellen wanneer u aan de ingang staat? Dan doe ik open.”",
+    "stages_5_title": "Wat is nagekeken?",
+    "stages_5_goal": "Schrijf een bericht dat het resultaat en de eventuele volgende stap bevat.",
+    "stages_5_prompt": "Typ quest antwoord <bezoek herhaald melden / opgelost gegarandeerd / niets melden>.",
+    "stages_5_followup": "Onderzoek de bewonersmail om het resultaat terug te lezen.",
+    "stages_5_location": "Het oefenloket voor het eindverslag",
+    "stages_5_self_check": "Schrijf twee zinnen voor de bewoner. Voorbeeld: “Tijdens het bezoek waren er geen druppels te zien. Laat het ons weten als het opnieuw gebeurt.”",
+    "updates_2_1": "woensdag 9-11",
+    "updates_2": "woensdag 09-11",
+    "updates_2_1_2": "donderdag 15-17",
+    "updates_2_2": "donderdag 15 tot 17",
+    "stages_sources_1_text": "Oefenformulier voor het gebouw: vermeld de plaats van het probleem, wat je zelf hebt gemerkt en wanneer het begon. De beheerder vraagt nog geen diagnose.",
+    "1_sources_2_text": "Aantekening: sinds maandagavond zie ik druppels bij de kraan boven de wasmachine. Ik zie geen water onder de machine.",
+    "1_sources_2_location": "de documententafel ten noorden van de meldbalie",
+    "2_sources_1_text": "Werkplaats: dinsdag 09.00–11.00 uur of 15.00–17.00 uur. Voor beide tijdvakken geldt dat de bewoner zelf de deur opent.",
+    "stages_sources_2_text": "De bewoner is dinsdag beschikbaar vóór 11.30 uur en na 14.30 uur. Een afspraak mag volledig in de ochtend of in de namiddag vallen.",
+    "stages_sources_2_location": "de agendanis ten noorden van het planningsloket",
+    "3_sources_1_text": "Bericht van de werkplaats. Alleen het hieronder genoemde vervangmoment is bij dit dossier beschikbaar.",
+    "3_sources_2_text": "De bewoner bevestigt per mail met dag en tijdvak. De eerder geboekte dinsdagafspraak vervalt na de wijziging.",
+    "3_sources_2_location": "de mailtafel ten noorden van het wijzigingsloket",
+    "3_alternatives_1_2": "De bewoner bevestigt donderdag van 15.00 tot 17.00 uur. De dinsdagafspraak vervalt.",
+    "4_sources_1_text": "De bewoner wil zelf opendoen. De hersteller mag de bewoner rechtstreeks bellen bij aankomst. De code van de ingang gaat nooit op het algemene bord.",
+    "4_sources_2_text": "Ik kom op het nieuwe tijdstip. Zal ik de beheerder bellen, of kan ik de bewoner aan de ingang bereiken?",
+    "4_sources_2_location": "de oefentafel ten noorden van de toegangstafel",
+    "5_sources_1_text": "De hersteller heeft de kraan gecontroleerd. Tijdens het bezoek waren er geen druppels meer. Het verslag zegt niets over langere observatie.",
+    "5_sources_2_text": "Informeer de bewoner over de waarneming tijdens het bezoek. Vraag om een nieuwe melding als het opnieuw begint te druppelen.",
+    "5_sources_2_location": "de verslagnis ten noorden van het eindloket",
+    "stages_2_alternatives_1": "dinsdag 15-17",
+    "stages_alternatives_1_2": "dinsdag 15 tot 17",
+    "stages_3_alternatives_1": "donderdag 15-17",
+    "3_alternatives_1_2_2": "donderdag 15 tot 17"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "kraan maandagavond",
+      "de kraan maandagavond"
+    ],
+    "stages_2_answers": [
+      "dinsdag 9-11",
+      "dinsdag 09-11"
+    ],
+    "stages_3_answers": [
+      "woensdag 9-11",
+      "woensdag 09-11"
+    ],
+    "stages_4_answers": [
+      "bewoner bellen",
+      "de bewoner bellen",
+      "de bewoner rechtstreeks bellen"
+    ],
+    "stages_5_answers": [
+      "bezoek herhaald melden",
+      "tijdens bezoek opnieuw melden"
+    ]
+  },
+  "feedback": {
+    "wrong_branch_feedback": "Dat is het aanbod voor de andere afspraak. Lees je eigen wijzigingsmail opnieuw.",
+    "stages_1_feedback": "Beschrijf de plaats waar je druppels zag en vanaf wanneer. Laat de oorzaak open.",
+    "stages_1_result": "De beheerder registreert druppels bij de kraan boven de wasmachine sinds maandagavond.",
+    "stages_2_feedback": "Vergelijk de begin- en eindtijd van elk aanbod met de agenda.",
+    "stages_3_feedback": "Gebruik het vervangmoment uit de nieuwste mail en geef het volledige tijdvak.",
+    "stages_3_result": "De bewoner bevestigt woensdag van 09.00 tot 11.00 uur. De dinsdagafspraak vervalt.",
+    "stages_4_feedback": "Wie heeft toegestemd om bereikbaar te zijn? Lees ook wat buiten het algemene bord blijft.",
+    "stages_4_result": "De hersteller belt de bewoner rechtstreeks bij aankomst. Op het bord staat geen toegangscode.",
+    "stages_5_feedback": "Het bezoek geeft één waarneming. Lees wat de bewoner kan doen als het probleem terugkomt.",
+    "stages_5_result": "De bewoner hoort dat er tijdens het bezoek geen druppels waren. Als het opnieuw begint te druppelen, kan die een nieuwe melding doen."
+  }
+}

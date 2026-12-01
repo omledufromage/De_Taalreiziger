@@ -1,0 +1,54 @@
+{
+  "module": "dock_neighbourhood",
+  "quest_id": "dock_neighbourhood:scarf",
+  "title": "Een sjaal van iemand",
+  "level": "B1",
+  "texts": {
+    "progress_return": "[{value}/3 bronnen gelezen]",
+    "notices_openbaar": "Gevonden: een sjaal. Meld je bij het loket en beschrijf wat je kwijt bent.",
+    "notices_gesloten": "Dag Els, er is een sjaal gevonden die bij je beschrijving past. Kom gerust langs bij het loket.",
+    "sources_2": "De gevonden sjaal is donkerblauw. Aan de binnenkant zit een gele steek.",
+    "sources_2_2": "Els: “Ik ben mijn donkerblauwe sjaal kwijt. Aan de binnenkant zit een gele steek. Je mag een gesloten briefje voor mij achterlaten bij de huisbewaarder.”",
+    "sources_2_3": "Bij een gevonden kledingstuk mag je een algemeen bericht ophangen met het soort kledingstuk. Vermeld geen naam of herkenningsdetail. Een gesloten briefje via de huisbewaarder mag ook.",
+    "progress_return_2": "[bericht klaar om in te leveren]",
+    "perform_print": "Het bericht over de sjaal is afgehandeld.",
+    "perform_print_2": "Hanne wil een gevonden sjaal terugbezorgen. Onderzoek de beschrijving in de kastkamer, de afhaalkaart op het bordes en de huisregel bij het buurtbord.",
+    "perform_print_3": "Zoek eerst het detail dat de sjaal aan de eigenaar koppelt. Typ quest herken <kleur> <detail>.",
+    "perform_print_4": "Kies daarna waar en hoe je het bericht achterlaat. Typ quest kies openbaar <wat je vermeldt> of quest kies gesloten <via wie>.",
+    "perform_print_5": "Gebruik quest inleveren als je bericht klaar is.",
+    "perform_print_6": "Ga terug naar Hanne aan het loket voor gevonden voorwerpen.",
+    "observe_print": "Sjaal geregistreerd. De eigenaar is verwittigd.",
+    "observe_print_2": "Een lege regel is gereserveerd voor de gevonden sjaal.",
+    "observe_print_3": "Hier hangt geen bericht over een gevonden sjaal.",
+    "observe_print_4": "De huisbewaarder heeft Els een gesloten briefje bezorgd.",
+    "observe_print_5": "Er is geen gesloten briefje over de sjaal achtergelaten.",
+    "perform_print_7": "Lees eerst de drie bronnen. Typ quest lees voor de plaatsen.",
+    "perform_print_8": "Hanne heeft genoeg om de sjaal te herkennen. Kies nu hoe je de eigenaar verwittigt.",
+    "perform_print_9": "Vergelijk de kleur én het detail aan de binnenkant met de afhaalkaart.",
+    "perform_print_10": "Herken eerst de sjaal met quest herken.",
+    "perform_print_11": "Lees de huisregel opnieuw. Wat mag iedereen lezen? Wie kan een gesloten briefje bezorgen?",
+    "perform_print_12": "Zelfcheck: schrijf één korte zin voor hetzelfde publiek. Bij een openbaar bericht laat je namen en herkenningsdetails weg.",
+    "perform_print_13": "Je krijgt 24 koperstukken en 1 beroepservaring als koerier.",
+    "perform_print_14": "Gebruik quest lees, quest herken, quest kies of quest inleveren.",
+    "perform_print_16": "Kies eerst hoe je het bericht bezorgt.",
+    "perform_assessment_limits": "Vaste antwoorden. Geen vrije grammatica beoordeeld.",
+    "perform_print_17": "Hanne hangt het openbare bericht op.",
+    "perform_print_18": "Hanne geeft het gesloten briefje aan de huisbewaarder.",
+    "perform_print_15_message": "Voorstel: {value}"
+  },
+  "answers": {
+    "answers_openbaar": [
+      "openbaar sjaal",
+      "openbaar een sjaal",
+      "openbaar alleen sjaal"
+    ],
+    "answers_gesloten": [
+      "gesloten huisbewaarder",
+      "gesloten via de huisbewaarder",
+      "gesloten bij de huisbewaarder"
+    ]
+  },
+  "feedback": {
+    "perform_result": "voorwerp herkend en berichtkanaal correct gekozen"
+  }
+}

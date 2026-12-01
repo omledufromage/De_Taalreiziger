@@ -1,0 +1,8 @@
+{
+  "module": "capacity",
+  "texts": {
+    "room_for_print": "Je hebt geen vrije plaats bij je ({count}/{LIMIT}). Stop iets in je rugzak, gebruik het of verkoop het. Typ hulp inventaris."
+  },
+  "answers": {},
+  "feedback": {}
+}

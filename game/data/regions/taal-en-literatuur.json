@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 23,
+    "name": "Taal en Literatuur",
+    "level": "C1",
+    "theme": "Nuance, idiomatiek en literatuur",
+    "grammar": "stijlregister; indirecte rede",
+    "districts": [
+      "d23_0",
+      "d23_1",
+      "d23_2",
+      "d23_3"
+    ],
+    "rooms": [
+      "r23_0_0",
+      "r23_0_1",
+      "r23_0_2",
+      "r23_0_3",
+      "r23_0_4",
+      "r23_0_5",
+      "r23_0_6",
+      "r23_0_7",
+      "r23_0_8",
+      "r23_0_9",
+      "r23_0_10",
+      "r23_0_11",
+      "r23_0_12",
+      "r23_0_13",
+      "r23_0_14",
+      "r23_0_15",
+      "r23_1_0",
+      "r23_1_1",
+      "r23_1_2",
+      "r23_1_3",
+      "r23_1_4",
+      "r23_1_5",
+      "r23_1_6",
+      "r23_1_7",
+      "r23_1_8",
+      "r23_1_9",
+      "r23_1_10",
+      "r23_1_11",
+      "r23_1_12",
+      "r23_1_13",
+      "r23_1_14",
+      "r23_1_15",
+      "r23_2_0",
+      "r23_2_1",
+      "r23_2_2",
+      "r23_2_3",
+      "r23_2_4",
+      "r23_2_5",
+      "r23_2_6",
+      "r23_2_7",
+      "r23_2_8",
+      "r23_2_9",
+      "r23_2_10",
+      "r23_2_11",
+      "r23_2_12",
+      "r23_2_13",
+      "r23_2_14",
+      "r23_2_15",
+      "r23_3_0",
+      "r23_3_1",
+      "r23_3_2",
+      "r23_3_3",
+      "r23_3_4",
+      "r23_3_5",
+      "r23_3_6",
+      "r23_3_7",
+      "r23_3_8",
+      "r23_3_9",
+      "r23_3_10",
+      "r23_3_11",
+      "r23_3_12",
+      "r23_3_13",
+      "r23_3_14",
+      "r23_3_15"
+    ],
+    "hub": "r23_0_0"
+  },
+  "districts": [
+    {
+      "id": "d23_0",
+      "area": 23,
+      "name": "Vertaalatelier",
+      "level": "C1",
+      "grammar": "stijlregister; indirecte rede",
+      "rooms": [
+        "r23_0_0",
+        "r23_0_1",
+        "r23_0_2",
+        "r23_0_3",
+        "r23_0_4",
+        "r23_0_5",
+        "r23_0_6",
+        "r23_0_7",
+        "r23_0_8",
+        "r23_0_9",
+        "r23_0_10",
+        "r23_0_11",
+        "r23_0_12",
+        "r23_0_13",
+        "r23_0_14",
+        "r23_0_15"
+      ],
+      "hub": "r23_0_0"
+    },
+    {
+      "id": "d23_1",
+      "area": 23,
+      "name": "Romanzaal",
+      "level": "C1",
+      "grammar": "stijlregister; indirecte rede",
+      "rooms": [
+        "r23_1_0",
+        "r23_1_1",
+        "r23_1_2",
+        "r23_1_3",
+        "r23_1_4",
+        "r23_1_5",
+        "r23_1_6",
+        "r23_1_7",
+        "r23_1_8",
+        "r23_1_9",
+        "r23_1_10",
+        "r23_1_11",
+        "r23_1_12",
+        "r23_1_13",
+        "r23_1_14",
+        "r23_1_15"
+      ],
+      "hub": "r23_1_0"
+    },
+    {
+      "id": "d23_2",
+      "area": 23,
+      "name": "Taalonderzoek",
+      "level": "C1",
+      "grammar": "stijlregister; indirecte rede",
+      "rooms": [
+        "r23_2_0",
+        "r23_2_1",
+        "r23_2_2",
+        "r23_2_3",
+        "r23_2_4",
+        "r23_2_5",
+        "r23_2_6",
+        "r23_2_7",
+        "r23_2_8",
+        "r23_2_9",
+        "r23_2_10",
+        "r23_2_11",
+        "r23_2_12",
+        "r23_2_13",
+        "r23_2_14",
+        "r23_2_15"
+      ],
+      "hub": "r23_2_0"
+    },
+    {
+      "id": "d23_3",
+      "area": 23,
+      "name": "Schrijfatelier",
+      "level": "C1",
+      "grammar": "stijlregister; indirecte rede",
+      "rooms": [
+        "r23_3_0",
+        "r23_3_1",
+        "r23_3_2",
+        "r23_3_3",
+        "r23_3_4",
+        "r23_3_5",
+        "r23_3_6",
+        "r23_3_7",
+        "r23_3_8",
+        "r23_3_9",
+        "r23_3_10",
+        "r23_3_11",
+        "r23_3_12",
+        "r23_3_13",
+        "r23_3_14",
+        "r23_3_15"
+      ],
+      "hub": "r23_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r23_0_0",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 0,
+      "name": "De ontvangsthal — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_0",
+      "npc": "Vertaler Elias",
+      "intro": "In het vertaalatelier liggen woordenboeken en aantekeningen open. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_0_4",
+        "oost": "r23_0_1",
+        "volgende wijk": "r23_1_0",
+        "vorige regio": "r22_0_0",
+        "volgende regio": "r24_0_0",
+        "terug naar de instelling": "fd_wd_library"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Welke nuance dreigt hier verloren te gaan?",
+      "npc_description": "Elias heeft lichtbruine krullen en groene ogen. Zijn montuur is dun en rond."
+    },
+    {
+      "id": "r23_0_1",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 1,
+      "name": "Het mededelingenbord — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_0_5",
+        "west": "r23_0_0",
+        "oost": "r23_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_2",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 2,
+      "name": "De studietafel — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_0_6",
+        "west": "r23_0_1",
+        "oost": "r23_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_3",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 3,
+      "name": "De stille gang — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_0_7",
+        "west": "r23_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_4",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 4,
+      "name": "De demonstratieplek — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_0",
+        "zuid": "r23_0_8",
+        "oost": "r23_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_5",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 5,
+      "name": "De werkbank — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_1",
+        "zuid": "r23_0_9",
+        "west": "r23_0_4",
+        "oost": "r23_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_6",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 6,
+      "name": "Het vragenloket — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_2",
+        "zuid": "r23_0_10",
+        "west": "r23_0_5",
+        "oost": "r23_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_7",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 7,
+      "name": "De binnenruimte — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_3",
+        "zuid": "r23_0_11",
+        "west": "r23_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_8",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 8,
+      "name": "De leeszaal — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_8",
+      "npc": "Kobe Wouters",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_4",
+        "zuid": "r23_0_12",
+        "oost": "r23_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Welke nuance dreigt hier verloren te gaan?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r23_0_9",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 9,
+      "name": "Het depot — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_5",
+        "zuid": "r23_0_13",
+        "west": "r23_0_8",
+        "oost": "r23_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_10",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 10,
+      "name": "De bespreektafel — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_6",
+        "zuid": "r23_0_14",
+        "west": "r23_0_9",
+        "oost": "r23_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_11",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 11,
+      "name": "De doorgang — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_7",
+        "zuid": "r23_0_15",
+        "west": "r23_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_12",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 12,
+      "name": "De collegezaal — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_8",
+        "oost": "r23_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_13",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 13,
+      "name": "De oefenruimte — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_9",
+        "west": "r23_0_12",
+        "oost": "r23_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_14",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 14,
+      "name": "Het documentatiepunt — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_10",
+        "west": "r23_0_13",
+        "oost": "r23_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_0_15",
+      "area": 23,
+      "district": "d23_0",
+      "pos": 15,
+      "name": "De observatieruimte — Vertaalatelier",
+      "level": "C1",
+      "theme": "Vertaalatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de brontekst",
+          "en": "source text"
+        },
+        {
+          "nl": "de doeltaal",
+          "en": "target language"
+        },
+        {
+          "nl": "de betekenis",
+          "en": "meaning"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        },
+        {
+          "nl": "de woordkeuze",
+          "en": "word choice"
+        },
+        {
+          "nl": "de formulering",
+          "en": "formulation"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r23_0_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het vertaalatelier liggen woordenboeken en aantekeningen open.",
+      "focus": [
+        {
+          "nl": "de uitdrukking",
+          "en": "expression"
+        },
+        {
+          "nl": "het register",
+          "en": "register"
+        },
+        {
+          "nl": "het synoniem",
+          "en": "synonym"
+        }
+      ],
+      "exits": {
+        "noord": "r23_0_11",
+        "west": "r23_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_0",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 0,
+      "name": "De ontvangsthal — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_0",
+      "npc": "Vertaler Elias",
+      "intro": "In de romanzaal bespreken lezers een personage uit een verhaal. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_1_4",
+        "oost": "r23_1_1",
+        "vorige wijk": "r23_0_0",
+        "volgende wijk": "r23_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Hoe zou je deze redenering kritisch toetsen?",
+      "npc_description": "Elias heeft lichtbruine krullen en groene ogen. Zijn montuur is dun en rond."
+    },
+    {
+      "id": "r23_1_1",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 1,
+      "name": "Het mededelingenbord — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_1_5",
+        "west": "r23_1_0",
+        "oost": "r23_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_2",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 2,
+      "name": "De studietafel — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_1_6",
+        "west": "r23_1_1",
+        "oost": "r23_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_3",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 3,
+      "name": "De stille gang — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "de stijl",
+          "en": "style"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_1_7",
+        "west": "r23_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_4",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 4,
+      "name": "De demonstratieplek — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_0",
+        "zuid": "r23_1_8",
+        "oost": "r23_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_5",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 5,
+      "name": "De werkbank — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_1",
+        "zuid": "r23_1_9",
+        "west": "r23_1_4",
+        "oost": "r23_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_6",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 6,
+      "name": "Het vragenloket — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_2",
+        "zuid": "r23_1_10",
+        "west": "r23_1_5",
+        "oost": "r23_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_7",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 7,
+      "name": "De binnenruimte — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_3",
+        "zuid": "r23_1_11",
+        "west": "r23_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_8",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 8,
+      "name": "De leeszaal — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_8",
+      "npc": "Robin Goossens",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_4",
+        "zuid": "r23_1_12",
+        "oost": "r23_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Hoe zou je deze redenering kritisch toetsen?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r23_1_9",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 9,
+      "name": "Het depot — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_5",
+        "zuid": "r23_1_13",
+        "west": "r23_1_8",
+        "oost": "r23_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_10",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 10,
+      "name": "De bespreektafel — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_6",
+        "zuid": "r23_1_14",
+        "west": "r23_1_9",
+        "oost": "r23_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_11",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 11,
+      "name": "De doorgang — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_7",
+        "zuid": "r23_1_15",
+        "west": "r23_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_12",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 12,
+      "name": "De collegezaal — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_8",
+        "oost": "r23_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_13",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 13,
+      "name": "De oefenruimte — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de stijl",
+          "en": "style"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_9",
+        "west": "r23_1_12",
+        "oost": "r23_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_14",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 14,
+      "name": "Het documentatiepunt — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_10",
+        "west": "r23_1_13",
+        "oost": "r23_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_1_15",
+      "area": 23,
+      "district": "d23_1",
+      "pos": 15,
+      "name": "De observatieruimte — Romanzaal",
+      "level": "C1",
+      "theme": "Romanzaal",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de vertelling",
+          "en": "narrative"
+        },
+        {
+          "nl": "de roman",
+          "en": "novel"
+        },
+        {
+          "nl": "de verteller",
+          "en": "narrator"
+        },
+        {
+          "nl": "het perspectief",
+          "en": "perspective"
+        },
+        {
+          "nl": "het personage",
+          "en": "character"
+        },
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de stijl",
+          "en": "style"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r23_1_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de romanzaal bespreken lezers een personage uit een verhaal.",
+      "focus": [
+        {
+          "nl": "de verhaallijn",
+          "en": "storyline"
+        },
+        {
+          "nl": "de metafoor",
+          "en": "metaphor"
+        },
+        {
+          "nl": "het motief",
+          "en": "motif"
+        }
+      ],
+      "exits": {
+        "noord": "r23_1_11",
+        "west": "r23_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_0",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 0,
+      "name": "De ontvangsthal — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_0",
+      "npc": "Vertaler Elias",
+      "intro": "In het taallaboratorium vergelijken onderzoekers verschillende taalvormen. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_2_4",
+        "oost": "r23_2_1",
+        "vorige wijk": "r23_1_0",
+        "volgende wijk": "r23_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Wat zijn mogelijke tegenargumenten?",
+      "npc_description": "Elias heeft lichtbruine krullen en groene ogen. Zijn montuur is dun en rond."
+    },
+    {
+      "id": "r23_2_1",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 1,
+      "name": "Het mededelingenbord — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_2_5",
+        "west": "r23_2_0",
+        "oost": "r23_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_2",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 2,
+      "name": "De studietafel — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_2_6",
+        "west": "r23_2_1",
+        "oost": "r23_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_3",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 3,
+      "name": "De stille gang — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        },
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_2_7",
+        "west": "r23_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_4",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 4,
+      "name": "De demonstratieplek — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_0",
+        "zuid": "r23_2_8",
+        "oost": "r23_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_5",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 5,
+      "name": "De werkbank — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_1",
+        "zuid": "r23_2_9",
+        "west": "r23_2_4",
+        "oost": "r23_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_6",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 6,
+      "name": "Het vragenloket — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        },
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_2",
+        "zuid": "r23_2_10",
+        "west": "r23_2_5",
+        "oost": "r23_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_7",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 7,
+      "name": "De binnenruimte — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_3",
+        "zuid": "r23_2_11",
+        "west": "r23_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_8",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 8,
+      "name": "De leeszaal — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_8",
+      "npc": "Lotte Peeters",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_4",
+        "zuid": "r23_2_12",
+        "oost": "r23_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Wat zijn mogelijke tegenargumenten?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r23_2_9",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 9,
+      "name": "Het depot — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_5",
+        "zuid": "r23_2_13",
+        "west": "r23_2_8",
+        "oost": "r23_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_10",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 10,
+      "name": "De bespreektafel — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_6",
+        "zuid": "r23_2_14",
+        "west": "r23_2_9",
+        "oost": "r23_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_11",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 11,
+      "name": "De doorgang — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_7",
+        "zuid": "r23_2_15",
+        "west": "r23_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_12",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 12,
+      "name": "De collegezaal — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_8",
+        "oost": "r23_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_13",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 13,
+      "name": "De oefenruimte — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        },
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_9",
+        "west": "r23_2_12",
+        "oost": "r23_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_14",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 14,
+      "name": "Het documentatiepunt — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_10",
+        "west": "r23_2_13",
+        "oost": "r23_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_2_15",
+      "area": 23,
+      "district": "d23_2",
+      "pos": 15,
+      "name": "De observatieruimte — Taalonderzoek",
+      "level": "C1",
+      "theme": "Taalonderzoek",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de taalvariatie",
+          "en": "language variation"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "het dialect",
+          "en": "dialect"
+        },
+        {
+          "nl": "de tussentaal",
+          "en": "colloquial intermediate variety"
+        },
+        {
+          "nl": "de standaardtaal",
+          "en": "standard language"
+        },
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        },
+        {
+          "nl": "de klemtoon",
+          "en": "stress"
+        },
+        {
+          "nl": "de betekenisverschuiving",
+          "en": "semantic shift"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r23_2_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het taallaboratorium vergelijken onderzoekers verschillende taalvormen.",
+      "focus": [
+        {
+          "nl": "het leenwoord",
+          "en": "loanword"
+        },
+        {
+          "nl": "het idioom",
+          "en": "idiom"
+        },
+        {
+          "nl": "de zinsbouw",
+          "en": "sentence structure"
+        }
+      ],
+      "exits": {
+        "noord": "r23_2_11",
+        "west": "r23_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_0",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_0",
+      "npc": "Vertaler Elias",
+      "intro": "In het schrijfatelier leest een deelnemer een nieuwe tekst voor. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_3_4",
+        "oost": "r23_3_1",
+        "vorige wijk": "r23_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Elias heeft lichtbruine krullen en groene ogen. Zijn montuur is dun en rond."
+    },
+    {
+      "id": "r23_3_1",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_3_5",
+        "west": "r23_3_0",
+        "oost": "r23_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_2",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 2,
+      "name": "De studietafel — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_3_6",
+        "west": "r23_3_1",
+        "oost": "r23_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_3",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 3,
+      "name": "De stille gang — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        },
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        }
+      ],
+      "exits": {
+        "zuid": "r23_3_7",
+        "west": "r23_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_4",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_0",
+        "zuid": "r23_3_8",
+        "oost": "r23_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_5",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 5,
+      "name": "De werkbank — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_1",
+        "zuid": "r23_3_9",
+        "west": "r23_3_4",
+        "oost": "r23_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_6",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 6,
+      "name": "Het vragenloket — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        },
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_2",
+        "zuid": "r23_3_10",
+        "west": "r23_3_5",
+        "oost": "r23_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_7",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 7,
+      "name": "De binnenruimte — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_3",
+        "zuid": "r23_3_11",
+        "west": "r23_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_8",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 8,
+      "name": "De leeszaal — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_8",
+      "npc": "Milan Janssens",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_4",
+        "zuid": "r23_3_12",
+        "oost": "r23_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De vertaler heeft verschillende mogelijkheden afgewogen om de nuance te bewaren. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r23_3_9",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 9,
+      "name": "Het depot — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_5",
+        "zuid": "r23_3_13",
+        "west": "r23_3_8",
+        "oost": "r23_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_10",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 10,
+      "name": "De bespreektafel — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_6",
+        "zuid": "r23_3_14",
+        "west": "r23_3_9",
+        "oost": "r23_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_11",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 11,
+      "name": "De doorgang — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_7",
+        "zuid": "r23_3_15",
+        "west": "r23_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_12",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 12,
+      "name": "De collegezaal — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_8",
+        "oost": "r23_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r23_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_13",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 13,
+      "name": "De oefenruimte — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        },
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_9",
+        "west": "r23_3_12",
+        "oost": "r23_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_14",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_10",
+        "west": "r23_3_13",
+        "oost": "r23_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r23_3_15",
+      "area": 23,
+      "district": "d23_3",
+      "pos": 15,
+      "name": "De observatieruimte — Schrijfatelier",
+      "level": "C1",
+      "theme": "Schrijfatelier",
+      "grammar": "stijlregister; indirecte rede",
+      "words": [
+        {
+          "nl": "de alinea",
+          "en": "paragraph"
+        },
+        {
+          "nl": "de inleiding",
+          "en": "introduction"
+        },
+        {
+          "nl": "de kern",
+          "en": "main body"
+        },
+        {
+          "nl": "het slot",
+          "en": "ending"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editing"
+        },
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        },
+        {
+          "nl": "de samenhang",
+          "en": "coherence"
+        },
+        {
+          "nl": "de stijlfiguur",
+          "en": "figure of speech"
+        }
+      ],
+      "verb": {
+        "base": "schrijven",
+        "present": "schrijf",
+        "past": "schreef",
+        "participle": "geschreven"
+      },
+      "item": "item_r23_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het schrijfatelier leest een deelnemer een nieuwe tekst voor.",
+      "focus": [
+        {
+          "nl": "de herziening",
+          "en": "revision"
+        },
+        {
+          "nl": "de toon",
+          "en": "tone"
+        },
+        {
+          "nl": "de formulering",
+          "en": "wording"
+        }
+      ],
+      "exits": {
+        "noord": "r23_3_11",
+        "west": "r23_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r23_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r23_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

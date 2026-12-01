@@ -1,0 +1,10 @@
+{
+  "module": "newbie",
+  "texts": {
+    "handle_print": "Interactietips {state}.",
+    "handle_print_2": "Typ newbie on of newbie off.",
+    "handle_print_3": "Je hebt de rang vakkracht bereikt. Interactietips blijven uit."
+  },
+  "answers": {},
+  "feedback": {}
+}

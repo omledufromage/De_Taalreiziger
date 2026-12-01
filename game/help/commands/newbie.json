@@ -1,0 +1,34 @@
+{
+  "title": [
+    "INTERACTIETIPS",
+    "INTERACTION HINTS"
+  ],
+  "entries": [
+    [
+      "newbie",
+      "Bekijk of de interactietips aanstaan.",
+      "Check whether interaction hints are on."
+    ],
+    [
+      "newbie off",
+      "Verberg de korte commando’s tussen haakjes.",
+      "Hide the short commands in parentheses."
+    ],
+    [
+      "newbie on",
+      "Toon de interactietips opnieuw, zolang je nog geen vakkracht bent.",
+      "Show the hints again before you reach the skilled-worker rank."
+    ]
+  ],
+  "notes": [
+    [
+      "Interactietips staan bij de start aan. Zodra je vakkracht wordt, blijven ze uit. Die rang bereik je met 8 XP in één beroep.",
+      "Hints start on. They turn off permanently at the skilled-worker rank, which takes 8 XP in one profession."
+    ]
+  ],
+  "related": [
+    "kijk",
+    "onderzoek",
+    "beroep"
+  ]
+}

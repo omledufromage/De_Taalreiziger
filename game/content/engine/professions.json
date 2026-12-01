@@ -1,0 +1,165 @@
+{
+  "module": "professions",
+  "texts": {
+    "professions_koerier_label": "koerier",
+    "professions_koerier_transfer": "bestel- en bezorginstructies begrijpen",
+    "professions_handelaar_label": "handelaar",
+    "professions_handelaar_transfer": "prijzen, hoeveelheden en voorwaarden vergelijken",
+    "professions_geleerde_label": "geleerde",
+    "professions_geleerde_transfer": "mededelingen, data en feiten lezen",
+    "jobs_koerier_1_text": "Op het etiket staat: “Bezorg het pakje bij de bakker aan de Kerkstraat 8, niet bij de slager.” Aan wie lever je het pakje?",
+    "jobs_koerier_1_hint": "Let op het woord niet: de slager is dus niet de ontvanger.",
+    "jobs_koerier_1_skill": "ontvanger identificeren",
+    "jobs_koerier_2_text": "De opdracht luidt: “Breng het pakket dinsdag vóór 16.00 uur naar de apotheek. De apotheek sluit om 17.00 uur.” Wat is het uiterste bezorguur?",
+    "jobs_koerier_2_hint": "Het sluitingsuur is niet hetzelfde als de bezorgdeadline.",
+    "jobs_koerier_2_skill": "deadline lezen",
+    "jobs_koerier_3_text": "Op het briefje staat: “De eerste straat links is afgesloten. Neem de tweede straat links en ga dan rechtdoor.” Welke straat links moet je nemen?",
+    "jobs_koerier_3_hint": "De eerste straat is afgesloten.",
+    "jobs_koerier_3_skill": "route-instructies begrijpen",
+    "jobs_handelaar_1_text": "Een klant vraagt: “Ik wil drie appels kopen, maar geen brood.” Hoeveel appels wil de klant?",
+    "jobs_handelaar_1_hint": "Tel de appels, niet de soorten voedsel.",
+    "jobs_handelaar_1_skill": "aantallen begrijpen",
+    "jobs_handelaar_2_text": "Bij koopman A kosten twee broden samen 16 koperstukken. Bij koopman B kosten twee broden samen 20 koperstukken. Wie is goedkoper?",
+    "jobs_handelaar_2_hint": "Vergelijk de totale prijs voor dezelfde hoeveelheid.",
+    "jobs_handelaar_2_skill": "aanbiedingen vergelijken",
+    "jobs_handelaar_3_text": "Op de prijslijst staat: “Een rugzak kost 80 koperstukken. Bij aankoop van twee rugzakken krijg je 20 koperstukken korting op het totaal.” Hoeveel betaal je voor twee rugzakken?",
+    "jobs_handelaar_3_hint": "Bereken eerst 2 × 80 en trek vervolgens 20 af.",
+    "jobs_handelaar_3_skill": "kortingsvoorwaarden lezen",
+    "jobs_geleerde_1_text": "Op het mededelingenbord staat: “De bibliotheek is op maandag gesloten.” Op welke dag is de bibliotheek gesloten?",
+    "jobs_geleerde_1_hint": "Zoek de dag na het woord op.",
+    "jobs_geleerde_1_skill": "openingstijden begrijpen",
+    "jobs_geleerde_2_text": "In een brief staat: “De bijeenkomst begint om negen uur. De deelnemers moeten een kwartier eerder aanwezig zijn.” Hoe laat moeten de deelnemers er zijn?",
+    "jobs_geleerde_2_hint": "Een kwartier vóór negen uur.",
+    "jobs_geleerde_2_skill": "tijdinformatie verwerken",
+    "jobs_geleerde_3_text": "Een onderzoeker schrijft: “Er waren 24 boeken. Zes zijn uitgeleend en drie zijn beschadigd. De beschadigde boeken blijven in de kast.” Hoeveel boeken staan er nog in de kast?",
+    "jobs_geleerde_3_hint": "Alleen de uitgeleende boeken zijn uit de kast verdwenen.",
+    "jobs_geleerde_3_skill": "tekstinformatie onderscheiden",
+    "guild_board_koerier_1_title": "Een verplaatste afhaling",
+    "guild_board_koerier_1_text": "Waterdeep, bericht van het loket: “De afhaling is verplaatst van dinsdag naar donderdag. Het uur blijft 15.00 uur.” Bezorglijst: “Dinsdag brengt Noor de ochtendpost. Donderdag is Sela verantwoordelijk voor de afhaling.” Wie haalt het pakket op en op welke dag?",
+    "guild_board_koerier_1_hint": "Gebruik de nieuwe dag en zoek voor die dag de verantwoordelijke.",
+    "guild_board_koerier_1_skill": "een wijziging verwerken in een bezorglijst",
+    "guild_board_koerier_1_transfer": "een bijgewerkte afspraak aan de juiste medewerker doorgeven",
+    "guild_board_koerier_2_title": "Een afhaling voor het einde van de wacht",
+    "guild_board_koerier_2_text": "Neverwinter, klantbericht: “Haal de brief voor 16.30 uur af. Geef hem alleen mee aan een bode met een ondertekende bon.” Lijst: “Bram is om 16.15 uur vrij, maar heeft een ongetekende bon. Rosa kan om 16.20 uur komen en heeft een getekende bon. Sam heeft die ook, maar kan pas om 16.40 uur komen.” Wie haalt de brief op en hoe laat?",
+    "guild_board_koerier_2_hint": "Controleer zowel de handtekening als het uiterste tijdstip.",
+    "guild_board_koerier_2_skill": "een afhaling aan twee voorwaarden toetsen",
+    "guild_board_koerier_2_transfer": "een bevoegde bezorger binnen een tijdsvenster kiezen",
+    "guild_board_handelaar_1_title": "Brood voor de wachters",
+    "guild_board_handelaar_1_text": "Baldur’s Gate, bestellijst: “De wachters hebben samen zes broden nodig, uiterlijk vanavond.” Voorraad: “Kraam A heeft vier broden en krijgt morgen meer. Kraam B heeft zes broden klaarliggen en sluit pas vanavond.” Bij welke kraam plaats je de bestelling?",
+    "guild_board_handelaar_1_hint": "Vergelijk de voorraad die vandaag beschikbaar is met de gevraagde hoeveelheid.",
+    "guild_board_handelaar_1_skill": "besteltermijn en huidige voorraad vergelijken",
+    "guild_board_handelaar_1_transfer": "een volledige bestelling op de juiste dag plannen",
+    "guild_board_handelaar_2_title": "De prijs van de lege kisten",
+    "guild_board_handelaar_2_text": "Everlund, aanvraag: “We kopen twee lege kisten. Het totaal, inclusief bezorging, mag hoogstens 48 koperstukken zijn.” Aanbod A vraagt 21 per kist en 8 voor de hele bezorging. Aanbod B vraagt 24 per kist en bezorgt beide gratis. Kies het aanbod en noem het totaal.",
+    "guild_board_handelaar_2_hint": "Tel bij A de bezorgkosten één keer op. Precies 48 mag volgens de aanvraag.",
+    "guild_board_handelaar_2_skill": "een totaalprijs inclusief bezorging aan een maximum toetsen",
+    "guild_board_handelaar_2_transfer": "een offerte voor twee artikelen binnen een budget kiezen",
+    "guild_board_geleerde_1_title": "De juiste datum op de affiche",
+    "guild_board_geleerde_1_text": "Silverymoon, oude affiche: “Rondleiding vrijdag om 10.00 uur.” Bericht van Ada: “De rondleiding begint zaterdag op hetzelfde uur. De lezing van vrijdag om 11.00 uur gaat wel door.” Wat moet op de bijgewerkte affiche bij rondleiding staan?",
+    "guild_board_geleerde_1_hint": "Verander de dag van de rondleiding. Neem het uur van de lezing niet over.",
+    "guild_board_geleerde_1_skill": "een gerichte wijziging in een programma verwerken",
+    "guild_board_geleerde_1_transfer": "een gewijzigde afspraak op een openbare agenda aanpassen",
+    "guild_board_geleerde_2_title": "Wie zag de kist aankomen?",
+    "guild_board_geleerde_2_text": "Citadel Felbarr, collectiekaart: “De begeleider zoekt iemand die de kist zelf zag aankomen.” Bera schrijft: “Ik was bij de poort en zag de kist van de wagen komen.” Piet schrijft: “Een wachter vertelde mij dat de kist die middag is aangekomen.” Wie citeer je als ooggetuige en waarom?",
+    "guild_board_geleerde_2_hint": "Wie zegt dat die zelf bij de aankomst was?",
+    "guild_board_geleerde_2_skill": "eigen waarneming onderscheiden van informatie uit tweede hand",
+    "guild_board_geleerde_2_transfer": "een ooggetuige kiezen om een gebeurtenis te documenteren",
+    "story_goal": "Een medewerker heeft correcte informatie nodig om het werk af te handelen.",
+    "player_language_action": "Beantwoord een inhoudelijke vraag over de gelezen instructie.",
+    "validation_contract": "Exacte feitelijke keuze uit gecontroleerde alternatieven; geen beoordeling van grammatica of vrije productie.",
+    "narrative_consequence": "Juiste informatie telt voor de opleiding, geeft loon en ervaring voor nieuw betaald werk of draagt bij aan de reiskas. Herlees de bron bij een onjuist antwoord.",
+    "review_and_tests": "Pilot: authored jobs, deterministic tests, manual language review recommended.",
+    "educational_checks_1": "Q1",
+    "educational_checks_2": "Q2",
+    "educational_checks_3": "Q3",
+    "educational_checks_4": "Q4",
+    "educational_checks_5": "Q5",
+    "educational_checks_6": "Q6",
+    "educational_checks_7": "Q7"
+  },
+  "answers": {
+    "jobs_koerier_1_answers": [
+      "bakker",
+      "de bakker"
+    ],
+    "jobs_koerier_2_answers": [
+      "16:00",
+      "16.00",
+      "16 uur",
+      "vier uur",
+      "16"
+    ],
+    "jobs_koerier_3_answers": [
+      "tweede",
+      "de tweede",
+      "tweede straat",
+      "de tweede straat",
+      "2"
+    ],
+    "jobs_handelaar_1_answers": [
+      "drie",
+      "3"
+    ],
+    "jobs_handelaar_2_answers": [
+      "a",
+      "koopman a",
+      "de koopman a"
+    ],
+    "jobs_handelaar_3_answers": [
+      "140",
+      "140 koperstukken",
+      "honderdveertig",
+      "honderdveertig koperstukken"
+    ],
+    "jobs_geleerde_1_answers": [
+      "maandag",
+      "op maandag"
+    ],
+    "jobs_geleerde_2_answers": [
+      "8:45",
+      "08:45",
+      "8.45",
+      "acht uur vijfenveertig",
+      "kwart voor negen"
+    ],
+    "jobs_geleerde_3_answers": [
+      "18",
+      "achttien",
+      "18 boeken",
+      "achttien boeken"
+    ],
+    "guild_board_koerier_1_answers": [
+      "sela donderdag",
+      "sela op donderdag",
+      "donderdag sela"
+    ],
+    "guild_board_koerier_2_answers": [
+      "rosa 16.20",
+      "rosa 16:20",
+      "rosa om 16.20 uur"
+    ],
+    "guild_board_handelaar_1_answers": [
+      "b",
+      "kraam b",
+      "bij kraam b"
+    ],
+    "guild_board_handelaar_2_answers": [
+      "b 48",
+      "aanbod b 48",
+      "b 48 koperstukken",
+      "b achtenveertig"
+    ],
+    "guild_board_geleerde_1_answers": [
+      "zaterdag 10.00",
+      "zaterdag 10:00",
+      "zaterdag om 10.00 uur",
+      "zaterdag 10 uur"
+    ],
+    "guild_board_geleerde_2_answers": [
+      "bera eigen waarneming",
+      "bera zag het zelf",
+      "bera heeft het zelf gezien"
+    ]
+  },
+  "feedback": {}
+}

@@ -1,0 +1,117 @@
+{
+  "module": "music_and_markets",
+  "texts": {
+    "duet": "Nela speelt één rustig wijsje met Sam. Sam geeft het begin aan. Aan het eind laat het publiek zijn handen stil.",
+    "later": "Nela schuift het spelen een week op. Ze legt haar viool weg en blijft naast Sam luisteren.",
+    "market_meal": "Elin en Jelle eten aan de marktkraam. Wie Jelle heeft leren varen, krijgt een stuk brood.",
+    "quay_meal": "Elin brengt brood naar de kade. Jelle tilt zijn beker op naar de waterkant, zijn lesplek van vroeger.",
+    "indoor_table": "Nienke schenkt aan de tafel bij het raam. Janna’s vader kan binnen met de anderen praten.",
+    "outdoor_table": "Nienke staat met een kan buiten onder het afdak. Janna komt zelf even langs met brood.",
+    "music": "Silverymoon",
+    "music_2": "Een wijsje op eigen tempo",
+    "luskan_story": "Luskan",
+    "luskan_story_2": "Brood na de laatste les",
+    "leilon_story": "Leilon",
+    "leilon_story_2": "Een tafel voor wie langskomt",
+    "scenes_1_4": "Nela zet haar viool neer na het laatste wijsje. De zaal blijft nog even stil.",
+    "scenes_2_4": "Sam speelt alleen. Nela luistert met haar viool in de gesloten koffer.",
+    "scenes_3_4": "Bij de kapstok houdt een luisteraar even stil om Nela zacht te bedanken.",
+    "scenes_4": "Bij de kapstok vraagt een luisteraar of ze volgende week weer mag komen.",
+    "music_1_title": "Een rustige repetitie voor Nela",
+    "music_1_goal": "Plan een korte repetitie en houd rekening met Nela’s wens om eerst alleen met Sam te oefenen.",
+    "music_1_prompt": "Typ quest antwoord <voor/na de middag> <een kort wijsje/twee lange stukken>.",
+    "music_1_followup": "Loop via de gang naar de repetitiezaal. Vraag Nela wat ze nu wil doen.",
+    "music_1_location": "De inlevertafel aan de Zuidoever in Silverymoon",
+    "music_2_title": "Stilte voor het eerste wijsje",
+    "music_2_goal": "Kies met Nela hoe ze terugkeert. Vandaag meespelen en een week wachten zijn allebei mogelijk.",
+    "music_2_prompt": "Typ quest antwoord <een wijsje samen stil/een week wachten meeluisteren>.",
+    "music_2_followup": "Kijk in de zaal of praat bij de kapstok met de luisteraars.",
+    "music_2_location": "De repetitiezaal in Silverymoon",
+    "luskan_story_1_title": "Een maaltijd na het varen",
+    "luskan_story_1_goal": "Vertel Elin en Jelle waar ze in elk geval samen kunnen eten. Maak het weer onderdeel van je afspraak.",
+    "luskan_story_1_prompt": "Typ quest antwoord <droog kade/regen kraam> <brood>.",
+    "luskan_story_1_followup": "Kijk aan de kade of op de havenmarkt, afhankelijk van de plaats die je koos.",
+    "luskan_story_1_location": "De havenmarkt in Luskan",
+    "leilon_story_1_title": "Waar staat de tafel vandaag?",
+    "leilon_story_1_goal": "Geef een voorstel voor een lang bezoek aan tafel of een korte ontmoeting onder het afdak.",
+    "leilon_story_1_prompt": "Typ quest antwoord <raam vader lang/afdak janna kort>.",
+    "leilon_story_1_followup": "Kijk bij de herberg naar de gekozen plek. De markt en weg blijven open.",
+    "leilon_story_1_location": "De herberg aan de weg in Leilon",
+    "music_sources_1_text": "Nela: “Na mijn val speel ik liever één kort wijsje. Sam mag aangeven wanneer we beginnen. Ik oefen eerst als de zaal leeg is.”",
+    "1_sources_2_text": "Sam: “Voor de middag zijn er leerlingen in de zaal. Direct na de middag is ze leeg. Daarna zet ik stoelen klaar voor het publiek.”",
+    "1_sources_2_location": "Het uitleenloket aan de Zuidoever",
+    "2_sources_1_text": "Nela: “Ik twijfel nog. Ik wil wel één wijsje spelen met Sam erbij, als de luisteraars stil blijven na afloop. Een week wachten lijkt me ook goed. In dat geval luister ik vandaag mee.”",
+    "music_sources_2_text": "Aan de kant staat een stoel naast die van Sam. Bij de kapstok wacht een klein publiek. Sam heeft gevraagd of de luisteraars ook zonder applaus hun aandacht kunnen tonen.",
+    "music_2_writing_prompt": "Spreek het publiek vriendelijk toe voordat iedereen gaat zitten.",
+    "music_2_writing_checklist": "Leg uit wat er gebeurt en waarom je een rustige reactie vraagt.",
+    "luskan_story_sources_1_text": "Elin: “Jelle geeft zijn laatste vaarles. Na afloop eten we graag samen. Bij droog weer breng ik het brood naar hem. Bij regen kunnen we hier onder het afdak zitten.”",
+    "1_sources_2_text_2": "Havenwerker Jelle: “Als het droog is, eet ik graag aan de kade met mijn oud-leerlingen. Regent het? Dan loop ik met hen naar Elins kraam.”",
+    "1_sources_2_location_2": "De stenen zeekade in Luskan",
+    "leilon_story_sources_1_text": "Nienke: “Bij het raam is ruimte voor mensen die willen blijven zitten. Onder het afdak kan iemand gemakkelijk even langskomen. Bij allebei zet ik koffie klaar.”",
+    "1_sources_2_text_3": "Janna: “Mijn vader blijft graag lang praten, en buiten heeft hij het snel koud. Ik moet terug naar de kraam, dus ik kan alleen even langskomen. Als we buiten afspreken, breng ik brood mee.”",
+    "1_sources_2_location_3": "De weekmarkt in Leilon",
+    "music_vocabulary_1": "de repetitie",
+    "music_vocabulary_1_2": "rehearsal",
+    "music_vocabulary_2_1": "de zaal",
+    "music_1_vocabulary_2": "hall",
+    "music_vocabulary_3_1": "stoelen klaarzetten",
+    "1_vocabulary_3_2": "set out chairs",
+    "2_writing_model_1": "Luister gerust mee. Wilt u na het wijsje stil blijven, zodat Nela rustig kan eindigen?",
+    "music_writing_model_2": "Vandaag speelt Sam alleen. Nela luistert mee en hoopt volgende week weer te spelen.",
+    "luskan_story_vocabulary_1": "het afscheid",
+    "luskan_story_vocabulary_1_2": "farewell",
+    "luskan_story_vocabulary_2_1": "bij droog weer",
+    "luskan_story_1_vocabulary_2": "in dry weather",
+    "luskan_story_vocabulary_3_1": "de kraam",
+    "1_vocabulary_3_2_2": "market stall",
+    "leilon_story_vocabulary_1": "langskomen",
+    "leilon_story_vocabulary_1_2": "drop by",
+    "leilon_story_vocabulary_2_1": "het afdak",
+    "leilon_story_1_vocabulary_2": "canopy",
+    "leilon_story_vocabulary_3_1": "het snel koud hebben",
+    "1_vocabulary_3_2_3": "get cold easily",
+    "2_writing_vocabulary_1": "het wijsje",
+    "writing_vocabulary_1_2": "short tune",
+    "writing_vocabulary_2_1": "aangeven",
+    "music_writing_vocabulary_2": "to give a signal",
+    "writing_vocabulary_3_1": "afloop",
+    "writing_vocabulary_3_2": "the end"
+  },
+  "answers": {
+    "music_1_answers": [
+      "na de middag een kort wijsje",
+      "direct na de middag een kort wijsje"
+    ],
+    "music_2_answers": [
+      "een wijsje samen stil",
+      "een wijsje samen zonder applaus"
+    ],
+    "luskan_story_1_answers": [
+      "droog kade brood",
+      "bij droog weer kade brood"
+    ],
+    "leilon_story_1_answers": [
+      "raam vader lang",
+      "bij het raam vader lang"
+    ],
+    "music_2_alternatives_1_answers": [
+      "een week wachten meeluisteren",
+      "een week wachten mee luisteren"
+    ],
+    "luskan_story_alternatives_1_answers": [
+      "regen kraam brood",
+      "bij regen kraam brood"
+    ],
+    "leilon_story_alternatives_1_answers": [
+      "afdak janna kort",
+      "onder het afdak janna kort"
+    ]
+  },
+  "feedback": {
+    "music_1_feedback": "Kies het tijdstip waarop de zaal leeg is. Hoeveel wil Nela in één keer spelen?",
+    "music_1_result": "Sam en Nela nemen één kort wijsje door in de lege zaal. Sam telt zacht tot drie voor ze beginnen.",
+    "music_2_feedback": "Vandaag speelt Nela samen en blijft het publiek stil. Wat kan ze vandaag doen als ze een week wacht?",
+    "luskan_story_1_feedback": "Waar wil Jelle zijn als het droog is? Wat brengt Elin mee? Wat verandert als het regent?",
+    "leilon_story_1_feedback": "Wie wil blijven praten? Wie kan alleen kort komen? Welke plek past bij je voorstel?"
+  }
+}

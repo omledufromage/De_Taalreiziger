@@ -1,0 +1,87 @@
+{
+  "module": "regional_tasks",
+  "texts": {
+    "tasks_afhaalbericht_title": "Een gewijzigde afhaalafspraak",
+    "tasks_afhaalbericht_source": "AFHAALBERICHT — Het pakket voor bakker Timo zou dinsdag om 10.00 uur bij de graanmarkt klaarstaan. Door werkzaamheden verandert de afspraak: haal het pakket WOENSDAG om 14.00 uur af bij het KOERIERSLOKET. Neem het afhaalnummer 317 mee. De oude afspraak geldt niet meer.",
+    "tasks_afhaalbericht_destination_npc": "Koerier Sef",
+    "tasks_vrachtbrief_title": "De juiste vrachtbrief kiezen",
+    "tasks_vrachtbrief_source": "VERZENDOPDRACHT — Een klant wil een kist van 18 kilogram laten versturen. De kist moet uiterlijk VRIJDAG aankomen en het vervoer mag maximaal 45 koperstukken kosten.\nAANBOD A — 35 koperstukken; maximaal 15 kilogram; aankomst donderdag.\nAANBOD B — 42 koperstukken; maximaal 20 kilogram; aankomst vrijdag.\nAANBOD C — 30 koperstukken; maximaal 25 kilogram; aankomst maandag.",
+    "tasks_vrachtbrief_destination_npc": "Vrachtmeester Arno",
+    "handle_print": "Gebruik quest neem, quest lees, quest antwoord <tekst> en quest inleveren.",
+    "handle_print_2": "Antwoord met quest antwoord <tekst>.",
+    "tasks_afhaalbericht_questions_1": "Op welke dag geldt de nieuwe afspraak?",
+    "afhaalbericht_questions_1_3": "Zoek naar de wijziging na “verandert de afspraak”.",
+    "afhaalbericht_questions_2_1": "Hoe laat kun je het pakket nu ophalen?",
+    "afhaalbericht_questions_2_3": "Het oorspronkelijke tijdstip van dinsdag geldt niet meer.",
+    "afhaalbericht_questions_3_1": "Waar moet je het pakket ophalen?",
+    "tasks_afhaalbericht_questions_3": "Lees welke plaats de graanmarkt vervangt.",
+    "afhaalbericht_questions_4_1": "Welk afhaalnummer moet je meenemen?",
+    "afhaalbericht_questions_4_3": "Het nummer staat in de laatste zin.",
+    "tasks_vrachtbrief_questions_1": "Welke aanbieding voldoet aan alle voorwaarden: a, b of c?",
+    "vrachtbrief_questions_1_3": "Controleer prijs, maximumgewicht én uiterste aankomstdag.",
+    "vrachtbrief_questions_2_1": "Wat is de maximale toegestane massa bij die aanbieding?",
+    "vrachtbrief_questions_2_3": "Lees het maximumgewicht van aanbod B.",
+    "vrachtbrief_questions_3_1": "Hoeveel koperstukken kost de gekozen verzending?",
+    "tasks_vrachtbrief_questions_3": "Let op de prijs, niet op het gewicht.",
+    "vrachtbrief_questions_4_1": "Op welke dag komt de kist aan?",
+    "vrachtbrief_questions_4_3": "De gekozen dienst haalt de uiterste toegestane dag.",
+    "handle_print_3": "Je kunt deze opdracht alleen bij het bijbehorende loket lezen.",
+    "handle_print_4": "De opdracht is al afgehandeld; je kunt het document nog lezen.",
+    "handle_print_5": "Begin met quest neem bij deze bron.",
+    "handle_print_6": "Begin in de ruimte waar het oorspronkelijke document ligt.",
+    "handle_print_7": "Deze opdracht is al voltooid.",
+    "handle_print_8": "Hier staat geen open vraag. Lees het document op de juiste plaats.",
+    "handle_print_10": "De opdracht is al uitbetaald.",
+    "handle_print_11": "Niet alle voorwaarden zijn gecontroleerd. Lees het brondocument en beantwoord de vragen.",
+    "handle_skill": "gewijzigde voorwaarden en documenten interpreteren",
+    "handle_assessment_limits": "not an assessment of free writing, grammar or spoken Dutch",
+    "handle_print_25_message": "{value} [{value_2}]\n{value_3}",
+    "handle_print_26_message": "{value} [{value_2}]\n{value_3}",
+    "handle_print_21_message": "\nVraag {str}: {value}",
+    "handle_print_19_message": "De vier voorwaarden zijn gecontroleerd. Ga naar {value} en typ quest inleveren.",
+    "handle_print_24_message": "{value} Beloning: {str} koperstukken. Alleen specifiek bronnenbegrip is gecontroleerd.",
+    "handle_print_14_message": "Huidige vraag: {value}",
+    "handle_print_22_message": "Nog niet juist. {hint} Gebruik quest lees om de bron te herlezen.",
+    "handle_print_18_message": "Dat feit klopt. Volgende vraag: {value}",
+    "handle_print_23_message": "Je moet je bevindingen persoonlijk bij {value} indienen."
+  },
+  "answers": {
+    "accepted_choices_1": [
+      "woensdag"
+    ],
+    "accepted_choices_2": [
+      "14:00",
+      "14.00",
+      "14 uur",
+      "twee uur"
+    ],
+    "accepted_choices_3": [
+      "koeriersloket",
+      "het koeriersloket"
+    ],
+    "accepted_choices_4": [
+      "317"
+    ],
+    "accepted_choices_5": [
+      "b",
+      "aanbod b"
+    ],
+    "accepted_choices_6": [
+      "20",
+      "20 kilo",
+      "20 kilogram"
+    ],
+    "accepted_choices_7": [
+      "42",
+      "42 koperstukken"
+    ],
+    "accepted_choices_8": [
+      "vrijdag"
+    ]
+  },
+  "feedback": {
+    "tasks_afhaalbericht_result": "Koerier Sef ontvangt de juiste nieuwe afspraak en noteert het afhaalnummer.",
+    "tasks_vrachtbrief_result": "Vrachtmeester Arno boekt de passende dienst en maakt het ontvangstbewijs op.",
+    "handle_result": "four authored factual responses verified plus in-person submission"
+  }
+}

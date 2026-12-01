@@ -1,0 +1,66 @@
+{
+  "appelboom": {
+    "nl": "de appelboom",
+    "kind": "feature"
+  },
+  "bank": {
+    "nl": "de bank",
+    "kind": "feature"
+  },
+  "beek": {
+    "nl": "de beek",
+    "kind": "feature"
+  },
+  "bessenstruik": {
+    "nl": "de bessenstruik",
+    "kind": "feature"
+  },
+  "bloemen": {
+    "nl": "de bloemen",
+    "kind": "feature"
+  },
+  "boomstam": {
+    "nl": "de boomstam",
+    "kind": "feature"
+  },
+  "bron": {
+    "nl": "de bron",
+    "kind": "feature"
+  },
+  "eik": {
+    "nl": "de eik",
+    "kind": "feature"
+  },
+  "gevallen tak": {
+    "nl": "de gevallen tak",
+    "kind": "feature"
+  },
+  "gras": {
+    "nl": "het gras",
+    "kind": "feature"
+  },
+  "mos": {
+    "nl": "het mos",
+    "kind": "feature"
+  },
+  "riet": {
+    "nl": "het riet",
+    "kind": "feature"
+  },
+  "steen": {
+    "nl": "de steen",
+    "kind": "feature"
+  },
+  "vijver": {
+    "nl": "de vijver",
+    "kind": "feature"
+  },
+  "waterput": {
+    "nl": "de waterput",
+    "kind": "feature"
+  },
+  "wegwijzer": {
+    "nl": "de wegwijzer",
+    "kind": "feature"
+  }
+}

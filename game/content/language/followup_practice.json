@@ -1,0 +1,199 @@
+{
+  "module": "followup_practice",
+  "texts": {
+    "run_print": "{name} · situatie {value} [{level}]",
+    "show_menu_print": "  oefen vervolg {key} — {name} [{level}] · {status}",
+    "run_print_2": "{name}: {status}.",
+    "run_print_3": "  {number}. {choice}",
+    "run_prefix": "oefen vervolg",
+    "topics_levering": "Ontvangen en beschikbaar",
+    "topics_afhalen": "Tijdvak of begintijd",
+    "topics_melding": "Dossier en feitelijke toestand",
+    "topics_bericht": "Hoe ver reikt de bevestiging?",
+    "topics_enquete": "Een conclusie met voorbehoud",
+    "topics_wachttijd": "Een opvallende wachttijd duiden",
+    "topics_omweg": "Een omweg uitleggen",
+    "topics_tijdlijn": "Twee mensen, twee beginpunten",
+    "topics_optreden": "Voorwaardelijk uitnodigen",
+    "topics_waarneming": "Iemand op een plek kunnen plaatsen",
+    "show_menu_print_2": "VERVOLGOEFENINGEN — nieuwe situaties bij afgeronde opdrachten.",
+    "progress_return_4": "tweede situatie beschikbaar",
+    "show_menu_print_3": "Rond eerst een passende opdracht af. De oefeningen verschijnen daarna hier.",
+    "progress_return_4_2": "eerste situatie beschikbaar",
+    "progress_return_4_3": "beide situaties afgerond",
+    "progress_return_4_4": "tweede situatie vanaf de volgende speldag",
+    "run_print_4": "Die vervolgoefening is hier nog niet beschikbaar. Typ oefen vervolg.",
+    "run_print_5": "Typ een cijfer van 1 tot en met 3 wanneer je de oefening opnieuw opent.",
+    "run_print_6": "Open deze oefening opnieuw om het nog eens te proberen.",
+    "topics_levering_1_prompt": "De school krijgt twaalf stoelen. Op het ontvangstbriefje staat: “Twaalf geleverd.” De conciërge schrijft: “Drie stoelen moeten nog naar de werkplaats. De andere stoelen kunnen meteen naar de zaal.” Hoeveel stoelen mogen nu naar de zaal?",
+    "topics_levering_2_prompt": "Een sportclub krijgt vijftien hesjes. Op vijf ontbreekt nog een nummer. De trainer schrijft: “De hesjes zonder nummer houden we apart.” Wat kun je aan de ploeg zeggen?",
+    "topics_afhalen_1_prompt": "Op het bibliotheekbericht staat: “Haal uw leentas tussen 16.00 en 16.30 uur af. Vanaf 17.00 uur kunt u in dezelfde zaal uw inschrijving verlengen.” Een bezoeker wil zijn tas om 16.45 uur afhalen. Welk advies klopt?",
+    "topics_afhalen_2_prompt": "Een buurthuis schrijft: “Vanaf 14.30 uur staan de pakketten klaar. De medewerker zit tussen 14.45 en 15.15 uur aan het loket voor vragen over betalingen.” Wat betekent dat om 14.40 uur?",
+    "topics_melding_1_prompt": "Een ticket over de deur is afgesloten omdat dezelfde vraag ook onder nummer 46 staat. In ticket 46 schrijft Leen vandaag: “De deur klemt nog. Ik heb de herstelling aangevraagd.” Welke mededeling klopt?",
+    "topics_melding_2_prompt": "Op de lijst staat: “Het eerste bericht over de losse leuning is afgesloten. Zie melding 23.” Bij melding 23 noteerde een medewerker: “Ik heb de leuning nagekeken. Ze beweegt nog.” Wat geef je aan een buur door?",
+    "topics_bericht_1_prompt": "Een sporthal verspreidde eerder een bericht: “Alle ingangen zijn weer open.” Een medewerker controleerde vandaag alleen de zijdeur. Het bord naast die deur zegt dat ze toegankelijk is tijdens de training. Welk bericht kun je publiceren?",
+    "topics_bericht_2_prompt": "De aankondiging van een rondleiding zegt dat elk lokaal toegankelijk is. De organisator controleerde alleen de benedenzaal. Op het nieuwe bord staat dat die zaal uitsluitend met een begeleider toegankelijk is. Welke correctie blijft bij de feiten?",
+    "topics_enquete_1_prompt": "Maandag meldden elf van twintig respondenten een lange wachtrij in de eetzaal. Donderdag, na de opening van een tweede uitgiftepunt, meldden zes van zestien respondenten dat. Maandag kreeg iedereen een formulier, donderdag alleen wie tot het einde in de eetzaal bleef. Welke conclusie kun je in het verslag opnemen?",
+    "topics_enquete_2_prompt": "Een buurtvereniging vergelijkt reacties op twee speelstraten. In straat A antwoordden twaalf van achttien deelnemers dat de ruimte voldoende was. In straat B waren dat vijf van elf. Alleen in straat A kregen ook de begeleidende volwassenen een formulier. Welke stap helpt bij een volgende vergelijking?",
+    "topics_wachttijd_1_prompt": "Vijf bezoekers aan een uitleenbalie wachtten 2, 3, 3, 4 en 18 minuten. De mediaan is 3 en het gemiddelde is 6. Op twee tijdkaarten staat 18 minuten voor dezelfde bezoeker. Welke zin geeft de reeks het best weer?",
+    "topics_wachttijd_2_prompt": "Bij de uitleenpost wachtten vijf bezoekers 2, 3, 4, 6 en 10 minuten. Het verslag noemt een mediaan van 4, een gemiddelde van 5 en één opvallend lange wachttijd. Een medewerker schrijft alleen: “Het loket was tegen het einde drukker.” Welke uitleg heeft steun in de gegevens?",
+    "topics_omweg_1_prompt": "De voordeur van het buurthuis is dicht. Een vrijwilliger zegt: “Loop samen langs de fietsenrekken en sla rechtsaf na de hoge muur. Daar kun je door de zijdeur naar binnen.” Welke aanwijzing geef jij door?",
+    "topics_omweg_2_prompt": "Een schoolmedewerker wijst de weg naar de zaal: “Ga achter de sporthal links. De deur naast het fietsenhok is open. Wacht allemaal samen bij die deur.” Wat doe je?",
+    "topics_tijdlijn_1_prompt": "Een technicus zegt: “Zodra ik de oproep kreeg, ben ik vertrokken.” Een buur zegt: “Toen de technicus vertrok, wachtte ik al een uur.” Wat kun je hieruit afleiden?",
+    "topics_tijdlijn_2_prompt": "De vrijwilliger zegt: “Ik kwam tien minuten nadat de begeleider me belde.” Een deelnemer zegt: “De wachtruimte zat al een halfuur vol toen jij aankwam.” Welke vraag helpt je verder?",
+    "topics_optreden_1_prompt": "Een koorzanger zegt: “Ik zing graag één lied mee als ik naast Inez kan staan. Anders wil ik vandaag alleen luisteren.” Wat geef je aan de dirigent door?",
+    "topics_optreden_2_prompt": "Een buur zegt: “Ik kom graag tien minuten langs als we in de tuin kunnen zitten. Als het regent, spreek ik liever volgende week af.” Wat zeg je als er regen wordt voorspeld?",
+    "topics_waarneming_1_prompt": "Op het feest kantelde een schaal bij de deur. Farid zegt: “Ik zag volgens mij Noor, iemand droeg een blauwe jas.” Zoë zegt: “Ik gaf Noor op dat moment een glas bij de achterste tafel.” Waarop kun je je baseren?",
+    "topics_waarneming_2_prompt": "Een collega vertelde de ploeg dat hij Kim herkende bij een open kast. Later zegt hij: “Ik zag alleen iemands rug. Kim wil dat ik deze uitspraak voor de ploeg rechtzet.” Welke zin past?",
+    "run_print_8": "De volgende situatie komt op de volgende speldag vrij.",
+    "run_choice_input": "Kies 1, 2 of 3 (Enter = terug): ",
+    "run_print_7_message": "Juist. {feedback}",
+    "run_print_9_message": "Lees nog eens. {feedback}"
+  },
+  "answers": {
+    "topics_levering_1_choices": [
+      "Twaalf.",
+      "Negen.",
+      "Drie."
+    ],
+    "topics_levering_2_choices": [
+      "Tien hesjes kunnen nu mee.",
+      "Vijf hesjes liggen klaar voor de ploeg.",
+      "Vijftien hesjes kunnen nu mee."
+    ],
+    "topics_afhalen_1_choices": [
+      "Hij kan afhalen vanaf 16.30 uur.",
+      "Om 16.45 uur kan hij inschrijven en afhalen.",
+      "Het afhaaltijdvak is dan voorbij. Hij kan om 17.00 uur zijn inschrijving verlengen."
+    ],
+    "topics_afhalen_2_choices": [
+      "Je kunt een pakket ophalen. Het vragenloket gaat pas om 14.45 uur open.",
+      "Je kunt al met een vraag naar het loket gaan. De pakketten komen pas om 15.15 uur.",
+      "Beide diensten zijn dan al gesloten."
+    ],
+    "topics_melding_1_choices": [
+      "De deur is hersteld.",
+      "De herstelling is aangevraagd. De deur klemt nog.",
+      "Iedere melding over de deur blijft open."
+    ],
+    "topics_melding_2_choices": [
+      "Het probleem is voorbij, want het eerste bericht is afgesloten.",
+      "De medewerker heeft de leuning nog niet gezien.",
+      "De leuning beweegt nog. Het vervolg staat in melding 23."
+    ],
+    "topics_bericht_1_choices": [
+      "De zijdeur is tijdens de training toegankelijk. Over de andere ingangen is nog geen bevestiging.",
+      "Alle ingangen zijn tijdens de training open.",
+      "Alleen de zijdeur zal de hele dag open zijn."
+    ],
+    "topics_bericht_2_choices": [
+      "Alle lokalen zijn open als er een begeleider bij is.",
+      "Voor de benedenzaal is een begeleider nodig. De andere lokalen zijn nog niet gecontroleerd.",
+      "Geen enkel lokaal is toegankelijk."
+    ],
+    "topics_enquete_1_choices": [
+      "Het tweede uitgiftepunt heeft de wachtrij aantoonbaar verkort.",
+      "Onder de donderdagrespondenten was het aandeel meldingen kleiner. De verschillende uitdeling beperkt wat we over het effect kunnen zeggen.",
+      "De formulieren leveren geen informatie over de respondenten op."
+    ],
+    "topics_enquete_2_choices": [
+      "Geef in elke straat dezelfde groepen hetzelfde formulier en vermeld per straat hoeveel reacties binnenkwamen.",
+      "Publiceer dat de inrichting van straat A bij iedereen in de smaak valt.",
+      "Laat bij de tweede telling de aantallen weg om de vergelijking eerlijk te maken."
+    ],
+    "topics_wachttijd_1_choices": [
+      "De bezoeker van 18 minuten telt niet mee, want de anderen wachtten korter.",
+      "Voor deze vijf bezoekers was de mediaan 3 minuten. De lange wachttijd van 18 minuten telt mee in het gemiddelde.",
+      "Alle bezoekers aan de uitleenbalie wachten gewoonlijk precies 6 minuten."
+    ],
+    "topics_wachttijd_2_choices": [
+      "De meting van 10 minuten verhoogt het gemiddelde van deze reeks. Uit de notitie alleen blijkt niet waarom die bezoeker langer wachtte.",
+      "De grotere drukte veroorzaakte zonder twijfel de wachttijd van 10 minuten.",
+      "Een langzame afhandeling had geen invloed op de gemelde wachttijd."
+    ],
+    "topics_omweg_1_choices": [
+      "Loop samen langs de rekken en ga na de muur rechts.",
+      "Ga voor de muur rechts en wacht apart bij de voordeur.",
+      "Ga aan weerszijden langs de fietsenrekken en loop rechtdoor."
+    ],
+    "topics_omweg_2_choices": [
+      "Voor de sporthal naar links, dan apart wachten.",
+      "Achter de sporthal naar rechts en naar het fietsenhok.",
+      "Achter de sporthal naar links en samen wachten bij de deur naast het fietsenhok."
+    ],
+    "topics_tijdlijn_1_choices": [
+      "De technicus heeft de oproep een uur vóór zijn vertrek gekregen.",
+      "De buur kon al een uur wachten voordat de technicus meteen vertrok.",
+      "De buur weet uit het verslag precies wie gebeld heeft."
+    ],
+    "topics_tijdlijn_2_choices": [
+      "Wanneer begon de wachtruimte vol te lopen en wanneer werd de begeleider gevraagd om te bellen?",
+      "Waarom loog de vrijwilliger over de wachttijd?",
+      "Waarom verwacht iedereen dat een halfuur even lang is als tien minuten?"
+    ],
+    "topics_optreden_1_choices": [
+      "Ze kan alleen meezingen als Inez vandaag luistert.",
+      "Ze zingt alle liederen mee, behalve naast Inez.",
+      "Ze wil één lied naast Inez zingen. Als dat niet past, luistert ze vandaag."
+    ],
+    "topics_optreden_2_choices": [
+      "“Kom gerust binnen voor de hele avond.”",
+      "“Zullen we dan volgende week afspreken? Jij mag een dag kiezen.”",
+      "“Je kunt alleen volgende week komen als het dan regent.”"
+    ],
+    "topics_waarneming_1_choices": [
+      "Farid kon een jas zien. Zoë kan Noor op dat moment bij de tafel plaatsen.",
+      "Farid zag Noor duidelijk aan de deur omdat hij een jas beschrijft.",
+      "Zoë weet wie de schaal omstootte."
+    ],
+    "topics_waarneming_2_choices": [
+      "“Kim komt hier nooit meer. Iedereen weet dat ik gelijk had.”",
+      "“Kim heeft me gevraagd een andere collega aan te wijzen.”",
+      "“Ik zei dat ik Kim herkende. Ik zag alleen iemands rug en weet niet wie daar stond.”"
+    ],
+    "correct_indices": [
+      2,
+      1,
+      3,
+      1,
+      2,
+      3,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2,
+      1,
+      3
+    ]
+  },
+  "feedback": {
+    "topics_levering_1_feedback": "Er zijn twaalf stoelen geleverd. Drie gaan eerst naar de werkplaats. Negen zijn nu beschikbaar.",
+    "topics_levering_2_feedback": "Vijftien hesjes zijn aangekomen. Vijf blijven apart, dus er kunnen nu tien mee.",
+    "topics_afhalen_1_feedback": "Tussen noemt beide grenzen van het afhaaltijdvak. Vanaf 17.00 noemt het begin van een andere dienst.",
+    "topics_afhalen_2_feedback": "De pakketten staan sinds 14.30 uur klaar. Het tijdvak voor vragen begint vijf minuten later.",
+    "topics_melding_1_feedback": "Het afgesloten ticket was dubbel. Leens controle meldt een probleem en een aanvraag tot herstelling.",
+    "topics_melding_2_feedback": "Een verwijzing naar een andere melding zegt niets over een afgeronde herstelling. Lees wat bij de controle is vastgesteld.",
+    "topics_bericht_1_feedback": "De controle geldt voor één ingang en voor de trainingsuren. De toestand van de andere ingangen blijft onbekend.",
+    "topics_bericht_2_feedback": "De organisator bevestigde één voorwaarde voor één zaal. De toegangsregels voor de andere lokalen zijn nog onbekend.",
+    "topics_enquete_1_feedback": "De aantallen geven informatie over de mensen die reageerden. De verschillende manier van uitdelen maakt een stellige oorzaak onhoudbaar.",
+    "topics_enquete_2_feedback": "De groepen die formulieren kregen verschillen. Een vergelijkbare uitdeling en aparte aantallen per locatie maken de volgende meting duidelijker.",
+    "topics_wachttijd_1_feedback": "De langste waarde is gecontroleerd. Ze kan het gemiddelde beïnvloeden. Beperk de uitspraak tot de vijf bezoekers.",
+    "topics_wachttijd_2_feedback": "De gemeten reeks kan het verschil tussen de samenvattingen verklaren. De losse notitie stelt geen oorzaak vast.",
+    "topics_omweg_1_feedback": "Samen, na en rechts bepalen wie bij elkaar blijft, waar je afslaat en welke richting je neemt.",
+    "topics_omweg_2_feedback": "De afslag komt achter de hal. De deur ligt naast het fietsenhok en de groep wacht daar samen.",
+    "topics_tijdlijn_1_feedback": "Het wachten begint voor de buur, het vertrekken na de oproep voor de technicus. Die tijden kunnen verschillen.",
+    "topics_tijdlijn_2_feedback": "Vraag naar wat er vóór het telefoontje gebeurde. Beide sprekers kunnen nauwkeurig zijn over hun eigen beginpunt.",
+    "topics_optreden_1_feedback": "Ze noemt een voorwaarde en een aanvaardbaar alternatief. Beide horen in je bericht.",
+    "topics_optreden_2_feedback": "Bij regen wil de buur het bezoek uitstellen. Geef een concreet voorstel waarin ze zelf kan kiezen.",
+    "topics_waarneming_1_feedback": "Kleding geeft een aanwijzing. Zoë beschrijft rechtstreeks contact. Geen van beiden zag zeker wie de schaal liet kantelen.",
+    "topics_waarneming_2_feedback": "Trek de bewering over Kim in en zeg wat je daadwerkelijk kon zien. Wijs geen andere persoon aan."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "adbar_lamp_loan": {
+    "item": "adbar_inspection_lamp",
+    "room": "fd_ca_lamp_counter",
+    "deposit": "economy:loan.adbar_lamp_loan.deposit"
+  }
+}

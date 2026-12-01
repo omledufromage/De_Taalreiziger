@@ -1,0 +1,464 @@
+{
+  "district": {
+    "id": "transit_coast",
+    "area": 48,
+    "name": "De Hoge Weg en de kustroute",
+    "level": "A2–B1",
+    "grammar": "reisvoorwaarden en instructies",
+    "rooms": [
+      "transit_high_arrive",
+      "transit_high_detail",
+      "transit_salt_arrive",
+      "transit_salt_detail",
+      "transit_bridge_arrive",
+      "transit_bridge_detail",
+      "transit_north_arrive",
+      "transit_north_detail",
+      "transit_boat_arrive",
+      "transit_boat_detail",
+      "transit_ride_high_arrive",
+      "transit_ride_high_detail"
+    ],
+    "hub": "transit_high_arrive"
+  },
+  "rooms": [
+    {
+      "id": "transit_high_arrive",
+      "name": "De afspanplaats aan de Hoge Weg",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 4,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een afgiftevoorwaarde controleren",
+      "words": [
+        {
+          "nl": "het bagagebord",
+          "en": "luggage sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_high_arrive",
+      "npc": "",
+      "intro": "Het grind kraakt onder de wielen. Aan palen met nummers hangen de opschriften voor bagage.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_high_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_stop",
+          "fd_nw_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_high_detail",
+      "name": "Het bagagerek bij de wagen",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 5,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een afgiftevoorwaarde controleren",
+      "words": [
+        {
+          "nl": "het meldbriefje",
+          "en": "report slip"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_high_detail",
+      "npc": "",
+      "intro": "Op één tas zit nog een blauw lint. Naast het rek ligt een meldbriefje van een reiziger.",
+      "focus": [],
+      "exits": {
+        "west": "transit_high_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_salt_arrive",
+      "name": "De karrenstrook bij de rietkant",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 6,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een tijdelijke omleiding uitleggen",
+      "words": [
+        {
+          "nl": "het omleidingsbord",
+          "en": "diversion sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_salt_arrive",
+      "npc": "",
+      "intro": "Riet buigt over een nat spoor. Een ander spoor loopt langs een rij witte stenen.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_salt_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_stop",
+          "fd_ll_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_salt_detail",
+      "name": "De rustbank bij de witte stenen",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 7,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een tijdelijke omleiding uitleggen",
+      "words": [
+        {
+          "nl": "het briefje van de voerman",
+          "en": "driver’s note"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_salt_detail",
+      "npc": "",
+      "intro": "De verf op de eerste steen is nog nat. Op de bank hangt een briefje van de volgende wagen.",
+      "focus": [],
+      "exits": {
+        "west": "transit_salt_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_bridge_arrive",
+      "name": "Het wachtvak bij de houten brug",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 8,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een geactualiseerde verkeersmelding toepassen",
+      "words": [
+        {
+          "nl": "het brugbericht",
+          "en": "bridge notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_bridge_arrive",
+      "npc": "",
+      "intro": "Een nat plankier loopt naar de overkant. Voor de eerste planken ligt een rood koord.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_bridge_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_ll_stop",
+          "fd_nw_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_bridge_detail",
+      "name": "De plank met het laatste bericht",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 9,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een geactualiseerde verkeersmelding toepassen",
+      "words": [
+        {
+          "nl": "het nieuwe bericht",
+          "en": "updated notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_bridge_detail",
+      "npc": "",
+      "intro": "Een hoek van het nieuwste papier is vastgezet met een houten klem. De inkt is nog goed te lezen.",
+      "focus": [],
+      "exits": {
+        "west": "transit_bridge_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_north_arrive",
+      "name": "De wachtplaats onder de dennen",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 10,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een vertreksein uitleggen",
+      "words": [
+        {
+          "nl": "het seinbord",
+          "en": "signal sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_north_arrive",
+      "npc": "",
+      "intro": "Bij de buitenste den hangt een bel aan een paal. De wind beweegt het touw, maar de bel blijft stil.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_north_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_nw_stop",
+          "fd_ls_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_north_detail",
+      "name": "De bank bij de bel",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 11,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een vertreksein uitleggen",
+      "words": [
+        {
+          "nl": "de notitie",
+          "en": "note"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_north_detail",
+      "npc": "",
+      "intro": "Een reiziger zet haar tas tussen haar voeten. Op de bank ligt haar korte notitie over het geluid.",
+      "focus": [],
+      "exits": {
+        "west": "transit_north_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_boat_arrive",
+      "name": "Het dek van de kustboot",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 28,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een verzoek om assistentie op tijd melden",
+      "words": [
+        {
+          "nl": "het ontschepingsbord",
+          "en": "disembarkation sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_boat_arrive",
+      "npc": "",
+      "intro": "Zeewater spat tegen het boord. Het bemanningslid houdt de doorgang bij de trap vrij.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_boat_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_ext00",
+          "fd_nw_ext01"
+        ],
+        "medium": "coastal"
+      }
+    },
+    {
+      "id": "transit_boat_detail",
+      "name": "De zitruimte op de kustboot",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 29,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een verzoek om assistentie op tijd melden",
+      "words": [
+        {
+          "nl": "het hulpbriefje",
+          "en": "assistance note"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_boat_detail",
+      "npc": "",
+      "intro": "Natte jassen hangen aan een rij haken. Een opgevouwen briefje ligt naast de bank bij de trap.",
+      "focus": [],
+      "exits": {
+        "west": "transit_boat_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_ride_high_arrive",
+      "name": "De rustplek van de begeleide rit",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 2309,
+      "level": "A2",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "een voorwaarde bij wachten lezen",
+      "words": [
+        {
+          "nl": "het wachtbord",
+          "en": "waiting sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_transit_ride_high_arrive",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan het lage hek hangt een lint. De begeleider loopt naar de tafel waar de aankomstbriefjes liggen. Naast het hek leidt een korte doorgang naar die tafel.",
+      "exits": {
+        "oost": "transit_ride_high_detail"
+      },
+      "quests": [],
+      "feature": null,
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_hire_stable",
+          "fd_ll_hire_stable"
+        ],
+        "medium": "riding"
+      }
+    },
+    {
+      "id": "transit_ride_high_detail",
+      "name": "De tafel met de aankomstbriefjes",
+      "area": 48,
+      "district": "transit_coast",
+      "pos": 2310,
+      "level": "A2",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "een taak aan de juiste persoon toewijzen",
+      "words": [
+        {
+          "nl": "het aankomstbriefje",
+          "en": "arrival slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_transit_ride_high_detail",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een houten bakje houdt de briefjes tegen de wind. Aan de westkant staat het lage hek nog in het zicht.",
+      "exits": {
+        "west": "transit_ride_high_arrive"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

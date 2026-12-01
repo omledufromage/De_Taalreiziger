@@ -1,0 +1,11 @@
+{
+  "module": "awning_trade",
+  "texts": {
+    "rule_text": "Laat een doorgang van minstens 120 centimeter vrij. Onder de luifel past één kraam tegelijk.",
+    "cotton": "De katoenkraam krijgt de plek onder de luifel. De doorgang van 120 centimeter blijft vrij.",
+    "canvas": "De zeildoekkraam krijgt de plek onder de luifel. De doorgang van 120 centimeter blijft vrij.",
+    "wares": "katoenen doek"
+  },
+  "answers": {},
+  "feedback": {}
+}

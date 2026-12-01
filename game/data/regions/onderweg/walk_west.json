@@ -1,0 +1,326 @@
+{
+  "district": {
+    "id": "walk_west",
+    "area": 48,
+    "name": "De westelijke handelswegen te voet",
+    "level": "A2–B1",
+    "grammar": "richtingen en plaatselijke instructies",
+    "rooms": [
+      "walk_trade_vijver",
+      "walk_trade_hoog",
+      "walk_trade_stam",
+      "walk_trade_land",
+      "walk_south_dike",
+      "walk_south_poort",
+      "walk_south_afdak",
+      "walk_south_oever"
+    ],
+    "hub": "walk_trade_vijver"
+  },
+  "rooms": [
+    {
+      "id": "walk_trade_vijver",
+      "name": "De lage vijver buiten Waterdeep",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 46,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het bermbord",
+          "en": "verge notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_trade_vijver",
+      "intro": "Een rij platte stenen ligt net boven het water. Je ziet de bomen aan de overkant in de vijver weerspiegeld.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "fd_wd_stop",
+        "zuid": "walk_trade_hoog"
+      },
+      "walk_minutes": {
+        "noord": 40,
+        "zuid": 1646
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_trade_hoog",
+      "name": "Het pad over de brede rug",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 47,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de routesteen",
+          "en": "waymarker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_trade_hoog",
+      "intro": "Op de hoge grond valt de wind vrij over het gras. Aan de andere kant is het wagenspoor dieper uitgesleten.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_trade_vijver",
+        "zuid": "walk_trade_stam"
+      },
+      "walk_minutes": {
+        "noord": 1646,
+        "zuid": 1646
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_trade_stam",
+      "name": "De zitstam bij het veld",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 48,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het rustteken",
+          "en": "rest marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_trade_stam",
+      "intro": "Een boomstam ligt dwars op de wind. Tussen twee wortels past precies één rugzak.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_trade_hoog",
+        "zuid": "walk_trade_land"
+      },
+      "walk_minutes": {
+        "noord": 1646,
+        "zuid": 1648
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_trade_land",
+      "name": "De veldweg voorbij het laatste hek",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 49,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het welkomstbord",
+          "en": "arrival sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_trade_land",
+      "intro": "Een losse steen houdt het hek open. De berm wordt breder bij de eerste velden van Daggerford.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_trade_stam",
+        "zuid": "fd_df_stop"
+      },
+      "walk_minutes": {
+        "noord": 1648,
+        "zuid": 60
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_south_dike",
+      "name": "De lage dijk bij de buitenvelden",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 50,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de dijkplaat",
+          "en": "embankment sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_south_dike",
+      "intro": "Aan de ene kant van de dijk liggen ondiepe sloten. Aan de andere kant staat het gras tot aan je enkels.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "fd_df_stop",
+        "zuid": "walk_south_poort"
+      },
+      "walk_minutes": {
+        "noord": 40,
+        "zuid": 9566
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_south_poort",
+      "name": "De veldpoort aan de lange handelsroute",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 51,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de doorgangsplaat",
+          "en": "passage sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_south_poort",
+      "intro": "De bovenste plank van het hek is lichter dan de rest. Door de opening zie je braakliggende grond.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_south_dike",
+        "zuid": "walk_south_afdak"
+      },
+      "walk_minutes": {
+        "noord": 9566,
+        "zuid": 9566
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_south_afdak",
+      "name": "Het lemen afdak aan de zuidelijke weg",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 52,
+      "level": "B1",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "het groepsbericht",
+          "en": "group notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_south_afdak",
+      "intro": "De wand is dik genoeg om de wind te breken. Onder het afdak staat een bank met een open ruimte ernaast.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_south_poort",
+        "zuid": "walk_south_oever"
+      },
+      "walk_minutes": {
+        "noord": 9566,
+        "zuid": 9568
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "walk_south_oever",
+      "name": "De droge hoogte boven de Chionthar",
+      "area": 48,
+      "district": "walk_west",
+      "pos": 53,
+      "level": "A2",
+      "theme": "Te voet onderweg",
+      "grammar": "openbare aanwijzingen interpreteren",
+      "words": [
+        {
+          "nl": "de aankomstplaat",
+          "en": "arrival marker"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "volgen",
+        "present": "volg",
+        "past": "volgde",
+        "participle": "gevolgd"
+      },
+      "item": "item_walk_south_oever",
+      "intro": "De rivier blinkt in de verte. Een pad met bleke keien komt uit op de landroute naar de poort.",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "exits": {
+        "noord": "walk_south_afdak",
+        "zuid": "fd_bg_r00"
+      },
+      "walk_minutes": {
+        "noord": 9568,
+        "zuid": 60
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

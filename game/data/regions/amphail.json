@@ -1,0 +1,576 @@
+{
+  "area": {
+    "id": 39,
+    "name": "Amphail",
+    "level": "A1–B1",
+    "theme": "Paarden, afspraken en verantwoordelijk reizen",
+    "grammar": "voorwaarden vergelijken en advies begrijpen",
+    "districts": [
+      "fd_amphail"
+    ],
+    "rooms": [
+      "fd_am_gate",
+      "fd_am_square",
+      "fd_am_market",
+      "fd_am_stop",
+      "fd_am_guild",
+      "fd_am_inn",
+      "fd_am_stables",
+      "fd_am_workshop",
+      "fd_am_shrine",
+      "fd_am_outskirts",
+      "fd_am_roadside",
+      "fd_am_case_start",
+      "fd_am_clue1",
+      "fd_am_clue2",
+      "medium_detail_tag",
+      "medium_detail_tag_source",
+      "routebook_amphail_field"
+    ],
+    "hub": "fd_am_gate"
+  },
+  "districts": [
+    {
+      "id": "fd_amphail",
+      "area": 39,
+      "name": "Het centrum en de omgeving",
+      "level": "A1–B1",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "rooms": [
+        "fd_am_gate",
+        "fd_am_square",
+        "fd_am_market",
+        "fd_am_stop",
+        "fd_am_guild",
+        "fd_am_inn",
+        "fd_am_stables",
+        "fd_am_workshop",
+        "fd_am_shrine",
+        "fd_am_outskirts",
+        "fd_am_roadside",
+        "fd_am_case_start",
+        "fd_am_clue1",
+        "fd_am_clue2",
+        "medium_detail_tag",
+        "medium_detail_tag_source",
+        "routebook_amphail_field"
+      ],
+      "hub": "fd_am_gate"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_am_gate",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2233,
+      "name": "De ingang van Amphail",
+      "level": "A1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_gate",
+      "npc": "Wachter Tuur",
+      "intro": "Op de Lange Weg komen koetsen het dorp binnen. Een bord wijst naar de stallen en de markt, terwijl een bewaker de paarden laat passeren.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_am_square",
+        "oost": "fd_am_stop"
+      },
+      "quests": [],
+      "dialogue": "De stallen liggen aan de oostkant. Wie een paard wil huren, moet eerst de voorwaarden lezen.",
+      "npc_description": "Tuur draagt een donker vest en houdt een klein schrift met aankomsttijden vast. Hij gebaart naar een rustige doorgang.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_square",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2234,
+      "name": "Het dorpsplein van Amphail",
+      "level": "A1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_square",
+      "npc": "Dorpsbewoner Silke",
+      "intro": "Op het plein staan een drinkbak en een stenen fontein. Een knecht leidt een paard langzaam tussen de bezoekers door.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_am_gate",
+        "oost": "fd_am_market",
+        "noord": "fd_am_inn",
+        "west": "fd_am_stables"
+      },
+      "quests": [],
+      "dialogue": "Blijf even staan wanneer de paarden oversteken.",
+      "npc_description": "Silke heeft kort blond haar en een lichtbruine jas. Ze maakt ruimte voor de voorbijgaande paarden.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_market",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2235,
+      "name": "De markt bij de stallen",
+      "level": "A1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_market",
+      "npc": "Koopman Wout",
+      "intro": "Naast de groenten liggen voerzakken bij een kraam. De verkoper legt uit dat voedsel voor mensen en voer voor dieren niet hetzelfde zijn.",
+      "focus": [],
+      "exits": {
+        "west": "fd_am_square",
+        "oost": "fd_am_guild"
+      },
+      "quests": [],
+      "dialogue": "Voor de reis kun je brood kopen. Paardenvoer wordt apart verkocht.",
+      "npc_description": "Wout draagt een groene pet en een schort met veel zakken. Hij zet duidelijke prijsbordjes voor de producten.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_stop",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2236,
+      "name": "De koetsenhalte aan de Lange Weg",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_stop",
+      "npc": "Koetsier Fien",
+      "intro": "Een koetsier bespreekt reistijd en bagageruimte. Op de dienstregeling staan Waterdeep en de vertrektijden voor de volgende rit.",
+      "focus": [],
+      "exits": {
+        "west": "fd_am_gate",
+        "noord": "fd_am_roadside",
+        "lange weg naar waterdeep": "walk_am_am",
+        "lange weg naar triboar": "walk_cross_h"
+      },
+      "quests": [],
+      "dialogue": "De karavaan naar Waterdeep vertrekt volgens het bord. Lees ook de voorwaarden voor bagage.",
+      "npc_description": "Fien heeft een bruine jas en een stevige leren tas. Ze controleert de riemen van haar koets voordat ze vertrekt.",
+      "feature": null,
+      "walk_minutes": {
+        "lange weg naar waterdeep": 60,
+        "lange weg naar triboar": 40
+      }
+    },
+    {
+      "id": "fd_am_guild",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2237,
+      "name": "Het kantoor voor dagwerk",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_guild",
+      "npc": "Werkleider Noud",
+      "intro": "In het kantoor hangen korte werkopdrachten voor de stallen en de markt. Een medewerker legt uit dat een goede instructie onmisbaar is.",
+      "focus": [],
+      "exits": {
+        "west": "fd_am_market",
+        "noord": "fd_am_workshop"
+      },
+      "quests": [],
+      "dialogue": "Wie de taak goed begrijpt, kan hier koperstukken verdienen.",
+      "npc_description": "Noud draagt een nette donkere jas en heeft een potlood achter zijn oor. Hij wijst op de voorwaarden van elke opdracht.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_inn",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2238,
+      "name": "De herberg van de Lange Weg",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_inn",
+      "npc": "Herbergier Eline",
+      "intro": "Reizigers bespreken bij warme thee de conditie van de wegen. Een kaart laat zien waar de volgende rustplaats ligt.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_am_square",
+        "noord": "fd_am_shrine"
+      },
+      "quests": [],
+      "dialogue": "De reis kan langer duren bij slecht weer. Vraag naar de actuele informatie.",
+      "npc_description": "Eline draagt een donkerblauw schort en heeft een kleine zilveren broche. Ze legt een schone kaart op tafel.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_stables",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2239,
+      "name": "De paardenstallen",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_stables",
+      "npc": "Stalmeester Gijs",
+      "intro": "In de stallen worden de dieren rustig verzorgd. Boven de boxen hangen kaartjes met de namen en de noodzakelijke rusttijden.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_am_square",
+        "zuid": "fd_am_outskirts"
+      },
+      "quests": [],
+      "dialogue": "Een paard is geen vervoermiddel zonder behoeften. Lees altijd het rustrooster.",
+      "npc_description": "Gijs heeft grijs haar en draagt een stevige bruine jas. Hij controleert de hoeven van een paard en spreekt zacht.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_workshop",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2240,
+      "name": "De wagenmakerij",
+      "level": "B1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_workshop",
+      "npc": "Wagenmaker Rens",
+      "intro": "Een wiel ligt op een werkbank. De wagenmaker legt uit waarom een controle vóór vertrek belangrijker is dan snelheid.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_am_guild",
+        "west": "fd_am_case_start",
+        "noord": "medium_detail_tag",
+        "oost": "routebook_amphail_field"
+      },
+      "quests": [],
+      "dialogue": "Met een beschadigd wiel mag de wagen niet vertrekken. Veiligheid gaat voor.",
+      "npc_description": "Rens draagt een versleten schort en heeft een dunne meetlat in zijn hand. Hij draait een wiel om de spaken te bekijken.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_shrine",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2241,
+      "name": "De rustige binnenplaats",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_shrine",
+      "npc": "Verzorgster Ada",
+      "intro": "Een beschutte binnenplaats biedt ruimte om even te rusten. Er staan jonge bomen en een waterbak voor reizigers met dieren.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_am_inn"
+      },
+      "quests": [],
+      "dialogue": "Laat de dieren eerst drinken als ze een lange tocht hebben gemaakt.",
+      "npc_description": "Ada draagt een lichte sjaal en vult een kruik bij de waterbak. Ze kijkt of iedereen veilig kan zitten.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_outskirts",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2242,
+      "name": "De weilanden langs de Lange Weg",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_outskirts",
+      "npc": "Landbouwer Koen",
+      "intro": "Achter de stallen liggen groene weilanden met lage hekken. Een landbouwer onderzoekt of de bodem droog genoeg is.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_am_stables"
+      },
+      "quests": [],
+      "dialogue": "Neem de omheining serieus. De paarden moeten in hun eigen weide blijven.",
+      "npc_description": "Koen draagt laarzen met modder aan de zolen. Hij houdt een zak voer stevig vast.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_roadside",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2243,
+      "name": "De rustplaats bij de oude eik",
+      "level": "A2",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_roadside",
+      "npc": "Reizigster Bente",
+      "intro": "Een grote eik staat naast de Lange Weg. Aan een paal hangt een herinnering om de paarden na een lange rit te laten rusten. Bente kijkt geregeld naar de afslag voor Triboar. Ze vraagt of iemand daar haar broer gezien heeft.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_am_stop"
+      },
+      "quests": [],
+      "dialogue": "Controleer de pauzes voordat je een lange reis plant.",
+      "npc_description": "Bente is een mens uit Amphail. Ze draagt een donkerrode sjaal en houdt haar leren reistas open. Terwijl haar paard drinkt, zoekt ze in een zijvak naar iets om mee te eten.",
+      "feature": null,
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "fd_am_case_start",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2244,
+      "name": "Het bureau van de stalmeester",
+      "level": "B1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_case_start",
+      "npc": "Stalhouder Fenna",
+      "intro": "Twee huurcontracten en een dierenartsadvies liggen op een lessenaar. Een klant wil vandaag nog vertrekken, maar niet elke keuze is verantwoord.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_am_workshop",
+        "huurvoorwaarden": "fd_am_clue1",
+        "dierenartsrapport": "fd_am_clue2"
+      },
+      "quests": [],
+      "dialogue": "Vergelijk de voorwaarden en het gezondheidsadvies. We moeten verantwoord besluiten.",
+      "npc_description": "Fenna draagt een eenvoudig leren vest en kijkt aandachtig naar de contracten. Ze noteert wat de klant precies nodig heeft.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_clue1",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2245,
+      "name": "Het kantoor met huurvoorwaarden",
+      "level": "B1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_clue1",
+      "npc": "Verhuurster Evi",
+      "intro": "Op de tafel liggen twee huurcontracten met verschillende maximumafstanden. Een medewerker onderstreept de kosten en voorwaarden.",
+      "focus": [],
+      "exits": {
+        "terug naar het bureau van de stalmeester": "fd_am_case_start"
+      },
+      "quests": [],
+      "dialogue": "Bepaal welke voorwaarden voor de reiziger gelden. Vergeet de maximumafstand niet.",
+      "npc_description": "Evi heeft halflang bruin haar en draagt een nette blouse. Ze vergelijkt twee regels met een houten liniaal.",
+      "feature": null
+    },
+    {
+      "id": "fd_am_clue2",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 2246,
+      "name": "De spreekkamer van de dierenarts",
+      "level": "B1",
+      "theme": "Paarden, afspraken en verantwoordelijk reizen",
+      "grammar": "voorwaarden vergelijken en advies begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_am_clue2",
+      "npc": "Dierenarts Maud",
+      "intro": "Een dierenarts houdt een gezondheidsformulier omhoog. Naast de tafel staat een rustig paard dat vandaag niet zwaar belast mag worden.",
+      "focus": [],
+      "exits": {
+        "terug naar het bureau van de stalmeester": "fd_am_case_start"
+      },
+      "quests": [],
+      "dialogue": "De toestand van het dier bepaalt of een reis verantwoord is. Lees het advies volledig.",
+      "npc_description": "Maud draagt een groene werkjas en heeft een stethoscoop om haar nek. Ze spreekt kalm en controleert de hoeven.",
+      "feature": null
+    },
+    {
+      "id": "medium_detail_tag",
+      "name": "Het uitgifteloket bij de timmerwerkplaats",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 14,
+      "level": "A2",
+      "theme": "Twee beschrijvingen van een kar",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de eerste melding",
+          "en": "initial report"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_tag",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een lage toonbank heeft krassen van oude karrenplaten. Op een hoek ligt de eerste melding van de reiziger.",
+      "exits": {
+        "zuid": "fd_am_workshop",
+        "oost": "medium_detail_tag_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_tag_source",
+      "name": "De nis met onderhoudskaarten",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 15,
+      "level": "A2",
+      "theme": "Twee beschrijvingen van een kar",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de onderhoudskaart",
+          "en": "maintenance card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_tag_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een kaartje van stevig papier ligt in een klem. Eén wijziging is met een dunne lijn aangebracht.",
+      "exits": {
+        "west": "medium_detail_tag"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_amphail_field",
+      "name": "De wegwijzerrand bij de wagenmakerij",
+      "area": 39,
+      "district": "fd_amphail",
+      "pos": 16,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de binnenlandwaarneming",
+          "en": "inland field observation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_amphail_field",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee pijlen zijn uit een lage plank gesneden. Naast de kortste pijl is een houder voor laadbonnen bevestigd.",
+      "exits": {
+        "west": "fd_am_workshop"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

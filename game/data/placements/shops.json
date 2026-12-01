@@ -1,0 +1,60 @@
+{
+  "stock": {
+    "standard": [
+      "brood",
+      "appel",
+      "water",
+      "rugzak",
+      "sleutelring",
+      "fakkel",
+      "lantaarn",
+      "lampolie",
+      "reismantel",
+      "sjaal",
+      "reisbroek",
+      "wandelschoenen",
+      "muts"
+    ],
+    "harbor": [
+      "katoenen doek",
+      "zeildoek"
+    ],
+    "kitchen": [
+      "groentesoep",
+      "gerstpap"
+    ]
+  },
+  "markets": {
+    "fd_am_market": "standard",
+    "fd_av_rest": "standard",
+    "fd_bg_awning_stall": "awning",
+    "fd_bg_r04": "harbor",
+    "fd_ca_r05": "standard",
+    "fd_df_market": "standard",
+    "fd_ev_r01": "standard",
+    "fd_fe_market": "standard",
+    "fd_ll_market": "standard",
+    "fd_lo_r07": "standard",
+    "fd_ls_market": "standard",
+    "fd_mi_r07": "standard",
+    "fd_nw_market": "standard",
+    "fd_sm_r04": "standard",
+    "fd_su_provisions": "standard",
+    "fd_tr_r07": "standard",
+    "fd_wd_market": "standard",
+    "fd_yt_r07": "standard",
+    "ca_meal_counter": "kitchen"
+  },
+  "daily_stock": {
+    "katoenen doek": 4,
+    "zeildoek": 2
+  },
+  "finds": {
+    "oude_munt": {
+      "rooms": [
+        "fd_wd_quay"
+      ],
+      "message": "Onder een losse steen vind je een oude munt. Je mag die op de markt verkopen."
+    }
+  }
+}

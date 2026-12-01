@@ -1,0 +1,2337 @@
+{
+  "area": {
+    "id": 46,
+    "name": "Citadel Adbar",
+    "level": "A1–B1",
+    "theme": "Dwergenvesting in het bergland",
+    "grammar": "begrijpen en beslissen",
+    "districts": [
+      "fd_ca_centrum",
+      "fd_ca_tweede_oever"
+    ],
+    "rooms": [
+      "fd_ca_r00",
+      "fd_ca_r01",
+      "fd_ca_r02",
+      "fd_ca_r03",
+      "fd_ca_r04",
+      "fd_ca_r05",
+      "fd_ca_r06",
+      "fd_ca_r07",
+      "fd_ca_r08",
+      "fd_ca_r09",
+      "fd_ca_r10",
+      "fd_ca_r11",
+      "fd_ca_reception",
+      "fd_ca_waiting",
+      "fd_ca_ramp",
+      "fd_ca_lockers",
+      "fd_ca_dispatch",
+      "fd_ca_scales",
+      "fd_ca_loading",
+      "fd_ca_inspection",
+      "fd_ca_records",
+      "fd_ca_landing",
+      "fd_ca_lookout",
+      "fd_ca_reading",
+      "fd_ca_foundry_service",
+      "fd_ca_foundry_route",
+      "fd_ca_hall_receiving",
+      "fd_ca_delivery_list",
+      "fd_ca_hall_notice",
+      "fd_ca_quiet_gallery",
+      "fd_ca_boot_bench",
+      "fd_ca_shared_landing",
+      "everyday_ca_landing",
+      "everyday_ca_board",
+      "witness_ca_desk",
+      "witness_ca_registry",
+      "witness_ca_clerk",
+      "witness_ca_hearing",
+      "witness_ca_form",
+      "witness_ca_board",
+      "medium_access_practice",
+      "medium_access_practice_source",
+      "medium_access_confirmation",
+      "medium_access_confirmation_source",
+      "routebook_ca_notice",
+      "routebook_ca_clerk",
+      "routebook_ca_form",
+      "ca_meal_requests",
+      "ca_meal_labels",
+      "ca_meal_planner",
+      "ca_meal_passages",
+      "ca_meal_counter",
+      "ca_meal_serving",
+      "ca_meal_late_window",
+      "ca_meal_messenger",
+      "ca_meal_bench",
+      "ca_meal_notices",
+      "fd_ca_lamp_counter",
+      "fd_ca_lamp_model_bay",
+      "marches_adbar_loading_awning"
+    ],
+    "hub": "fd_ca_r00"
+  },
+  "districts": [
+    {
+      "id": "fd_ca_centrum",
+      "area": 46,
+      "name": "De Poortzone",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_ca_r00",
+        "fd_ca_r01",
+        "fd_ca_r02",
+        "fd_ca_r03",
+        "fd_ca_r04",
+        "fd_ca_r05",
+        "fd_ca_reception",
+        "fd_ca_waiting",
+        "fd_ca_ramp",
+        "fd_ca_lockers",
+        "medium_access_practice",
+        "medium_access_practice_source",
+        "marches_adbar_loading_awning"
+      ],
+      "hub": "fd_ca_r00"
+    },
+    {
+      "id": "fd_ca_tweede_oever",
+      "area": 46,
+      "name": "De Binnenvesting",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_ca_r06",
+        "fd_ca_r07",
+        "fd_ca_r08",
+        "fd_ca_r09",
+        "fd_ca_r10",
+        "fd_ca_r11",
+        "fd_ca_dispatch",
+        "fd_ca_scales",
+        "fd_ca_loading",
+        "fd_ca_inspection",
+        "fd_ca_records",
+        "fd_ca_landing",
+        "fd_ca_lookout",
+        "fd_ca_reading",
+        "fd_ca_foundry_service",
+        "fd_ca_foundry_route",
+        "fd_ca_hall_receiving",
+        "fd_ca_delivery_list",
+        "fd_ca_hall_notice",
+        "fd_ca_quiet_gallery",
+        "fd_ca_boot_bench",
+        "fd_ca_shared_landing",
+        "everyday_ca_landing",
+        "everyday_ca_board",
+        "witness_ca_desk",
+        "witness_ca_registry",
+        "witness_ca_clerk",
+        "witness_ca_hearing",
+        "witness_ca_form",
+        "witness_ca_board",
+        "medium_access_confirmation",
+        "medium_access_confirmation_source",
+        "routebook_ca_notice",
+        "routebook_ca_clerk",
+        "routebook_ca_form",
+        "ca_meal_requests",
+        "ca_meal_labels",
+        "ca_meal_planner",
+        "ca_meal_passages",
+        "ca_meal_counter",
+        "ca_meal_serving",
+        "ca_meal_late_window",
+        "ca_meal_messenger",
+        "ca_meal_bench",
+        "ca_meal_notices",
+        "fd_ca_lamp_counter",
+        "fd_ca_lamp_model_bay"
+      ],
+      "hub": "fd_ca_r00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_ca_r00",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 0,
+      "name": "De bewaakte bergpoort",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r00",
+      "npc": "Poortwachter Doran",
+      "intro": "Voor de hoge stenen toegang staat een rij reizigers met goederen. Een wachter controleert papieren en wijst aan waar zware karren veilig kunnen wachten.",
+      "focus": [
+        {
+          "nl": "het poortregister",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "oost": "fd_ca_r01",
+        "zuid": "fd_ca_r04",
+        "west": "fd_ca_reception",
+        "bergroute naar silverymoon": "walk_pass_ca"
+      },
+      "quests": [],
+      "dialogue": "Zijn je reisdocumenten in orde?",
+      "feature": null,
+      "npc_description": "Doran heeft een brede baard en draagt een zware wollen mantel. Hij controleert papieren aan de bergpoort zonder voorbijgangers te laten dringen.",
+      "walk_minutes": {
+        "bergroute naar silverymoon": 60
+      }
+    },
+    {
+      "id": "fd_ca_r01",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 1,
+      "name": "De doorgang met waarschuwingen",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r01",
+      "npc": "",
+      "intro": "De stenen gang is breed genoeg voor twee karren maar niet voor drie. Een duidelijk bord vraagt bezoekers beschermende schoenen te dragen in de werkruimten. Onder de vaste regels hangt de voorlopige instructie voor de peilgalerij. Ernaast is plaats voor het tijdelijke bericht.",
+      "focus": [
+        {
+          "nl": "het veiligheidsbord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r00",
+        "oost": "fd_ca_r02",
+        "zuid": "fd_ca_r05"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r02",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 2,
+      "name": "Het uitkijkterras",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r02",
+      "npc": "",
+      "intro": "Vanuit een beschutte nis zie je de bergen en de weg naar het zuiden. Een gids toont op een kaart welke paden alleen bij helder weer mogen worden gebruikt.",
+      "focus": [
+        {
+          "nl": "de bergkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r01",
+        "oost": "fd_ca_r03",
+        "zuid": "fd_ca_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r03",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 3,
+      "name": "Het loket voor reizigers",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r03",
+      "npc": "",
+      "intro": "Bij de balie hangt een lijst met regels voor het meenemen van gereedschap. De medewerker vraagt reizigers de bestemming van hun bagage vooraf te melden.",
+      "focus": [
+        {
+          "nl": "de bagagelijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r02",
+        "zuid": "fd_ca_r07",
+        "noord": "medium_access_practice"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r04",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 4,
+      "name": "De ruimte van de smeden",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r04",
+      "npc": "",
+      "intro": "In een goed verluchte werkzaal controleren vaklieden de kwaliteit van ijzeren onderdelen. Op een bord staat wanneer een afgekeurd voorwerp opnieuw gekeurd kan worden.",
+      "focus": [
+        {
+          "nl": "de keuringslijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_ca_r00",
+        "oost": "fd_ca_r05",
+        "zuid": "fd_ca_r08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r05",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 5,
+      "name": "De markt voor bergbewoners",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r05",
+      "npc": "Handelaar Nori",
+      "intro": "In de overdekte markt worden brood, water en werkhandschoenen verkocht. Twee handelaren leggen uit waarom sommige producten hier meer kosten dan in het dal.",
+      "focus": [
+        {
+          "nl": "het prijskaartje",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r04",
+        "noord": "fd_ca_r01",
+        "oost": "fd_ca_r06",
+        "zuid": "fd_ca_r09"
+      },
+      "quests": [],
+      "dialogue": "Wat wil je kopen voor de volgende reis?",
+      "feature": null,
+      "npc_description": "Nori draagt een donkere schort en houdt een overzicht van de voorraden bij. Ze geeft klanten rustig uitleg over de prijzen."
+    },
+    {
+      "id": "fd_ca_r06",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 6,
+      "name": "De werkpost voor herstel",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r06",
+      "npc": "Voorman Fenn",
+      "intro": "Een voorman verzamelt meldingen van beschadigde trappen en doorgangen. Hij vraagt helpers de ernst van een probleem te beschrijven voordat hij een ploeg inzet. Boven op Fenns werkverslag ligt een brief met de naam van Drorn Waranvil.",
+      "focus": [
+        {
+          "nl": "het herstelregister",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r05",
+        "noord": "fd_ca_r02",
+        "oost": "fd_ca_r07",
+        "zuid": "fd_ca_r10"
+      },
+      "quests": [],
+      "dialogue": "Beschrijf het probleem zo precies mogelijk. Drorn kwam langs om te praten over kleine afspraken. Vraag gerust naar de wachtstrook.",
+      "feature": null,
+      "npc_description": "Fenn draagt stevige schoenen en een jas met metalen gespen. Hij noteert elke veiligheidsmelding voordat hij iemand aan het werk zet."
+    },
+    {
+      "id": "fd_ca_r07",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 7,
+      "name": "De trap naar de werkplaatsen",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r07",
+      "npc": "",
+      "intro": "Langs de wand staan duidelijke pijlen voor bezoekers en werknemers. Een lamp markeert waar de onderste treden tijdelijk worden hersteld.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r06",
+        "noord": "fd_ca_r03",
+        "zuid": "fd_ca_r11",
+        "oost": "medium_access_confirmation",
+        "uitleenbank bij de werkplaatsen": "fd_ca_lamp_counter"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r08",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 8,
+      "name": "De hal van de steenhouwers",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r08",
+      "npc": "",
+      "intro": "Een steenhouwer controleert de afmetingen van twee blokken. Hij laat de leerling het verschil beschrijven voordat het werk verdergaat.",
+      "focus": [
+        {
+          "nl": "de meetlat",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_ca_r04",
+        "oost": "fd_ca_r09",
+        "west": "fd_ca_foundry_service",
+        "zuid": "routebook_ca_notice"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r09",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 9,
+      "name": "Het archief van de vesting",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r09",
+      "npc": "",
+      "intro": "In droge kasten liggen oude bouwplannen van de ondergrondse gangen. Een archivaris bewaart nieuwe versies apart om verwarring over veiligheidsregels te voorkomen. Op de werktafel liggen het ploegregister en een map voor de afschriften.",
+      "focus": [
+        {
+          "nl": "het bouwplan",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r08",
+        "noord": "fd_ca_r05",
+        "oost": "fd_ca_r10",
+        "zuid": "witness_ca_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_r10",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 10,
+      "name": "De gemeenschappelijke eetzaal",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r10",
+      "npc": "Bewoonster Dagna",
+      "intro": "Reizigers en arbeiders eten aan lange tafels. Bij het buffet hangt een bericht dat voedselresten gescheiden moeten worden verzameld. Aan het andere uiteinde van het buffet hangen de reserveringslabels. Op een hoek van de laatste tafel ligt een gevouwen briefje. Bij de deur staat Dagna naast een lage lamp.",
+      "focus": [
+        {
+          "nl": "het keukenbericht",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r09",
+        "noord": "fd_ca_r06",
+        "oost": "fd_ca_r11",
+        "zuid": "fd_ca_shared_landing"
+      },
+      "quests": [],
+      "dialogue": "Vraag me gerust naar de woonhal. Daar moeten de bewoners ook kunnen blijven werken als wij iets uitlenen.",
+      "feature": null,
+      "npc_description": "Dagna is een dwerg uit de woonhal. Ze zet het brood opzij en schuift een stoel vrij voor de volgende bezoeker.",
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "fd_ca_r11",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 11,
+      "name": "De binnenplaats bij de poort",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ca_r11",
+      "npc": "",
+      "intro": "Op de beschutte binnenplaats laden mensen nieuwe voorraden uit. Een toezichthouder wijst de route aan die vrij moet blijven voor een hulpploeg.",
+      "focus": [
+        {
+          "nl": "het laadplan",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ca_r10",
+        "noord": "fd_ca_r07",
+        "zuid": "witness_ca_hearing"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_reception",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 12,
+      "name": "Het ontvangstloket bij de Karavaanpoort",
+      "level": "A1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de bezoekerslijst",
+          "en": "visitor list"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_reception",
+      "npc": "Loketbediende Brina",
+      "intro": "Brina zit achter een lage tafel. Naast haar ligt een lijst met namen. Achter haar zie je de grote ijzeren deuren. Brina houdt een plek vrij voor afschriften over de toegang tot de woonhal.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_r00",
+        "noord": "fd_ca_waiting",
+        "west": "fd_ca_ramp"
+      },
+      "quests": [],
+      "dialogue": "Ben je hier op bezoek? Vraag me hoe je je aanmeldt. Het bord staat in het wachtvak ten noorden van ons.",
+      "feature": null,
+      "npc_description": "Brina draagt een blauwe sjaal. Ze draait de lijst om zodat je de namen van de andere bezoekers niet kunt lezen."
+    },
+    {
+      "id": "fd_ca_waiting",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 13,
+      "name": "Het wachtvak voor de poort",
+      "level": "A1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "sign"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_waiting",
+      "npc": "",
+      "intro": "Twee witte lijnen lopen naar de openbare poort. Aan de ene kant wachten mensen. Aan de andere kant trekt iemand een kar recht. Aan de oostkant staat het afdak waar de voerman iets in ontvangst kan nemen.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ca_reception",
+        "oost": "marches_adbar_loading_awning"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_ramp",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 14,
+      "name": "De helling onder de Karavaanpoort",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "direction sign"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_ramp",
+      "npc": "",
+      "intro": "De helling loopt langzaam naar beneden. Naast het pad liggen twee gladde sporen voor de wielen. Door de open deur trekt koude lucht naar binnen.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_reception",
+        "west": "fd_ca_dispatch",
+        "noord": "fd_ca_lockers"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_lockers",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 15,
+      "name": "De kastjes bij de helling",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het kaartje",
+          "en": "label"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_lockers",
+      "npc": "",
+      "intro": "In de lage kastjes liggen lege manden. Boven elk deurtje hangt een kaartje. Een van de kaartjes is omgedraaid.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ca_ramp"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_dispatch",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 16,
+      "name": "Het vrachtloket onder de poort",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het vrachtregister",
+          "en": "freight register"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_dispatch",
+      "npc": "Vrachtbediende Edda",
+      "intro": "Een smalle plank scheidt het loket van het pad voor karren. Op de plank ligt een register. Buiten het loket hoort Edda een lege kar over de stenen rollen.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_ramp",
+        "zuid": "fd_ca_scales",
+        "noord": "fd_ca_loading",
+        "west": "fd_ca_inspection"
+      },
+      "quests": [],
+      "dialogue": "Ik heb het totale gewicht en de laadplaats nodig. Bekijk de vrachtbrief en het laadbord.",
+      "feature": null,
+      "npc_description": "Edda draagt een bril met ronde glazen. Ze legt haar vinger op de volgende vrije regel in het register."
+    },
+    {
+      "id": "fd_ca_scales",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 17,
+      "name": "De weegplaats",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de vrachtbrief",
+          "en": "consignment note"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_scales",
+      "npc": "",
+      "intro": "Een lage weegschaal staat op kniehoogte. De vrachtbrief is op een houten plank geklemd. Hier passen alleen karren met twee wielen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ca_dispatch"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_loading",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 18,
+      "name": "De laadnis",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het laadbord",
+          "en": "loading schedule"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_loading",
+      "npc": "",
+      "intro": "Op de vloer staan drie grote letters. Naast elke letter is ruimte om een kar neer te zetten. Het laadbord hangt ver genoeg van de wielen.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ca_dispatch"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_inspection",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 19,
+      "name": "Het controleloket bij de oefenruimte",
+      "level": "B1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het doorgangsbericht",
+          "en": "access notice"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_inspection",
+      "npc": "Drorn Waranvil",
+      "intro": "Een raam in de wand kijkt uit op de oefenruimte. Onder het raam hangt het doorgangsbericht op ooghoogte. Drorn zit aan een tafel naast het raam. Naast het volgblad ligt een oude aantekening uit Felbarr.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_dispatch",
+        "noord": "fd_ca_records",
+        "west": "fd_ca_landing"
+      },
+      "quests": [],
+      "dialogue": "Ik kan vertellen wat ik zelf heb gezien. In de verslagkamer staat onder welke voorwaarden de doorgangen weer open mogen.",
+      "feature": null,
+      "npc_description": "Drorn is een dwerg en diende in de wacht van Adbar en Felbarr. Drorn draagt een donker vest met een losse knoop. Terwijl hij wacht, schrijft hij een paar regels in een klein schrift.",
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "fd_ca_records",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 20,
+      "name": "De verslagkamer",
+      "level": "B1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het verslag",
+          "en": "report"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_records",
+      "npc": "",
+      "intro": "Een stenen richel draagt twee mappen. De bovenste ligt open bij het verslag over de doorgangen. De onderste bevat de vorige versie.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ca_inspection"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_landing",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 21,
+      "name": "Het bordes van de bewonersgang",
+      "level": "A2",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "de plattegrond",
+          "en": "floor plan"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_landing",
+      "npc": "",
+      "intro": "Onder de trap hoor je een kar rijden. Op dit bordes is het rustiger. In een nis hangt een plattegrond voor genodigden.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_inspection",
+        "noord": "fd_ca_lookout",
+        "west": "fd_ca_reading"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_lookout",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 22,
+      "name": "Het venster boven de gieterij",
+      "level": "B1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het uitlegbord",
+          "en": "information panel"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_lookout",
+      "npc": "",
+      "intro": "Achter het glas hangt een waas van warmte. Verderop zie je schaduwen over de vloer van de gieterij bewegen. Een bord legt uit wat je van hieruit kunt zien.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ca_landing"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_reading",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 23,
+      "name": "De leeszaal van de bewoners",
+      "level": "B1",
+      "theme": "Bezoek en werk in Citadel Adbar",
+      "grammar": "aanwijzingen en voorwaarden",
+      "words": [
+        {
+          "nl": "het leesblad",
+          "en": "reading sheet"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_fd_ca_reading",
+      "npc": "",
+      "intro": "Op de lange tafel ligt een leesblad tussen twee stenen. Vanaf hier hoor je het werk in de gieterij nauwelijks. De deur naast de tafel staat op een kier.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_landing"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_foundry_service",
+      "name": "Het dienstloket bij de gieterij",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 24,
+      "level": "A1",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "de routekaart",
+          "en": "route card"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_foundry_service",
+      "npc": "Leverancier Elke",
+      "intro": "Achter het loket hangen kaartjes aan een haak. In de verte hoor je hamers. Elke zet twee dozen op een kar. Elke klapt het deksel van een doos dicht. Ze vraagt of het ploegverslag al in het archief ligt.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_r08",
+        "west": "fd_ca_foundry_route"
+      },
+      "quests": [],
+      "dialogue": "Ik breng twee dozen naar de woonhal. Vraag me over de kar als je de levering voorbereidt.",
+      "feature": null,
+      "npc_description": "Elke draagt een blauw schort. Ze houdt één hand aan de kar."
+    },
+    {
+      "id": "fd_ca_foundry_route",
+      "name": "De bezoekersgalerij bij de gieterij",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 25,
+      "level": "A1",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_foundry_route",
+      "npc": "",
+      "intro": "Voor het raam staat een stenen bank. Links zie je een lage deur. Rechts passen een kar en twee mensen naast elkaar.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_foundry_service",
+        "zuid": "fd_ca_hall_receiving"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_hall_receiving",
+      "name": "Het ontvangstpunt van de woonhal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 26,
+      "level": "A2",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "het ontvangstboek",
+          "en": "receiving log"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_hall_receiving",
+      "npc": "Ontvangstmedewerker Mette",
+      "intro": "Naast de ingang staan een lege tafel en een rek. Een ontvangstkaart hangt aan de zijkant van het rek.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ca_foundry_route",
+        "zuid": "fd_ca_delivery_list",
+        "oost": "fd_ca_hall_notice"
+      },
+      "quests": [],
+      "dialogue": "Voor ik de dozen aanneem, kijk ik op de ontvangstkaart. Daar staan de uren en het gewicht dat het rek aankan.",
+      "feature": null,
+      "npc_description": "Mette zet haar pen rechtop naast het ontvangstboek. Ze kijkt naar de klokken boven de deur."
+    },
+    {
+      "id": "fd_ca_delivery_list",
+      "name": "De levernis naast het rek",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 27,
+      "level": "A2",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "de leverlijst",
+          "en": "delivery list"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_delivery_list",
+      "npc": "",
+      "intro": "De ruimte naast het rek is diep genoeg voor een lege kar. Op de muur hangt de lijst voor de levering van vandaag.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ca_hall_receiving"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_hall_notice",
+      "name": "Het bord van de woonhal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 28,
+      "level": "B1",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "het bewonersbericht",
+          "en": "residents’ notice"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_hall_notice",
+      "npc": "Bewoner Elsa",
+      "intro": "Elsa leest een aantekening van Drorn Waranvil. Onder het blad heeft ze plaats vrijgelaten voor een nieuw bewonersbericht.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ca_hall_receiving",
+        "oost": "fd_ca_quiet_gallery",
+        "noord": "everyday_ca_landing"
+      },
+      "quests": [],
+      "dialogue": "Ik wil dat voetgangers door de kleine deur kunnen. Lees de aantekening naast het bord.",
+      "feature": null,
+      "npc_description": "Elsa draagt een donkere trui. Ze strijkt een gekreukt blad glad tegen het bord."
+    },
+    {
+      "id": "fd_ca_quiet_gallery",
+      "name": "De stille galerij van de woonhal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 29,
+      "level": "B1",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "de melding",
+          "en": "report"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_quiet_gallery",
+      "npc": "",
+      "intro": "Langs de muur hangen mantels. Iemand heeft de melding op ooghoogte aangebracht. Er staat niets midden in de gang.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ca_hall_notice",
+        "zuid": "fd_ca_boot_bench"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_boot_bench",
+      "name": "De bank bij de kleine deur",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 30,
+      "level": "A1",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "de laars",
+          "en": "boot"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_boot_bench",
+      "npc": "",
+      "intro": "Op een houten bank staat een paar natte laarzen. Een kind loopt op kousen naar het bordes.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ca_quiet_gallery",
+        "oost": "fd_ca_shared_landing",
+        "zuid": "ca_meal_notices"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_ca_shared_landing",
+      "name": "Het bordes voor de eetzaal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 31,
+      "level": "A2",
+      "theme": "Leveringen en wonen in Citadel Adbar",
+      "grammar": "plaats, tijd en volgorde beschrijven",
+      "words": [
+        {
+          "nl": "het deurbord",
+          "en": "door sign"
+        }
+      ],
+      "verb": {
+        "base": "uitladen",
+        "present": "laadt uit",
+        "past": "laadde uit",
+        "participle": "uitgeladen"
+      },
+      "item": "item_fd_ca_shared_landing",
+      "npc": "",
+      "intro": "Een smalle trap komt uit op het bordes. Beneden hoor je borden en bestek. Het bord noemt de eetzaal en de stille galerij.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ca_boot_bench",
+        "noord": "fd_ca_r10",
+        "oost": "ca_meal_requests"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "everyday_ca_landing",
+      "name": "Het bordes van de bewonersbalie",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 32,
+      "level": "B1",
+      "theme": "Bericht voor de bewoners",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "de vraag van de huismeester",
+          "en": "caretaker request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_ca_landing",
+      "npc": "Huismeester Ravi",
+      "npc_description": "Ravi houdt een duim op de hoek van zijn vraag, zodat het papier vlak blijft op het schrijfblad.",
+      "dialogue": "Lees mijn vraag eerst. In de berichtennis ligt het onderhoudsblad met de uren.",
+      "intro": "Een smal schrijfblad is tussen twee pilaren gemonteerd. De huismeester heeft een blad klaargelegd voor een nieuw bericht.",
+      "exits": {
+        "zuid": "fd_ca_hall_notice",
+        "oost": "everyday_ca_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_ca_board",
+      "name": "De berichtennis naast het bordes",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 33,
+      "level": "B1",
+      "theme": "Bericht voor de bewoners",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het onderhoudsblad",
+          "en": "maintenance notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_ca_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een dikke map staat rechtop in de nis. Op het onderhoudsblad is een tijdvak met potlood aangeduid.",
+      "exits": {
+        "west": "everyday_ca_landing"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_desk",
+      "name": "De inzagebalie bij het vestingarchief",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 34,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het gebruikersreglement",
+          "en": "terms of use"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_desk",
+      "npc": "Archiefmedewerker Zora",
+      "npc_description": "Zora heeft de stijve kaft van het reglement opengelegd. De bladwijzer zit bij de bevoegdheden van de raad.",
+      "dialogue": "Lees de bevoegdheden en controleer het register bij de tafel. De griffier heeft een afzonderlijk bericht achtergelaten.",
+      "intro": "Op de toonbank liggen houten kaartjes om verschillende soorten stukken te markeren. Het gebruikersreglement ligt bij het eerste kaartje.",
+      "exits": {
+        "noord": "fd_ca_r09",
+        "oost": "witness_ca_registry",
+        "zuid": "witness_ca_clerk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_registry",
+      "name": "De registertafel van het vestingarchief",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 35,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het openbare register",
+          "en": "public register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_registry",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bladzijden van het boek blijven open door twee stokken in de goot van de tafel. De datumkolom loopt recht langs de rand.",
+      "exits": {
+        "west": "witness_ca_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_clerk",
+      "name": "De nis met het bericht van de griffier",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 36,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het bericht van de griffier",
+          "en": "clerk notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_clerk",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder een laag gewelf staat een lezenaar. Een vel van de griffier ligt erop met een smalle steen als gewicht.",
+      "exits": {
+        "noord": "witness_ca_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_hearing",
+      "name": "Het gesprekslokaal bij de poort",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 37,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het sluitstuk",
+          "en": "case disposition"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_hearing",
+      "npc": "Linde",
+      "npc_description": "Linde houdt haar handen op tafel. Ze kijkt op zodra je haar vraagt wat ze met haar verklaring wil.",
+      "dialogue": "Ik wil zelf zeggen wat jullie met mijn verklaring mogen doen. Vraag me over mijn keuze.",
+      "intro": "De deur ligt een eind van de binnenplaats en sluit stil. Linde zit aan de kant van de tafel waar ze de deur kan zien.",
+      "exits": {
+        "noord": "fd_ca_r11",
+        "oost": "witness_ca_form",
+        "zuid": "witness_ca_board"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_form",
+      "name": "De schrijftafel bij het gesprekslokaal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 38,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de herstelrichtlijn",
+          "en": "correction guidelines"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_form",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de schrijftafel zit een inkeping voor een blad dat de rand niet mag raken. De herstelrichtlijn ligt plat naast de pen.",
+      "exits": {
+        "west": "witness_ca_hearing"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ca_board",
+      "name": "De nis voor openbare berichten",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 39,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het publicatieblad",
+          "en": "publication sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ca_board",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan de achterkant van de nis hangt een afzonderlijke lijst voor openbare teksten. Het huidige bericht zit met twee klemmen vast.",
+      "exits": {
+        "noord": "witness_ca_hearing"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_practice",
+      "name": "De ontvangstbalie bij het reizigersloket",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 40,
+      "level": "B1",
+      "theme": "Wat iemand zag is geen toestemming",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het aankomstbericht",
+          "en": "arrival note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_practice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De balie heeft een open kant voor bezoekers. Tegen de achterwand hangt een blad met de aankomstmelding.",
+      "exits": {
+        "zuid": "fd_ca_r03",
+        "oost": "medium_access_practice_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_practice_source",
+      "name": "De inzagenis bij de ontvangst",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 41,
+      "level": "B1",
+      "theme": "Wat iemand zag is geen toestemming",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de schriftelijke toestemming",
+          "en": "written permission"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_practice_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De schriftelijke toestemming ligt in een nis met een lichte rand. Bovenaan zijn de toegelaten ruimtes onderstreept.",
+      "exits": {
+        "west": "medium_access_practice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_confirmation",
+      "name": "De afsprakenbank bij de werkplaatsen",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 42,
+      "level": "B2",
+      "theme": "Een bezoek met voorwaarden",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het begeleidersbericht",
+          "en": "escort message"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_confirmation",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een bank staat naast de eerste trede, buiten de looplijn. Op de bank ligt een opgevouwen reactie van een begeleider.",
+      "exits": {
+        "west": "fd_ca_r07",
+        "oost": "medium_access_confirmation_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_access_confirmation_source",
+      "name": "De nis met de bevestiging",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 43,
+      "level": "B2",
+      "theme": "Een bezoek met voorwaarden",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het bericht van de werkplaats",
+          "en": "workshop confirmation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_access_confirmation_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het bevestigde tijdstip is in een apart vak gestoken. Je kunt het blad lezen zonder de rest te verplaatsen.",
+      "exits": {
+        "west": "medium_access_confirmation"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_ca_notice",
+      "name": "Het publicatieloket bij de steenhouwershal",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 44,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de publicatierichtlijn",
+          "en": "publication guidelines"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_ca_notice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de toonbank ligt de publicatierichtlijn tussen twee lege stapels papier. Aan de achterzijde zit een klem voor het uiteindelijke bericht.",
+      "exits": {
+        "noord": "fd_ca_r08",
+        "oost": "routebook_ca_clerk",
+        "zuid": "routebook_ca_form"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_ca_clerk",
+      "name": "De wachtbank bij het publicatieloket",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 45,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het bericht van de griffier",
+          "en": "clerk’s notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_ca_clerk",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder de rand van de bank steekt een bericht van de griffier uit. Iemand heeft twee mogelijke teksten naast elkaar gezet.",
+      "exits": {
+        "west": "routebook_ca_notice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_ca_form",
+      "name": "De stukkenplank bij het publicatieloket",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 46,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het controleformulier",
+          "en": "review form"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_ca_form",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Er ligt nog een leeg controlevel op de plank. De titel vermeldt een openstaande controle.",
+      "exits": {
+        "noord": "routebook_ca_notice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_requests",
+      "name": "Het maaltijdenloket bij het eetzaalbordes",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2269,
+      "level": "A2",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "een verzoek en een bevestiging onderscheiden",
+      "words": [
+        {
+          "nl": "de keukenkaart",
+          "en": "kitchen note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_requests",
+      "npc": "Drika",
+      "npc_description": "Drika draagt een grijze sjaal die onder het lint van haar schort is gestoken.",
+      "dialogue": "Vraag me over het avondeten. Ik weet welke groep al een afspraak heeft.",
+      "intro": "Drika legt twee kaarten naast elkaar. Ze schuift de kaart die al bevestigd is naar het midden van het loket. Ten westen geeft het bordes toegang tot de eetzaal.",
+      "exits": {
+        "west": "fd_ca_shared_landing",
+        "oost": "ca_meal_labels",
+        "noord": "ca_meal_planner"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_labels",
+      "name": "De etikettenplank naast het maaltijdenloket",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2270,
+      "level": "A2",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "aantal, groep en status samen lezen",
+      "words": [
+        {
+          "nl": "het etiketvoorbeeld",
+          "en": "sample label"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_labels",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan een ijzeren prikker hangt een oud etiket. Het is als voorbeeld bewaard. De werkelijke reserveringslabels van vandaag hangen bij het buffet in de eetzaal.",
+      "exits": {
+        "west": "ca_meal_requests"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_planner",
+      "name": "De werktafel voor keukenplanning",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2271,
+      "level": "B1",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "zelf ophalen onderscheiden van laten bezorgen",
+      "words": [
+        {
+          "nl": "het planbriefje",
+          "en": "coordination slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_planner",
+      "npc": "Joris",
+      "npc_description": "Joris heeft een rode draad om zijn wijsvinger en een opgerolde kaart in zijn hand.",
+      "dialogue": "Vraag me over het late loket. Na sluiting hebben we twee mogelijkheden.",
+      "intro": "Joris wijst twee regels aan op een vel. Vanuit de oostelijke gang klinkt het aanschuiven van kommen. Bij de noordelijke doorgang liggen kleine berichten klaar.",
+      "exits": {
+        "zuid": "ca_meal_requests",
+        "west": "ca_meal_passages",
+        "noord": "ca_meal_messenger",
+        "oost": "ca_meal_counter"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_passages",
+      "name": "Het kaartenrek naast de keukenplanning",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2272,
+      "level": "B1",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "twee locaties en bijbehorende acties interpreteren",
+      "words": [
+        {
+          "nl": "de bereikbaarheidskaart",
+          "en": "access map"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_passages",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een kaart is tot op de hoogte van een stoel uitgerold. Iemand heeft de deur naar de uitgifte dik omlijnd. Twee korte pijlen wijzen naar de plaatsen waar eten wordt afgehaald.",
+      "exits": {
+        "oost": "ca_meal_planner"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_counter",
+      "name": "Het loket voor losse porties",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2273,
+      "level": "A2",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "een gerecht bestellen en de prijs begrijpen",
+      "words": [
+        {
+          "nl": "het kommetje",
+          "en": "small bowl"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_counter",
+      "npc": "Rina",
+      "npc_description": "Rina draagt een blauwe doek over haar schouder en heeft een helder koperen armbandje.",
+      "npc_pronoun": "zij",
+      "npc_manner": "druk",
+      "dialogue": "Hier verkoop ik losse porties. Typ prijzen om de gerechten en hun prijs te lezen.",
+      "intro": "Rina zet twee kommetjes op het houten blad. Aan de voorkant is ruimte om af te rekenen. De uitgifte ligt ten noorden van het loket.",
+      "exits": {
+        "west": "ca_meal_planner",
+        "noord": "ca_meal_serving"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_serving",
+      "name": "De uitgifte met de zijtafel",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2274,
+      "level": "A2",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "een plaats aanwijzen met naast",
+      "words": [
+        {
+          "nl": "de zijtafel",
+          "en": "side table"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_serving",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast de uitgifte staat een lage tafel met een hakenrek voor tassen. De doorgang naar het late loket blijft vrij. Van hier zie je de boodschappentafel aan de westkant.",
+      "exits": {
+        "zuid": "ca_meal_counter",
+        "west": "ca_meal_messenger",
+        "oost": "ca_meal_late_window"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_late_window",
+      "name": "Het late afhaalloket achter de keuken",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2275,
+      "level": "A2",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "afhalen en bezorgen onderscheiden",
+      "words": [
+        {
+          "nl": "het afhaalluik",
+          "en": "collection hatch"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_late_window",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder een smal luik is een plank in de muur bevestigd. De uitgifte met de zijtafel ligt aan de andere kant van de westelijke deur.",
+      "exits": {
+        "west": "ca_meal_serving"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_messenger",
+      "name": "De boodschappentafel bij de keuken",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2276,
+      "level": "B1",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "tijdvak en begintijd onderscheiden",
+      "words": [
+        {
+          "nl": "het keukenbericht",
+          "en": "kitchen message"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_messenger",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het keukenbericht ligt tussen twee stenen. Op een kleiner vel houdt iemand bij welke berichten al zijn opgehangen. Aan de oostkant zie je de hoek van de uitgifte.",
+      "exits": {
+        "zuid": "ca_meal_planner",
+        "west": "ca_meal_bench",
+        "noord": "ca_meal_notices",
+        "oost": "ca_meal_serving"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_bench",
+      "name": "De wachtbank voor ploegberichten",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2277,
+      "level": "B1",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "benodigde gegevens voor een instructie selecteren",
+      "words": [
+        {
+          "nl": "de overdrachtskaart",
+          "en": "handover instructions"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_bench",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bank staat haaks tegen de stenen muur. Aan een spijker hangt de overdrachtskaart, met een lege regel voor wie de ontvangst moet bevestigen.",
+      "exits": {
+        "oost": "ca_meal_messenger"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "ca_meal_notices",
+      "name": "De gang met het ploegbord",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2278,
+      "level": "B1",
+      "theme": "Reserveren en afhalen na de dienst",
+      "grammar": "een actuele mededeling voor een groep toepassen",
+      "words": [
+        {
+          "nl": "het ploegbord",
+          "en": "crew noticeboard"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afhalen",
+        "present": "haal af",
+        "past": "haalde af",
+        "participle": "afgehaald"
+      },
+      "item": "item_ca_meal_notices",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op het ploegbord zijn de berichten op ooghoogte vastgemaakt. Een open doorgang naar het noorden komt uit bij de bank bij de kleine deur.",
+      "exits": {
+        "zuid": "ca_meal_messenger",
+        "noord": "fd_ca_boot_bench"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_ca_lamp_counter",
+      "name": "De uitleenbank bij de werkplaatsen",
+      "level": "A2",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2371,
+      "theme": "Gereedschap lenen en terugbrengen",
+      "grammar": "Voorwaarden stellen en afmetingen omschrijven",
+      "words": [
+        {
+          "nl": "de inspectielamp",
+          "en": "inspection lamp"
+        }
+      ],
+      "verb": {
+        "base": "lenen",
+        "present": "leen",
+        "past": "leende",
+        "participle": "geleend"
+      },
+      "item": "item_fd_ca_lamp_counter",
+      "npc": "Uitleenmedewerker Lena",
+      "npc_description": "Lena controleert of de riemen stevig zitten. Op haar tafel legt ze de bonnen op volgorde van uitlening.",
+      "dialogue": "Lees het bord. Als je toestemming hebt, typ je leen inspectielamp. Terugbrengen doe je met geef inspectielamp terug.",
+      "intro": "Een lage tafel staat dwars op een zijgang van de trap. Aan houten haken hangen twee soorten lampen. De ruimte links van de tafel is vrij voor wie het oefenmodel wil bekijken.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_r07",
+        "west": "fd_ca_lamp_model_bay"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_ca_lamp_model_bay",
+      "name": "De verlichte oefennis met het model",
+      "level": "B1",
+      "area": 46,
+      "district": "fd_ca_tweede_oever",
+      "pos": 2372,
+      "theme": "Gereedschap lenen en terugbrengen",
+      "grammar": "Voorwaarden stellen en afmetingen omschrijven",
+      "words": [
+        {
+          "nl": "het modelkaartje",
+          "en": "card for the model"
+        }
+      ],
+      "verb": {
+        "base": "lenen",
+        "present": "leen",
+        "past": "leende",
+        "participle": "geleend"
+      },
+      "item": "item_fd_ca_lamp_model_bay",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een lamp aan de wand verlicht de leuning. Daaronder steekt een oefenplaat uit een houten model. Het kaartje onder de plaat valt in de schaduw. De nis eindigt bij het model.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ca_lamp_counter"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "marches_adbar_loading_awning",
+      "area": 46,
+      "district": "fd_ca_centrum",
+      "pos": 2385,
+      "name": "Het afdak aan de wachtstrook",
+      "level": "B1",
+      "theme": "Wederzijdse hulp en toegang",
+      "grammar": "een afspraak samenvatten",
+      "words": [
+        {
+          "nl": "het afdak",
+          "en": "canopy"
+        },
+        {
+          "nl": "de lading",
+          "en": "load"
+        }
+      ],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_marches_adbar_loading_awning",
+      "npc": "Voerman Roan",
+      "intro": "Het houten dak hangt laag genoeg om de wind tegen te houden. Naast de wagen is één strook van de planken droog.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ca_waiting"
+      },
+      "quests": [],
+      "dialogue": "Ik kom niet verder dan de openbare ingang. Vraag gerust wanneer ik de volgende groep verwacht.",
+      "feature": null,
+      "npc_description": "Roan is een dwerg die tussen de openbare poort en de wachtstrook rijdt. Hij trekt het koord van zijn mouw strak voordat hij de lading aanpakt.",
+      "npc_ancestry": "dwerg"
+    }
+  ]
+}

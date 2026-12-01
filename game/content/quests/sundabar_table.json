@@ -1,0 +1,78 @@
+{
+  "module": "sundabar_table",
+  "title": "Brood op de oude straat",
+  "texts": {
+    "city": "Sundabar",
+    "gate_plan": "Sef houdt bij de poort ruimte voor de kleine tafel. Loek zet een broodmand en twee bekers klaar.",
+    "oven_plan": "Eske zet de brede tafel naast de oude oven. Loek zet een broodmand en twee bekers klaar.",
+    "gate_meal": "Aan de straatkant van het hek wacht een ouder met een kind. Ze breken brood boven de kleine tafel en blijven aan dezelfde kant van de poort.",
+    "oven_meal": "Eske verdeelt het brood op de brede tafel. Iemand vertelt hoe de oude straat rook als er in de ochtend werd gebakken.",
+    "stages_1_title": "Twee plekken voor het eerste brood",
+    "stages_1_goal": "Vind een plek waar mensen na het werk samen brood kunnen eten. Houd de afgesloten delen vrij.",
+    "stages_1_prompt": "Typ quest antwoord <kleine tafel poort/brede tafel oude oven>.",
+    "stages_1_followup": "Neem het volgende hoofdstuk bij Loek om het eerste brood te brengen.",
+    "stages_1_location": "Het bevoorradingsrek in de voorkelder van Sundabar",
+    "stages_2_title": "Breng brood tot aan de afgesproken tafel",
+    "stages_2_goal": "Draag de mand naar de tafel die klaarstaat. Laat de doorgang vrij en vertel Loek waar je ze hebt neergezet.",
+    "stages_2_prompt": "Typ quest antwoord <poort/oude oven> doorgang vrij.",
+    "stages_2_followup": "Je kunt bij de afgesproken tafel aanschuiven om de mensen te spreken.",
+    "stages_2_location": "Het bevoorradingsrek in de voorkelder van Sundabar",
+    "local_scene_return": "Op de afgesproken tafel staat een gevulde broodmand.",
+    "local_scene_return_2": "Op de tafel is ruimte vrijgemaakt voor de broodmand van Loek.",
+    "observe_print": "Vraag Loek eerst wat hij voor de tafel klaarzet.",
+    "perform_print": "Zet de broodmand eerst op de gekozen tafel. Typ quest lees voor de route.",
+    "stages_sources_1_text": "Loek: “Vroeger aten we samen een stuk brood na de ochtendploeg. Ik kan één mand delen. Ik wil de tafel aan de openbare kant zetten, waar ook bezoekers mogen komen.”",
+    "1_sources_2_text": "Sef: “Onder het afdak bij de poort past een kleine tafel. Op de strook bij de oude oven kan een brede tafel staan. Laat de oude oven met rust. Beide plaatsen zijn bereikbaar vanaf de straat.”",
+    "1_sources_2_location": "Het ontvangstloket bij de oude poort in Sundabar",
+    "2_sources_1_text": "Loek: “De broodmand mag mee. Zet ze op de tafel die we hebben afgesproken. Laat genoeg plaats om rond de tafel te lopen.”",
+    "stages_sources_2_text": "Voor de tafel bij de oude oven volg je de strook langs de beschadigde gevels. Voor de kleine tafel blijf je bij Sef op de openbare kant van het hek.",
+    "stages_sources_2_location": "Het ontvangstloket bij de oude poort in Sundabar",
+    "stages_2_writing_prompt": "Nodig iemand na het werk uit om brood met de anderen te eten.",
+    "stages_2_writing_checklist": "Noem de plek precies. Geef een aanwijzing om de tafel te vinden.",
+    "observe_print_2": "De broodmand staat al op de afgesproken tafel.",
+    "perform_print_2": "Je koos de kleine tafel bij de poort.",
+    "perform_print_3": "Je koos de brede tafel bij de oude oven.",
+    "stages_vocabulary_1": "het rek",
+    "stages_vocabulary_1_2": "rack",
+    "stages_vocabulary_2_1": "de strook",
+    "stages_1_vocabulary_2": "strip",
+    "stages_vocabulary_3_1": "met rust laten",
+    "1_vocabulary_3_2": "leave undisturbed",
+    "2_writing_model_1": "Kom je straks brood eten? Volg de vrijgemaakte strook tot aan de tafel bij de oude oven.",
+    "stages_writing_model_2": "Als je straks langskomt, kun je bij de tafel aan de publieke kant van de poort mee-eten.",
+    "observe_print_3": "Je draagt de broodmand al.",
+    "2_writing_vocabulary_1": "aanschuiven",
+    "writing_vocabulary_1_2": "join at the table",
+    "writing_vocabulary_2_1": "breed",
+    "stages_writing_vocabulary_2": "wide",
+    "writing_vocabulary_3_1": "rond de tafel",
+    "writing_vocabulary_3_2": "around the table",
+    "observe_print_4": "Je neemt de broodmand van Loek mee. Dit brood is voor de tafel.",
+    "observe_print_5": "Hier staat een andere tafel. Kies de plek die je met Loek afsprak.",
+    "observe_print_6": "Haal de broodmand bij Loek op voordat je ze op tafel zet.",
+    "observe_print_7": "Je zet de mand op de tafel en laat de doorgang vrij. Vertel Loek waar de mand staat.",
+    "perform_print_6_message": "Typ {CARRY} bij Loek en {SET_DOWN} aan de gekozen tafel."
+  },
+  "answers": {
+    "stages_1_answers": [
+      "brede tafel oude oven",
+      "brede tafel bij de oude oven"
+    ],
+    "stages_2_answers": [
+      "oude oven doorgang vrij",
+      "bij de oude oven doorgang vrij"
+    ],
+    "stages_alternatives_1_answers": [
+      "kleine tafel poort",
+      "kleine tafel bij de poort"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "poort doorgang vrij",
+      "bij de poort doorgang vrij"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Welke tafel past op de vrijgemaakte strook? Welke past bij de poort?",
+    "stages_2_feedback": "Welk plan koos je voor de tafel? Laat de doorgang vrij."
+  }
+}

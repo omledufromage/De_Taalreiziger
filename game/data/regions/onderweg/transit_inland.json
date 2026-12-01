@@ -1,0 +1,389 @@
+{
+  "district": {
+    "id": "transit_inland",
+    "area": 48,
+    "name": "De Lange Weg en het binnenland",
+    "level": "A2–B1",
+    "grammar": "reisvoorwaarden en instructies",
+    "rooms": [
+      "transit_longsouth_arrive",
+      "transit_longsouth_detail",
+      "transit_longcross_arrive",
+      "transit_longcross_detail",
+      "transit_fields_arrive",
+      "transit_fields_detail",
+      "transit_ore_arrive",
+      "transit_ore_detail",
+      "transit_ferryroad_arrive",
+      "transit_ferryroad_detail"
+    ],
+    "hub": "transit_longsouth_arrive"
+  },
+  "rooms": [
+    {
+      "id": "transit_longsouth_arrive",
+      "name": "De drinkplaats langs de Lange Weg",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 12,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een voorziening aanwijzen",
+      "words": [
+        {
+          "nl": "het waterbord",
+          "en": "water sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_longsouth_arrive",
+      "npc": "",
+      "intro": "De paarden drinken achter een houten hek. Voor reizigers staat een kan op een aparte tafel.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_longsouth_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_wd_stop",
+          "fd_am_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_longsouth_detail",
+      "name": "De tafel naast het hek",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 13,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een voorziening aanwijzen",
+      "words": [
+        {
+          "nl": "het vraagbriefje",
+          "en": "question slip"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_longsouth_detail",
+      "npc": "",
+      "intro": "Twee bekers liggen ondersteboven naast de kan. Bij een vergeten drinkfles ligt een vraag van een passagier.",
+      "focus": [],
+      "exits": {
+        "west": "transit_longsouth_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_longcross_arrive",
+      "name": "Het erf met twee loodsen",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 14,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een opslaguitzondering oplossen",
+      "words": [
+        {
+          "nl": "het opslagbord",
+          "en": "storage sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_longcross_arrive",
+      "npc": "",
+      "intro": "Twee karren staan naast elkaar. Onder een dakrand liggen hoezen droog opgevouwen.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_longcross_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_am_stop",
+          "fd_tr_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_longcross_detail",
+      "name": "De werkbank bij loods B",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 15,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een opslaguitzondering oplossen",
+      "words": [
+        {
+          "nl": "de vrachtbrief",
+          "en": "consignment note"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_longcross_detail",
+      "npc": "",
+      "intro": "Een rol touw houdt een natte hoes op zijn plaats. Op de bank ligt een vrachtbrief met een korte aanvulling.",
+      "focus": [],
+      "exits": {
+        "west": "transit_longcross_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_fields_arrive",
+      "name": "Het hek aan de veldweg",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 16,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een handeling in de juiste volgorde zetten",
+      "words": [
+        {
+          "nl": "het verzoek aan het hek",
+          "en": "gate notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_fields_arrive",
+      "npc": "",
+      "intro": "De wagen staat stil voor een hek. Een houten grendel kan van beide kanten worden opgetild.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_fields_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_tr_stop",
+          "fd_lo_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_fields_detail",
+      "name": "De paal naast de weide",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 17,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een handeling in de juiste volgorde zetten",
+      "words": [
+        {
+          "nl": "de volgordelijst",
+          "en": "order list"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_fields_detail",
+      "npc": "",
+      "intro": "Aan een paal hangt een lijst van de wagens die door het hek moeten. Het land erachter is nog leeg.",
+      "focus": [],
+      "exits": {
+        "west": "transit_fields_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_ore_arrive",
+      "name": "De helling met wielblokken",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 18,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een veiligheidsinstructie toepassen",
+      "words": [
+        {
+          "nl": "het veiligheidsbord",
+          "en": "safety sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_ore_arrive",
+      "npc": "",
+      "intro": "Een wagen helt licht naar achteren. Bij de buitenste rand liggen twee houten blokken klaar.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_ore_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_lo_stop",
+          "fd_mi_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_ore_detail",
+      "name": "De droge nis onder de helling",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 19,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een veiligheidsinstructie toepassen",
+      "words": [
+        {
+          "nl": "het stopbriefje",
+          "en": "stop notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_ore_detail",
+      "npc": "",
+      "intro": "Onder een overhang droogt een jas aan een haak. Naast de haak hangt het stopbriefje voor deze wagen.",
+      "focus": [],
+      "exits": {
+        "west": "transit_ore_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_ferryroad_arrive",
+      "name": "De lage weg bij de oever",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 20,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een route aan een voorwaarde koppelen",
+      "words": [
+        {
+          "nl": "het oeverbord",
+          "en": "riverbank sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_ferryroad_arrive",
+      "npc": "",
+      "intro": "De rivier staat hoog en het water raakt de onderste stenen. Een wegpaal is naar de droge kant gedraaid.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_ferryroad_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_tr_stop",
+          "fd_yt_stop"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_ferryroad_detail",
+      "name": "Het uitkijkpunt aan de weg",
+      "area": 48,
+      "district": "transit_inland",
+      "pos": 21,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een route aan een voorwaarde koppelen",
+      "words": [
+        {
+          "nl": "de watermelding",
+          "en": "water notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_ferryroad_detail",
+      "npc": "",
+      "intro": "Vanaf de bank zie je water over de lage weg spoelen. Op de rand ligt de melding van de opzichter.",
+      "focus": [],
+      "exits": {
+        "west": "transit_ferryroad_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    }
+  ]
+}

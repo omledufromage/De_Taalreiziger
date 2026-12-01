@@ -1,0 +1,18 @@
+{
+  "title": [
+    "ROUTES VERGELIJKEN",
+    "COMPARE ROUTES"
+  ],
+  "entries": [
+    [
+      "reisplan <stad>",
+      "Vergelijk de goedkoopste en snelste reis.",
+      "Compare the cheapest and fastest journeys"
+    ],
+    [
+      "reisplan <stad> vermijd trappen",
+      "Vermijd gemarkeerde trappen op het pad langs de Rauvin.",
+      "Avoid marked stairs on the Rauvin path"
+    ]
+  ]
+}

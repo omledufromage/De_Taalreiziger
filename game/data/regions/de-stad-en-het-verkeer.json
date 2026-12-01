@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 3,
+    "name": "De Stad en het Verkeer",
+    "level": "A2",
+    "theme": "Reizen, routes en ongevallen",
+    "grammar": "imperfectum",
+    "districts": [
+      "d3_0",
+      "d3_1",
+      "d3_2",
+      "d3_3"
+    ],
+    "rooms": [
+      "r3_0_0",
+      "r3_0_1",
+      "r3_0_2",
+      "r3_0_3",
+      "r3_0_4",
+      "r3_0_5",
+      "r3_0_6",
+      "r3_0_7",
+      "r3_0_8",
+      "r3_0_9",
+      "r3_0_10",
+      "r3_0_11",
+      "r3_0_12",
+      "r3_0_13",
+      "r3_0_14",
+      "r3_0_15",
+      "r3_1_0",
+      "r3_1_1",
+      "r3_1_2",
+      "r3_1_3",
+      "r3_1_4",
+      "r3_1_5",
+      "r3_1_6",
+      "r3_1_7",
+      "r3_1_8",
+      "r3_1_9",
+      "r3_1_10",
+      "r3_1_11",
+      "r3_1_12",
+      "r3_1_13",
+      "r3_1_14",
+      "r3_1_15",
+      "r3_2_0",
+      "r3_2_1",
+      "r3_2_2",
+      "r3_2_3",
+      "r3_2_4",
+      "r3_2_5",
+      "r3_2_6",
+      "r3_2_7",
+      "r3_2_8",
+      "r3_2_9",
+      "r3_2_10",
+      "r3_2_11",
+      "r3_2_12",
+      "r3_2_13",
+      "r3_2_14",
+      "r3_2_15",
+      "r3_3_0",
+      "r3_3_1",
+      "r3_3_2",
+      "r3_3_3",
+      "r3_3_4",
+      "r3_3_5",
+      "r3_3_6",
+      "r3_3_7",
+      "r3_3_8",
+      "r3_3_9",
+      "r3_3_10",
+      "r3_3_11",
+      "r3_3_12",
+      "r3_3_13",
+      "r3_3_14",
+      "r3_3_15"
+    ],
+    "hub": "r3_0_0"
+  },
+  "districts": [
+    {
+      "id": "d3_0",
+      "area": 3,
+      "name": "Het station",
+      "level": "A2",
+      "grammar": "imperfectum",
+      "rooms": [
+        "r3_0_0",
+        "r3_0_1",
+        "r3_0_2",
+        "r3_0_3",
+        "r3_0_4",
+        "r3_0_5",
+        "r3_0_6",
+        "r3_0_7",
+        "r3_0_8",
+        "r3_0_9",
+        "r3_0_10",
+        "r3_0_11",
+        "r3_0_12",
+        "r3_0_13",
+        "r3_0_14",
+        "r3_0_15"
+      ],
+      "hub": "r3_0_0"
+    },
+    {
+      "id": "d3_1",
+      "area": 3,
+      "name": "Het kruispunt",
+      "level": "A2",
+      "grammar": "imperfectum",
+      "rooms": [
+        "r3_1_0",
+        "r3_1_1",
+        "r3_1_2",
+        "r3_1_3",
+        "r3_1_4",
+        "r3_1_5",
+        "r3_1_6",
+        "r3_1_7",
+        "r3_1_8",
+        "r3_1_9",
+        "r3_1_10",
+        "r3_1_11",
+        "r3_1_12",
+        "r3_1_13",
+        "r3_1_14",
+        "r3_1_15"
+      ],
+      "hub": "r3_1_0"
+    },
+    {
+      "id": "d3_2",
+      "area": 3,
+      "name": "Het postkantoor",
+      "level": "A2",
+      "grammar": "imperfectum",
+      "rooms": [
+        "r3_2_0",
+        "r3_2_1",
+        "r3_2_2",
+        "r3_2_3",
+        "r3_2_4",
+        "r3_2_5",
+        "r3_2_6",
+        "r3_2_7",
+        "r3_2_8",
+        "r3_2_9",
+        "r3_2_10",
+        "r3_2_11",
+        "r3_2_12",
+        "r3_2_13",
+        "r3_2_14",
+        "r3_2_15"
+      ],
+      "hub": "r3_2_0"
+    },
+    {
+      "id": "d3_3",
+      "area": 3,
+      "name": "Rijbewijs en verkeer",
+      "level": "A2",
+      "grammar": "imperfectum",
+      "rooms": [
+        "r3_3_0",
+        "r3_3_1",
+        "r3_3_2",
+        "r3_3_3",
+        "r3_3_4",
+        "r3_3_5",
+        "r3_3_6",
+        "r3_3_7",
+        "r3_3_8",
+        "r3_3_9",
+        "r3_3_10",
+        "r3_3_11",
+        "r3_3_12",
+        "r3_3_13",
+        "r3_3_14",
+        "r3_3_15"
+      ],
+      "hub": "r3_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r3_0_0",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 0,
+      "name": "De ingang — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_0",
+      "npc": "Conducteur Jan",
+      "intro": "Op het station komen treinen aan en vertrekken reizigers met hun bagage. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_0_4",
+        "oost": "r3_0_1",
+        "volgende wijk": "r3_1_0",
+        "vorige regio": "r2_0_0",
+        "volgende regio": "r4_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Heb je dat al eens meegemaakt?",
+      "npc_description": "Jan heeft kort grijs haar en een rechthoekige bril. Hij heeft een kleine opening tussen zijn voortanden."
+    },
+    {
+      "id": "r3_0_1",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_0_5",
+        "west": "r3_0_0",
+        "oost": "r3_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_2",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 2,
+      "name": "De zitruimte — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de trein",
+          "en": "train"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_0_6",
+        "west": "r3_0_1",
+        "oost": "r3_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_3",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_0_7",
+        "west": "r3_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_4",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_0",
+        "zuid": "r3_0_8",
+        "oost": "r3_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_5",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 5,
+      "name": "De werktafel — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_1",
+        "zuid": "r3_0_9",
+        "west": "r3_0_4",
+        "oost": "r3_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_6",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 6,
+      "name": "Het loket — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_2",
+        "zuid": "r3_0_10",
+        "west": "r3_0_5",
+        "oost": "r3_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_7",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 7,
+      "name": "De binnenplaats — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_3",
+        "zuid": "r3_0_11",
+        "west": "r3_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_8",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 8,
+      "name": "De leesplek — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_8",
+      "npc": "Lotte Claes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_4",
+        "zuid": "r3_0_12",
+        "oost": "r3_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Heb je dat al eens meegemaakt?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r3_0_9",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 9,
+      "name": "De berging — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_5",
+        "zuid": "r3_0_13",
+        "west": "r3_0_8",
+        "oost": "r3_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_10",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de trein",
+          "en": "train"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_6",
+        "zuid": "r3_0_14",
+        "west": "r3_0_9",
+        "oost": "r3_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_11",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_7",
+        "zuid": "r3_0_15",
+        "west": "r3_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_12",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 12,
+      "name": "De kleine zaal — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_8",
+        "oost": "r3_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_13",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 13,
+      "name": "De oefenplek — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        },
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_9",
+        "west": "r3_0_12",
+        "oost": "r3_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_14",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 14,
+      "name": "De advieshoek — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_10",
+        "west": "r3_0_13",
+        "oost": "r3_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_0_15",
+      "area": 3,
+      "district": "d3_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Het station",
+      "level": "A2",
+      "theme": "Het station",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r3_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Op het station komen treinen aan en vertrekken reizigers met hun bagage.",
+      "focus": [
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "exits": {
+        "noord": "r3_0_11",
+        "west": "r3_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_0",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 0,
+      "name": "De toegang — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_0",
+      "npc": "Conducteur Jan",
+      "intro": "Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt. Een wegwijzer bij de toegang wijst naar de belangrijkste straten.",
+      "focus": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_1_4",
+        "oost": "r3_1_1",
+        "vorige wijk": "r3_0_0",
+        "volgende wijk": "r3_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Wat is er gisteren gebeurd?",
+      "npc_description": "Jan heeft kort grijs haar en een rechthoekige bril. Hij heeft een kleine opening tussen zijn voortanden."
+    },
+    {
+      "id": "r3_1_1",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 1,
+      "name": "Het straatbord — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_1_5",
+        "west": "r3_1_0",
+        "oost": "r3_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_2",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 2,
+      "name": "Het bankje — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        },
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_1_6",
+        "west": "r3_1_1",
+        "oost": "r3_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_3",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 3,
+      "name": "Het zijstraatje — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_1_7",
+        "west": "r3_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijstraatje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_4",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 4,
+      "name": "De winkelruit — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_0",
+        "zuid": "r3_1_8",
+        "oost": "r3_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_5",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 5,
+      "name": "De kraamtafel — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        },
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_1",
+        "zuid": "r3_1_9",
+        "west": "r3_1_4",
+        "oost": "r3_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_6",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 6,
+      "name": "De halte — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_2",
+        "zuid": "r3_1_10",
+        "west": "r3_1_5",
+        "oost": "r3_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_7",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 7,
+      "name": "Het binnenplein — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_3",
+        "zuid": "r3_1_11",
+        "west": "r3_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_8",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 8,
+      "name": "De boekenstand — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_8",
+      "npc": "Milan Willems",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_4",
+        "zuid": "r3_1_12",
+        "oost": "r3_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Wat is er gisteren gebeurd?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r3_1_9",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 9,
+      "name": "Het achterpoortje — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_5",
+        "zuid": "r3_1_13",
+        "west": "r3_1_8",
+        "oost": "r3_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterpoortje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_10",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 10,
+      "name": "De ontmoetingsplek — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        },
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_6",
+        "zuid": "r3_1_14",
+        "west": "r3_1_9",
+        "oost": "r3_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_11",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 11,
+      "name": "De doorgang — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_7",
+        "zuid": "r3_1_15",
+        "west": "r3_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_12",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 12,
+      "name": "Het rustige hoekje — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_8",
+        "oost": "r3_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_13",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 13,
+      "name": "De activiteitenplek — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        },
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_9",
+        "west": "r3_1_12",
+        "oost": "r3_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_14",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 14,
+      "name": "Het infobord — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_10",
+        "west": "r3_1_13",
+        "oost": "r3_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_1_15",
+      "area": 3,
+      "district": "d3_1",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Het kruispunt",
+      "level": "A2",
+      "theme": "Het kruispunt",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": "item_r3_1_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Bij het kruispunt wachten fietsers tot het verkeerslicht groen wordt.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "exits": {
+        "noord": "r3_1_11",
+        "west": "r3_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_0",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 0,
+      "name": "De ingang — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_0",
+      "npc": "Conducteur Jan",
+      "intro": "Aan het loket van het postkantoor worden pakjes afgegeven. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_2_4",
+        "oost": "r3_2_1",
+        "vorige wijk": "r3_1_0",
+        "volgende wijk": "r3_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Waarmee kan ik je helpen?",
+      "npc_description": "Jan heeft kort grijs haar en een rechthoekige bril. Hij heeft een kleine opening tussen zijn voortanden."
+    },
+    {
+      "id": "r3_2_1",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 1,
+      "name": "Het informatiepunt — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_2_5",
+        "west": "r3_2_0",
+        "oost": "r3_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_2",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 2,
+      "name": "De zitruimte — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_2_6",
+        "west": "r3_2_1",
+        "oost": "r3_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_3",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 3,
+      "name": "De zijdoorgang — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_2_7",
+        "west": "r3_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_4",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 4,
+      "name": "De hoek bij het raam — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_0",
+        "zuid": "r3_2_8",
+        "oost": "r3_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_5",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 5,
+      "name": "De werktafel — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_1",
+        "zuid": "r3_2_9",
+        "west": "r3_2_4",
+        "oost": "r3_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_6",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 6,
+      "name": "Het loket — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_2",
+        "zuid": "r3_2_10",
+        "west": "r3_2_5",
+        "oost": "r3_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_7",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 7,
+      "name": "De binnenplaats — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_3",
+        "zuid": "r3_2_11",
+        "west": "r3_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_8",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 8,
+      "name": "De leesplek — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_8",
+      "npc": "Yassin Maes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_4",
+        "zuid": "r3_2_12",
+        "oost": "r3_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Waarmee kan ik je helpen?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r3_2_9",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 9,
+      "name": "De berging — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_5",
+        "zuid": "r3_2_13",
+        "west": "r3_2_8",
+        "oost": "r3_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_10",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_6",
+        "zuid": "r3_2_14",
+        "west": "r3_2_9",
+        "oost": "r3_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_11",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 11,
+      "name": "De verbindingsgang — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_7",
+        "zuid": "r3_2_15",
+        "west": "r3_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_12",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 12,
+      "name": "De kleine zaal — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_8",
+        "oost": "r3_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_13",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 13,
+      "name": "De oefenplek — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_9",
+        "west": "r3_2_12",
+        "oost": "r3_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_14",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 14,
+      "name": "De advieshoek — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_10",
+        "west": "r3_2_13",
+        "oost": "r3_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_2_15",
+      "area": 3,
+      "district": "d3_2",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Het postkantoor",
+      "level": "A2",
+      "theme": "Het postkantoor",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": "item_r3_2_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Aan het loket van het postkantoor worden pakjes afgegeven.",
+      "focus": [
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "exits": {
+        "noord": "r3_2_11",
+        "west": "r3_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_0",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 0,
+      "name": "De toegang — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_0",
+      "npc": "Conducteur Jan",
+      "intro": "Op het oefenterrein bespreekt een instructeur de verkeersregels. Een wegwijzer bij de toegang wijst naar de belangrijkste straten.",
+      "focus": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_3_4",
+        "oost": "r3_3_1",
+        "vorige wijk": "r3_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Wat ga je nu doen?",
+      "npc_description": "Jan heeft kort grijs haar en een rechthoekige bril. Hij heeft een kleine opening tussen zijn voortanden."
+    },
+    {
+      "id": "r3_3_1",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 1,
+      "name": "Het straatbord — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_3_5",
+        "west": "r3_3_0",
+        "oost": "r3_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_2",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 2,
+      "name": "Het bankje — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_3_6",
+        "west": "r3_3_1",
+        "oost": "r3_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_3",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 3,
+      "name": "Het zijstraatje — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        },
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        }
+      ],
+      "exits": {
+        "zuid": "r3_3_7",
+        "west": "r3_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijstraatje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_4",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 4,
+      "name": "De winkelruit — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_0",
+        "zuid": "r3_3_8",
+        "oost": "r3_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_5",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 5,
+      "name": "De kraamtafel — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_1",
+        "zuid": "r3_3_9",
+        "west": "r3_3_4",
+        "oost": "r3_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_6",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 6,
+      "name": "De halte — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        },
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_2",
+        "zuid": "r3_3_10",
+        "west": "r3_3_5",
+        "oost": "r3_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de halte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_7",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 7,
+      "name": "Het binnenplein — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_3",
+        "zuid": "r3_3_11",
+        "west": "r3_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_8",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 8,
+      "name": "De boekenstand — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_4",
+        "zuid": "r3_3_12",
+        "oost": "r3_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De trein had vertraging. Heb je de nieuwe dienstregeling gezien? Wat ga je nu doen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r3_3_9",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 9,
+      "name": "Het achterpoortje — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_5",
+        "zuid": "r3_3_13",
+        "west": "r3_3_8",
+        "oost": "r3_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterpoortje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_10",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 10,
+      "name": "De ontmoetingsplek — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_6",
+        "zuid": "r3_3_14",
+        "west": "r3_3_9",
+        "oost": "r3_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_11",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 11,
+      "name": "De doorgang — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_7",
+        "zuid": "r3_3_15",
+        "west": "r3_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_12",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 12,
+      "name": "Het rustige hoekje — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_8",
+        "oost": "r3_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r3_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_13",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 13,
+      "name": "De activiteitenplek — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        },
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_9",
+        "west": "r3_3_12",
+        "oost": "r3_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_14",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 14,
+      "name": "Het infobord — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_10",
+        "west": "r3_3_13",
+        "oost": "r3_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r3_3_15",
+      "area": 3,
+      "district": "d3_3",
+      "pos": 15,
+      "name": "Het uitkijkpunt — Rijbewijs en verkeer",
+      "level": "A2",
+      "theme": "Rijbewijs en verkeer",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het rijbewijs",
+          "en": "driving licence"
+        },
+        {
+          "nl": "de richtingaanwijzer",
+          "en": "indicator"
+        },
+        {
+          "nl": "de parkeerplaats",
+          "en": "parking place"
+        },
+        {
+          "nl": "de verkeersregel",
+          "en": "traffic rule"
+        },
+        {
+          "nl": "de snelheid",
+          "en": "speed"
+        },
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        },
+        {
+          "nl": "de gordel",
+          "en": "seat belt"
+        },
+        {
+          "nl": "het kruispunt",
+          "en": "intersection"
+        }
+      ],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_r3_3_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Op het oefenterrein bespreekt een instructeur de verkeersregels.",
+      "focus": [
+        {
+          "nl": "de kruising",
+          "en": "crossing"
+        },
+        {
+          "nl": "het stopbord",
+          "en": "stop sign"
+        },
+        {
+          "nl": "de rem",
+          "en": "brake"
+        }
+      ],
+      "exits": {
+        "noord": "r3_3_11",
+        "west": "r3_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r3_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r3_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+"""Exercise the real terminal commands for a zero-cash ordinary fare."""
+from game.engine.careers import RECOVERY_PAY, TRAVEL_FUND
+from game.engine.professions import JOBS
+
+
+def earn_fare(game, command, required):
+    assert 0 < required <= TRAVEL_FUND
+    foundation = game.s['foundation']
+    for _ in range(12):
+        before = foundation['coins']
+        if before >= required:
+            return
+        output = command('werk nood')
+        if 'NOODWERK' not in output:
+            assert 'Nieuw betaald herhaal- of noodwerk over' in output, output
+            command('wacht 12')
+            command('wacht 12')
+            continue
+        job = next(job for job in JOBS['koerier'] if job['id'] == foundation['job_info'])
+        assert 'niet de gezochte' in command('werk antwoord onzin')
+        assert foundation['coins'] == before
+        assert 'Correct begrepen' in command('werk antwoord ' + job['answers'][0])
+        assert foundation['coins'] == min(TRAVEL_FUND, before + RECOVERY_PAY)
+    assert foundation['coins'] >= required

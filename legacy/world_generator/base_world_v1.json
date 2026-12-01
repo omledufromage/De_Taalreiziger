@@ -1,0 +1,2752 @@
+{
+  "areas": [
+    {
+      "id": 0,
+      "name": "Het Dorpsplein",
+      "level": "A1",
+      "theme": "Begroeten en mensen",
+      "grammar": "tegenwoordige tijd",
+      "rooms": [
+        "r0_0",
+        "r0_1",
+        "r0_2"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "De Kledingwijk",
+      "level": "A1",
+      "theme": "Kleding, kleuren en winkelen",
+      "grammar": "tegenwoordige tijd; modale werkwoorden",
+      "rooms": [
+        "r1_0",
+        "r1_1",
+        "r1_2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Thuis en Huishouden",
+      "level": "A1",
+      "theme": "Wonen en dagelijkse gewoonten",
+      "grammar": "scheidbare werkwoorden",
+      "rooms": [
+        "r2_0",
+        "r2_1",
+        "r2_2"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "De Stad en het Verkeer",
+      "level": "A2",
+      "theme": "Reizen, routes en ongevallen",
+      "grammar": "imperfectum",
+      "rooms": [
+        "r3_0",
+        "r3_1",
+        "r3_2"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Gezondheid en Hulp",
+      "level": "A2",
+      "theme": "Het lichaam en hulpdiensten",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "rooms": [
+        "r4_0",
+        "r4_1",
+        "r4_2"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "School en Muziek",
+      "level": "A2",
+      "theme": "Leren, onderwijs en cultuur",
+      "grammar": "perfectum",
+      "rooms": [
+        "r5_0",
+        "r5_1",
+        "r5_2"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Werk en Administratie",
+      "level": "B1",
+      "theme": "Werk, afspraken en formulieren",
+      "grammar": "onderschikkende bijzinnen",
+      "rooms": [
+        "r6_0",
+        "r6_1",
+        "r6_2"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Natuur en Omgeving",
+      "level": "B1",
+      "theme": "Natuur, weer en milieu",
+      "grammar": "toekomende tijd; comparatief",
+      "rooms": [
+        "r7_0",
+        "r7_1",
+        "r7_2"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Samenleving en Media",
+      "level": "B2",
+      "theme": "Media, samenleving en argumenteren",
+      "grammar": "conditioneel; passief",
+      "rooms": [
+        "r8_0",
+        "r8_1",
+        "r8_2"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "De Toekomstwerkplaats",
+      "level": "B2",
+      "theme": "Plannen, hypotheses en abstract taalgebruik",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "rooms": [
+        "r9_0",
+        "r9_1",
+        "r9_2"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r0_0",
+      "area": 0,
+      "name": "Het plein",
+      "level": "A1",
+      "theme": "Begroeten en mensen",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de buur",
+          "en": "neighbor"
+        },
+        {
+          "nl": "de vriend",
+          "en": "friend"
+        },
+        {
+          "nl": "de naam",
+          "en": "name"
+        },
+        {
+          "nl": "de vrouw",
+          "en": "woman"
+        },
+        {
+          "nl": "de man",
+          "en": "man"
+        },
+        {
+          "nl": "hallo",
+          "en": "hello"
+        },
+        {
+          "nl": "bedankt",
+          "en": "thanks"
+        },
+        {
+          "nl": "alsjeblieft",
+          "en": "please"
+        }
+      ],
+      "verb": {
+        "base": "groeten",
+        "present": "groet",
+        "past": "groette",
+        "participle": "gegroet"
+      },
+      "item": {
+        "id": "item_r0_0",
+        "nl": "de sjaal",
+        "en": "scarf",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij het plein. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r0_0",
+          "title": "Ontdek de sjaal",
+          "kind": "item",
+          "target": "item_r0_0",
+          "description": "Zoek en neem de sjaal mee."
+        },
+        {
+          "id": "study_r0_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r0_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r0_1",
+      "area": 0,
+      "name": "Het buurthuis",
+      "level": "A1",
+      "theme": "Begroeten en mensen",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de moeder",
+          "en": "mother"
+        },
+        {
+          "nl": "de vader",
+          "en": "father"
+        },
+        {
+          "nl": "het kind",
+          "en": "child"
+        },
+        {
+          "nl": "de broer",
+          "en": "brother"
+        },
+        {
+          "nl": "de zus",
+          "en": "sister"
+        },
+        {
+          "nl": "de buurvrouw",
+          "en": "female neighbor"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "ontmoeten",
+        "present": "ontmoet",
+        "past": "ontmoette",
+        "participle": "ontmoet"
+      },
+      "item": {
+        "id": "item_r0_1",
+        "nl": "de jas",
+        "en": "coat",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het buurthuis. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r0_1",
+          "title": "Ontdek de jas",
+          "kind": "item",
+          "target": "item_r0_1",
+          "description": "Zoek en neem de jas mee."
+        },
+        {
+          "id": "study_r0_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r0_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r0_2",
+      "area": 0,
+      "name": "Het café",
+      "level": "A1",
+      "theme": "Begroeten en mensen",
+      "grammar": "tegenwoordige tijd",
+      "words": [
+        {
+          "nl": "de koffie",
+          "en": "coffee"
+        },
+        {
+          "nl": "de thee",
+          "en": "tea"
+        },
+        {
+          "nl": "het water",
+          "en": "water"
+        },
+        {
+          "nl": "het glas",
+          "en": "glass"
+        },
+        {
+          "nl": "de rekening",
+          "en": "bill"
+        },
+        {
+          "nl": "de tafel",
+          "en": "table"
+        },
+        {
+          "nl": "de stoel",
+          "en": "chair"
+        },
+        {
+          "nl": "de ober",
+          "en": "waiter"
+        }
+      ],
+      "verb": {
+        "base": "bestellen",
+        "present": "bestel",
+        "past": "bestelde",
+        "participle": "besteld"
+      },
+      "item": {
+        "id": "item_r0_2",
+        "nl": "de muts",
+        "en": "beanie",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij het café. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r0_2",
+          "title": "Ontdek de muts",
+          "kind": "item",
+          "target": "item_r0_2",
+          "description": "Zoek en neem de muts mee."
+        },
+        {
+          "id": "study_r0_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r0_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r1_0",
+      "area": 1,
+      "name": "De kledingwinkel",
+      "level": "A1",
+      "theme": "Kleding, kleuren en winkelen",
+      "grammar": "tegenwoordige tijd; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de broek",
+          "en": "trousers"
+        },
+        {
+          "nl": "het hemd",
+          "en": "shirt"
+        },
+        {
+          "nl": "de trui",
+          "en": "sweater"
+        },
+        {
+          "nl": "de rok",
+          "en": "skirt"
+        },
+        {
+          "nl": "de jurk",
+          "en": "dress"
+        },
+        {
+          "nl": "de maat",
+          "en": "size"
+        },
+        {
+          "nl": "de paskamer",
+          "en": "fitting room"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "verb": {
+        "base": "passen",
+        "present": "pas",
+        "past": "paste",
+        "participle": "gepast"
+      },
+      "item": {
+        "id": "item_r1_0",
+        "nl": "de trui",
+        "en": "sweater",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij de kledingwinkel. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r1_0",
+          "title": "Ontdek de trui",
+          "kind": "item",
+          "target": "item_r1_0",
+          "description": "Zoek en neem de trui mee."
+        },
+        {
+          "id": "study_r1_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r1_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r1_1",
+      "area": 1,
+      "name": "De schoenenzaak",
+      "level": "A1",
+      "theme": "Kleding, kleuren en winkelen",
+      "grammar": "tegenwoordige tijd; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de schoen",
+          "en": "shoe"
+        },
+        {
+          "nl": "de sok",
+          "en": "sock"
+        },
+        {
+          "nl": "de laars",
+          "en": "boot"
+        },
+        {
+          "nl": "de zool",
+          "en": "sole"
+        },
+        {
+          "nl": "de veter",
+          "en": "shoelace"
+        },
+        {
+          "nl": "de voet",
+          "en": "foot"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": {
+        "id": "item_r1_1",
+        "nl": "de laarzen",
+        "en": "boots",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij de schoenenzaak. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r1_1",
+          "title": "Ontdek de laarzen",
+          "kind": "item",
+          "target": "item_r1_1",
+          "description": "Zoek en neem de laarzen mee."
+        },
+        {
+          "id": "study_r1_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r1_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r1_2",
+      "area": 1,
+      "name": "De markt",
+      "level": "A1",
+      "theme": "Kleding, kleuren en winkelen",
+      "grammar": "tegenwoordige tijd; modale werkwoorden",
+      "words": [
+        {
+          "nl": "de handschoen",
+          "en": "glove"
+        },
+        {
+          "nl": "de riem",
+          "en": "belt"
+        },
+        {
+          "nl": "de tas",
+          "en": "bag"
+        },
+        {
+          "nl": "de paraplu",
+          "en": "umbrella"
+        },
+        {
+          "nl": "de kleur",
+          "en": "color"
+        },
+        {
+          "nl": "de stof",
+          "en": "fabric"
+        },
+        {
+          "nl": "de hoed",
+          "en": "hat"
+        },
+        {
+          "nl": "de verkoper",
+          "en": "seller"
+        }
+      ],
+      "verb": {
+        "base": "verkopen",
+        "present": "verkoop",
+        "past": "verkocht",
+        "participle": "verkocht"
+      },
+      "item": {
+        "id": "item_r1_2",
+        "nl": "de handschoenen",
+        "en": "gloves",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de markt. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r1_2",
+          "title": "Ontdek de handschoenen",
+          "kind": "item",
+          "target": "item_r1_2",
+          "description": "Zoek en neem de handschoenen mee."
+        },
+        {
+          "id": "study_r1_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r1_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r2_0",
+      "area": 2,
+      "name": "De woonkamer",
+      "level": "A1",
+      "theme": "Wonen en dagelijkse gewoonten",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": {
+        "id": "item_r2_0",
+        "nl": "de huissleutel",
+        "en": "house key",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij de woonkamer. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r2_0",
+          "title": "Ontdek de huissleutel",
+          "kind": "item",
+          "target": "item_r2_0",
+          "description": "Zoek en neem de huissleutel mee."
+        },
+        {
+          "id": "study_r2_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r2_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r2_1",
+      "area": 2,
+      "name": "De keuken",
+      "level": "A1",
+      "theme": "Wonen en dagelijkse gewoonten",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": {
+        "id": "item_r2_1",
+        "nl": "de schort",
+        "en": "apron",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij de keuken. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r2_1",
+          "title": "Ontdek de schort",
+          "kind": "item",
+          "target": "item_r2_1",
+          "description": "Zoek en neem de schort mee."
+        },
+        {
+          "id": "study_r2_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r2_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r2_2",
+      "area": 2,
+      "name": "De slaapkamer",
+      "level": "A1",
+      "theme": "Wonen en dagelijkse gewoonten",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": {
+        "id": "item_r2_2",
+        "nl": "de pyjama",
+        "en": "pajamas",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de slaapkamer. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r2_2",
+          "title": "Ontdek de pyjama",
+          "kind": "item",
+          "target": "item_r2_2",
+          "description": "Zoek en neem de pyjama mee."
+        },
+        {
+          "id": "study_r2_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r2_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r3_0",
+      "area": 3,
+      "name": "Het station",
+      "level": "A2",
+      "theme": "Reizen, routes en ongevallen",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de trein",
+          "en": "train"
+        },
+        {
+          "nl": "het spoor",
+          "en": "track"
+        },
+        {
+          "nl": "het perron",
+          "en": "platform"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "de vertraging",
+          "en": "delay"
+        },
+        {
+          "nl": "de reiziger",
+          "en": "traveler"
+        },
+        {
+          "nl": "de halte",
+          "en": "stop"
+        },
+        {
+          "nl": "de dienstregeling",
+          "en": "timetable"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": {
+        "id": "item_r3_0",
+        "nl": "het treinticket",
+        "en": "train ticket",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij het station. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r3_0",
+          "title": "Ontdek het treinticket",
+          "kind": "item",
+          "target": "item_r3_0",
+          "description": "Zoek en neem het treinticket mee."
+        },
+        {
+          "id": "study_r3_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r3_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r3_1",
+      "area": 3,
+      "name": "Het kruispunt",
+      "level": "A2",
+      "theme": "Reizen, routes en ongevallen",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "het verkeer",
+          "en": "traffic"
+        },
+        {
+          "nl": "de fiets",
+          "en": "bicycle"
+        },
+        {
+          "nl": "de auto",
+          "en": "car"
+        },
+        {
+          "nl": "de botsing",
+          "en": "collision"
+        },
+        {
+          "nl": "het ongeval",
+          "en": "accident"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het zebrapad",
+          "en": "crosswalk"
+        },
+        {
+          "nl": "het stoplicht",
+          "en": "traffic light"
+        }
+      ],
+      "verb": {
+        "base": "botsen",
+        "present": "bots",
+        "past": "botste",
+        "participle": "gebotst"
+      },
+      "item": {
+        "id": "item_r3_1",
+        "nl": "de fietshelm",
+        "en": "bicycle helmet",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het kruispunt. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r3_1",
+          "title": "Ontdek de fietshelm",
+          "kind": "item",
+          "target": "item_r3_1",
+          "description": "Zoek en neem de fietshelm mee."
+        },
+        {
+          "id": "study_r3_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r3_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r3_2",
+      "area": 3,
+      "name": "Het postkantoor",
+      "level": "A2",
+      "theme": "Reizen, routes en ongevallen",
+      "grammar": "imperfectum",
+      "words": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "het pakket",
+          "en": "parcel"
+        },
+        {
+          "nl": "de postzegel",
+          "en": "stamp"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de envelop",
+          "en": "envelope"
+        },
+        {
+          "nl": "de afzender",
+          "en": "sender"
+        },
+        {
+          "nl": "de ontvanger",
+          "en": "recipient"
+        },
+        {
+          "nl": "de brievenbus",
+          "en": "letterbox"
+        }
+      ],
+      "verb": {
+        "base": "versturen",
+        "present": "verstuur",
+        "past": "verstuurde",
+        "participle": "verstuurd"
+      },
+      "item": {
+        "id": "item_r3_2",
+        "nl": "de rugzak",
+        "en": "backpack",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij het postkantoor. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r3_2",
+          "title": "Ontdek de rugzak",
+          "kind": "item",
+          "target": "item_r3_2",
+          "description": "Zoek en neem de rugzak mee."
+        },
+        {
+          "id": "study_r3_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r3_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r4_0",
+      "area": 4,
+      "name": "De apotheek",
+      "level": "A2",
+      "theme": "Het lichaam en hulpdiensten",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": {
+        "id": "item_r4_0",
+        "nl": "de EHBO-doos",
+        "en": "first aid kit",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij de apotheek. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r4_0",
+          "title": "Ontdek de EHBO-doos",
+          "kind": "item",
+          "target": "item_r4_0",
+          "description": "Zoek en neem de EHBO-doos mee."
+        },
+        {
+          "id": "study_r4_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r4_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r4_1",
+      "area": 4,
+      "name": "Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het lichaam en hulpdiensten",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": {
+        "id": "item_r4_1",
+        "nl": "het mondmasker",
+        "en": "face mask",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het ziekenhuis. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r4_1",
+          "title": "Ontdek het mondmasker",
+          "kind": "item",
+          "target": "item_r4_1",
+          "description": "Zoek en neem het mondmasker mee."
+        },
+        {
+          "id": "study_r4_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r4_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r4_2",
+      "area": 4,
+      "name": "De noodcentrale",
+      "level": "A2",
+      "theme": "Het lichaam en hulpdiensten",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": {
+        "id": "item_r4_2",
+        "nl": "het reflectievest",
+        "en": "high-visibility vest",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de noodcentrale. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r4_2",
+          "title": "Ontdek het reflectievest",
+          "kind": "item",
+          "target": "item_r4_2",
+          "description": "Zoek en neem het reflectievest mee."
+        },
+        {
+          "id": "study_r4_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r4_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r5_0",
+      "area": 5,
+      "name": "De klas",
+      "level": "A2",
+      "theme": "Leren, onderwijs en cultuur",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": {
+        "id": "item_r5_0",
+        "nl": "het schrift",
+        "en": "notebook",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij de klas. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r5_0",
+          "title": "Ontdek het schrift",
+          "kind": "item",
+          "target": "item_r5_0",
+          "description": "Zoek en neem het schrift mee."
+        },
+        {
+          "id": "study_r5_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r5_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r5_1",
+      "area": 5,
+      "name": "De bibliotheek",
+      "level": "A2",
+      "theme": "Leren, onderwijs en cultuur",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": {
+        "id": "item_r5_1",
+        "nl": "het woordenboek",
+        "en": "dictionary",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij de bibliotheek. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r5_1",
+          "title": "Ontdek het woordenboek",
+          "kind": "item",
+          "target": "item_r5_1",
+          "description": "Zoek en neem het woordenboek mee."
+        },
+        {
+          "id": "study_r5_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r5_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r5_2",
+      "area": 5,
+      "name": "De muziekschool",
+      "level": "A2",
+      "theme": "Leren, onderwijs en cultuur",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": {
+        "id": "item_r5_2",
+        "nl": "de partituur",
+        "en": "score",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de muziekschool. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r5_2",
+          "title": "Ontdek de partituur",
+          "kind": "item",
+          "target": "item_r5_2",
+          "description": "Zoek en neem de partituur mee."
+        },
+        {
+          "id": "study_r5_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r5_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r6_0",
+      "area": 6,
+      "name": "Het kantoor",
+      "level": "B1",
+      "theme": "Werk, afspraken en formulieren",
+      "grammar": "onderschikkende bijzinnen",
+      "words": [
+        {
+          "nl": "de collega",
+          "en": "colleague"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de taak",
+          "en": "task"
+        },
+        {
+          "nl": "de deadline",
+          "en": "deadline"
+        },
+        {
+          "nl": "de werkgever",
+          "en": "employer"
+        },
+        {
+          "nl": "de werknemer",
+          "en": "employee"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        },
+        {
+          "nl": "het verslag",
+          "en": "report"
+        }
+      ],
+      "verb": {
+        "base": "werken",
+        "present": "werk",
+        "past": "werkte",
+        "participle": "gewerkt"
+      },
+      "item": {
+        "id": "item_r6_0",
+        "nl": "de laptoptas",
+        "en": "laptop bag",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij het kantoor. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r6_0",
+          "title": "Ontdek de laptoptas",
+          "kind": "item",
+          "target": "item_r6_0",
+          "description": "Zoek en neem de laptoptas mee."
+        },
+        {
+          "id": "study_r6_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r6_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r6_1",
+      "area": 6,
+      "name": "Het gemeentehuis",
+      "level": "B1",
+      "theme": "Werk, afspraken en formulieren",
+      "grammar": "onderschikkende bijzinnen",
+      "words": [
+        {
+          "nl": "het formulier",
+          "en": "form"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de identiteitskaart",
+          "en": "identity card"
+        },
+        {
+          "nl": "het loket",
+          "en": "service counter"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        }
+      ],
+      "verb": {
+        "base": "invullen",
+        "present": "vul in",
+        "past": "vulde in",
+        "participle": "ingevuld"
+      },
+      "item": {
+        "id": "item_r6_1",
+        "nl": "de documentenmap",
+        "en": "document folder",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het gemeentehuis. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r6_1",
+          "title": "Ontdek de documentenmap",
+          "kind": "item",
+          "target": "item_r6_1",
+          "description": "Zoek en neem de documentenmap mee."
+        },
+        {
+          "id": "study_r6_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r6_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r6_2",
+      "area": 6,
+      "name": "De bank",
+      "level": "B1",
+      "theme": "Werk, afspraken en formulieren",
+      "grammar": "onderschikkende bijzinnen",
+      "words": [
+        {
+          "nl": "de rekening",
+          "en": "account"
+        },
+        {
+          "nl": "de betaling",
+          "en": "payment"
+        },
+        {
+          "nl": "de overschrijving",
+          "en": "bank transfer"
+        },
+        {
+          "nl": "het bedrag",
+          "en": "amount"
+        },
+        {
+          "nl": "de lening",
+          "en": "loan"
+        },
+        {
+          "nl": "de rente",
+          "en": "interest"
+        },
+        {
+          "nl": "de factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "het saldo",
+          "en": "balance"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": {
+        "id": "item_r6_2",
+        "nl": "de portefeuille",
+        "en": "wallet",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de bank. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r6_2",
+          "title": "Ontdek de portefeuille",
+          "kind": "item",
+          "target": "item_r6_2",
+          "description": "Zoek en neem de portefeuille mee."
+        },
+        {
+          "id": "study_r6_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r6_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r7_0",
+      "area": 7,
+      "name": "Het park",
+      "level": "B1",
+      "theme": "Natuur, weer en milieu",
+      "grammar": "toekomende tijd; comparatief",
+      "words": [
+        {
+          "nl": "de boom",
+          "en": "tree"
+        },
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het pad",
+          "en": "path"
+        },
+        {
+          "nl": "de vijver",
+          "en": "pond"
+        },
+        {
+          "nl": "de eend",
+          "en": "duck"
+        },
+        {
+          "nl": "het blad",
+          "en": "leaf"
+        },
+        {
+          "nl": "de bank",
+          "en": "bench"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": {
+        "id": "item_r7_0",
+        "nl": "de wandelschoenen",
+        "en": "walking shoes",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij het park. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r7_0",
+          "title": "Ontdek de wandelschoenen",
+          "kind": "item",
+          "target": "item_r7_0",
+          "description": "Zoek en neem de wandelschoenen mee."
+        },
+        {
+          "id": "study_r7_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r7_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r7_1",
+      "area": 7,
+      "name": "Het bos",
+      "level": "B1",
+      "theme": "Natuur, weer en milieu",
+      "grammar": "toekomende tijd; comparatief",
+      "words": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "de wortel",
+          "en": "root"
+        },
+        {
+          "nl": "de paddenstoel",
+          "en": "mushroom"
+        },
+        {
+          "nl": "de schaduw",
+          "en": "shade"
+        },
+        {
+          "nl": "het dier",
+          "en": "animal"
+        },
+        {
+          "nl": "de vos",
+          "en": "fox"
+        },
+        {
+          "nl": "de bodem",
+          "en": "soil"
+        },
+        {
+          "nl": "het struikgewas",
+          "en": "undergrowth"
+        }
+      ],
+      "verb": {
+        "base": "zoeken",
+        "present": "zoek",
+        "past": "zocht",
+        "participle": "gezocht"
+      },
+      "item": {
+        "id": "item_r7_1",
+        "nl": "de regenjas",
+        "en": "raincoat",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het bos. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r7_1",
+          "title": "Ontdek de regenjas",
+          "kind": "item",
+          "target": "item_r7_1",
+          "description": "Zoek en neem de regenjas mee."
+        },
+        {
+          "id": "study_r7_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r7_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r7_2",
+      "area": 7,
+      "name": "Het milieucentrum",
+      "level": "B1",
+      "theme": "Natuur, weer en milieu",
+      "grammar": "toekomende tijd; comparatief",
+      "words": [
+        {
+          "nl": "het afval",
+          "en": "waste"
+        },
+        {
+          "nl": "de vervuiling",
+          "en": "pollution"
+        },
+        {
+          "nl": "de energie",
+          "en": "energy"
+        },
+        {
+          "nl": "de uitstoot",
+          "en": "emissions"
+        },
+        {
+          "nl": "de grondstof",
+          "en": "raw material"
+        },
+        {
+          "nl": "de herkomst",
+          "en": "origin"
+        },
+        {
+          "nl": "de duurzaamheid",
+          "en": "sustainability"
+        },
+        {
+          "nl": "de kringloop",
+          "en": "cycle"
+        }
+      ],
+      "verb": {
+        "base": "verminderen",
+        "present": "verminder",
+        "past": "verminderde",
+        "participle": "verminderd"
+      },
+      "item": {
+        "id": "item_r7_2",
+        "nl": "de drinkfles",
+        "en": "water bottle",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij het milieucentrum. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r7_2",
+          "title": "Ontdek de drinkfles",
+          "kind": "item",
+          "target": "item_r7_2",
+          "description": "Zoek en neem de drinkfles mee."
+        },
+        {
+          "id": "study_r7_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r7_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r8_0",
+      "area": 8,
+      "name": "De redactie",
+      "level": "B2",
+      "theme": "Media, samenleving en argumenteren",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": {
+        "id": "item_r8_0",
+        "nl": "de perskaart",
+        "en": "press pass",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij de redactie. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r8_0",
+          "title": "Ontdek de perskaart",
+          "kind": "item",
+          "target": "item_r8_0",
+          "description": "Zoek en neem de perskaart mee."
+        },
+        {
+          "id": "study_r8_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r8_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r8_1",
+      "area": 8,
+      "name": "Het debatcentrum",
+      "level": "B2",
+      "theme": "Media, samenleving en argumenteren",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": {
+        "id": "item_r8_1",
+        "nl": "de notitiekaart",
+        "en": "note card",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij het debatcentrum. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r8_1",
+          "title": "Ontdek de notitiekaart",
+          "kind": "item",
+          "target": "item_r8_1",
+          "description": "Zoek en neem de notitiekaart mee."
+        },
+        {
+          "id": "study_r8_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r8_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r8_2",
+      "area": 8,
+      "name": "De rechtbank",
+      "level": "B2",
+      "theme": "Media, samenleving en argumenteren",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": {
+        "id": "item_r8_2",
+        "nl": "de dossiermap",
+        "en": "case folder",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de rechtbank. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r8_2",
+          "title": "Ontdek de dossiermap",
+          "kind": "item",
+          "target": "item_r8_2",
+          "description": "Zoek en neem de dossiermap mee."
+        },
+        {
+          "id": "study_r8_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r8_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r9_0",
+      "area": 9,
+      "name": "Het laboratorium",
+      "level": "B2",
+      "theme": "Plannen, hypotheses en abstract taalgebruik",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": {
+        "id": "item_r9_0",
+        "nl": "de veiligheidsbril",
+        "en": "safety goggles",
+        "slot": "accessory"
+      },
+      "npc": "Mevrouw Peeters",
+      "intro": "Je bent bij het laboratorium. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r9_0",
+          "title": "Ontdek de veiligheidsbril",
+          "kind": "item",
+          "target": "item_r9_0",
+          "description": "Zoek en neem de veiligheidsbril mee."
+        },
+        {
+          "id": "study_r9_0",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r9_0",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r9_1",
+      "area": 9,
+      "name": "De ontwerpstudio",
+      "level": "B2",
+      "theme": "Plannen, hypotheses en abstract taalgebruik",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": {
+        "id": "item_r9_1",
+        "nl": "het schetsboek",
+        "en": "sketchbook",
+        "slot": "outerwear"
+      },
+      "npc": "Mijnheer Janssens",
+      "intro": "Je bent bij de ontwerpstudio. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r9_1",
+          "title": "Ontdek het schetsboek",
+          "kind": "item",
+          "target": "item_r9_1",
+          "description": "Zoek en neem het schetsboek mee."
+        },
+        {
+          "id": "study_r9_1",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r9_1",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    },
+    {
+      "id": "r9_2",
+      "area": 9,
+      "name": "De uitkijktoren",
+      "level": "B2",
+      "theme": "Plannen, hypotheses en abstract taalgebruik",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": {
+        "id": "item_r9_2",
+        "nl": "de verrekijker",
+        "en": "binoculars",
+        "slot": "head"
+      },
+      "npc": "Sam",
+      "intro": "Je bent bij de uitkijktoren. Kijk rond, leer woorden en praat met de mensen.",
+      "quests": [
+        {
+          "id": "find_r9_2",
+          "title": "Ontdek de verrekijker",
+          "kind": "item",
+          "target": "item_r9_2",
+          "description": "Zoek en neem de verrekijker mee."
+        },
+        {
+          "id": "study_r9_2",
+          "title": "Oefen de woordenschat",
+          "kind": "study",
+          "target": "r9_2",
+          "description": "Beantwoord drie oefenvragen correct in deze ruimte."
+        }
+      ]
+    }
+  ],
+  "verbs": [
+    {
+      "base": "begrijpen",
+      "present": "begrijp",
+      "past": "begreep",
+      "participle": "begrepen"
+    },
+    {
+      "base": "bellen",
+      "present": "bel",
+      "past": "belde",
+      "participle": "gebeld"
+    },
+    {
+      "base": "berichten",
+      "present": "bericht",
+      "past": "berichtte",
+      "participle": "bericht"
+    },
+    {
+      "base": "bestellen",
+      "present": "bestel",
+      "past": "bestelde",
+      "participle": "besteld"
+    },
+    {
+      "base": "betalen",
+      "present": "betaal",
+      "past": "betaalde",
+      "participle": "betaald"
+    },
+    {
+      "base": "botsen",
+      "present": "bots",
+      "past": "botste",
+      "participle": "gebotst"
+    },
+    {
+      "base": "denken",
+      "present": "denk",
+      "past": "dacht",
+      "participle": "gedacht"
+    },
+    {
+      "base": "doen",
+      "present": "doe",
+      "past": "deed",
+      "participle": "gedaan"
+    },
+    {
+      "base": "drinken",
+      "present": "drink",
+      "past": "dronk",
+      "participle": "gedronken"
+    },
+    {
+      "base": "eten",
+      "present": "eet",
+      "past": "at",
+      "participle": "gegeten"
+    },
+    {
+      "base": "gaan",
+      "present": "ga",
+      "past": "ging",
+      "participle": "gegaan"
+    },
+    {
+      "base": "geven",
+      "present": "geef",
+      "past": "gaf",
+      "participle": "gegeven"
+    },
+    {
+      "base": "groeten",
+      "present": "groet",
+      "past": "groette",
+      "participle": "gegroet"
+    },
+    {
+      "base": "hebben",
+      "present": "heb",
+      "past": "had",
+      "participle": "gehad"
+    },
+    {
+      "base": "helpen",
+      "present": "help",
+      "past": "hielp",
+      "participle": "geholpen"
+    },
+    {
+      "base": "houden",
+      "present": "houd",
+      "past": "hield",
+      "participle": "gehouden"
+    },
+    {
+      "base": "invullen",
+      "present": "vul in",
+      "past": "vulde in",
+      "participle": "ingevuld"
+    },
+    {
+      "base": "koken",
+      "present": "kook",
+      "past": "kookte",
+      "participle": "gekookt"
+    },
+    {
+      "base": "komen",
+      "present": "kom",
+      "past": "kwam",
+      "participle": "gekomen"
+    },
+    {
+      "base": "kopen",
+      "present": "koop",
+      "past": "kocht",
+      "participle": "gekocht"
+    },
+    {
+      "base": "krijgen",
+      "present": "krijg",
+      "past": "kreeg",
+      "participle": "gekregen"
+    },
+    {
+      "base": "kunnen",
+      "present": "kan",
+      "past": "kon",
+      "participle": "gekund"
+    },
+    {
+      "base": "leren",
+      "present": "leer",
+      "past": "leerde",
+      "participle": "geleerd"
+    },
+    {
+      "base": "lezen",
+      "present": "lees",
+      "past": "las",
+      "participle": "gelezen"
+    },
+    {
+      "base": "liefhebben",
+      "present": "heb lief",
+      "past": "had lief",
+      "participle": "liefgehad"
+    },
+    {
+      "base": "liggen",
+      "present": "lig",
+      "past": "lag",
+      "participle": "gelegen"
+    },
+    {
+      "base": "maken",
+      "present": "maak",
+      "past": "maakte",
+      "participle": "gemaakt"
+    },
+    {
+      "base": "moeten",
+      "present": "moet",
+      "past": "moest",
+      "participle": "gemoeten"
+    },
+    {
+      "base": "mogen",
+      "present": "mag",
+      "past": "mocht",
+      "participle": "gemogen"
+    },
+    {
+      "base": "onderzoeken",
+      "present": "onderzoek",
+      "past": "onderzocht",
+      "participle": "onderzocht"
+    },
+    {
+      "base": "ontmoeten",
+      "present": "ontmoet",
+      "past": "ontmoette",
+      "participle": "ontmoet"
+    },
+    {
+      "base": "ontwikkelen",
+      "present": "ontwikkel",
+      "past": "ontwikkelde",
+      "participle": "ontwikkeld"
+    },
+    {
+      "base": "openen",
+      "present": "open",
+      "past": "opende",
+      "participle": "geopend"
+    },
+    {
+      "base": "opslaan",
+      "present": "sla op",
+      "past": "sloeg op",
+      "participle": "opgeslagen"
+    },
+    {
+      "base": "opstaan",
+      "present": "sta op",
+      "past": "stond op",
+      "participle": "opgestaan"
+    },
+    {
+      "base": "overtuigen",
+      "present": "overtuig",
+      "past": "overtuigde",
+      "participle": "overtuigd"
+    },
+    {
+      "base": "passen",
+      "present": "pas",
+      "past": "paste",
+      "participle": "gepast"
+    },
+    {
+      "base": "rijden",
+      "present": "rijd",
+      "past": "reed",
+      "participle": "gereden"
+    },
+    {
+      "base": "schaken",
+      "present": "schaak",
+      "past": "schaakte",
+      "participle": "geschaakt"
+    },
+    {
+      "base": "schrijven",
+      "present": "schrijf",
+      "past": "schreef",
+      "participle": "geschreven"
+    },
+    {
+      "base": "slapen",
+      "present": "slaap",
+      "past": "sliep",
+      "participle": "geslapen"
+    },
+    {
+      "base": "spelen",
+      "present": "speel",
+      "past": "speelde",
+      "participle": "gespeeld"
+    },
+    {
+      "base": "spreken",
+      "present": "spreek",
+      "past": "sprak",
+      "participle": "gesproken"
+    },
+    {
+      "base": "staan",
+      "present": "sta",
+      "past": "stond",
+      "participle": "gestaan"
+    },
+    {
+      "base": "verklaren",
+      "present": "verklaar",
+      "past": "verklaarde",
+      "participle": "verklaard"
+    },
+    {
+      "base": "verkopen",
+      "present": "verkoop",
+      "past": "verkocht",
+      "participle": "verkocht"
+    },
+    {
+      "base": "verlenen",
+      "present": "verleen",
+      "past": "verleende",
+      "participle": "verleend"
+    },
+    {
+      "base": "verminderen",
+      "present": "verminder",
+      "past": "verminderde",
+      "participle": "verminderd"
+    },
+    {
+      "base": "versturen",
+      "present": "verstuur",
+      "past": "verstuurde",
+      "participle": "verstuurd"
+    },
+    {
+      "base": "vertalen",
+      "present": "vertaal",
+      "past": "vertaalde",
+      "participle": "vertaald"
+    },
+    {
+      "base": "vertellen",
+      "present": "vertel",
+      "past": "vertelde",
+      "participle": "verteld"
+    },
+    {
+      "base": "vertrekken",
+      "present": "vertrek",
+      "past": "vertrok",
+      "participle": "vertrokken"
+    },
+    {
+      "base": "vinden",
+      "present": "vind",
+      "past": "vond",
+      "participle": "gevonden"
+    },
+    {
+      "base": "vragen",
+      "present": "vraag",
+      "past": "vroeg",
+      "participle": "gevraagd"
+    },
+    {
+      "base": "wandelen",
+      "present": "wandel",
+      "past": "wandelde",
+      "participle": "gewandeld"
+    },
+    {
+      "base": "werken",
+      "present": "werk",
+      "past": "werkte",
+      "participle": "gewerkt"
+    },
+    {
+      "base": "weten",
+      "present": "weet",
+      "past": "wist",
+      "participle": "geweten"
+    },
+    {
+      "base": "willen",
+      "present": "wil",
+      "past": "wilde / wou",
+      "participle": "gewild"
+    },
+    {
+      "base": "zien",
+      "present": "zie",
+      "past": "zag",
+      "participle": "gezien"
+    },
+    {
+      "base": "zijn",
+      "present": "ben",
+      "past": "was",
+      "participle": "geweest"
+    },
+    {
+      "base": "zitten",
+      "present": "zit",
+      "past": "zat",
+      "participle": "gezeten"
+    },
+    {
+      "base": "zoeken",
+      "present": "zoek",
+      "past": "zocht",
+      "participle": "gezocht"
+    }
+  ],
+  "rules": [
+    [
+      "A1",
+      "Lidwoorden (de / het)",
+      "Onthoud het lidwoord bij elk zelfstandig naamwoord: de tafel, het huis. Het meervoud gebruikt doorgaans de."
+    ],
+    [
+      "A1",
+      "Tegenwoordige tijd",
+      "Ik werk; jij/hij/zij werkt; wij/jullie/zij werken. Bij inversie: Werk jij vandaag?"
+    ],
+    [
+      "A1",
+      "Woordvolgorde",
+      "Een hoofdzin heeft doorgaans de persoonsvorm op plaats 2: Vandaag ga ik naar de winkel."
+    ],
+    [
+      "A1",
+      "Vragen",
+      "Ja/nee-vraag: Kom je morgen? Vraagwoord: Waar woon je?"
+    ],
+    [
+      "A1",
+      "Niet / geen",
+      "Geen voor een onbepaald zelfstandig naamwoord: ik heb geen fiets. Niet voor andere ontkenningen: ik kom niet."
+    ],
+    [
+      "A2",
+      "Imperfectum",
+      "Vertellend verleden: ik werkte, ik ging, hij kreeg. Onregelmatige werkwoorden moet je vaak afzonderlijk leren."
+    ],
+    [
+      "A2",
+      "Perfectum",
+      "Hebben/zijn + voltooid deelwoord: ik heb gewerkt; ik ben gekomen. Verplaatsing en toestandsverandering gebruiken vaak zijn."
+    ],
+    [
+      "A2",
+      "Modale werkwoorden",
+      "Ik kan/mag/moet/wil helpen. Het andere werkwoord staat achteraan in de infinitief."
+    ],
+    [
+      "A2",
+      "Scheidbare werkwoorden",
+      "Ik sla het nummer op. Ik heb het nummer opgeslagen. Omdat ik het nummer opsla, ..."
+    ],
+    [
+      "A2",
+      "Gebiedende wijs",
+      "Bel 112! Blijf aan de lijn! Geef het adres door!"
+    ],
+    [
+      "B1",
+      "Bijzinnen",
+      "Na omdat, dat, als, terwijl staat de persoonsvorm meestal achteraan: Ik blijf thuis omdat ik ziek ben."
+    ],
+    [
+      "B1",
+      "Toekomst",
+      "Ik zal morgen bellen / Ik ga morgen bellen / Morgen bel ik. De tegenwoordige tijd kan een toekomstige afspraak beschrijven."
+    ],
+    [
+      "B1",
+      "Vergelijken",
+      "groot, groter, grootst. Zo groot als; groter dan."
+    ],
+    [
+      "B1",
+      "Er",
+      "Er is een probleem. Er staan drie fietsen. Er kan verwijzen naar een plaats of fungeren als voorlopig onderwerp."
+    ],
+    [
+      "B2",
+      "Passief",
+      "Het formulier wordt ingevuld. Het formulier is ingevuld. Passief kan met worden of zijn + deelwoord."
+    ],
+    [
+      "B2",
+      "Conditioneel",
+      "Ik zou graag helpen. Als ik tijd had, zou ik komen."
+    ],
+    [
+      "B2",
+      "Voltooid verleden tijd",
+      "Ik had gegeten voordat hij aankwam. We waren al vertrokken."
+    ],
+    [
+      "B2",
+      "Belgisch Nederlands",
+      "Gebruik Standaardnederlands als basis. In België hoor je ook goesting (zin), plezant (leuk), amai (uitroep). Informele tussentaal en gij/ge zijn contextgebonden."
+    ]
+  ]
+}

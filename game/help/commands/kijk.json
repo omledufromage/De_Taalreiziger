@@ -1,0 +1,37 @@
+{
+  "title": [
+    "KIJK",
+    "LOOK"
+  ],
+  "notes": [
+    [
+      "Lees waar je bent en wat er om je heen is. Typ kaart voor een overzicht van de uitgangen.",
+      "Read where you are and what is around you. Type kaart for an overview of the exits."
+    ],
+    [
+      "Typ kijk noord, kijk zuid, kijk oost of kijk west om een aangrenzende plek te zien zonder te lopen.",
+      "Use kijk noord, kijk zuid, kijk oost or kijk west to see an adjacent place and anyone visible without moving."
+    ],
+    [
+      "Sommige mensen verplaatsen zich als er speeltijd verstrijkt. Met bekijk <eigen naam> bekijk je jezelf.",
+      "Some people move as game time passes. Use bekijk <your name> to examine yourself."
+    ]
+  ],
+  "related": [
+    "ga",
+    "kaart",
+    "onderzoek <voorwerp>"
+  ],
+  "entries": [
+    [
+      "kijk",
+      "Kijk om je heen.",
+      "Look around"
+    ],
+    [
+      "kijk <richting>",
+      "Bekijk een aangrenzende plek en wie er te zien is.",
+      "Preview an adjacent place and anyone visible."
+    ]
+  ]
+}

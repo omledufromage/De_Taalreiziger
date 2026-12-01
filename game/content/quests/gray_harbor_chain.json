@@ -1,0 +1,58 @@
+{
+  "module": "gray_harbor_chain",
+  "title": "Een levering in twee delen",
+  "texts": {
+    "city": "Baldur's Gate",
+    "stages_1_title": "Wat is er aangekomen?",
+    "stages_1_goal": "Mina moet de levering aan loket 4 registreren. Controleer hoeveel rollen er zijn en hoeveel er nog ontbreken.",
+    "stages_1_prompt": "Typ quest antwoord <aantal ontvangen> <aantal onderweg>.",
+    "stages_1_followup": "Ga west naar het voorraadkantoor voor de volgende opdracht.",
+    "stages_1_location": "Het loket voor goederenontvangst",
+    "stages_2_title": "Ruimte voor een natte rol",
+    "stages_2_goal": "Elias wil dat het linnen droog blijft. Gebruik de opslagafspraak om te bepalen waar de vijfde rol hoort.",
+    "stages_2_prompt": "Geef de plek en het vochtige deel. Typ quest antwoord <rek/tafel/terug> <verpakking/stof>.",
+    "stages_2_followup": "Ga west naar het loket van de vervoerder om het bericht af te werken.",
+    "stages_2_location": "Het voorraadkantoor",
+    "stages_3_title": "Een verzoek zonder voorbarige conclusie",
+    "stages_3_goal": "Lotte wil weten welk bericht ze namens de ontvanger moet versturen. Kies een verzoek en geef aan hoe zeker de levering is.",
+    "stages_3_prompt": "Typ quest antwoord <bevestiging/terugbetaling> <onbevestigd/geannuleerd>.",
+    "stages_3_followup": "De ontvangst is verwerkt en het verzoek staat in het berichtenregister.",
+    "stages_3_location": "Het loket van de vervoerder",
+    "stages_3_self_check": "Schrijf zelf een kort, beleefd bericht. Noem de drie ontbrekende rollen, formuleer donderdag als voorstel en vraag om schriftelijke bevestiging. Zelfcheck: “Kunt u schriftelijk bevestigen of de drie ontbrekende rollen donderdag worden geleverd?”",
+    "stages_sources_1_text": "Bestelblad: acht rollen linnen, te leveren aan loket 4.",
+    "1_sources_2_text": "Ontvangstbon, loket 4: vijf rollen linnen ontvangen. De overige rollen zijn nog onderweg.",
+    "1_sources_2_location": "de loskade ten zuiden van het loket",
+    "2_sources_1_text": "Opslagafspraak: droge rollen gaan naar rek A. Rollen waarvan alleen de verpakking vochtig is, worden apart gehouden op tafel B. Rollen met natte stof gaan terug naar de vervoerder.",
+    "stages_sources_2_text": "Yara: “Vier rollen zijn droog. Bij de vijfde is de verpakking vochtig, maar de stof zelf is droog.”",
+    "stages_sources_2_location": "de controlebank ten zuiden van het kantoor",
+    "3_sources_1_text": "Bericht van de vervoerder: “De drie ontbrekende rollen staan voor donderdag ingepland. De afvaart is nog niet bevestigd.”",
+    "3_sources_2_text": "Voorwaarden: Vraag bij een geplande maar onbevestigde levering eerst om schriftelijke bevestiging. Vraag terugbetaling zodra de vervoerder de resterende levering schriftelijk annuleert.",
+    "3_sources_2_location": "de berichtenkamer ten zuiden van het loket van de vervoerder"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "5 3",
+      "vijf drie",
+      "5 ontvangen 3 onderweg",
+      "vijf ontvangen drie onderweg"
+    ],
+    "stages_2_answers": [
+      "tafel verpakking",
+      "tafel b verpakking",
+      "tafel b alleen de verpakking"
+    ],
+    "stages_3_answers": [
+      "bevestiging onbevestigd",
+      "bevestiging nog niet bevestigd",
+      "schriftelijke bevestiging onbevestigd"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Lees op de bon hoeveel rollen er al zijn. De bestelling vermeldt hoeveel rollen er in totaal moeten komen.",
+    "stages_1_result": "Mina registreert vijf ontvangen rollen en drie rollen die nog onderweg zijn.",
+    "stages_2_feedback": "Lees wat Yara zegt over de buitenkant én over de stof. Welke regel geldt als alleen de buitenkant vochtig is?",
+    "stages_2_result": "De vijfde rol wordt apart gehouden op tafel B. De vier droge rollen gaan naar rek A.",
+    "stages_3_feedback": "Een planning is nog geen bevestiging. Staat er dat de levering is geannuleerd? Kijk welke stap de voorwaarden voorschrijven.",
+    "stages_3_result": "Lotte vraagt de vervoerder schriftelijk te bevestigen of de levering donderdag doorgaat. Ze registreert de bezorgdatum voorlopig als onbevestigd."
+  }
+}

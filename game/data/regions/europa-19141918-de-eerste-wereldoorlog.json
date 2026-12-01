@@ -1,0 +1,6160 @@
+{
+  "area": {
+    "id": 28,
+    "name": "Europa 1914–1918 — de Eerste Wereldoorlog",
+    "level": "B1",
+    "theme": "Geschiedenis, bronnen, dagelijks leven",
+    "grammar": "verleden tijden; oorzakelijke verbanden",
+    "districts": [
+      "d28_0",
+      "d28_1",
+      "d28_2",
+      "d28_3"
+    ],
+    "rooms": [
+      "r28_0_0",
+      "r28_0_1",
+      "r28_0_2",
+      "r28_0_3",
+      "r28_0_4",
+      "r28_0_5",
+      "r28_0_6",
+      "r28_0_7",
+      "r28_0_8",
+      "r28_0_9",
+      "r28_0_10",
+      "r28_0_11",
+      "r28_0_12",
+      "r28_0_13",
+      "r28_0_14",
+      "r28_0_15",
+      "r28_1_0",
+      "r28_1_1",
+      "r28_1_2",
+      "r28_1_3",
+      "r28_1_4",
+      "r28_1_5",
+      "r28_1_6",
+      "r28_1_7",
+      "r28_1_8",
+      "r28_1_9",
+      "r28_1_10",
+      "r28_1_11",
+      "r28_1_12",
+      "r28_1_13",
+      "r28_1_14",
+      "r28_1_15",
+      "r28_2_0",
+      "r28_2_1",
+      "r28_2_2",
+      "r28_2_3",
+      "r28_2_4",
+      "r28_2_5",
+      "r28_2_6",
+      "r28_2_7",
+      "r28_2_8",
+      "r28_2_9",
+      "r28_2_10",
+      "r28_2_11",
+      "r28_2_12",
+      "r28_2_13",
+      "r28_2_14",
+      "r28_2_15",
+      "r28_3_0",
+      "r28_3_1",
+      "r28_3_2",
+      "r28_3_3",
+      "r28_3_4",
+      "r28_3_5",
+      "r28_3_6",
+      "r28_3_7",
+      "r28_3_8",
+      "r28_3_9",
+      "r28_3_10",
+      "r28_3_11",
+      "r28_3_12",
+      "r28_3_13",
+      "r28_3_14",
+      "r28_3_15"
+    ],
+    "hub": "r28_0_0"
+  },
+  "districts": [
+    {
+      "id": "d28_0",
+      "area": 28,
+      "name": "Europa voor 1914",
+      "level": "A2",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "rooms": [
+        "r28_0_0",
+        "r28_0_1",
+        "r28_0_2",
+        "r28_0_3",
+        "r28_0_4",
+        "r28_0_5",
+        "r28_0_6",
+        "r28_0_7",
+        "r28_0_8",
+        "r28_0_9",
+        "r28_0_10",
+        "r28_0_11",
+        "r28_0_12",
+        "r28_0_13",
+        "r28_0_14",
+        "r28_0_15"
+      ],
+      "hub": "r28_0_0"
+    },
+    {
+      "id": "d28_1",
+      "area": 28,
+      "name": "Het front in België",
+      "level": "B1",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "rooms": [
+        "r28_1_0",
+        "r28_1_1",
+        "r28_1_2",
+        "r28_1_3",
+        "r28_1_4",
+        "r28_1_5",
+        "r28_1_6",
+        "r28_1_7",
+        "r28_1_8",
+        "r28_1_9",
+        "r28_1_10",
+        "r28_1_11",
+        "r28_1_12",
+        "r28_1_13",
+        "r28_1_14",
+        "r28_1_15"
+      ],
+      "hub": "r28_1_0"
+    },
+    {
+      "id": "d28_2",
+      "area": 28,
+      "name": "Het dagelijks leven",
+      "level": "B2",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "rooms": [
+        "r28_2_0",
+        "r28_2_1",
+        "r28_2_2",
+        "r28_2_3",
+        "r28_2_4",
+        "r28_2_5",
+        "r28_2_6",
+        "r28_2_7",
+        "r28_2_8",
+        "r28_2_9",
+        "r28_2_10",
+        "r28_2_11",
+        "r28_2_12",
+        "r28_2_13",
+        "r28_2_14",
+        "r28_2_15"
+      ],
+      "hub": "r28_2_0"
+    },
+    {
+      "id": "d28_3",
+      "area": 28,
+      "name": "De nasleep en herinnering",
+      "level": "C1",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "rooms": [
+        "r28_3_0",
+        "r28_3_1",
+        "r28_3_2",
+        "r28_3_3",
+        "r28_3_4",
+        "r28_3_5",
+        "r28_3_6",
+        "r28_3_7",
+        "r28_3_8",
+        "r28_3_9",
+        "r28_3_10",
+        "r28_3_11",
+        "r28_3_12",
+        "r28_3_13",
+        "r28_3_14",
+        "r28_3_15"
+      ],
+      "hub": "r28_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r28_0_0",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_0",
+      "npc": "Archivaris Elise",
+      "intro": "Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_0_4",
+        "oost": "r28_0_1",
+        "volgende wijk": "r28_1_0",
+        "volgende regio": "r29_0_0",
+        "vorige regio": "r27_0_0",
+        "terug naar het dorpsplein": "r0_0_1",
+        "terug naar de instelling": "fd_wd_memorial_gallery"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Heb je dat al eens meegemaakt?",
+      "npc_description": "Elise heeft zwart haar tot op haar kin en bruine ogen. Op haar neus rust een ronde bril."
+    },
+    {
+      "id": "r28_0_1",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 1,
+      "name": "De kaartentafel — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_0_5",
+        "west": "r28_0_0",
+        "oost": "r28_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_2",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 2,
+      "name": "De getuigenissenhoek — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_0_6",
+        "west": "r28_0_1",
+        "oost": "r28_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_3",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 3,
+      "name": "De verbindingszaal — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_0_7",
+        "west": "r28_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_4",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 4,
+      "name": "De fotowand — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_0",
+        "zuid": "r28_0_8",
+        "oost": "r28_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_5",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 5,
+      "name": "De documententafel — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_1",
+        "zuid": "r28_0_9",
+        "west": "r28_0_4",
+        "oost": "r28_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_6",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 6,
+      "name": "Het informatiepunt — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_2",
+        "zuid": "r28_0_10",
+        "west": "r28_0_5",
+        "oost": "r28_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_7",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 7,
+      "name": "De stille binnenplaats — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_3",
+        "zuid": "r28_0_11",
+        "west": "r28_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_8",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 8,
+      "name": "De leesruimte — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_8",
+      "npc": "Yassin Maes",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_4",
+        "zuid": "r28_0_12",
+        "oost": "r28_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Heb je dat al eens meegemaakt?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r28_0_9",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 9,
+      "name": "Het archiefdepot — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_5",
+        "zuid": "r28_0_13",
+        "west": "r28_0_8",
+        "oost": "r28_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_10",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 10,
+      "name": "De discussieplek — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_6",
+        "zuid": "r28_0_14",
+        "west": "r28_0_9",
+        "oost": "r28_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_11",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 11,
+      "name": "De overgangszaal — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_7",
+        "zuid": "r28_0_15",
+        "west": "r28_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_12",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 12,
+      "name": "De projectiezaal — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_8",
+        "oost": "r28_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_13",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 13,
+      "name": "De onderzoeksplek — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_9",
+        "west": "r28_0_12",
+        "oost": "r28_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_14",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 14,
+      "name": "De herdenkingsruimte — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_10",
+        "west": "r28_0_13",
+        "oost": "r28_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_0_15",
+      "area": 28,
+      "district": "d28_0",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — Europa voor 1914",
+      "level": "A2",
+      "theme": "Europa voor 1914",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de alliantie",
+          "en": "alliance"
+        },
+        {
+          "nl": "de grootmacht",
+          "en": "great power"
+        },
+        {
+          "nl": "de spanning",
+          "en": "tension"
+        },
+        {
+          "nl": "de diplomatie",
+          "en": "diplomacy"
+        },
+        {
+          "nl": "de grens",
+          "en": "border"
+        },
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "de crisis",
+          "en": "crisis"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r28_0_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. Op de kaart van Europa vóór 1914 zijn grote bondgenootschappen aangeduid.",
+      "focus": [
+        {
+          "nl": "de mobilisatie",
+          "en": "mobilization"
+        },
+        {
+          "nl": "de aanleiding",
+          "en": "trigger"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        }
+      ],
+      "exits": {
+        "noord": "r28_0_11",
+        "west": "r28_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_0",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_0",
+      "npc": "Archivaris Elise",
+      "intro": "In de tentoonstelling over het Belgische front zie je foto's van loopgraven. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_1_4",
+        "oost": "r28_1_1",
+        "volgende wijk": "r28_2_0",
+        "vorige wijk": "r28_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Welke oplossing zou je voorstellen?",
+      "npc_description": "Elise heeft zwart haar tot op haar kin en bruine ogen. Op haar neus rust een ronde bril."
+    },
+    {
+      "id": "r28_1_1",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 1,
+      "name": "De kaartentafel — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_1_5",
+        "west": "r28_1_0",
+        "oost": "r28_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_2",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 2,
+      "name": "De getuigenissenhoek — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_1_6",
+        "west": "r28_1_1",
+        "oost": "r28_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_3",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 3,
+      "name": "De verbindingszaal — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_1_7",
+        "west": "r28_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_4",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 4,
+      "name": "De fotowand — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_0",
+        "zuid": "r28_1_8",
+        "oost": "r28_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_5",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 5,
+      "name": "De documententafel — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_1",
+        "zuid": "r28_1_9",
+        "west": "r28_1_4",
+        "oost": "r28_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_6",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 6,
+      "name": "Het informatiepunt — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_2",
+        "zuid": "r28_1_10",
+        "west": "r28_1_5",
+        "oost": "r28_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_7",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 7,
+      "name": "De stille binnenplaats — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_3",
+        "zuid": "r28_1_11",
+        "west": "r28_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_8",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 8,
+      "name": "De leesruimte — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        },
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_4",
+        "zuid": "r28_1_12",
+        "oost": "r28_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Welke oplossing zou je voorstellen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r28_1_9",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 9,
+      "name": "Het archiefdepot — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        },
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_5",
+        "zuid": "r28_1_13",
+        "west": "r28_1_8",
+        "oost": "r28_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_10",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 10,
+      "name": "De discussieplek — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_6",
+        "zuid": "r28_1_14",
+        "west": "r28_1_9",
+        "oost": "r28_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_11",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 11,
+      "name": "De overgangszaal — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_7",
+        "zuid": "r28_1_15",
+        "west": "r28_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_12",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 12,
+      "name": "De projectiezaal — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_8",
+        "oost": "r28_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_13",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 13,
+      "name": "De onderzoeksplek — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_9",
+        "west": "r28_1_12",
+        "oost": "r28_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_14",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 14,
+      "name": "De herdenkingsruimte — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_10",
+        "west": "r28_1_13",
+        "oost": "r28_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_1_15",
+      "area": 28,
+      "district": "d28_1",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — Het front in België",
+      "level": "B1",
+      "theme": "Het front in België",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de loopgraaf",
+          "en": "trench"
+        },
+        {
+          "nl": "het front",
+          "en": "front"
+        },
+        {
+          "nl": "de soldaat",
+          "en": "soldier"
+        },
+        {
+          "nl": "de bevoorrading",
+          "en": "supply"
+        },
+        {
+          "nl": "de modder",
+          "en": "mud"
+        },
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        },
+        {
+          "nl": "de artillerie",
+          "en": "artillery"
+        },
+        {
+          "nl": "de wapenstilstand",
+          "en": "armistice"
+        }
+      ],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_r28_1_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. In de tentoonstelling over het Belgische front zie je foto's van loopgraven.",
+      "focus": [
+        {
+          "nl": "de schuilplaats",
+          "en": "shelter"
+        },
+        {
+          "nl": "de geneeskundige",
+          "en": "medic"
+        },
+        {
+          "nl": "de brief",
+          "en": "letter"
+        }
+      ],
+      "exits": {
+        "noord": "r28_1_11",
+        "west": "r28_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_0",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_0",
+      "npc": "Archivaris Elise",
+      "intro": "In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_2_4",
+        "oost": "r28_2_1",
+        "volgende wijk": "r28_3_0",
+        "vorige wijk": "r28_1_0"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Elise heeft zwart haar tot op haar kin en bruine ogen. Op haar neus rust een ronde bril."
+    },
+    {
+      "id": "r28_2_1",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 1,
+      "name": "De kaartentafel — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_2_5",
+        "west": "r28_2_0",
+        "oost": "r28_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_2",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 2,
+      "name": "De getuigenissenhoek — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_2_6",
+        "west": "r28_2_1",
+        "oost": "r28_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_3",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 3,
+      "name": "De verbindingszaal — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_2_7",
+        "west": "r28_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_4",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 4,
+      "name": "De fotowand — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_0",
+        "zuid": "r28_2_8",
+        "oost": "r28_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_5",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 5,
+      "name": "De documententafel — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_1",
+        "zuid": "r28_2_9",
+        "west": "r28_2_4",
+        "oost": "r28_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_6",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 6,
+      "name": "Het informatiepunt — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_2",
+        "zuid": "r28_2_10",
+        "west": "r28_2_5",
+        "oost": "r28_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_7",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 7,
+      "name": "De stille binnenplaats — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_3",
+        "zuid": "r28_2_11",
+        "west": "r28_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_8",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 8,
+      "name": "De leesruimte — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_8",
+      "npc": "Kobe Wouters",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        },
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_4",
+        "zuid": "r28_2_12",
+        "oost": "r28_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r28_2_9",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 9,
+      "name": "Het archiefdepot — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        },
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_5",
+        "zuid": "r28_2_13",
+        "west": "r28_2_8",
+        "oost": "r28_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_10",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 10,
+      "name": "De discussieplek — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_6",
+        "zuid": "r28_2_14",
+        "west": "r28_2_9",
+        "oost": "r28_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_11",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 11,
+      "name": "De overgangszaal — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_7",
+        "zuid": "r28_2_15",
+        "west": "r28_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_12",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 12,
+      "name": "De projectiezaal — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_8",
+        "oost": "r28_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_13",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 13,
+      "name": "De onderzoeksplek — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_9",
+        "west": "r28_2_12",
+        "oost": "r28_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_14",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 14,
+      "name": "De herdenkingsruimte — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_10",
+        "west": "r28_2_13",
+        "oost": "r28_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_2_15",
+      "area": 28,
+      "district": "d28_2",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — Het dagelijks leven",
+      "level": "B2",
+      "theme": "Het dagelijks leven",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "de schaarste",
+          "en": "scarcity"
+        },
+        {
+          "nl": "de voedselbon",
+          "en": "ration coupon"
+        },
+        {
+          "nl": "de vluchteling",
+          "en": "refugee"
+        },
+        {
+          "nl": "de familie",
+          "en": "family"
+        },
+        {
+          "nl": "de bezetting",
+          "en": "occupation"
+        },
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de solidariteit",
+          "en": "solidarity"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r28_2_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. In de nagebouwde huiskamer wordt het leven tijdens de oorlog getoond.",
+      "focus": [
+        {
+          "nl": "de burger",
+          "en": "civilian"
+        },
+        {
+          "nl": "de hulporganisatie",
+          "en": "aid organization"
+        },
+        {
+          "nl": "de distributie",
+          "en": "distribution"
+        }
+      ],
+      "exits": {
+        "noord": "r28_2_11",
+        "west": "r28_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_0",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_0",
+      "npc": "Archivaris Elise",
+      "intro": "In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_3_4",
+        "oost": "r28_3_1",
+        "vorige wijk": "r28_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Elise heeft zwart haar tot op haar kin en bruine ogen. Op haar neus rust een ronde bril."
+    },
+    {
+      "id": "r28_3_1",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 1,
+      "name": "De kaartentafel — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_3_5",
+        "west": "r28_3_0",
+        "oost": "r28_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_2",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 2,
+      "name": "De getuigenissenhoek — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_3_6",
+        "west": "r28_3_1",
+        "oost": "r28_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_3",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 3,
+      "name": "De verbindingszaal — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        }
+      ],
+      "exits": {
+        "zuid": "r28_3_7",
+        "west": "r28_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_4",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 4,
+      "name": "De fotowand — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_0",
+        "zuid": "r28_3_8",
+        "oost": "r28_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_5",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 5,
+      "name": "De documententafel — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_1",
+        "zuid": "r28_3_9",
+        "west": "r28_3_4",
+        "oost": "r28_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_6",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 6,
+      "name": "Het informatiepunt — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_2",
+        "zuid": "r28_3_10",
+        "west": "r28_3_5",
+        "oost": "r28_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_7",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 7,
+      "name": "De stille binnenplaats — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_3",
+        "zuid": "r28_3_11",
+        "west": "r28_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_8",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 8,
+      "name": "De leesruimte — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_8",
+      "npc": "Robin Goossens",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        },
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_4",
+        "zuid": "r28_3_12",
+        "oost": "r28_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Om deze periode te begrijpen, vergelijken we brieven, dagboeken en officiële verslagen. Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r28_3_9",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 9,
+      "name": "Het archiefdepot — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        },
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_5",
+        "zuid": "r28_3_13",
+        "west": "r28_3_8",
+        "oost": "r28_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_10",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 10,
+      "name": "De discussieplek — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_6",
+        "zuid": "r28_3_14",
+        "west": "r28_3_9",
+        "oost": "r28_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_11",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 11,
+      "name": "De overgangszaal — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_7",
+        "zuid": "r28_3_15",
+        "west": "r28_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_12",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 12,
+      "name": "De projectiezaal — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_8",
+        "oost": "r28_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r28_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_13",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 13,
+      "name": "De onderzoeksplek — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_9",
+        "west": "r28_3_12",
+        "oost": "r28_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_14",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 14,
+      "name": "De herdenkingsruimte — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_10",
+        "west": "r28_3_13",
+        "oost": "r28_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r28_3_15",
+      "area": 28,
+      "district": "d28_3",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — De nasleep en herinnering",
+      "level": "C1",
+      "theme": "De nasleep en herinnering",
+      "grammar": "verleden tijden; oorzakelijke verbanden",
+      "words": [
+        {
+          "nl": "het vredesverdrag",
+          "en": "peace treaty"
+        },
+        {
+          "nl": "de herdenking",
+          "en": "commemoration"
+        },
+        {
+          "nl": "het monument",
+          "en": "monument"
+        },
+        {
+          "nl": "de reconstructie",
+          "en": "reconstruction"
+        },
+        {
+          "nl": "de grenswijziging",
+          "en": "border change"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        },
+        {
+          "nl": "de gevolgen",
+          "en": "consequences"
+        },
+        {
+          "nl": "de vredesbeweging",
+          "en": "peace movement"
+        }
+      ],
+      "verb": {
+        "base": "maximaliseren",
+        "present": "maximaliseer",
+        "past": "maximaliseerde",
+        "participle": "gemaximaliseerd"
+      },
+      "item": "item_r28_3_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. In de herdenkingszaal staan namen van mensen die door de oorlog zijn getroffen.",
+      "focus": [
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de interpretatie",
+          "en": "interpretation"
+        },
+        {
+          "nl": "het archief",
+          "en": "archive"
+        }
+      ],
+      "exits": {
+        "noord": "r28_3_11",
+        "west": "r28_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r28_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r28_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

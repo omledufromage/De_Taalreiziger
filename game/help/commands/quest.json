@@ -1,0 +1,168 @@
+{
+  "title": [
+    "OPDRACHTEN",
+    "QUESTS"
+  ],
+  "notes": [
+    [
+      "Zilvermarsen: quest spoor voor je volgende stap. Voeg route toe voor de weg.",
+      "Silver Marches: use quest spoor for your next step. Add route for directions."
+    ],
+    [
+      "Vanuit het dorp: ga oost. In Waterdeep kies je quest spoor route voor het hoofdverhaal of quest route waar kan ik wachten voor een korte A1-opdracht.",
+      "From the village: ga oost. In Waterdeep, use quest spoor route for the main story or quest route waar kan ik wachten for a short A1 quest."
+    ],
+    [
+      "Sommige opdrachten hebben eigen acties. Quest lees toont de precieze vorm. Onderzoek een bron met onderzoek, spreek iemand aan met praat en werk aan een recept met maak.",
+      "Some quests have their own actions. Quest lees gives the exact syntax. Use onderzoek to examine a source, praat to speak to someone and maak to work on a recipe."
+    ]
+  ],
+  "related": [
+    "personage",
+    "kaart",
+    "handboek",
+    "maak",
+    "schrijf"
+  ],
+  "intro": [
+    "Vorm: quest <actie> [argumenten]. <…> is verplicht, […] is optioneel.",
+    "Form: quest <action> [arguments]. <…> is required and […] is optional."
+  ],
+  "sections": [
+    {
+      "title": [
+        "Een opdracht kiezen",
+        "Choosing a quest"
+      ],
+      "entries": [
+        [
+          "quest aanbod",
+          "Beginnershulp: toon op verzoek welke opdrachten je hier kunt aannemen.",
+          "Beginner aid: explicitly list the quests you can accept here."
+        ],
+        [
+          "quest neem [nummer of titel]",
+          "Neem een opdracht aan nadat je met iemand hebt gepraat of een aanwijzing hebt bekeken. Gebruik de titel, of een nummer uit quest aanbod.",
+          "Accept a quest after talking to someone or inspecting a clue. Use the title, or a number from quest aanbod."
+        ],
+        [
+          "quest lees",
+          "Lees het doel en de aanwijzingen voor de gevolgde opdracht.",
+          "Read the objective and instructions for the tracked quest."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Dagboek en voortgang",
+        "Journal and progress"
+      ],
+      "entries": [
+        [
+          "quest lijst [open of afgerond] [pagina]",
+          "Blader door je opdrachten. Voorbeeld: quest lijst open 2.",
+          "Browse your quests. Example: quest lijst open 2."
+        ],
+        [
+          "quest volg <nummer of titel>",
+          "Kies een opdracht uit je dagboek.",
+          "Track a quest from your journal."
+        ],
+        [
+          "quest stand [nummer of titel]",
+          "Bekijk je voortgang en volgende stap.",
+          "Review your progress and next step."
+        ],
+        [
+          "quest stop",
+          "Volg de opdracht niet meer. Ze blijft in je dagboek.",
+          "Stop tracking the quest. It stays in your journal."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Bronnen en routes",
+        "Sources and routes"
+      ],
+      "entries": [
+        [
+          "quest woorden",
+          "Bekijk woordhulp voor de opdracht waar beschikbaar.",
+          "See vocabulary help when the quest offers it."
+        ],
+        [
+          "quest vertaal bron <nummer>",
+          "Lees Engelse hulp bij een bron die je al hebt bekeken of beluisterd.",
+          "Get English support for a source you have already read or heard."
+        ],
+        [
+          "quest route bron [nummer]",
+          "Bekijk de bronnen of plan de weg naar één bron. Voorbeeld: quest route bron 2.",
+          "List the sources or find the way to one. Example: quest route bron 2."
+        ],
+        [
+          "quest route stand [nummer of titel]",
+          "Plan de weg naar je volgende stap.",
+          "Plan a route to your next step."
+        ],
+        [
+          "quest route [titel]",
+          "Plan een route naar een opdracht of reeks.",
+          "Plan a route to a quest or quest line."
+        ],
+        [
+          "quest reeks [zoekterm]",
+          "Zoek reeksen op plaats, titel of onderwerp.",
+          "Find quest lines by location, title or topic."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "Uitwerken en inleveren",
+        "Working and handing in"
+      ],
+      "entries": [
+        [
+          "quest antwoord <tekst>",
+          "Geef het antwoord in de vorm die de opdracht vraagt.",
+          "Give your answer in the requested form."
+        ],
+        [
+          "quest conclusie <keuze> <bron>",
+          "Kies in een onderzoek een conclusie en de bron die ze ondersteunt.",
+          "In an investigation, choose a conclusion and its supporting source."
+        ],
+        [
+          "quest verleng",
+          "Vraag uitstel voor een geschikte spoedbezorging als je het griffierszegel hebt.",
+          "Use the clerk’s seal to extend an eligible urgent delivery."
+        ],
+        [
+          "quest inleveren",
+          "Meld je bij de opdrachtgever om verslag uit te brengen, werk af te geven of een levering te voltooien.",
+          "Report to the quest giver to give an account, submit work, or complete a delivery."
+        ]
+      ]
+    },
+    {
+      "title": [
+        "De Zilvermarsen",
+        "The Silver Marches"
+      ],
+      "entries": [
+        [
+          "quest spoor [route]",
+          "Toon de volgende hoofdstap. Voeg route toe voor de weg.",
+          "Show the next main story step. Add route for directions."
+        ],
+        [
+          "quest spoor mara [route]",
+          "Volg Mara’s gesprek zodra het beschikbaar is.",
+          "Find Mara’s optional conversation when available."
+        ]
+      ]
+    }
+  ]
+}

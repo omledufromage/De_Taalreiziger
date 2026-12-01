@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 5,
+    "name": "School en Muziek",
+    "level": "A2",
+    "theme": "Leren, onderwijs en cultuur",
+    "grammar": "perfectum",
+    "districts": [
+      "d5_0",
+      "d5_1",
+      "d5_2",
+      "d5_3"
+    ],
+    "rooms": [
+      "r5_0_0",
+      "r5_0_1",
+      "r5_0_2",
+      "r5_0_3",
+      "r5_0_4",
+      "r5_0_5",
+      "r5_0_6",
+      "r5_0_7",
+      "r5_0_8",
+      "r5_0_9",
+      "r5_0_10",
+      "r5_0_11",
+      "r5_0_12",
+      "r5_0_13",
+      "r5_0_14",
+      "r5_0_15",
+      "r5_1_0",
+      "r5_1_1",
+      "r5_1_2",
+      "r5_1_3",
+      "r5_1_4",
+      "r5_1_5",
+      "r5_1_6",
+      "r5_1_7",
+      "r5_1_8",
+      "r5_1_9",
+      "r5_1_10",
+      "r5_1_11",
+      "r5_1_12",
+      "r5_1_13",
+      "r5_1_14",
+      "r5_1_15",
+      "r5_2_0",
+      "r5_2_1",
+      "r5_2_2",
+      "r5_2_3",
+      "r5_2_4",
+      "r5_2_5",
+      "r5_2_6",
+      "r5_2_7",
+      "r5_2_8",
+      "r5_2_9",
+      "r5_2_10",
+      "r5_2_11",
+      "r5_2_12",
+      "r5_2_13",
+      "r5_2_14",
+      "r5_2_15",
+      "r5_3_0",
+      "r5_3_1",
+      "r5_3_2",
+      "r5_3_3",
+      "r5_3_4",
+      "r5_3_5",
+      "r5_3_6",
+      "r5_3_7",
+      "r5_3_8",
+      "r5_3_9",
+      "r5_3_10",
+      "r5_3_11",
+      "r5_3_12",
+      "r5_3_13",
+      "r5_3_14",
+      "r5_3_15"
+    ],
+    "hub": "r5_0_0"
+  },
+  "districts": [
+    {
+      "id": "d5_0",
+      "area": 5,
+      "name": "De klas",
+      "level": "A2",
+      "grammar": "perfectum",
+      "rooms": [
+        "r5_0_0",
+        "r5_0_1",
+        "r5_0_2",
+        "r5_0_3",
+        "r5_0_4",
+        "r5_0_5",
+        "r5_0_6",
+        "r5_0_7",
+        "r5_0_8",
+        "r5_0_9",
+        "r5_0_10",
+        "r5_0_11",
+        "r5_0_12",
+        "r5_0_13",
+        "r5_0_14",
+        "r5_0_15"
+      ],
+      "hub": "r5_0_0"
+    },
+    {
+      "id": "d5_1",
+      "area": 5,
+      "name": "De bibliotheek",
+      "level": "A2",
+      "grammar": "perfectum",
+      "rooms": [
+        "r5_1_0",
+        "r5_1_1",
+        "r5_1_2",
+        "r5_1_3",
+        "r5_1_4",
+        "r5_1_5",
+        "r5_1_6",
+        "r5_1_7",
+        "r5_1_8",
+        "r5_1_9",
+        "r5_1_10",
+        "r5_1_11",
+        "r5_1_12",
+        "r5_1_13",
+        "r5_1_14",
+        "r5_1_15"
+      ],
+      "hub": "r5_1_0"
+    },
+    {
+      "id": "d5_2",
+      "area": 5,
+      "name": "De muziekschool",
+      "level": "A2",
+      "grammar": "perfectum",
+      "rooms": [
+        "r5_2_0",
+        "r5_2_1",
+        "r5_2_2",
+        "r5_2_3",
+        "r5_2_4",
+        "r5_2_5",
+        "r5_2_6",
+        "r5_2_7",
+        "r5_2_8",
+        "r5_2_9",
+        "r5_2_10",
+        "r5_2_11",
+        "r5_2_12",
+        "r5_2_13",
+        "r5_2_14",
+        "r5_2_15"
+      ],
+      "hub": "r5_2_0"
+    },
+    {
+      "id": "d5_3",
+      "area": 5,
+      "name": "Taal en examens",
+      "level": "A2",
+      "grammar": "perfectum",
+      "rooms": [
+        "r5_3_0",
+        "r5_3_1",
+        "r5_3_2",
+        "r5_3_3",
+        "r5_3_4",
+        "r5_3_5",
+        "r5_3_6",
+        "r5_3_7",
+        "r5_3_8",
+        "r5_3_9",
+        "r5_3_10",
+        "r5_3_11",
+        "r5_3_12",
+        "r5_3_13",
+        "r5_3_14",
+        "r5_3_15"
+      ],
+      "hub": "r5_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r5_0_0",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 0,
+      "name": "De schoolpoort — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_0",
+      "npc": "Docent Noor",
+      "intro": "In het klaslokaal liggen schriftjes en potloden op de banken. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_0_4",
+        "oost": "r5_0_1",
+        "volgende wijk": "r5_1_0",
+        "vorige regio": "r4_0_0",
+        "volgende regio": "r6_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Heb je dat al eens meegemaakt?",
+      "npc_description": "Noor heeft kort zwart haar, groene ogen en een smalle kin. Haar bril heeft een dun montuur."
+    },
+    {
+      "id": "r5_0_1",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 1,
+      "name": "Het prikbord — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_0_5",
+        "west": "r5_0_0",
+        "oost": "r5_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_2",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 2,
+      "name": "De kapstok — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_0_6",
+        "west": "r5_0_1",
+        "oost": "r5_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_3",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 3,
+      "name": "De gang — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_0_7",
+        "west": "r5_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_4",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 4,
+      "name": "De speelhoek — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_0",
+        "zuid": "r5_0_8",
+        "oost": "r5_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_5",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 5,
+      "name": "De knutseltafel — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_1",
+        "zuid": "r5_0_9",
+        "west": "r5_0_4",
+        "oost": "r5_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_6",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 6,
+      "name": "Het secretariaat — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_2",
+        "zuid": "r5_0_10",
+        "west": "r5_0_5",
+        "oost": "r5_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_7",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 7,
+      "name": "De speelplaats — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_3",
+        "zuid": "r5_0_11",
+        "west": "r5_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_8",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 8,
+      "name": "De boekenhoek — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_8",
+      "npc": "Kobe Wouters",
+      "intro": "Op de lage plank staan prentenboeken. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_4",
+        "zuid": "r5_0_12",
+        "oost": "r5_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Heb je dat al eens meegemaakt?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r5_0_9",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 9,
+      "name": "De materiaalkast — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_5",
+        "zuid": "r5_0_13",
+        "west": "r5_0_8",
+        "oost": "r5_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de materiaalkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_10",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 10,
+      "name": "De kring — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_6",
+        "zuid": "r5_0_14",
+        "west": "r5_0_9",
+        "oost": "r5_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_11",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 11,
+      "name": "De doorgang — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_7",
+        "zuid": "r5_0_15",
+        "west": "r5_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_12",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 12,
+      "name": "De rustige klas — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_8",
+        "oost": "r5_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_13",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 13,
+      "name": "De oefentafel — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        },
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_9",
+        "west": "r5_0_12",
+        "oost": "r5_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_14",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 14,
+      "name": "Het afsprakenbord — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_10",
+        "west": "r5_0_13",
+        "oost": "r5_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_0_15",
+      "area": 5,
+      "district": "d5_0",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — De klas",
+      "level": "A2",
+      "theme": "De klas",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de leerling",
+          "en": "pupil"
+        },
+        {
+          "nl": "de leerkracht",
+          "en": "teacher"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r5_0_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. In het klaslokaal liggen schriftjes en potloden op de banken.",
+      "focus": [
+        {
+          "nl": "de vraag",
+          "en": "question"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de fout",
+          "en": "mistake"
+        }
+      ],
+      "exits": {
+        "noord": "r5_0_11",
+        "west": "r5_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_0",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 0,
+      "name": "De ingang — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_0",
+      "npc": "Docent Noor",
+      "intro": "In de bibliotheek staan boekenrekken langs de wanden. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_1_4",
+        "oost": "r5_1_1",
+        "vorige wijk": "r5_0_0",
+        "volgende wijk": "r5_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Wat is er gisteren gebeurd?",
+      "npc_description": "Noor heeft kort zwart haar, groene ogen en een smalle kin. Haar bril heeft een dun montuur."
+    },
+    {
+      "id": "r5_1_1",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 1,
+      "name": "Het informatiepunt — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_1_5",
+        "west": "r5_1_0",
+        "oost": "r5_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_2",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 2,
+      "name": "De zitruimte — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        },
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_1_6",
+        "west": "r5_1_1",
+        "oost": "r5_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_3",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 3,
+      "name": "De zijdoorgang — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_1_7",
+        "west": "r5_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_4",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_0",
+        "zuid": "r5_1_8",
+        "oost": "r5_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_5",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 5,
+      "name": "De werktafel — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het boek",
+          "en": "book"
+        },
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_1",
+        "zuid": "r5_1_9",
+        "west": "r5_1_4",
+        "oost": "r5_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_6",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 6,
+      "name": "Het loket — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_2",
+        "zuid": "r5_1_10",
+        "west": "r5_1_5",
+        "oost": "r5_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_7",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 7,
+      "name": "De binnenplaats — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_3",
+        "zuid": "r5_1_11",
+        "west": "r5_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_8",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 8,
+      "name": "De leesplek — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_8",
+      "npc": "Robin Goossens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_4",
+        "zuid": "r5_1_12",
+        "oost": "r5_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Wat is er gisteren gebeurd?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r5_1_9",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 9,
+      "name": "De berging — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_5",
+        "zuid": "r5_1_13",
+        "west": "r5_1_8",
+        "oost": "r5_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_10",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        },
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_6",
+        "zuid": "r5_1_14",
+        "west": "r5_1_9",
+        "oost": "r5_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_11",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 11,
+      "name": "De verbindingsgang — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_7",
+        "zuid": "r5_1_15",
+        "west": "r5_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_12",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 12,
+      "name": "De kleine zaal — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_8",
+        "oost": "r5_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_13",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 13,
+      "name": "De oefenplek — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het boek",
+          "en": "book"
+        },
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_9",
+        "west": "r5_1_12",
+        "oost": "r5_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_14",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 14,
+      "name": "De advieshoek — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_10",
+        "west": "r5_1_13",
+        "oost": "r5_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_1_15",
+      "area": 5,
+      "district": "d5_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — De bibliotheek",
+      "level": "A2",
+      "theme": "De bibliotheek",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "het verhaal",
+          "en": "story"
+        },
+        {
+          "nl": "de vertelling",
+          "en": "tale"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de kennis",
+          "en": "knowledge"
+        },
+        {
+          "nl": "het woordenboek",
+          "en": "dictionary"
+        },
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_r5_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de bibliotheek staan boekenrekken langs de wanden.",
+      "focus": [
+        {
+          "nl": "de bladzijde",
+          "en": "page"
+        },
+        {
+          "nl": "het hoofdstuk",
+          "en": "chapter"
+        },
+        {
+          "nl": "het boek",
+          "en": "book"
+        }
+      ],
+      "exits": {
+        "noord": "r5_1_11",
+        "west": "r5_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_0",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 0,
+      "name": "De schoolpoort — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_0",
+      "npc": "Docent Noor",
+      "intro": "In de muziekschool klinkt zacht pianospel uit een leslokaal. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_2_4",
+        "oost": "r5_2_1",
+        "vorige wijk": "r5_1_0",
+        "volgende wijk": "r5_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Waarmee kan ik je helpen?",
+      "npc_description": "Noor heeft kort zwart haar, groene ogen en een smalle kin. Haar bril heeft een dun montuur."
+    },
+    {
+      "id": "r5_2_1",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 1,
+      "name": "Het prikbord — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_2_5",
+        "west": "r5_2_0",
+        "oost": "r5_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_2",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 2,
+      "name": "De kapstok — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "de piano",
+          "en": "piano"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_2_6",
+        "west": "r5_2_1",
+        "oost": "r5_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_3",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 3,
+      "name": "De gang — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_2_7",
+        "west": "r5_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_4",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 4,
+      "name": "De speelhoek — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_0",
+        "zuid": "r5_2_8",
+        "oost": "r5_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_5",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 5,
+      "name": "De knutseltafel — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_1",
+        "zuid": "r5_2_9",
+        "west": "r5_2_4",
+        "oost": "r5_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_6",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 6,
+      "name": "Het secretariaat — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_2",
+        "zuid": "r5_2_10",
+        "west": "r5_2_5",
+        "oost": "r5_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_7",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 7,
+      "name": "De speelplaats — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_3",
+        "zuid": "r5_2_11",
+        "west": "r5_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_8",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 8,
+      "name": "De boekenhoek — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_8",
+      "npc": "Lotte Peeters",
+      "intro": "Op de lage plank staan prentenboeken. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_4",
+        "zuid": "r5_2_12",
+        "oost": "r5_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Waarmee kan ik je helpen?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r5_2_9",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 9,
+      "name": "De materiaalkast — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_5",
+        "zuid": "r5_2_13",
+        "west": "r5_2_8",
+        "oost": "r5_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_10",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 10,
+      "name": "De kring — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "de piano",
+          "en": "piano"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_6",
+        "zuid": "r5_2_14",
+        "west": "r5_2_9",
+        "oost": "r5_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_11",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 11,
+      "name": "De doorgang — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_7",
+        "zuid": "r5_2_15",
+        "west": "r5_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_12",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 12,
+      "name": "De rustige klas — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_8",
+        "oost": "r5_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_13",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 13,
+      "name": "De oefentafel — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_9",
+        "west": "r5_2_12",
+        "oost": "r5_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_14",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 14,
+      "name": "Het afsprakenbord — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_10",
+        "west": "r5_2_13",
+        "oost": "r5_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_2_15",
+      "area": 5,
+      "district": "d5_2",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — De muziekschool",
+      "level": "A2",
+      "theme": "De muziekschool",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de piano",
+          "en": "piano"
+        },
+        {
+          "nl": "de noot",
+          "en": "note"
+        },
+        {
+          "nl": "het ritme",
+          "en": "rhythm"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r5_2_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. In de muziekschool klinkt zacht pianospel uit een leslokaal.",
+      "focus": [
+        {
+          "nl": "het concert",
+          "en": "concert"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "exits": {
+        "noord": "r5_2_11",
+        "west": "r5_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_0",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 0,
+      "name": "De schoolpoort — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_0",
+      "npc": "Docent Noor",
+      "intro": "In de examenruimte lezen cursisten aandachtig hun opdrachten. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_3_4",
+        "oost": "r5_3_1",
+        "vorige wijk": "r5_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Wat ga je nu doen?",
+      "npc_description": "Noor heeft kort zwart haar, groene ogen en een smalle kin. Haar bril heeft een dun montuur."
+    },
+    {
+      "id": "r5_3_1",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 1,
+      "name": "Het prikbord — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_3_5",
+        "west": "r5_3_0",
+        "oost": "r5_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_2",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 2,
+      "name": "De kapstok — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_3_6",
+        "west": "r5_3_1",
+        "oost": "r5_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_3",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 3,
+      "name": "De gang — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        }
+      ],
+      "exits": {
+        "zuid": "r5_3_7",
+        "west": "r5_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_4",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 4,
+      "name": "De speelhoek — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_0",
+        "zuid": "r5_3_8",
+        "oost": "r5_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_5",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 5,
+      "name": "De knutseltafel — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_1",
+        "zuid": "r5_3_9",
+        "west": "r5_3_4",
+        "oost": "r5_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_6",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 6,
+      "name": "Het secretariaat — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_2",
+        "zuid": "r5_3_10",
+        "west": "r5_3_5",
+        "oost": "r5_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_7",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 7,
+      "name": "De speelplaats — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_3",
+        "zuid": "r5_3_11",
+        "west": "r5_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_8",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 8,
+      "name": "De boekenhoek — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_8",
+      "npc": "Milan Janssens",
+      "intro": "Op de lage plank staan prentenboeken. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_4",
+        "zuid": "r5_3_12",
+        "oost": "r5_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Wil je de muziekles bijwonen? We beginnen straks. Wat ga je nu doen?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r5_3_9",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 9,
+      "name": "De materiaalkast — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_5",
+        "zuid": "r5_3_13",
+        "west": "r5_3_8",
+        "oost": "r5_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de materiaalkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_10",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 10,
+      "name": "De kring — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_6",
+        "zuid": "r5_3_14",
+        "west": "r5_3_9",
+        "oost": "r5_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_11",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 11,
+      "name": "De doorgang — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_7",
+        "zuid": "r5_3_15",
+        "west": "r5_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_12",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 12,
+      "name": "De rustige klas — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_8",
+        "oost": "r5_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r5_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_13",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 13,
+      "name": "De oefentafel — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        },
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_9",
+        "west": "r5_3_12",
+        "oost": "r5_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_14",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 14,
+      "name": "Het afsprakenbord — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_10",
+        "west": "r5_3_13",
+        "oost": "r5_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r5_3_15",
+      "area": 5,
+      "district": "d5_3",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — Taal en examens",
+      "level": "A2",
+      "theme": "Taal en examens",
+      "grammar": "perfectum",
+      "words": [
+        {
+          "nl": "de uitspraak",
+          "en": "pronunciation"
+        },
+        {
+          "nl": "de grammatica",
+          "en": "grammar"
+        },
+        {
+          "nl": "het werkwoord",
+          "en": "verb"
+        },
+        {
+          "nl": "de verleden tijd",
+          "en": "past tense"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "revision"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "de woordenschat",
+          "en": "vocabulary"
+        }
+      ],
+      "verb": {
+        "base": "vertalen",
+        "present": "vertaal",
+        "past": "vertaalde",
+        "participle": "vertaald"
+      },
+      "item": "item_r5_3_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. In de examenruimte lezen cursisten aandachtig hun opdrachten.",
+      "focus": [
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "noord": "r5_3_11",
+        "west": "r5_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r5_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r5_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

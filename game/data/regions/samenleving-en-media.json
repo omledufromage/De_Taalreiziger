@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 8,
+    "name": "Samenleving en Media",
+    "level": "B2",
+    "theme": "Media, samenleving en argumenteren",
+    "grammar": "conditioneel; passief",
+    "districts": [
+      "d8_0",
+      "d8_1",
+      "d8_2",
+      "d8_3"
+    ],
+    "rooms": [
+      "r8_0_0",
+      "r8_0_1",
+      "r8_0_2",
+      "r8_0_3",
+      "r8_0_4",
+      "r8_0_5",
+      "r8_0_6",
+      "r8_0_7",
+      "r8_0_8",
+      "r8_0_9",
+      "r8_0_10",
+      "r8_0_11",
+      "r8_0_12",
+      "r8_0_13",
+      "r8_0_14",
+      "r8_0_15",
+      "r8_1_0",
+      "r8_1_1",
+      "r8_1_2",
+      "r8_1_3",
+      "r8_1_4",
+      "r8_1_5",
+      "r8_1_6",
+      "r8_1_7",
+      "r8_1_8",
+      "r8_1_9",
+      "r8_1_10",
+      "r8_1_11",
+      "r8_1_12",
+      "r8_1_13",
+      "r8_1_14",
+      "r8_1_15",
+      "r8_2_0",
+      "r8_2_1",
+      "r8_2_2",
+      "r8_2_3",
+      "r8_2_4",
+      "r8_2_5",
+      "r8_2_6",
+      "r8_2_7",
+      "r8_2_8",
+      "r8_2_9",
+      "r8_2_10",
+      "r8_2_11",
+      "r8_2_12",
+      "r8_2_13",
+      "r8_2_14",
+      "r8_2_15",
+      "r8_3_0",
+      "r8_3_1",
+      "r8_3_2",
+      "r8_3_3",
+      "r8_3_4",
+      "r8_3_5",
+      "r8_3_6",
+      "r8_3_7",
+      "r8_3_8",
+      "r8_3_9",
+      "r8_3_10",
+      "r8_3_11",
+      "r8_3_12",
+      "r8_3_13",
+      "r8_3_14",
+      "r8_3_15"
+    ],
+    "hub": "r8_0_0"
+  },
+  "districts": [
+    {
+      "id": "d8_0",
+      "area": 8,
+      "name": "De redactie",
+      "level": "B2",
+      "grammar": "conditioneel; passief",
+      "rooms": [
+        "r8_0_0",
+        "r8_0_1",
+        "r8_0_2",
+        "r8_0_3",
+        "r8_0_4",
+        "r8_0_5",
+        "r8_0_6",
+        "r8_0_7",
+        "r8_0_8",
+        "r8_0_9",
+        "r8_0_10",
+        "r8_0_11",
+        "r8_0_12",
+        "r8_0_13",
+        "r8_0_14",
+        "r8_0_15"
+      ],
+      "hub": "r8_0_0"
+    },
+    {
+      "id": "d8_1",
+      "area": 8,
+      "name": "Het debatcentrum",
+      "level": "B2",
+      "grammar": "conditioneel; passief",
+      "rooms": [
+        "r8_1_0",
+        "r8_1_1",
+        "r8_1_2",
+        "r8_1_3",
+        "r8_1_4",
+        "r8_1_5",
+        "r8_1_6",
+        "r8_1_7",
+        "r8_1_8",
+        "r8_1_9",
+        "r8_1_10",
+        "r8_1_11",
+        "r8_1_12",
+        "r8_1_13",
+        "r8_1_14",
+        "r8_1_15"
+      ],
+      "hub": "r8_1_0"
+    },
+    {
+      "id": "d8_2",
+      "area": 8,
+      "name": "De rechtbank",
+      "level": "B2",
+      "grammar": "conditioneel; passief",
+      "rooms": [
+        "r8_2_0",
+        "r8_2_1",
+        "r8_2_2",
+        "r8_2_3",
+        "r8_2_4",
+        "r8_2_5",
+        "r8_2_6",
+        "r8_2_7",
+        "r8_2_8",
+        "r8_2_9",
+        "r8_2_10",
+        "r8_2_11",
+        "r8_2_12",
+        "r8_2_13",
+        "r8_2_14",
+        "r8_2_15"
+      ],
+      "hub": "r8_2_0"
+    },
+    {
+      "id": "d8_3",
+      "area": 8,
+      "name": "Radio en televisie",
+      "level": "B2",
+      "grammar": "conditioneel; passief",
+      "rooms": [
+        "r8_3_0",
+        "r8_3_1",
+        "r8_3_2",
+        "r8_3_3",
+        "r8_3_4",
+        "r8_3_5",
+        "r8_3_6",
+        "r8_3_7",
+        "r8_3_8",
+        "r8_3_9",
+        "r8_3_10",
+        "r8_3_11",
+        "r8_3_12",
+        "r8_3_13",
+        "r8_3_14",
+        "r8_3_15"
+      ],
+      "hub": "r8_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r8_0_0",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 0,
+      "name": "De ontvangsthal — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_0",
+      "npc": "Redacteur Amira",
+      "intro": "Op de redactie controleren journalisten hun bronnen voor publicatie. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_0_4",
+        "oost": "r8_0_1",
+        "volgende wijk": "r8_1_0",
+        "vorige regio": "r7_0_0",
+        "volgende regio": "r9_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Amira heeft korte zwarte krullen en donkerbruine ogen. Naast haar linkerneusvleugel zit een klein moedervlekje."
+    },
+    {
+      "id": "r8_0_1",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 1,
+      "name": "Het mededelingenbord — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_0_5",
+        "west": "r8_0_0",
+        "oost": "r8_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_2",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 2,
+      "name": "De studietafel — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_0_6",
+        "west": "r8_0_1",
+        "oost": "r8_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_3",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 3,
+      "name": "De stille gang — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_0_7",
+        "west": "r8_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_4",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 4,
+      "name": "De demonstratieplek — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_0",
+        "zuid": "r8_0_8",
+        "oost": "r8_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_5",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 5,
+      "name": "De werkbank — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_1",
+        "zuid": "r8_0_9",
+        "west": "r8_0_4",
+        "oost": "r8_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_6",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 6,
+      "name": "Het vragenloket — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_2",
+        "zuid": "r8_0_10",
+        "west": "r8_0_5",
+        "oost": "r8_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_7",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 7,
+      "name": "De binnenruimte — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_3",
+        "zuid": "r8_0_11",
+        "west": "r8_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_8",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 8,
+      "name": "De leeszaal — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_8",
+      "npc": "Kobe Dubois",
+      "intro": "In de leeszaal maken studenten aantekeningen. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_4",
+        "zuid": "r8_0_12",
+        "oost": "r8_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r8_0_9",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 9,
+      "name": "Het depot — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_5",
+        "zuid": "r8_0_13",
+        "west": "r8_0_8",
+        "oost": "r8_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_10",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 10,
+      "name": "De bespreektafel — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_6",
+        "zuid": "r8_0_14",
+        "west": "r8_0_9",
+        "oost": "r8_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_11",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 11,
+      "name": "De doorgang — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_7",
+        "zuid": "r8_0_15",
+        "west": "r8_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_12",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 12,
+      "name": "De collegezaal — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_8",
+        "oost": "r8_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_13",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 13,
+      "name": "De oefenruimte — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        },
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_9",
+        "west": "r8_0_12",
+        "oost": "r8_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_14",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 14,
+      "name": "Het documentatiepunt — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_10",
+        "west": "r8_0_13",
+        "oost": "r8_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_0_15",
+      "area": 8,
+      "district": "d8_0",
+      "pos": 15,
+      "name": "De observatieruimte — De redactie",
+      "level": "B2",
+      "theme": "De redactie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het bericht",
+          "en": "message"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        },
+        {
+          "nl": "het onderzoek",
+          "en": "investigation"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "evidence"
+        },
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_0_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Op de redactie controleren journalisten hun bronnen voor publicatie.",
+      "focus": [
+        {
+          "nl": "de bewering",
+          "en": "claim"
+        },
+        {
+          "nl": "de kritiek",
+          "en": "criticism"
+        },
+        {
+          "nl": "de nuance",
+          "en": "nuance"
+        }
+      ],
+      "exits": {
+        "noord": "r8_0_11",
+        "west": "r8_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_0",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 0,
+      "name": "De ontvangsthal — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_0",
+      "npc": "Redacteur Amira",
+      "intro": "In het debatcentrum bespreken bezoekers verschillende standpunten. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_1_4",
+        "oost": "r8_1_1",
+        "vorige wijk": "r8_0_0",
+        "volgende wijk": "r8_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Amira heeft korte zwarte krullen en donkerbruine ogen. Naast haar linkerneusvleugel zit een klein moedervlekje."
+    },
+    {
+      "id": "r8_1_1",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 1,
+      "name": "Het mededelingenbord — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_1_5",
+        "west": "r8_1_0",
+        "oost": "r8_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_2",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 2,
+      "name": "De studietafel — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_1_6",
+        "west": "r8_1_1",
+        "oost": "r8_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_3",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 3,
+      "name": "De stille gang — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_1_7",
+        "west": "r8_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_4",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 4,
+      "name": "De demonstratieplek — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_0",
+        "zuid": "r8_1_8",
+        "oost": "r8_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_5",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 5,
+      "name": "De werkbank — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_1",
+        "zuid": "r8_1_9",
+        "west": "r8_1_4",
+        "oost": "r8_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_6",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 6,
+      "name": "Het vragenloket — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_2",
+        "zuid": "r8_1_10",
+        "west": "r8_1_5",
+        "oost": "r8_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_7",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 7,
+      "name": "De binnenruimte — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_3",
+        "zuid": "r8_1_11",
+        "west": "r8_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_8",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 8,
+      "name": "De leeszaal — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_4",
+        "zuid": "r8_1_12",
+        "oost": "r8_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r8_1_9",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 9,
+      "name": "Het depot — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_5",
+        "zuid": "r8_1_13",
+        "west": "r8_1_8",
+        "oost": "r8_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_10",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 10,
+      "name": "De bespreektafel — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_6",
+        "zuid": "r8_1_14",
+        "west": "r8_1_9",
+        "oost": "r8_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_11",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 11,
+      "name": "De doorgang — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_7",
+        "zuid": "r8_1_15",
+        "west": "r8_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_12",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 12,
+      "name": "De collegezaal — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_8",
+        "oost": "r8_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_13",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 13,
+      "name": "De oefenruimte — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_9",
+        "west": "r8_1_12",
+        "oost": "r8_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_14",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 14,
+      "name": "Het documentatiepunt — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_10",
+        "west": "r8_1_13",
+        "oost": "r8_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_1_15",
+      "area": 8,
+      "district": "d8_1",
+      "pos": 15,
+      "name": "De observatieruimte — Het debatcentrum",
+      "level": "B2",
+      "theme": "Het debatcentrum",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het argument",
+          "en": "argument"
+        },
+        {
+          "nl": "de mening",
+          "en": "opinion"
+        },
+        {
+          "nl": "de overtuiging",
+          "en": "conviction"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "verb": {
+        "base": "overtuigen",
+        "present": "overtuig",
+        "past": "overtuigde",
+        "participle": "overtuigd"
+      },
+      "item": "item_r8_1_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het debatcentrum bespreken bezoekers verschillende standpunten.",
+      "focus": [
+        {
+          "nl": "de tegenstelling",
+          "en": "contrast"
+        },
+        {
+          "nl": "de conclusie",
+          "en": "conclusion"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "exits": {
+        "noord": "r8_1_11",
+        "west": "r8_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_0",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 0,
+      "name": "De ontvangsthal — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_0",
+      "npc": "Redacteur Amira",
+      "intro": "In de rechtbank luisteren aanwezigen naar de uitleg over een zaak. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_2_4",
+        "oost": "r8_2_1",
+        "vorige wijk": "r8_1_0",
+        "volgende wijk": "r8_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Amira heeft korte zwarte krullen en donkerbruine ogen. Naast haar linkerneusvleugel zit een klein moedervlekje."
+    },
+    {
+      "id": "r8_2_1",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 1,
+      "name": "Het mededelingenbord — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_2_5",
+        "west": "r8_2_0",
+        "oost": "r8_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_2",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 2,
+      "name": "De studietafel — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_2_6",
+        "west": "r8_2_1",
+        "oost": "r8_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_3",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 3,
+      "name": "De stille gang — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_2_7",
+        "west": "r8_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_4",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 4,
+      "name": "De demonstratieplek — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_0",
+        "zuid": "r8_2_8",
+        "oost": "r8_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_5",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 5,
+      "name": "De werkbank — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_1",
+        "zuid": "r8_2_9",
+        "west": "r8_2_4",
+        "oost": "r8_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_6",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 6,
+      "name": "Het vragenloket — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_2",
+        "zuid": "r8_2_10",
+        "west": "r8_2_5",
+        "oost": "r8_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_7",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 7,
+      "name": "De binnenruimte — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_3",
+        "zuid": "r8_2_11",
+        "west": "r8_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_8",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 8,
+      "name": "De leeszaal — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_8",
+      "npc": "Lotte Claes",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_4",
+        "zuid": "r8_2_12",
+        "oost": "r8_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r8_2_9",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 9,
+      "name": "Het depot — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_5",
+        "zuid": "r8_2_13",
+        "west": "r8_2_8",
+        "oost": "r8_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_10",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 10,
+      "name": "De bespreektafel — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_6",
+        "zuid": "r8_2_14",
+        "west": "r8_2_9",
+        "oost": "r8_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_11",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 11,
+      "name": "De doorgang — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_7",
+        "zuid": "r8_2_15",
+        "west": "r8_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_12",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 12,
+      "name": "De collegezaal — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_8",
+        "oost": "r8_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_13",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 13,
+      "name": "De oefenruimte — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_9",
+        "west": "r8_2_12",
+        "oost": "r8_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_14",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 14,
+      "name": "Het documentatiepunt — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_10",
+        "west": "r8_2_13",
+        "oost": "r8_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_2_15",
+      "area": 8,
+      "district": "d8_2",
+      "pos": 15,
+      "name": "De observatieruimte — De rechtbank",
+      "level": "B2",
+      "theme": "De rechtbank",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de getuige",
+          "en": "witness"
+        },
+        {
+          "nl": "de verklaring",
+          "en": "statement"
+        },
+        {
+          "nl": "het vonnis",
+          "en": "verdict"
+        },
+        {
+          "nl": "de aanklacht",
+          "en": "charge"
+        },
+        {
+          "nl": "de rechter",
+          "en": "judge"
+        },
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r8_2_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de rechtbank luisteren aanwezigen naar de uitleg over een zaak.",
+      "focus": [
+        {
+          "nl": "de verdediging",
+          "en": "defense"
+        },
+        {
+          "nl": "de wetgeving",
+          "en": "legislation"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "noord": "r8_2_11",
+        "west": "r8_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_0",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_0",
+      "npc": "Redacteur Amira",
+      "intro": "In de radiostudio bereidt een presentator een uitzending voor. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_3_4",
+        "oost": "r8_3_1",
+        "vorige wijk": "r8_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Amira heeft korte zwarte krullen en donkerbruine ogen. Naast haar linkerneusvleugel zit een klein moedervlekje."
+    },
+    {
+      "id": "r8_3_1",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_3_5",
+        "west": "r8_3_0",
+        "oost": "r8_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_2",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 2,
+      "name": "De studietafel — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_3_6",
+        "west": "r8_3_1",
+        "oost": "r8_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_3",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 3,
+      "name": "De stille gang — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        }
+      ],
+      "exits": {
+        "zuid": "r8_3_7",
+        "west": "r8_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_4",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_0",
+        "zuid": "r8_3_8",
+        "oost": "r8_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_5",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 5,
+      "name": "De werkbank — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_1",
+        "zuid": "r8_3_9",
+        "west": "r8_3_4",
+        "oost": "r8_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_6",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 6,
+      "name": "Het vragenloket — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_2",
+        "zuid": "r8_3_10",
+        "west": "r8_3_5",
+        "oost": "r8_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_7",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 7,
+      "name": "De binnenruimte — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_3",
+        "zuid": "r8_3_11",
+        "west": "r8_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_8",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 8,
+      "name": "De leeszaal — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_8",
+      "npc": "Milan Willems",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_4",
+        "zuid": "r8_3_12",
+        "oost": "r8_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voor dit artikel hebben we twee bronnen gecontroleerd. Wat vind jij betrouwbaar? Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r8_3_9",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 9,
+      "name": "Het depot — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_5",
+        "zuid": "r8_3_13",
+        "west": "r8_3_8",
+        "oost": "r8_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_10",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 10,
+      "name": "De bespreektafel — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_6",
+        "zuid": "r8_3_14",
+        "west": "r8_3_9",
+        "oost": "r8_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_11",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 11,
+      "name": "De doorgang — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_7",
+        "zuid": "r8_3_15",
+        "west": "r8_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_12",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 12,
+      "name": "De collegezaal — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_8",
+        "oost": "r8_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r8_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_13",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 13,
+      "name": "De oefenruimte — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        },
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_9",
+        "west": "r8_3_12",
+        "oost": "r8_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_14",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_10",
+        "west": "r8_3_13",
+        "oost": "r8_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r8_3_15",
+      "area": 8,
+      "district": "d8_3",
+      "pos": 15,
+      "name": "De observatieruimte — Radio en televisie",
+      "level": "B2",
+      "theme": "Radio en televisie",
+      "grammar": "conditioneel; passief",
+      "words": [
+        {
+          "nl": "de uitzending",
+          "en": "broadcast"
+        },
+        {
+          "nl": "de omroep",
+          "en": "broadcaster"
+        },
+        {
+          "nl": "het interview",
+          "en": "interview"
+        },
+        {
+          "nl": "de reportage",
+          "en": "reportage"
+        },
+        {
+          "nl": "de redactie",
+          "en": "editorial office"
+        },
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de journalist",
+          "en": "journalist"
+        }
+      ],
+      "verb": {
+        "base": "berichten",
+        "present": "bericht",
+        "past": "berichtte",
+        "participle": "bericht"
+      },
+      "item": "item_r8_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de radiostudio bereidt een presentator een uitzending voor.",
+      "focus": [
+        {
+          "nl": "de luisteraar",
+          "en": "listener"
+        },
+        {
+          "nl": "de kijker",
+          "en": "viewer"
+        },
+        {
+          "nl": "de microfoon",
+          "en": "microphone"
+        }
+      ],
+      "exits": {
+        "noord": "r8_3_11",
+        "west": "r8_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r8_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r8_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

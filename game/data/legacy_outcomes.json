@@ -1,0 +1,244 @@
+{
+  "academy_cover:plan": {
+    "bee91e0bdd63c280": "main",
+    "42e84bd3879356d2": "alternative"
+  },
+  "academy_cover:publish": {
+    "26c14d3129d17711": "main",
+    "8aced50dbdbfc35f": "alternative"
+  },
+  "adbar_iron_door:archive": {
+    "7273123ec8b5865f": "main",
+    "839a7f11ea070762": "alternative"
+  },
+  "adbar_iron_door:notice": {
+    "ba06a7689a0765d1": "main",
+    "f00a65c2b79b5d2c": "alternative"
+  },
+  "adbar_kitchen:message": {
+    "d09cf9d7426dadcc": "main",
+    "c32094a748e06756": "alternative"
+  },
+  "adbar_kitchen:plan": {
+    "51ca813a5d7e142f": "main",
+    "a5b6126b068968a7": "alternative"
+  },
+  "approaches:pass_on": {
+    "75be1670811b4145": "main",
+    "efe3bad3756981f6": "alternative"
+  },
+  "awning_market:publish": {
+    "15bd40489d26e3df": "main",
+    "3da122dd4130ce92": "alternative"
+  },
+  "civic_receipt:channel": {
+    "22910d89e88a5c32": "main",
+    "44fb6785caf95f26": "alternative"
+  },
+  "civic_receipt:status": {
+    "971ea7507e901164": "main",
+    "50d2232db5ffbdb0": "alternative"
+  },
+  "dock_permit:disposition": {
+    "77114bfef8e113cb": "main",
+    "e590399c50fb1bb5": "alternative"
+  },
+  "everyday:road_offer": {
+    "387a69ec496d1294": "main",
+    "a3914123f2e30447": "alternative"
+  },
+  "exhibition_loan:caption": {
+    "462ee76d67e034db": "main",
+    "b69342e43e5a2ab9": "alternative"
+  },
+  "exhibition_loan:handover": {
+    "b62a1a02025c096a": "main",
+    "1c193d0e9a098915": "alternative"
+  },
+  "exhibition_loan:packing": {
+    "0e86d9f2948ab7f0": "main",
+    "870fd024b0fae753": "alternative"
+  },
+  "exhibition_loan:permission": {
+    "64f9f98935e1062f": "main",
+    "37b6e3727112e94d": "alternative"
+  },
+  "felbarr_memory:inscription": {
+    "dfea3aec6e371964": "main",
+    "85098e3a886422b4": "alternative"
+  },
+  "harbor_charge:distribution": {
+    "d26212353ac63297": "main",
+    "5f72ac2be38b4e11": "alternative"
+  },
+  "housing:book": {
+    "69020b3cc575d733": "main",
+    "d84e26b845cddf4d": "alternative"
+  },
+  "housing:update": {
+    "1c4b2a5699228470": "main",
+    "add498bfa61413ab": "alternative"
+  },
+  "listening_survey:publish": {
+    "739fd9d20fed7cc9": "main",
+    "230edb38de1328c9": "alternative"
+  },
+  "local_lives:leilon_table": {
+    "fdcf3964fa07a8cc": "main",
+    "b2dd3948cc5c52a8": "alternative"
+  },
+  "local_lives:luskan_meal": {
+    "802ea79f37828f95": "main",
+    "69ee81c47c8d90f1": "alternative"
+  },
+  "local_lives:perform": {
+    "ead95c64fdf2e418": "main",
+    "f670bce238909853": "alternative"
+  },
+  "luskan_apprentice:repair": {
+    "eeaffbd0cd433f75": "main",
+    "13ecd1d5bc6d2600": "alternative"
+  },
+  "marches:adbar_handoff": {
+    "77ba37d641fe14b2": "main",
+    "182c891a5b81c830": "alternative"
+  },
+  "marches:adbar_offer": {
+    "a47c83bc9f18227f": "lamp",
+    "47183b132cbfcc88": "guide"
+  },
+  "marches:decision": {
+    "d8e26b2312a89e4a": "renewed",
+    "c6c37f65632bd949": "limited",
+    "06799b164ce8c22b": "local"
+  },
+  "marches:felbarr_terms": {
+    "8c834e5348ba9a04": "trial",
+    "320be63ea074a6de": "shelter"
+  },
+  "marches:lead": {
+    "1a13b3519911cce0": "private",
+    "d8f7eeeb7edeef23": "public"
+  },
+  "marches:mara_closure": {
+    "f4accff704201298": "listen",
+    "f1efb15370c602d9": "visit",
+    "15891836917c3e5a": "wait"
+  },
+  "marches:refuge": {
+    "504dc39dd0115a74": "main",
+    "c37befc5f192d29c": "alternative"
+  },
+  "marches:sundabar": {
+    "190ddf7f4408f011": "main",
+    "570cf2370d5ff38d": "alternative"
+  },
+  "marches_south:help": {
+    "ae182427359a5e8f": "night",
+    "d013849eeef01a25": "table"
+  },
+  "marches_south:room": {
+    "00e834e0995397d7": "night",
+    "2e0f0492432d7b43": "table"
+  },
+  "market_allocation:plan": {
+    "6170f65cd90bf820": "main",
+    "c20d161027f742c9": "alternative"
+  },
+  "medium:billing:terms": {
+    "9f62eec78f8938b0": "main",
+    "d5218e227e05e121": "alternative"
+  },
+  "medium:detail:question": {
+    "fb552fa4ae5aaca9": "main",
+    "bd392e56fee3d471": "alternative"
+  },
+  "medium:passage:choice": {
+    "b9218a46c806a9cf": "main",
+    "7670749f216f5eea": "alternative"
+  },
+  "neighbourhood_lesson:activity": {
+    "c13dbbe759fcf4b0": "main",
+    "22793c5869e18f94": "alternative"
+  },
+  "neighbourhood_lesson:update": {
+    "6d5b000b27417d1e": "main",
+    "b12bf5cc91443ae3": "alternative"
+  },
+  "ordinary:invitation": {
+    "717a508a29de99e1": "main",
+    "47c4d7cbca94c818": "alternative"
+  },
+  "rauvin_access:notice": {
+    "e1bb90312240c9b7": "main",
+    "158789effa683c83": "alternative"
+  },
+  "rehearsal:update": {
+    "bab791e5e4d458e3": "main",
+    "321c8f51a105bc6c": "alternative"
+  },
+  "rehearsal:venue": {
+    "7a451e07b15b0649": "main",
+    "dbd4a25f8fd1b96c": "alternative"
+  },
+  "reopening_residents:next": {
+    "7ca4b88b81095ac8": "main",
+    "52525b0f1dcdb4ad": "alternative"
+  },
+  "repair_record:dispatch": {
+    "921918c3292dcdcb": "main",
+    "8c0847b4ceaa50cc": "alternative"
+  },
+  "riverwater:publish": {
+    "9a7b94e0b3b6faf8": "main",
+    "ebecad1f2aa65de8": "alternative"
+  },
+  "riverwater:schedule": {
+    "276bca82cb4f0760": "main",
+    "29fe481c68cab7a5": "alternative"
+  },
+  "routebook:audience": {
+    "f03822e06e7a0afc": "main",
+    "7203049292d153f1": "alternative"
+  },
+  "routebook:field": {
+    "f7692d36b7e87b96": "main",
+    "83b6326793c5b193": "alternative"
+  },
+  "routebook:publish": {
+    "01bed201855135e4": "main",
+    "630e1b5d66208663": "alternative"
+  },
+  "sailmakers_trial:reference": {
+    "8d500560bf66ed16": "main",
+    "71407caf6b6c0a58": "alternative"
+  },
+  "sailmakers_trial:shift": {
+    "ce6ad47eef77c1c2": "main",
+    "c68433f5e84d1d88": "alternative"
+  },
+  "sundabar_table:bread": {
+    "af1818c7dec42903": "main",
+    "113958be7ebcea7a": "alternative"
+  },
+  "sundabar_table:site": {
+    "4cc414b16fd5813a": "main",
+    "0becbac821c2a928": "alternative"
+  },
+  "unsealed_letter:circulation": {
+    "d4e914594d8dd300": "main",
+    "e6e05e7fb015119f": "alternative"
+  },
+  "waiting_time_study:publish": {
+    "59cc192d1f660e68": "main",
+    "01063630718fc522": "alternative"
+  },
+  "witness:consent": {
+    "cb0d7f81c5d81a5f": "main",
+    "27c1898cdcf2da19": "alternative"
+  },
+  "witness:resolution": {
+    "cece2976539d62ac": "main",
+    "9bf4f6cd6cc70ae6": "alternative"
+  }
+}

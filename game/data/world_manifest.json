@@ -1,0 +1,62 @@
+{
+  "game_release": "10.0-personal-language1-refs-start-regions-modular-walking-doors-objects-dutch-quit-styled-room-layout-quest-help-newbie-map-world-atlas-road-landmarks-inventory-shops-buy-help-lighting-harptos-calendar-help-appearance-clothing-guild-inventory-roaming-npcs-quest-discovery",
+  "description": "Personal terminal edition with 19 optional A2–B1 sentence exercises and an expanded verb and pronoun reference.",
+  "rooms": 2849,
+  "regions": 52,
+  "subregions": 173,
+  "source": "world_export.json",
+  "pilot_rooms": 673,
+  "legacy_rooms": 2176,
+  "transport_graph": [
+    "fd_am_stop",
+    "fd_av_stop",
+    "fd_bg_r00",
+    "fd_ca_r00",
+    "fd_df_stop",
+    "fd_ev_r00",
+    "fd_fe_stop",
+    "fd_ll_stop",
+    "fd_lo_stop",
+    "fd_ls_stop",
+    "fd_mi_stop",
+    "fd_nw_stop",
+    "fd_sm_r00",
+    "fd_su_stop",
+    "fd_tr_stop",
+    "fd_wd_stop",
+    "fd_yt_stop"
+  ],
+  "physical_settlements": [
+    "Waterdeep",
+    "Neverwinter",
+    "Baldur's Gate",
+    "Silverymoon",
+    "Citadel Adbar",
+    "Mirabar",
+    "Yartar",
+    "Triboar",
+    "Longsaddle",
+    "Everlund",
+    "Daggerford",
+    "Leilon",
+    "Amphail",
+    "Luskan",
+    "Auvandell",
+    "Sundabar",
+    "Citadel Felbarr"
+  ],
+  "mapped_legacy_regions": 33,
+  "status": "development checkpoint, not full educational certification",
+  "coastal_ports": [
+    "fd_wd_ext00",
+    "fd_nw_ext01",
+    "fd_ls_coast_pier"
+  ],
+  "geographic_scope": "west_and_northwest_faerun",
+  "room_exit_reachability": 2817,
+  "riding_stables": [
+    "fd_wd_hire_stable",
+    "fd_ll_hire_stable",
+    "fd_nw_high_stable"
+  ]
+}

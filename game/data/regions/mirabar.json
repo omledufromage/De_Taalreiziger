@@ -1,0 +1,1344 @@
+{
+  "area": {
+    "id": 43,
+    "name": "Mirabar",
+    "level": "A1–B1",
+    "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+    "grammar": "begrijpen, vergelijken en verantwoord uitleggen",
+    "districts": [
+      "fd_mi_centrum",
+      "fd_mi_omgeving"
+    ],
+    "rooms": [
+      "fd_mi_r00",
+      "fd_mi_r01",
+      "fd_mi_r02",
+      "fd_mi_r03",
+      "fd_mi_r04",
+      "fd_mi_r05",
+      "fd_mi_r06",
+      "fd_mi_r07",
+      "fd_mi_r08",
+      "fd_mi_r09",
+      "fd_mi_r10",
+      "fd_mi_r11",
+      "fd_mi_r12",
+      "fd_mi_r13",
+      "fd_mi_r14",
+      "fd_mi_r15",
+      "fd_mi_r16",
+      "fd_mi_r17",
+      "fd_mi_r18",
+      "fd_mi_r19",
+      "fd_mi_r20",
+      "fd_mi_r21",
+      "fd_mi_r22",
+      "fd_mi_r23",
+      "fd_mi_r24",
+      "fd_mi_stop",
+      "marches_mirabar_repair_shed",
+      "mi_quarry_cavern"
+    ],
+    "hub": "fd_mi_r02"
+  },
+  "districts": [
+    {
+      "id": "fd_mi_centrum",
+      "area": 43,
+      "name": "De stadspoorten en werkplaatsen",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_mi_r00",
+        "fd_mi_r01",
+        "fd_mi_r02",
+        "fd_mi_r03",
+        "fd_mi_r04",
+        "fd_mi_r05",
+        "fd_mi_r06",
+        "fd_mi_r07",
+        "fd_mi_r08",
+        "fd_mi_r09",
+        "fd_mi_r10",
+        "fd_mi_r11",
+        "fd_mi_r12",
+        "fd_mi_r13",
+        "fd_mi_r14",
+        "fd_mi_stop",
+        "marches_mirabar_repair_shed"
+      ],
+      "hub": "fd_mi_r02"
+    },
+    {
+      "id": "fd_mi_omgeving",
+      "area": 43,
+      "name": "De rotsrand en het bergpad",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_mi_r15",
+        "fd_mi_r16",
+        "fd_mi_r17",
+        "fd_mi_r18",
+        "fd_mi_r19",
+        "fd_mi_r20",
+        "fd_mi_r21",
+        "fd_mi_r22",
+        "fd_mi_r23",
+        "fd_mi_r24",
+        "mi_quarry_cavern"
+      ],
+      "hub": "fd_mi_r18"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_mi_r00",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 0,
+      "name": "De lage buitenpoort",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r00",
+      "npc": "",
+      "intro": "Bij de poort moeten koetsiers hun lading opgeven voordat ze de stad binnenrijden. Een wachthouder legt uit dat gevaarlijke werktuigen apart worden vervoerd.",
+      "focus": [
+        {
+          "nl": "de ladinglijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r05",
+        "oost": "fd_mi_r01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r01",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 1,
+      "name": "Het plein met de smidse",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r01",
+      "npc": "",
+      "intro": "Het geluid van een hamer weerklinkt tussen stenen gevels. Op een tafel liggen drie soorten metalen onderdelen met duidelijke namen.",
+      "focus": [
+        {
+          "nl": "de onderdelenlijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r06",
+        "west": "fd_mi_r00",
+        "oost": "fd_mi_r02"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r02",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 2,
+      "name": "De noordelijke rotsdoorgang",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r02",
+      "npc": "Bergwachter Jorn",
+      "intro": "Een smal pad voert langs een hoge rotswand. Een waarschuwingsbord geeft aan dat wandelaars niet onder losse stenen mogen blijven staan.",
+      "focus": [
+        {
+          "nl": "het waarschuwingsbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r07",
+        "west": "fd_mi_r01",
+        "oost": "fd_mi_r03",
+        "noord": "fd_mi_stop"
+      },
+      "quests": [],
+      "dialogue": "Lees het bord bij de rots. Welke doorgang is veilig?",
+      "feature": null,
+      "npc_description": "Jorn draagt een dikke jas en een helm die hij bij gevaarlijke passages opzet. Hij wijst iedere bezoeker op de waarschuwing voor losse stenen."
+    },
+    {
+      "id": "fd_mi_r03",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 3,
+      "name": "Het magazijn voor gereedschap",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r03",
+      "npc": "",
+      "intro": "Werklieden halen gereedschap op bij een loket. De magazijnier tekent elke uitlening af en controleert of de spullen na gebruik worden teruggebracht.",
+      "focus": [
+        {
+          "nl": "het uitleenregister",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r08",
+        "west": "fd_mi_r02",
+        "oost": "fd_mi_r04"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r04",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 4,
+      "name": "Het eerste meetplatform",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r04",
+      "npc": "",
+      "intro": "Op een stenen verhoging staat een meetinstrument waarmee de helling van een weg kan worden gecontroleerd. Een schema toont welke uitkomsten extra inspectie vereisen.",
+      "focus": [
+        {
+          "nl": "het meetschema",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r09",
+        "west": "fd_mi_r03"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r05",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 5,
+      "name": "De oven voor brood",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r05",
+      "npc": "",
+      "intro": "In de bakkerij houden bewoners brood warm voor de vroege ploegen. Een briefje vertelt dat grote bestellingen een uur voor het vertrek klaarstaan.",
+      "focus": [
+        {
+          "nl": "het bestelbriefje",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r00",
+        "zuid": "fd_mi_r10",
+        "oost": "fd_mi_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r06",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 6,
+      "name": "De werkplaats van de slotenmaker",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r06",
+      "npc": "",
+      "intro": "Een slotenmaker toont hoe een oude deur beter kan sluiten zonder de scharnieren te beschadigen. Hij legt de versleten onderdelen apart voor hergebruik.",
+      "focus": [
+        {
+          "nl": "het scharnier",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r01",
+        "zuid": "fd_mi_r11",
+        "west": "fd_mi_r05",
+        "oost": "fd_mi_r07"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r07",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 7,
+      "name": "De overdekte metaalmarkt",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r07",
+      "npc": "Metaalhandelaar Froukje",
+      "intro": "Handelaren bieden metalen platen, schroeven en eenvoudig keukengerei aan. Bij elke kraam staat de prijs per stuk duidelijk aangegeven.",
+      "focus": [
+        {
+          "nl": "het prijsbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r02",
+        "zuid": "fd_mi_r12",
+        "west": "fd_mi_r06",
+        "oost": "fd_mi_r08"
+      },
+      "quests": [],
+      "dialogue": "Op het bord vind je de prijs per stuk. Hoeveel heb je nodig?",
+      "feature": null,
+      "npc_description": "Froukje heeft korte rossige haren en draagt een leren schort. Ze weegt kleine bestellingen zorgvuldig af voordat ze de prijs bevestigt."
+    },
+    {
+      "id": "fd_mi_r08",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 8,
+      "name": "De schrijfkamer van de gilde",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r08",
+      "npc": "Gildeschrijver Pavel",
+      "intro": "In deze ruimte worden werkroosters en afspraken opgeschreven. Een medewerkster leest een opdracht nog eens na om misverstanden over de begintijd te voorkomen.",
+      "focus": [
+        {
+          "nl": "het werkrooster",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r03",
+        "zuid": "fd_mi_r13",
+        "west": "fd_mi_r07",
+        "oost": "fd_mi_r09"
+      },
+      "quests": [],
+      "dialogue": "Wie een opdracht aanneemt, moet eerst het werkrooster begrijpen.",
+      "feature": null,
+      "npc_description": "Pavel is een kleine man met een nette jas en veel vlekken van zwarte inkt op zijn vingers. Hij controleert werktijden voordat hij opdrachten uitdeelt."
+    },
+    {
+      "id": "fd_mi_r09",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 9,
+      "name": "De herberg voor reizigers",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r09",
+      "npc": "",
+      "intro": "Reizigers zetten hun tassen bij de deur en vragen naar een rustige kamer. Een mededeling vermeldt dat natte laarzen niet mee naar boven mogen.",
+      "focus": [
+        {
+          "nl": "de huisregel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r04",
+        "zuid": "fd_mi_r14",
+        "west": "fd_mi_r08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r10",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 10,
+      "name": "Het smalle trapstraatje",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r10",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een steile trap naar een hoger plein. Een leuning biedt houvast en een bord verzoekt bezoekers de doorgang vrij te houden.",
+      "focus": [
+        {
+          "nl": "de trapleuning",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r05",
+        "zuid": "fd_mi_r15",
+        "oost": "fd_mi_r11"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r11",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 11,
+      "name": "Het kantoor van de voorraadbeheerder",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r11",
+      "npc": "",
+      "intro": "Achter de balie telt een medewerker materialen die nodig zijn voor reparaties. Op zijn lijst staat welke bestellingen nog niet zijn aangekomen.",
+      "focus": [
+        {
+          "nl": "de bestellijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r06",
+        "zuid": "fd_mi_r16",
+        "west": "fd_mi_r10",
+        "oost": "fd_mi_r12"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r12",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 12,
+      "name": "Het veiligheidsbureau",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r12",
+      "npc": "Inspectrice Elsa",
+      "intro": "Een inspecteur verzamelt meldingen over een mogelijk gevaarlijke steunbalk. Hij vraagt naar de plaats, het tijdstip en de mensen die de schade zelf hebben gezien.",
+      "focus": [
+        {
+          "nl": "het meldingsformulier",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r07",
+        "zuid": "fd_mi_r17",
+        "west": "fd_mi_r11",
+        "oost": "fd_mi_r13",
+        "naar de kamer met inspectieverslagen": "fd_mi_r16",
+        "naar de waarnemingspost": "fd_mi_r18"
+      },
+      "quests": [],
+      "dialogue": "Er zijn tegenstrijdige berichten over een steunbalk. Kun jij de veiligheid beoordelen?",
+      "feature": null,
+      "npc_description": "Elsa heeft een donkere mantel en houdt de toegang tot de werkplaatsen nauwlettend in het oog. Ze stelt feitelijke vragen voordat ze een besluit neemt."
+    },
+    {
+      "id": "fd_mi_r13",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 13,
+      "name": "Het openbare leeslokaal",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r13",
+      "npc": "",
+      "intro": "Bij een raam staan boeken over natuur, techniek en geschiedenis. Een bord vraagt bezoekers bronnen te vermelden wanneer ze informatie uit een verslag overnemen.",
+      "focus": [
+        {
+          "nl": "het bronnenbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r08",
+        "zuid": "fd_mi_r18",
+        "west": "fd_mi_r12",
+        "oost": "fd_mi_r14"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r14",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 14,
+      "name": "De werkbank voor stenen",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r14",
+      "npc": "Leerling Neleke",
+      "intro": "Op de bank drukt Neleke met twee handen tegen een blok steen. Een smalle groef loopt schuin over het vlak. Naast haar hangt een leeg werkschort. Aan de oostkant hoor je iemand onder het open afdak aan een wiel draaien.",
+      "focus": [
+        {
+          "nl": "het steenblok",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r09",
+        "zuid": "fd_mi_r19",
+        "west": "fd_mi_r13",
+        "oost": "marches_mirabar_repair_shed"
+      },
+      "quests": [],
+      "dialogue": "Heb je Tarek gezien? Als je Marits spoor volgt, vraag me dan naar hem.",
+      "feature": null,
+      "npc_description": "Neleke is een dwerg die bij de werkbank leert steen bewerken. Aan de muur raakt ze even een leeg haakje aan.",
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "fd_mi_r15",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 15,
+      "name": "Het steile werkpad",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r15",
+      "npc": "",
+      "intro": "Het pad klimt langs een rotswand. Een witte pijl laat zien welke route bedoeld is voor voetgangers en welke voor zwaar vervoer.",
+      "focus": [
+        {
+          "nl": "de routepijl",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r10",
+        "zuid": "fd_mi_r20",
+        "oost": "fd_mi_r16"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_mi_r16",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 16,
+      "name": "De kamer met inspectieverslagen",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r16",
+      "npc": "Controleur Mees",
+      "intro": "In een kast liggen twee verslagen over dezelfde steunbalk. Het oudere verslag noemt een barst; het latere schrijft dat de doorgang is afgesloten.",
+      "focus": [
+        {
+          "nl": "het inspectieverslag",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r11",
+        "zuid": "fd_mi_r21",
+        "west": "fd_mi_r15",
+        "oost": "fd_mi_r17",
+        "terug naar het veiligheidsbureau": "fd_mi_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag naar het verslag. De oudste aantekening is niet de laatste beslissing.",
+      "feature": null,
+      "npc_description": "Mees draagt een stevige riem met meetgereedschap en wijst op het verschil tussen een oude melding en een recente controle."
+    },
+    {
+      "id": "fd_mi_r17",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 17,
+      "name": "De wachtruimte onder de berg",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r17",
+      "npc": "",
+      "intro": "Mensen wachten hier totdat een opzichter het werkterrein vrijgeeft. Op een klok staat het uur van de laatste veiligheidscontrole.",
+      "focus": [
+        {
+          "nl": "de controleklok",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r12",
+        "zuid": "fd_mi_r22",
+        "west": "fd_mi_r16",
+        "oost": "fd_mi_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r18",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 18,
+      "name": "De waarnemingspost",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r18",
+      "npc": "Toezichter Dina",
+      "intro": "Vanaf een afgeschermd platform kun je de ingang van een werkgang zien. Een getuige heeft genoteerd wanneer het waarschuwingslint werd aangebracht.",
+      "focus": [
+        {
+          "nl": "het getuigenrapport",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r13",
+        "zuid": "fd_mi_r23",
+        "west": "fd_mi_r17",
+        "oost": "fd_mi_r19",
+        "terug naar het veiligheidsbureau": "fd_mi_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag naar de afzetting. Ik heb gezien wanneer de doorgang werd gesloten.",
+      "feature": null,
+      "npc_description": "Dina heeft een lichtgrijze jas met stof op de mouwen. Ze noteert wanneer iemand het waarschuwingslint ophing en wat daarna is veranderd."
+    },
+    {
+      "id": "fd_mi_r19",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 19,
+      "name": "De bank naast de rots",
+      "level": "A1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r19",
+      "npc": "",
+      "intro": "Op een stevige bank zitten arbeiders tijdens hun pauze. Een kruik water staat in de schaduw, zodat iedereen na het werk kan drinken.",
+      "focus": [
+        {
+          "nl": "de waterkruik",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r14",
+        "zuid": "fd_mi_r24",
+        "west": "fd_mi_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r20",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 20,
+      "name": "De overdekte tunnelmond",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r20",
+      "npc": "",
+      "intro": "Voor de ingang van een tunnel hangt een bord dat de toegang tot niet-gecontroleerde gangen verbiedt. De metalen deur is stevig vergrendeld.",
+      "focus": [
+        {
+          "nl": "de tunnelpoort",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r15",
+        "oost": "fd_mi_r21"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_mi_r21",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 21,
+      "name": "Het stenige uitzichtpunt",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r21",
+      "npc": "",
+      "intro": "Vanuit de bocht zie je een lange rij berghellingen. Een tekening laat zien hoe neerslag en losse grond samen een risico op vallend gesteente kunnen vormen.",
+      "focus": [
+        {
+          "nl": "de gevarentekening",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r16",
+        "west": "fd_mi_r20",
+        "oost": "fd_mi_r22"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_mi_r22",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 22,
+      "name": "De stille groeve",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r22",
+      "npc": "",
+      "intro": "In deze verlaten groeve worden geen stenen meer gewonnen. Een bord legt uit waarom bezoekers alleen over het aangegeven pad mogen lopen. Ten zuiden van het bord ligt een kleine grot. Voorbij de ingang valt geen daglicht.",
+      "focus": [
+        {
+          "nl": "het groevebord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r17",
+        "west": "fd_mi_r21",
+        "oost": "fd_mi_r23",
+        "zuid": "mi_quarry_cavern"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_mi_r23",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 23,
+      "name": "De plaats van de reddingsploeg",
+      "level": "B1",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r23",
+      "npc": "",
+      "intro": "Naast een houten schuilplaats ligt een draagbaar die alleen voor noodgevallen bestemd is. De ploeg oefent hoe ze iemand veilig van de berg kunnen halen.",
+      "focus": [
+        {
+          "nl": "de draagbaar",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r18",
+        "west": "fd_mi_r22",
+        "oost": "fd_mi_r24"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_mi_r24",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 24,
+      "name": "De bergbeek bij het pad",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_mi_r24",
+      "npc": "",
+      "intro": "Het water stroomt snel tussen kleine stenen. Een lage brug maakt het mogelijk over te steken zonder het ijskoude water in te gaan.",
+      "focus": [
+        {
+          "nl": "de lage brug",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r19",
+        "west": "fd_mi_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_mi_stop",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 25,
+      "name": "De karavaanhalte onder de rotswand",
+      "level": "A2",
+      "theme": "Techniek, veiligheid, mijnbouw en werkafspraken",
+      "grammar": "reistijden, voorwaarden en routes lezen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "reizen",
+        "present": "reis",
+        "past": "reisde",
+        "participle": "gereisd"
+      },
+      "item": "item_fd_mi_stop",
+      "npc": "Voerman Hadi",
+      "intro": "Aan de voet van Mirabar wachten wagens voor de rit naar Longsaddle. Op wielen en koffers ligt hetzelfde fijne steenstof. Zodra de weg vrij is, rijdt een lege kar de stad in. Het vertrekbord vermeldt de geschatte reistijd voor de volgende rit.",
+      "focus": [
+        {
+          "nl": "het vertrekbord",
+          "en": "departure board"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_mi_r02",
+        "lange weg naar longsaddle": "walk_ore_mi"
+      },
+      "quests": [],
+      "dialogue": "De karavaan naar Longsaddle vertrekt alleen volgens de dienstregeling.",
+      "feature": null,
+      "npc_description": "Hadi heeft een zware mantel en een muts die hij diep over zijn oren trekt. Hij kijkt steeds naar de wolken voordat hij de wagen gereedmaakt.",
+      "walk_minutes": {
+        "lange weg naar longsaddle": 60
+      }
+    },
+    {
+      "id": "marches_mirabar_repair_shed",
+      "area": 43,
+      "district": "fd_mi_centrum",
+      "pos": 2382,
+      "name": "Het open herstelafdak",
+      "level": "A2",
+      "theme": "Werk, meningsverschillen en afspraken",
+      "grammar": "een voorkeur verwoorden",
+      "words": [
+        {
+          "nl": "het wiel",
+          "en": "wheel"
+        },
+        {
+          "nl": "de duwkar",
+          "en": "handcart"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_marches_mirabar_repair_shed",
+      "npc": "Wielmaker Tarek",
+      "intro": "Vanaf de werkbank hoor je hamers op steen. Onder het afdak ligt een wiel op zijn kant. Voor een duwkar is er genoeg plaats om naar buiten te rollen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_mi_r14"
+      },
+      "quests": [],
+      "dialogue": "Ik ben met de wielen van mijn duwkar bezig. Wil je iets weten over het werk, vraag het gerust.",
+      "feature": null,
+      "npc_description": "Tarek is een ork uit Mirabar. Hij legt een spaak in zijn hand en kijkt of het hout recht is.",
+      "npc_ancestry": "ork"
+    },
+    {
+      "id": "mi_quarry_cavern",
+      "area": 43,
+      "district": "fd_mi_omgeving",
+      "pos": 25,
+      "name": "De grot bij de groeve",
+      "level": "A2",
+      "theme": "Licht en donker",
+      "grammar": "gebruiksaanwijzingen",
+      "words": [
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de lichtbron",
+          "en": "light source"
+        },
+        {
+          "nl": "aansteken",
+          "en": "to light"
+        }
+      ],
+      "verb": {
+        "base": "aansteken",
+        "present": "steek aan",
+        "past": "stak aan",
+        "participle": "aangestoken"
+      },
+      "item": "lichtstaf",
+      "npc": "",
+      "intro": "De grot buigt meteen af naar links. Onder een lage richel ligt droog zand. Tegen de wand staat een smalle houten kist met een open deksel.",
+      "focus": [
+        {
+          "nl": "de grot",
+          "en": "cave"
+        }
+      ],
+      "exits": {
+        "noord": "fd_mi_r22"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "lighting": "dark"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "module": "journey_progress",
+  "texts": {
+    "summary_return": "Loopbaan als {profession} · {stage}. Typ loopbaan.",
+    "handle_print": "Je bent erkend {profession}. Typ loopbaan aanbeveling of verzameling.",
+    "tracks_koerier": "Voor de medewerker van de meettafel: deze koerier controleert aan wie een zending is gericht en wie bij aankomst iets moet overnemen. Vraag om een plaatselijke controle voor je een routebericht verspreidt.",
+    "tracks_handelaar": "Voor het tentoonstellingsloket: deze handelaar houdt afspraken en aantallen uit elkaar. Schrijf bij het werkblad apart op wie het bezit, wie het mag gebruiken en wie het terugbrengt.",
+    "tracks_geleerde": "Voor het archief in Felbarr: deze geleerde kan een openbare bewering aan een bron toetsen. Verifieer bij de inscriptie ook wie door de gekozen woorden buiten beeld zou blijven.",
+    "summary_return_2": "Loopbaan · kies je eerste beroep bij een werkpost. Typ loopbaan route.",
+    "handle_print_2": "Typ loopbaan route voor de volgende stap. Vraag na de twee praktijkopdrachten je aanbeveling.",
+    "handle_print_3": "Typ loopbaan vakwerk voor opdrachten, maakwerk en commissies bij hogere rangen.",
+    "handle_print_4": "Typ loopbaan, loopbaan route, loopbaan aanbeveling of loopbaan vakwerk.",
+    "handle_print_6": "De werkpost geeft de aanbeveling na je opleiding en beide praktijkopdrachten. Typ loopbaan.",
+    "handle_print_10": "Je bent bij een werkpost. Typ beroep of werk.",
+    "handle_print_11": "✓",
+    "handle_print_12": "○",
+    "handle_print_15": "✓",
+    "handle_print_16": "○",
+    "handle_print_19": "○",
+    "handle_print_20": "✓",
+    "handle_print_7_message": "  {value} De opleiding afronden · beroep en werk",
+    "handle_print_14_message": "  {value} {TITLE}",
+    "handle_print_18_message": "  {value} {value_2} · {value_3}",
+    "handle_print_9_message": "Werkpost — aanbeveling voor {profession}"
+  },
+  "answers": {},
+  "feedback": {}
+}

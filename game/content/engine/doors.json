@@ -1,0 +1,19 @@
+{
+  "module": "doors",
+  "texts": {
+    "move_hint_return": "De {name} is op slot. {key_hint}",
+    "move_hint_return_2": "De {name} is dicht. Typ {value}.",
+    "move_hint_return_3": "De {name} is op slot. Typ {value}.",
+    "handle_print": "{message} Typ kaart voor de doorgangen.",
+    "handle_print_2": "De {name} staat al open.",
+    "handle_print_3": "Je doet de {name} van het slot. De deur is nog dicht. Typ {value}.",
+    "handle_print_4": "Je opent de {name}.",
+    "status_return": "op slot",
+    "handle_message": "Hier is geen deur met die naam.",
+    "handle_message_2": "Hier zijn meerdere deuren. Noem de deur.",
+    "handle_print_7": ", ",
+    "handle_print_6_message": "Deuren: {value}."
+  },
+  "answers": {},
+  "feedback": {}
+}

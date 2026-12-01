@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 9,
+    "name": "De Toekomstwerkplaats",
+    "level": "B2",
+    "theme": "Plannen, hypotheses en abstract taalgebruik",
+    "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+    "districts": [
+      "d9_0",
+      "d9_1",
+      "d9_2",
+      "d9_3"
+    ],
+    "rooms": [
+      "r9_0_0",
+      "r9_0_1",
+      "r9_0_2",
+      "r9_0_3",
+      "r9_0_4",
+      "r9_0_5",
+      "r9_0_6",
+      "r9_0_7",
+      "r9_0_8",
+      "r9_0_9",
+      "r9_0_10",
+      "r9_0_11",
+      "r9_0_12",
+      "r9_0_13",
+      "r9_0_14",
+      "r9_0_15",
+      "r9_1_0",
+      "r9_1_1",
+      "r9_1_2",
+      "r9_1_3",
+      "r9_1_4",
+      "r9_1_5",
+      "r9_1_6",
+      "r9_1_7",
+      "r9_1_8",
+      "r9_1_9",
+      "r9_1_10",
+      "r9_1_11",
+      "r9_1_12",
+      "r9_1_13",
+      "r9_1_14",
+      "r9_1_15",
+      "r9_2_0",
+      "r9_2_1",
+      "r9_2_2",
+      "r9_2_3",
+      "r9_2_4",
+      "r9_2_5",
+      "r9_2_6",
+      "r9_2_7",
+      "r9_2_8",
+      "r9_2_9",
+      "r9_2_10",
+      "r9_2_11",
+      "r9_2_12",
+      "r9_2_13",
+      "r9_2_14",
+      "r9_2_15",
+      "r9_3_0",
+      "r9_3_1",
+      "r9_3_2",
+      "r9_3_3",
+      "r9_3_4",
+      "r9_3_5",
+      "r9_3_6",
+      "r9_3_7",
+      "r9_3_8",
+      "r9_3_9",
+      "r9_3_10",
+      "r9_3_11",
+      "r9_3_12",
+      "r9_3_13",
+      "r9_3_14",
+      "r9_3_15"
+    ],
+    "hub": "r9_0_0"
+  },
+  "districts": [
+    {
+      "id": "d9_0",
+      "area": 9,
+      "name": "Het laboratorium",
+      "level": "B2",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "rooms": [
+        "r9_0_0",
+        "r9_0_1",
+        "r9_0_2",
+        "r9_0_3",
+        "r9_0_4",
+        "r9_0_5",
+        "r9_0_6",
+        "r9_0_7",
+        "r9_0_8",
+        "r9_0_9",
+        "r9_0_10",
+        "r9_0_11",
+        "r9_0_12",
+        "r9_0_13",
+        "r9_0_14",
+        "r9_0_15"
+      ],
+      "hub": "r9_0_0"
+    },
+    {
+      "id": "d9_1",
+      "area": 9,
+      "name": "De ontwerpstudio",
+      "level": "B2",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "rooms": [
+        "r9_1_0",
+        "r9_1_1",
+        "r9_1_2",
+        "r9_1_3",
+        "r9_1_4",
+        "r9_1_5",
+        "r9_1_6",
+        "r9_1_7",
+        "r9_1_8",
+        "r9_1_9",
+        "r9_1_10",
+        "r9_1_11",
+        "r9_1_12",
+        "r9_1_13",
+        "r9_1_14",
+        "r9_1_15"
+      ],
+      "hub": "r9_1_0"
+    },
+    {
+      "id": "d9_2",
+      "area": 9,
+      "name": "De uitkijktoren",
+      "level": "B2",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "rooms": [
+        "r9_2_0",
+        "r9_2_1",
+        "r9_2_2",
+        "r9_2_3",
+        "r9_2_4",
+        "r9_2_5",
+        "r9_2_6",
+        "r9_2_7",
+        "r9_2_8",
+        "r9_2_9",
+        "r9_2_10",
+        "r9_2_11",
+        "r9_2_12",
+        "r9_2_13",
+        "r9_2_14",
+        "r9_2_15"
+      ],
+      "hub": "r9_2_0"
+    },
+    {
+      "id": "d9_3",
+      "area": 9,
+      "name": "Beslissingen en plannen",
+      "level": "B2",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "rooms": [
+        "r9_3_0",
+        "r9_3_1",
+        "r9_3_2",
+        "r9_3_3",
+        "r9_3_4",
+        "r9_3_5",
+        "r9_3_6",
+        "r9_3_7",
+        "r9_3_8",
+        "r9_3_9",
+        "r9_3_10",
+        "r9_3_11",
+        "r9_3_12",
+        "r9_3_13",
+        "r9_3_14",
+        "r9_3_15"
+      ],
+      "hub": "r9_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r9_0_0",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 0,
+      "name": "De ontvangsthal — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_0",
+      "npc": "Onderzoeker Bram",
+      "intro": "In het laboratorium staan meettoestellen op stevige werkbanken. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_0_4",
+        "oost": "r9_0_1",
+        "volgende wijk": "r9_1_0",
+        "vorige regio": "r8_0_0",
+        "volgende regio": "r10_0_0",
+        "terug naar de instelling": "fd_wd_study"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Bram heeft kort donker haar en een rossige baard. Zijn wenkbrauwen zijn dikker dan zijn snor."
+    },
+    {
+      "id": "r9_0_1",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 1,
+      "name": "Het mededelingenbord — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_0_5",
+        "west": "r9_0_0",
+        "oost": "r9_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_2",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 2,
+      "name": "De studietafel — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_0_6",
+        "west": "r9_0_1",
+        "oost": "r9_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_3",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 3,
+      "name": "De stille gang — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_0_7",
+        "west": "r9_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_4",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 4,
+      "name": "De demonstratieplek — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_0",
+        "zuid": "r9_0_8",
+        "oost": "r9_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_5",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 5,
+      "name": "De werkbank — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_1",
+        "zuid": "r9_0_9",
+        "west": "r9_0_4",
+        "oost": "r9_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_6",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 6,
+      "name": "Het vragenloket — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_2",
+        "zuid": "r9_0_10",
+        "west": "r9_0_5",
+        "oost": "r9_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_7",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 7,
+      "name": "De binnenruimte — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_3",
+        "zuid": "r9_0_11",
+        "west": "r9_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_8",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 8,
+      "name": "De leeszaal — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_8",
+      "npc": "Lotte Claes",
+      "intro": "In de leeszaal maken studenten aantekeningen. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_4",
+        "zuid": "r9_0_12",
+        "oost": "r9_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r9_0_9",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 9,
+      "name": "Het depot — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_5",
+        "zuid": "r9_0_13",
+        "west": "r9_0_8",
+        "oost": "r9_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_10",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 10,
+      "name": "De bespreektafel — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_6",
+        "zuid": "r9_0_14",
+        "west": "r9_0_9",
+        "oost": "r9_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_11",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 11,
+      "name": "De doorgang — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_7",
+        "zuid": "r9_0_15",
+        "west": "r9_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_12",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 12,
+      "name": "De collegezaal — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_8",
+        "oost": "r9_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_13",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 13,
+      "name": "De oefenruimte — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_9",
+        "west": "r9_0_12",
+        "oost": "r9_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_14",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 14,
+      "name": "Het documentatiepunt — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_10",
+        "west": "r9_0_13",
+        "oost": "r9_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_0_15",
+      "area": 9,
+      "district": "d9_0",
+      "pos": 15,
+      "name": "De observatieruimte — Het laboratorium",
+      "level": "B2",
+      "theme": "Het laboratorium",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de hypothese",
+          "en": "hypothesis"
+        },
+        {
+          "nl": "de meting",
+          "en": "measurement"
+        },
+        {
+          "nl": "de uitkomst",
+          "en": "outcome"
+        },
+        {
+          "nl": "de proef",
+          "en": "experiment"
+        },
+        {
+          "nl": "de afwijking",
+          "en": "deviation"
+        },
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_r9_0_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In het laboratorium staan meettoestellen op stevige werkbanken.",
+      "focus": [
+        {
+          "nl": "de waarneming",
+          "en": "observation"
+        },
+        {
+          "nl": "de schatting",
+          "en": "estimate"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "exits": {
+        "noord": "r9_0_11",
+        "west": "r9_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_0",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 0,
+      "name": "De ontvangsthal — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_0",
+      "npc": "Onderzoeker Bram",
+      "intro": "In de ontwerpstudio liggen schetsen naast een schaalmodel. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_1_4",
+        "oost": "r9_1_1",
+        "vorige wijk": "r9_0_0",
+        "volgende wijk": "r9_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Bram heeft kort donker haar en een rossige baard. Zijn wenkbrauwen zijn dikker dan zijn snor."
+    },
+    {
+      "id": "r9_1_1",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 1,
+      "name": "Het mededelingenbord — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_1_5",
+        "west": "r9_1_0",
+        "oost": "r9_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_2",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 2,
+      "name": "De studietafel — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        },
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_1_6",
+        "west": "r9_1_1",
+        "oost": "r9_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_3",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 3,
+      "name": "De stille gang — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_1_7",
+        "west": "r9_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_4",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 4,
+      "name": "De demonstratieplek — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_0",
+        "zuid": "r9_1_8",
+        "oost": "r9_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_5",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 5,
+      "name": "De werkbank — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        },
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_1",
+        "zuid": "r9_1_9",
+        "west": "r9_1_4",
+        "oost": "r9_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_6",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 6,
+      "name": "Het vragenloket — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_2",
+        "zuid": "r9_1_10",
+        "west": "r9_1_5",
+        "oost": "r9_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_7",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 7,
+      "name": "De binnenruimte — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_3",
+        "zuid": "r9_1_11",
+        "west": "r9_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_8",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 8,
+      "name": "De leeszaal — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_8",
+      "npc": "Milan Willems",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_4",
+        "zuid": "r9_1_12",
+        "oost": "r9_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r9_1_9",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 9,
+      "name": "Het depot — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_5",
+        "zuid": "r9_1_13",
+        "west": "r9_1_8",
+        "oost": "r9_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_10",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 10,
+      "name": "De bespreektafel — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        },
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_6",
+        "zuid": "r9_1_14",
+        "west": "r9_1_9",
+        "oost": "r9_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_11",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 11,
+      "name": "De doorgang — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_7",
+        "zuid": "r9_1_15",
+        "west": "r9_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_12",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 12,
+      "name": "De collegezaal — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_8",
+        "oost": "r9_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_13",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 13,
+      "name": "De oefenruimte — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        },
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_9",
+        "west": "r9_1_12",
+        "oost": "r9_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_14",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 14,
+      "name": "Het documentatiepunt — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_10",
+        "west": "r9_1_13",
+        "oost": "r9_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_1_15",
+      "area": 9,
+      "district": "d9_1",
+      "pos": 15,
+      "name": "De observatieruimte — De ontwerpstudio",
+      "level": "B2",
+      "theme": "De ontwerpstudio",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "het ontwerp",
+          "en": "design"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "improvement"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de beslissing",
+          "en": "decision"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "verb": {
+        "base": "ontwikkelen",
+        "present": "ontwikkel",
+        "past": "ontwikkelde",
+        "participle": "ontwikkeld"
+      },
+      "item": "item_r9_1_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de ontwerpstudio liggen schetsen naast een schaalmodel.",
+      "focus": [
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de uitdaging",
+          "en": "challenge"
+        },
+        {
+          "nl": "de beperking",
+          "en": "limitation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_1_11",
+        "west": "r9_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_0",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 0,
+      "name": "De ontvangsthal — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_0",
+      "npc": "Onderzoeker Bram",
+      "intro": "Vanaf de uitkijktoren zie je de stad en de heuvels in de verte. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_2_4",
+        "oost": "r9_2_1",
+        "vorige wijk": "r9_1_0",
+        "volgende wijk": "r9_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Bram heeft kort donker haar en een rossige baard. Zijn wenkbrauwen zijn dikker dan zijn snor."
+    },
+    {
+      "id": "r9_2_1",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 1,
+      "name": "Het mededelingenbord — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_2_5",
+        "west": "r9_2_0",
+        "oost": "r9_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_2",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 2,
+      "name": "De studietafel — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        },
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_2_6",
+        "west": "r9_2_1",
+        "oost": "r9_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_3",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 3,
+      "name": "De stille gang — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_2_7",
+        "west": "r9_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_4",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 4,
+      "name": "De demonstratieplek — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_0",
+        "zuid": "r9_2_8",
+        "oost": "r9_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_5",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 5,
+      "name": "De werkbank — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        },
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_1",
+        "zuid": "r9_2_9",
+        "west": "r9_2_4",
+        "oost": "r9_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_6",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 6,
+      "name": "Het vragenloket — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_2",
+        "zuid": "r9_2_10",
+        "west": "r9_2_5",
+        "oost": "r9_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_7",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 7,
+      "name": "De binnenruimte — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_3",
+        "zuid": "r9_2_11",
+        "west": "r9_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_8",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 8,
+      "name": "De leeszaal — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_8",
+      "npc": "Yassin Maes",
+      "intro": "In de leeszaal maken studenten aantekeningen. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_4",
+        "zuid": "r9_2_12",
+        "oost": "r9_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r9_2_9",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 9,
+      "name": "Het depot — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_5",
+        "zuid": "r9_2_13",
+        "west": "r9_2_8",
+        "oost": "r9_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_10",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 10,
+      "name": "De bespreektafel — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        },
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_6",
+        "zuid": "r9_2_14",
+        "west": "r9_2_9",
+        "oost": "r9_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_11",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 11,
+      "name": "De doorgang — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_7",
+        "zuid": "r9_2_15",
+        "west": "r9_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_12",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 12,
+      "name": "De collegezaal — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_8",
+        "oost": "r9_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_13",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 13,
+      "name": "De oefenruimte — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        },
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_9",
+        "west": "r9_2_12",
+        "oost": "r9_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_14",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 14,
+      "name": "Het documentatiepunt — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_10",
+        "west": "r9_2_13",
+        "oost": "r9_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_2_15",
+      "area": 9,
+      "district": "d9_2",
+      "pos": 15,
+      "name": "De observatieruimte — De uitkijktoren",
+      "level": "B2",
+      "theme": "De uitkijktoren",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de toekomst",
+          "en": "future"
+        },
+        {
+          "nl": "het verleden",
+          "en": "past"
+        },
+        {
+          "nl": "de herinnering",
+          "en": "memory"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verandering",
+          "en": "change"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_2_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. Vanaf de uitkijktoren zie je de stad en de heuvels in de verte.",
+      "focus": [
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de oorzaak",
+          "en": "cause"
+        },
+        {
+          "nl": "het inzicht",
+          "en": "insight"
+        }
+      ],
+      "exits": {
+        "noord": "r9_2_11",
+        "west": "r9_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_0",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 0,
+      "name": "De ontvangsthal — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_0",
+      "npc": "Onderzoeker Bram",
+      "intro": "In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst. In de hal hangt een overzicht van de lopende projecten.",
+      "focus": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_3_4",
+        "oost": "r9_3_1",
+        "vorige wijk": "r9_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Bram heeft kort donker haar en een rossige baard. Zijn wenkbrauwen zijn dikker dan zijn snor."
+    },
+    {
+      "id": "r9_3_1",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 1,
+      "name": "Het mededelingenbord — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_1",
+      "npc": "",
+      "intro": "Aan het bord hangen aankondigingen en notities. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_3_5",
+        "west": "r9_3_0",
+        "oost": "r9_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mededelingenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_2",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 2,
+      "name": "De studietafel — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_2",
+      "npc": "",
+      "intro": "Op tafel liggen enkele open naslagwerken. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_3_6",
+        "west": "r9_3_1",
+        "oost": "r9_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de studietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_3",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 3,
+      "name": "De stille gang — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je nauwelijks meer dan voetstappen. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "exits": {
+        "zuid": "r9_3_7",
+        "west": "r9_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_4",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 4,
+      "name": "De demonstratieplek — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_4",
+      "npc": "",
+      "intro": "Een eenvoudige opstelling toont het onderwerp van de afdeling. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_0",
+        "zuid": "r9_3_8",
+        "oost": "r9_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_5",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 5,
+      "name": "De werkbank — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_5",
+      "npc": "",
+      "intro": "Instrumenten en meetmateriaal liggen geordend op de werkbank. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_1",
+        "zuid": "r9_3_9",
+        "west": "r9_3_4",
+        "oost": "r9_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werkbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_6",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 6,
+      "name": "Het vragenloket — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_6",
+      "npc": "",
+      "intro": "Hier kunnen bezoekers toelichting vragen bij de tentoonstelling. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_2",
+        "zuid": "r9_3_10",
+        "west": "r9_3_5",
+        "oost": "r9_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het vragenloket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_7",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 7,
+      "name": "De binnenruimte — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_7",
+      "npc": "",
+      "intro": "Het licht valt door hoge ramen naar binnen. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_3",
+        "zuid": "r9_3_11",
+        "west": "r9_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_8",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 8,
+      "name": "De leeszaal — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_8",
+      "npc": "Thomas Jacobs",
+      "intro": "In de leeszaal maken studenten aantekeningen. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_4",
+        "zuid": "r9_3_12",
+        "oost": "r9_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "We onderzoeken verschillende oplossingen. Welke gevolgen verwacht je van deze keuze? Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r9_3_9",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 9,
+      "name": "Het depot — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_9",
+      "npc": "",
+      "intro": "In het depot worden materialen zorgvuldig bewaard. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_5",
+        "zuid": "r9_3_13",
+        "west": "r9_3_8",
+        "oost": "r9_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het depot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_10",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 10,
+      "name": "De bespreektafel — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_10",
+      "npc": "",
+      "intro": "Op de tafel liggen verschillende versies van een voorstel. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_6",
+        "zuid": "r9_3_14",
+        "west": "r9_3_9",
+        "oost": "r9_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bespreektafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_11",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 11,
+      "name": "De doorgang — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_11",
+      "npc": "",
+      "intro": "Een bord verwijst naar de volgende studieruimte. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_7",
+        "zuid": "r9_3_15",
+        "west": "r9_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_12",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 12,
+      "name": "De collegezaal — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_12",
+      "npc": "",
+      "intro": "Op het bord staat nog een schema van de vorige les. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_8",
+        "oost": "r9_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r9_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_13",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 13,
+      "name": "De oefenruimte — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_13",
+      "npc": "",
+      "intro": "Een deelnemer controleert een uitwerking stap voor stap. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_9",
+        "west": "r9_3_12",
+        "oost": "r9_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_14",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 14,
+      "name": "Het documentatiepunt — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_14",
+      "npc": "",
+      "intro": "Hier worden bronnen en begrippen naast elkaar gelegd. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_10",
+        "west": "r9_3_13",
+        "oost": "r9_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het documentatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r9_3_15",
+      "area": 9,
+      "district": "d9_3",
+      "pos": 15,
+      "name": "De observatieruimte — Beslissingen en plannen",
+      "level": "B2",
+      "theme": "Beslissingen en plannen",
+      "grammar": "voltooid verleden tijd; voorwaardelijke zinnen",
+      "words": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de afweging",
+          "en": "weighing"
+        },
+        {
+          "nl": "het plan",
+          "en": "plan"
+        },
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        },
+        {
+          "nl": "de mogelijkheid",
+          "en": "possibility"
+        },
+        {
+          "nl": "de onzekerheid",
+          "en": "uncertainty"
+        }
+      ],
+      "verb": {
+        "base": "begrijpen",
+        "present": "begrijp",
+        "past": "begreep",
+        "participle": "begrepen"
+      },
+      "item": "item_r9_3_15",
+      "npc": "",
+      "intro": "Door het raam kijk je uit over het terrein. In de vergaderzaal vergelijken deelnemers mogelijke plannen voor de toekomst.",
+      "focus": [
+        {
+          "nl": "de bedoeling",
+          "en": "intention"
+        },
+        {
+          "nl": "de verwachting",
+          "en": "expectation"
+        },
+        {
+          "nl": "de voorwaarde",
+          "en": "condition"
+        }
+      ],
+      "exits": {
+        "noord": "r9_3_11",
+        "west": "r9_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r9_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de observatieruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r9_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

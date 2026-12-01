@@ -1,0 +1,83 @@
+{
+  "module": "adbar_tool_loan",
+  "title": "Licht lenen bij de werkplaatsen",
+  "texts": {
+    "loan_service_print": "Lena neemt de lamp aan. Je krijgt de waarborg van {DEPOSIT} koperstukken terug.",
+    "loan_service_print_2": "De waarborg is {DEPOSIT} koperstukken. Vraag bij een werkpost naar betaald werk.",
+    "loan_service_print_3": "Lena geeft je een inspectielamp. Je betaalt {DEPOSIT} koperstukken waarborg.",
+    "city": "Citadel Adbar",
+    "stages_1_title": "Een lamp voor beide handen",
+    "stages_1_goal": "Sinds de oorlog delen de ploegen hun lampen. Lena houdt bij wie er een leent. Welke lamp kun je gebruiken terwijl je de plaat vasthoudt en schrijft?",
+    "stages_1_prompt": "Typ quest antwoord <inspectielamp/handlamp> <12/18>.",
+    "stages_1_followup": "Je vergoeding dekt de waarborg. Leen de lamp met leen inspectielamp zodra je het volgende hoofdstuk aanneemt.",
+    "stages_1_location": "De uitleenbank bij de werkplaatsen",
+    "stages_2_title": "Een maat op de losse plaat",
+    "stages_2_goal": "Lees de maat en de vindplaats van het teken met het licht van de geleende lamp.",
+    "stages_2_prompt": "Typ quest antwoord <18/24> <links/rechts>.",
+    "stages_2_followup": "Meld bij het dienstloket wat na terugkeer van de lamp nog moet gebeuren. Je kunt de lamp nu al terugbrengen.",
+    "stages_2_location": "De uitleenbank bij de werkplaatsen",
+    "stages_3_title": "Wat gaat terug naar het rek?",
+    "stages_3_goal": "Werk de retourmelding af. Beslis waar de lamp naartoe gaat en vermeld waarom.",
+    "stages_3_prompt": "Typ quest antwoord <rek/werkpost> <oude vlek/nieuwe schade>.",
+    "stages_3_followup": "Het bijgewerkte retourblad kan hier worden gelezen.",
+    "stages_3_location": "Het dienstloket bij de gieterij",
+    "loan_service_print_4": "Leen of breng de lamp terug bij de uitleenbank naast de trap naar de werkplaatsen.",
+    "observe_print": "Je ziet de kaart onder de lage plaat, maar de letters vallen in de schaduw. Leen aan de balie een inspectielamp.",
+    "stages_sources_1_text": "De inspectielamp hangt aan een draagriem. De handlamp moet je de hele tijd vasthouden. De waarborg voor de inspectielamp bedraagt twaalf koperstukken. Als je de lamp terugbrengt, krijg je je waarborg terug.",
+    "1_sources_2_text": "Bekijk de lage plaat van het oefenmodel. Je moet met één hand de plaat vasthouden en met de andere schrijven. Je mag alleen de publieke oefennis gebruiken.",
+    "1_sources_2_location": "de werkpost voor herstel, naast de trap",
+    "stages_1_writing_prompt": "Vraag aan de uitleenbank om een lamp.",
+    "stages_1_writing_checklist": "Benoem welke lamp nodig is en vraag naar de waarborg.",
+    "stages_1_writing_model": "Mag ik de inspectielamp lenen? Hoeveel moet ik als waarborg betalen?",
+    "2_sources_1_text": "Lees alleen de maat bij “losse plaat”. De maat bij “voetstuk” wordt later apart gecontroleerd. Meld ook waar het teken staat, zodat iemand anders het kan terugvinden.",
+    "stages_sources_2_text": "Bij het licht van je inspectielamp lees je op de kaart: losse plaat 18 cm, voetstuk 24 cm. Het teken voor de losse plaat staat links van de naad.",
+    "stages_sources_2_location": "de publieke oefennis, ten westen van de uitleenbank",
+    "3_sources_1_text": "Bij terugkomst: lens droog, draagriem vast. Op de riem zit een oude inktvlek die ook op het uitleenblad staat. Er is geen nieuwe schade gemeld.",
+    "3_sources_1_location": "de uitleenbank bij de werkplaatsen",
+    "3_sources_2_text": "Een droge lamp met bevestigde draagriem mag terug naar het rek. Een lamp met een nieuwe beschadiging gaat naar de werkpost. Een oude genoteerde vlek is geen reden om ze apart te leggen.",
+    "stages_3_writing_prompt": "Schrijf een korte bevestiging bij het terugbrengen van materiaal.",
+    "stages_3_writing_checklist": "Noem de toestand van het materiaal en onderscheid de oude aantekening van mogelijke nieuwe schade.",
+    "stages_3_writing_model": "De lens is droog en de riem zit vast. De vlek stond al op het uitleenblad, dus de lamp kan terug naar het rek.",
+    "loan_service_print_5": "Er staat geen geleende inspectielamp op je naam.",
+    "loan_service_print_6": "Je hebt al een inspectielamp bij je.",
+    "perform_print": "Breng de lamp terug naar de uitleenbank. Vraag daar om je waarborg en kom dan terug.",
+    "loan_service_print_7": "Lees eerst het uitleenbord en rond Een lamp voor beide handen af.",
+    "stages_writing_vocabulary_1": "de waarborg",
+    "writing_vocabulary_1_2": "refundable deposit",
+    "writing_vocabulary_2_1": "de draagriem",
+    "1_writing_vocabulary_2": "carrying strap",
+    "writing_vocabulary_3_1": "lenen",
+    "writing_vocabulary_3_2": "to borrow",
+    "3_writing_vocabulary_1": "het uitleenblad",
+    "writing_vocabulary_1_2_2": "loan record",
+    "writing_vocabulary_2_1_2": "aftekenen",
+    "3_writing_vocabulary_2": "to sign off",
+    "writing_vocabulary_3_1_2": "terugbrengen",
+    "writing_vocabulary_3_2_2": "to return"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "inspectielamp 12",
+      "inspectielamp twaalf",
+      "inspectielamp 12 koperstukken"
+    ],
+    "stages_2_answers": [
+      "18 links",
+      "18 centimeter links",
+      "18 cm links"
+    ],
+    "stages_3_answers": [
+      "rek oude vlek",
+      "naar het rek oude vlek",
+      "rek oude genoteerde vlek"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Met welke lamp zijn je handen allebei vrij? Lees apart hoeveel de waarborg bedraagt.",
+    "stages_1_result": "Lena noteert dat je een inspectielamp met draagriem mag lenen. De waarborg bedraagt twaalf koperstukken.",
+    "stages_2_feedback": "Welke maat hoort bij de losse plaat? Aan welke kant staat haar teken?",
+    "stages_2_result": "Lena legt vast dat de losse plaat 18 cm meet. Het bijbehorende teken staat links van de naad.",
+    "stages_3_feedback": "Controleer of er nieuwe schade werd gemeld en wat de richtlijn zegt over een oude aantekening.",
+    "stages_3_result": "Het loket tekent de lamp af voor het rek. De oude inktvlek blijft op het uitleenblad staan."
+  }
+}

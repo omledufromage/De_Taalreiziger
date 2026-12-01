@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 16,
+    "name": "Wonen en Verhuizen",
+    "level": "B1",
+    "theme": "Huisvesting en buren",
+    "grammar": "bijzinnen; conditionele zinnen",
+    "districts": [
+      "d16_0",
+      "d16_1",
+      "d16_2",
+      "d16_3"
+    ],
+    "rooms": [
+      "r16_0_0",
+      "r16_0_1",
+      "r16_0_2",
+      "r16_0_3",
+      "r16_0_4",
+      "r16_0_5",
+      "r16_0_6",
+      "r16_0_7",
+      "r16_0_8",
+      "r16_0_9",
+      "r16_0_10",
+      "r16_0_11",
+      "r16_0_12",
+      "r16_0_13",
+      "r16_0_14",
+      "r16_0_15",
+      "r16_1_0",
+      "r16_1_1",
+      "r16_1_2",
+      "r16_1_3",
+      "r16_1_4",
+      "r16_1_5",
+      "r16_1_6",
+      "r16_1_7",
+      "r16_1_8",
+      "r16_1_9",
+      "r16_1_10",
+      "r16_1_11",
+      "r16_1_12",
+      "r16_1_13",
+      "r16_1_14",
+      "r16_1_15",
+      "r16_2_0",
+      "r16_2_1",
+      "r16_2_2",
+      "r16_2_3",
+      "r16_2_4",
+      "r16_2_5",
+      "r16_2_6",
+      "r16_2_7",
+      "r16_2_8",
+      "r16_2_9",
+      "r16_2_10",
+      "r16_2_11",
+      "r16_2_12",
+      "r16_2_13",
+      "r16_2_14",
+      "r16_2_15",
+      "r16_3_0",
+      "r16_3_1",
+      "r16_3_2",
+      "r16_3_3",
+      "r16_3_4",
+      "r16_3_5",
+      "r16_3_6",
+      "r16_3_7",
+      "r16_3_8",
+      "r16_3_9",
+      "r16_3_10",
+      "r16_3_11",
+      "r16_3_12",
+      "r16_3_13",
+      "r16_3_14",
+      "r16_3_15"
+    ],
+    "hub": "r16_0_0"
+  },
+  "districts": [
+    {
+      "id": "d16_0",
+      "area": 16,
+      "name": "Huurcontract",
+      "level": "B1",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "rooms": [
+        "r16_0_0",
+        "r16_0_1",
+        "r16_0_2",
+        "r16_0_3",
+        "r16_0_4",
+        "r16_0_5",
+        "r16_0_6",
+        "r16_0_7",
+        "r16_0_8",
+        "r16_0_9",
+        "r16_0_10",
+        "r16_0_11",
+        "r16_0_12",
+        "r16_0_13",
+        "r16_0_14",
+        "r16_0_15"
+      ],
+      "hub": "r16_0_0"
+    },
+    {
+      "id": "d16_1",
+      "area": 16,
+      "name": "Verhuizen",
+      "level": "B1",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "rooms": [
+        "r16_1_0",
+        "r16_1_1",
+        "r16_1_2",
+        "r16_1_3",
+        "r16_1_4",
+        "r16_1_5",
+        "r16_1_6",
+        "r16_1_7",
+        "r16_1_8",
+        "r16_1_9",
+        "r16_1_10",
+        "r16_1_11",
+        "r16_1_12",
+        "r16_1_13",
+        "r16_1_14",
+        "r16_1_15"
+      ],
+      "hub": "r16_1_0"
+    },
+    {
+      "id": "d16_2",
+      "area": 16,
+      "name": "Herstellingen",
+      "level": "B1",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "rooms": [
+        "r16_2_0",
+        "r16_2_1",
+        "r16_2_2",
+        "r16_2_3",
+        "r16_2_4",
+        "r16_2_5",
+        "r16_2_6",
+        "r16_2_7",
+        "r16_2_8",
+        "r16_2_9",
+        "r16_2_10",
+        "r16_2_11",
+        "r16_2_12",
+        "r16_2_13",
+        "r16_2_14",
+        "r16_2_15"
+      ],
+      "hub": "r16_2_0"
+    },
+    {
+      "id": "d16_3",
+      "area": 16,
+      "name": "Burenoverleg",
+      "level": "B1",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "rooms": [
+        "r16_3_0",
+        "r16_3_1",
+        "r16_3_2",
+        "r16_3_3",
+        "r16_3_4",
+        "r16_3_5",
+        "r16_3_6",
+        "r16_3_7",
+        "r16_3_8",
+        "r16_3_9",
+        "r16_3_10",
+        "r16_3_11",
+        "r16_3_12",
+        "r16_3_13",
+        "r16_3_14",
+        "r16_3_15"
+      ],
+      "hub": "r16_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r16_0_0",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 0,
+      "name": "De ingang — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_0",
+      "npc": "Buurman Filip",
+      "intro": "In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_0_4",
+        "oost": "r16_0_1",
+        "volgende wijk": "r16_1_0",
+        "vorige regio": "r15_0_0",
+        "volgende regio": "r17_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Filip heeft een rond gezicht, blauwe ogen en een dun snorretje. Zijn haar valt naar links."
+    },
+    {
+      "id": "r16_0_1",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_0_5",
+        "west": "r16_0_0",
+        "oost": "r16_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_2",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 2,
+      "name": "De zitruimte — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_0_6",
+        "west": "r16_0_1",
+        "oost": "r16_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_3",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        },
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_0_7",
+        "west": "r16_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_4",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_0",
+        "zuid": "r16_0_8",
+        "oost": "r16_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_5",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 5,
+      "name": "De werktafel — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_1",
+        "zuid": "r16_0_9",
+        "west": "r16_0_4",
+        "oost": "r16_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_6",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 6,
+      "name": "Het loket — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        },
+        {
+          "nl": "de huur",
+          "en": "rent"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_2",
+        "zuid": "r16_0_10",
+        "west": "r16_0_5",
+        "oost": "r16_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_7",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 7,
+      "name": "De binnenplaats — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_3",
+        "zuid": "r16_0_11",
+        "west": "r16_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_8",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 8,
+      "name": "De leesplek — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_8",
+      "npc": "Yassin Maes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_4",
+        "zuid": "r16_0_12",
+        "oost": "r16_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r16_0_9",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 9,
+      "name": "De berging — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_5",
+        "zuid": "r16_0_13",
+        "west": "r16_0_8",
+        "oost": "r16_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_10",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_6",
+        "zuid": "r16_0_14",
+        "west": "r16_0_9",
+        "oost": "r16_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_11",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_7",
+        "zuid": "r16_0_15",
+        "west": "r16_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_12",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 12,
+      "name": "De kleine zaal — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_8",
+        "oost": "r16_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_13",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 13,
+      "name": "De oefenplek — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        },
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_9",
+        "west": "r16_0_12",
+        "oost": "r16_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_14",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 14,
+      "name": "De advieshoek — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_10",
+        "west": "r16_0_13",
+        "oost": "r16_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_0_15",
+      "area": 16,
+      "district": "d16_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Huurcontract",
+      "level": "B1",
+      "theme": "Huurcontract",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de huur",
+          "en": "rent"
+        },
+        {
+          "nl": "de verhuurder",
+          "en": "landlord"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "het contract",
+          "en": "contract"
+        },
+        {
+          "nl": "de waarborg",
+          "en": "deposit"
+        },
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de plaatsbeschrijving",
+          "en": "property inspection report"
+        }
+      ],
+      "verb": {
+        "base": "ondertekenen",
+        "present": "onderteken",
+        "past": "ondertekende",
+        "participle": "ondertekend"
+      },
+      "item": "item_r16_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het verhuurkantoor wordt een huurcontract zorgvuldig gelezen.",
+      "focus": [
+        {
+          "nl": "de opzeg",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de handtekening",
+          "en": "signature"
+        }
+      ],
+      "exits": {
+        "noord": "r16_0_11",
+        "west": "r16_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_0",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 0,
+      "name": "De ingang — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_0",
+      "npc": "Buurman Filip",
+      "intro": "Voor een verhuis worden dozen in een bestelwagen geladen. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_1_4",
+        "oost": "r16_1_1",
+        "vorige wijk": "r16_0_0",
+        "volgende wijk": "r16_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Welke oplossing zou je voorstellen?",
+      "npc_description": "Filip heeft een rond gezicht, blauwe ogen en een dun snorretje. Zijn haar valt naar links."
+    },
+    {
+      "id": "r16_1_1",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_1_5",
+        "west": "r16_1_0",
+        "oost": "r16_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_2",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 2,
+      "name": "De zitruimte — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_1_6",
+        "west": "r16_1_1",
+        "oost": "r16_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_3",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "de planning",
+          "en": "planning"
+        },
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_1_7",
+        "west": "r16_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_4",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_0",
+        "zuid": "r16_1_8",
+        "oost": "r16_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_5",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 5,
+      "name": "De werktafel — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_1",
+        "zuid": "r16_1_9",
+        "west": "r16_1_4",
+        "oost": "r16_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_6",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 6,
+      "name": "Het loket — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        },
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_2",
+        "zuid": "r16_1_10",
+        "west": "r16_1_5",
+        "oost": "r16_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_7",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 7,
+      "name": "De binnenplaats — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_3",
+        "zuid": "r16_1_11",
+        "west": "r16_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_8",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 8,
+      "name": "De leesplek — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_4",
+        "zuid": "r16_1_12",
+        "oost": "r16_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Welke oplossing zou je voorstellen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r16_1_9",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 9,
+      "name": "De berging — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_5",
+        "zuid": "r16_1_13",
+        "west": "r16_1_8",
+        "oost": "r16_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_10",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_6",
+        "zuid": "r16_1_14",
+        "west": "r16_1_9",
+        "oost": "r16_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_11",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_7",
+        "zuid": "r16_1_15",
+        "west": "r16_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_12",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 12,
+      "name": "De kleine zaal — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_8",
+        "oost": "r16_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_13",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 13,
+      "name": "De oefenplek — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de planning",
+          "en": "planning"
+        },
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_9",
+        "west": "r16_1_12",
+        "oost": "r16_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_14",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 14,
+      "name": "De advieshoek — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_10",
+        "west": "r16_1_13",
+        "oost": "r16_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_1_15",
+      "area": 16,
+      "district": "d16_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Verhuizen",
+      "level": "B1",
+      "theme": "Verhuizen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de verhuisdoos",
+          "en": "moving box"
+        },
+        {
+          "nl": "de verhuiswagen",
+          "en": "moving van"
+        },
+        {
+          "nl": "het adres",
+          "en": "address"
+        },
+        {
+          "nl": "de kast",
+          "en": "wardrobe"
+        },
+        {
+          "nl": "de trap",
+          "en": "stairs"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        },
+        {
+          "nl": "de verhuisfirma",
+          "en": "moving company"
+        },
+        {
+          "nl": "de planning",
+          "en": "planning"
+        }
+      ],
+      "verb": {
+        "base": "verhuizen",
+        "present": "verhuis",
+        "past": "verhuisde",
+        "participle": "verhuisd"
+      },
+      "item": "item_r16_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Voor een verhuis worden dozen in een bestelwagen geladen.",
+      "focus": [
+        {
+          "nl": "de lift",
+          "en": "lift"
+        },
+        {
+          "nl": "het meubel",
+          "en": "piece of furniture"
+        },
+        {
+          "nl": "de verhuizing",
+          "en": "move"
+        }
+      ],
+      "exits": {
+        "noord": "r16_1_11",
+        "west": "r16_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_0",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 0,
+      "name": "De ingang — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_0",
+      "npc": "Buurman Filip",
+      "intro": "In de werkplaats bekijkt een vakman een kapot onderdeel. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_2_4",
+        "oost": "r16_2_1",
+        "vorige wijk": "r16_1_0",
+        "volgende wijk": "r16_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Filip heeft een rond gezicht, blauwe ogen en een dun snorretje. Zijn haar valt naar links."
+    },
+    {
+      "id": "r16_2_1",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 1,
+      "name": "Het informatiepunt — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_2_5",
+        "west": "r16_2_0",
+        "oost": "r16_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_2",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 2,
+      "name": "De zitruimte — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_2_6",
+        "west": "r16_2_1",
+        "oost": "r16_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_3",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 3,
+      "name": "De zijdoorgang — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_2_7",
+        "west": "r16_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_4",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 4,
+      "name": "De hoek bij het raam — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_0",
+        "zuid": "r16_2_8",
+        "oost": "r16_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_5",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 5,
+      "name": "De werktafel — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_1",
+        "zuid": "r16_2_9",
+        "west": "r16_2_4",
+        "oost": "r16_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_6",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 6,
+      "name": "Het loket — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_2",
+        "zuid": "r16_2_10",
+        "west": "r16_2_5",
+        "oost": "r16_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_7",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 7,
+      "name": "De binnenplaats — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_3",
+        "zuid": "r16_2_11",
+        "west": "r16_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_8",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 8,
+      "name": "De leesplek — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_8",
+      "npc": "Kobe Wouters",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_4",
+        "zuid": "r16_2_12",
+        "oost": "r16_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r16_2_9",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 9,
+      "name": "De berging — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_5",
+        "zuid": "r16_2_13",
+        "west": "r16_2_8",
+        "oost": "r16_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_10",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_6",
+        "zuid": "r16_2_14",
+        "west": "r16_2_9",
+        "oost": "r16_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_11",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 11,
+      "name": "De verbindingsgang — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_7",
+        "zuid": "r16_2_15",
+        "west": "r16_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_12",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 12,
+      "name": "De kleine zaal — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_8",
+        "oost": "r16_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_13",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 13,
+      "name": "De oefenplek — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_9",
+        "west": "r16_2_12",
+        "oost": "r16_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_14",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 14,
+      "name": "De advieshoek — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_10",
+        "west": "r16_2_13",
+        "oost": "r16_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_2_15",
+      "area": 16,
+      "district": "d16_2",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Herstellingen",
+      "level": "B1",
+      "theme": "Herstellingen",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de lekkage",
+          "en": "leak"
+        },
+        {
+          "nl": "de boiler",
+          "en": "boiler"
+        },
+        {
+          "nl": "de verwarming",
+          "en": "heating"
+        },
+        {
+          "nl": "het stopcontact",
+          "en": "electric socket"
+        },
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        },
+        {
+          "nl": "de herstelling",
+          "en": "repair"
+        },
+        {
+          "nl": "de storing",
+          "en": "malfunction"
+        }
+      ],
+      "verb": {
+        "base": "herstellen",
+        "present": "herstel",
+        "past": "herstelde",
+        "participle": "hersteld"
+      },
+      "item": "item_r16_2_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de werkplaats bekijkt een vakman een kapot onderdeel.",
+      "focus": [
+        {
+          "nl": "de zekering",
+          "en": "fuse"
+        },
+        {
+          "nl": "de loodgieter",
+          "en": "plumber"
+        },
+        {
+          "nl": "de elektricien",
+          "en": "electrician"
+        }
+      ],
+      "exits": {
+        "noord": "r16_2_11",
+        "west": "r16_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_0",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 0,
+      "name": "De ingang — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_0",
+      "npc": "Buurman Filip",
+      "intro": "Op een buurtvergadering praten bewoners over het samenleven in het gebouw. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_3_4",
+        "oost": "r16_3_1",
+        "vorige wijk": "r16_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Filip heeft een rond gezicht, blauwe ogen en een dun snorretje. Zijn haar valt naar links."
+    },
+    {
+      "id": "r16_3_1",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 1,
+      "name": "Het informatiepunt — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_3_5",
+        "west": "r16_3_0",
+        "oost": "r16_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_2",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 2,
+      "name": "De zitruimte — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_3_6",
+        "west": "r16_3_1",
+        "oost": "r16_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_3",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 3,
+      "name": "De zijdoorgang — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        }
+      ],
+      "exits": {
+        "zuid": "r16_3_7",
+        "west": "r16_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_4",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 4,
+      "name": "De hoek bij het raam — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_0",
+        "zuid": "r16_3_8",
+        "oost": "r16_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_5",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 5,
+      "name": "De werktafel — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_1",
+        "zuid": "r16_3_9",
+        "west": "r16_3_4",
+        "oost": "r16_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_6",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 6,
+      "name": "Het loket — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_2",
+        "zuid": "r16_3_10",
+        "west": "r16_3_5",
+        "oost": "r16_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_7",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 7,
+      "name": "De binnenplaats — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_3",
+        "zuid": "r16_3_11",
+        "west": "r16_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_8",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 8,
+      "name": "De leesplek — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_8",
+      "npc": "Robin Goossens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_4",
+        "zuid": "r16_3_12",
+        "oost": "r16_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Het huurcontract vermeldt wie verantwoordelijk is voor de herstelling. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r16_3_9",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 9,
+      "name": "De berging — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_5",
+        "zuid": "r16_3_13",
+        "west": "r16_3_8",
+        "oost": "r16_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_10",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_6",
+        "zuid": "r16_3_14",
+        "west": "r16_3_9",
+        "oost": "r16_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_11",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 11,
+      "name": "De verbindingsgang — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_7",
+        "zuid": "r16_3_15",
+        "west": "r16_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_12",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 12,
+      "name": "De kleine zaal — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_8",
+        "oost": "r16_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r16_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_13",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 13,
+      "name": "De oefenplek — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_9",
+        "west": "r16_3_12",
+        "oost": "r16_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_14",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 14,
+      "name": "De advieshoek — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_10",
+        "west": "r16_3_13",
+        "oost": "r16_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r16_3_15",
+      "area": 16,
+      "district": "d16_3",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Burenoverleg",
+      "level": "B1",
+      "theme": "Burenoverleg",
+      "grammar": "bijzinnen; conditionele zinnen",
+      "words": [
+        {
+          "nl": "de buren",
+          "en": "neighbors"
+        },
+        {
+          "nl": "de overlast",
+          "en": "nuisance"
+        },
+        {
+          "nl": "het lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "het reglement",
+          "en": "regulation"
+        },
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r16_3_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Op een buurtvergadering praten bewoners over het samenleven in het gebouw.",
+      "focus": [
+        {
+          "nl": "de gemeenschappelijke ruimte",
+          "en": "shared area"
+        },
+        {
+          "nl": "de vergadering",
+          "en": "meeting"
+        },
+        {
+          "nl": "de melding",
+          "en": "report"
+        }
+      ],
+      "exits": {
+        "noord": "r16_3_11",
+        "west": "r16_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r16_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r16_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

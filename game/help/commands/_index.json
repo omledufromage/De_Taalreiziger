@@ -1,0 +1,408 @@
+{
+  "title": [
+    "COMMANDO’S",
+    "COMMANDS"
+  ],
+  "intro": [
+    "Kies een categorie of typ help <commando> voor de uitleg.",
+    "Choose a category or type help <command> for details."
+  ],
+  "categories": {
+    "beginnen": {
+      "title": [
+        "Beginnen en instellingen",
+        "Getting started and settings"
+      ],
+      "entries": [
+        [
+          "help [commando]",
+          "Alle commando’s of uitleg bij één commando",
+          "See all commands or get help with a specific command."
+        ],
+        [
+          "prompt standaard",
+          "Stel de statusregel in (minimaal, uitgebreid of uit kan ook).",
+          "Persistent status (minimaal/uitgebreid/uit)"
+        ],
+        [
+          "newbie",
+          "Bekijk of wijzig de interactietips. Typ help newbie voor de vormen.",
+          "Check or change interaction hints. Type help newbie for the syntax."
+        ],
+        [
+          "meld fout <tekst>",
+          "Meld een fout in het spel. Typ help fout voor alle vormen en meer uitleg.",
+          "Report a mistake in the game. Type help fout for all forms and more details."
+        ],
+        [
+          "stop",
+          "Sluit af en kies of je je voortgang wilt opslaan. Enter kiest ja.",
+          "Quit and choose whether to save your progress. Enter chooses Yes."
+        ]
+      ]
+    },
+    "verkennen": {
+      "title": [
+        "Om je heen kijken",
+        "Exploring your surroundings"
+      ],
+      "entries": [
+        [
+          "kijk",
+          "Om je heen kijken. Typ help kijk voor de vormen.",
+          "Look around. Type help kijk for the syntax."
+        ],
+        [
+          "noord/zuid/oost/west",
+          "Loop in een windrichting (ook n, z, o, w).",
+          "Walk (also n, z, o, w)"
+        ],
+        [
+          "open <deur>",
+          "Open een deur die dicht is en van het slot is.",
+          "Open a closed, unlocked door."
+        ],
+        [
+          "ontgrendel <deur>",
+          "Doe een deur van het slot met de sleutel. Typ daarna open <deur>.",
+          "Unlock a door with the key. Then type open <deur>."
+        ],
+        [
+          "ga <uitgang>",
+          "Volg een benoemde uitgang, bijvoorbeeld ga portaal 26.",
+          "Follow a named exit (e.g. ga portaal 26)"
+        ],
+        [
+          "omgeving",
+          "Bekijk het type omgeving van deze kamer.",
+          "Show current room's environment colour category"
+        ],
+        [
+          "praat",
+          "Met mensen praten. Typ help praat voor de vormen.",
+          "Talk to people. Type help praat for the syntax."
+        ],
+        [
+          "onderzoek",
+          "Voorwerpen, documenten en mensen bekijken. Typ help onderzoek voor de vormen.",
+          "Examine objects, documents and people. Type help onderzoek for the syntax."
+        ],
+        [
+          "bekijk",
+          "Bekijk een voorwerp of persoon, of gebruik een nummer uit inventaris.",
+          "Examine an item or person, or use a number from the inventory."
+        ],
+        [
+          "zoek",
+          "Zoek bij de kade naar een voorwerp dat je één keer kunt vinden.",
+          "Search for a one-time valuable near the quay"
+        ],
+        [
+          "datum / tijd / weer",
+          "Bekijk datum, tijd, seizoen en weer in het spel.",
+          "Current in-game date, time, season and weather"
+        ],
+        [
+          "hulp kalender",
+          "Lees hoe de maanden, feestdagen, seizoenen en jaartelling werken.",
+          "Read how months, festivals, seasons, and year numbering work."
+        ],
+        [
+          "wacht [uren]",
+          "Wacht één tot twaalf speluren.",
+          "Wait 1–12 hours (time advances through actions)"
+        ],
+        [
+          "slaap",
+          "Slaap acht speluren.",
+          "Sleep for 8 in-game hours"
+        ],
+        [
+          "licht",
+          "Bekijk welke lichtbron je gebruikt en hoelang ze nog brandt.",
+          "See your active light source and its remaining burn time."
+        ]
+      ]
+    },
+    "reizen": {
+      "title": [
+        "Kaarten en reizen",
+        "Maps and travel"
+      ],
+      "entries": [
+        [
+          "kaart",
+          "Bekijk plattegronden of zoek een route. Typ help kaart.",
+          "View maps or find a route. Type help kaart."
+        ],
+        [
+          "atlas",
+          "Wereldkaart. Typ help atlas voor de vormen.",
+          "World atlas. Type help atlas for the syntax."
+        ],
+        [
+          "regios",
+          "Bekijk de leerregio’s en de steden.",
+          "List thematic regions and real city hubs"
+        ],
+        [
+          "instellingen",
+          "Bekijk het Huis van de Taal, het Museum, de Bibliotheek en het Atelier.",
+          "House of Language, Museum, Library and Atelier"
+        ],
+        [
+          "reis",
+          "Een reis boeken. Typ help reis voor de vormen.",
+          "Book a journey. Type help reis for the syntax."
+        ],
+        [
+          "routes",
+          "Bekijk de diensten bij een halte, steiger of stal.",
+          "See services at a stop, pier or stable."
+        ],
+        [
+          "reisplan",
+          "Routes vergelijken. Typ help reisplan voor de vormen.",
+          "Compare routes. Type help reisplan for the syntax."
+        ],
+        [
+          "loop bekend <stad>",
+          "Loop via bezochte kamers naar een bekende halte.",
+          "Walk to a known stop through rooms you already visited"
+        ],
+        [
+          "onderweg / verder",
+          "Lees de reisoefening of maak de betaalde reis af.",
+          "Read the travel exercise or finish the paid journey"
+        ],
+        [
+          "vaar <oever>",
+          "Steek over met de lokale veerboot in Silverymoon",
+          "Cross on the local ferry in Silverymoon."
+        ],
+        [
+          "paard",
+          "Paarden kopen, verzorgen en berijden. Typ help paard voor de vormen.",
+          "Buy, care for and ride horses. Type help paard for the syntax."
+        ]
+      ]
+    },
+    "opdrachten": {
+      "title": [
+        "Opdrachten en dagboek",
+        "Quests and journal"
+      ],
+      "entries": [
+        [
+          "quest",
+          "Beheer opdrachten en je dagboek. Typ help quest voor de acties.",
+          "Manage quests and your journal. Type help quest for the actions."
+        ],
+        [
+          "schrijf",
+          "Schrijf een ontwerp bij je gevolgde opdracht.",
+          "Draft a message for your tracked quest."
+        ],
+        [
+          "noteer bron <nummer>",
+          "Bewaar een gelezen bron als je de geleerde-afdruk hebt gemaakt",
+          "Keep a source you have read if you made the scholar’s rubbing."
+        ]
+      ]
+    },
+    "spullen": {
+      "title": [
+        "Voorwerpen en handel",
+        "Items and trade"
+      ],
+      "entries": [
+        [
+          "geld",
+          "Bekijk hoeveel geld je hebt.",
+          "Check how much money you have."
+        ],
+        [
+          "prijzen",
+          "Bekijk wat de verkoper aanbiedt en hoeveel het kost.",
+          "See what the seller offers and what it costs."
+        ],
+        [
+          "koop / verkoop",
+          "Koop of verkoop op een markt.",
+          "Buy or sell at a market"
+        ],
+        [
+          "neem",
+          "Voorwerpen meenemen. Typ help neem voor de vormen.",
+          "Pick up objects. Type help neem for the syntax."
+        ],
+        [
+          "inventaris",
+          "Bekijk je voorwerpen, appels en drinkwater.",
+          "Items, apples, water"
+        ],
+        [
+          "leg brood in rugzak",
+          "Stop brood uit je voorraad in je rugzak.",
+          "Put an owned item into the backpack"
+        ],
+        [
+          "haal brood uit rugzak",
+          "Haal brood uit je rugzak.",
+          "Retrieve an item from the backpack"
+        ],
+        [
+          "sleutelring",
+          "Bewaar sleutels aan een ring. Typ hulp sleutelring.",
+          "Keep keys on a ring. Type hulp sleutelring."
+        ],
+        [
+          "eet",
+          "Eten. Typ help eet voor de vormen.",
+          "Eat food. Type help eet for the syntax."
+        ],
+        [
+          "pluk appel",
+          "Pluk een appel van een appelboom.",
+          "Pick an apple from an apple tree"
+        ],
+        [
+          "vul fles",
+          "Vul je fles aan een geschikte bron of put.",
+          "Fill from a controlled spring or well"
+        ],
+        [
+          "drink",
+          "Drink water uit je fles.",
+          "Drink safe water from your bottle"
+        ],
+        [
+          "maak [keuzes]",
+          "Lees een recept of maak het voorwerp bij de werkpost.",
+          "Read a recipe or make the item at the workpost."
+        ],
+        [
+          "draag",
+          "Voorwerpen dragen. Typ help draag voor de vormen.",
+          "Wear objects. Type help draag for the syntax."
+        ],
+        [
+          "kleding",
+          "Bekijk je garderobe of kies wat je draagt.",
+          "See your wardrobe or choose what to wear."
+        ]
+      ]
+    },
+    "ontwikkeling": {
+      "title": [
+        "Personage en beroepen",
+        "Character and careers"
+      ],
+      "entries": [
+        [
+          "personage",
+          "Personage, loopbaan en voortgang van het hoofdverhaal",
+          "See your character, career and progress in the main story."
+        ],
+        [
+          "beschrijf jezelf",
+          "Schrijf een korte beschrijving van je uiterlijk.",
+          "Write a short description of your appearance."
+        ],
+        [
+          "beroep",
+          "Beroep kiezen of wisselen. Typ help beroep voor de vormen.",
+          "Choose or change your profession. Type help beroep for the syntax."
+        ],
+        [
+          "werk",
+          "Werk zoeken en uitvoeren. Typ help werk voor de vormen.",
+          "Find and carry out work. Type help werk for the syntax."
+        ],
+        [
+          "gilde",
+          "Vind je gilde en zijn werkposten. Typ hulp gilde.",
+          "Find your guild and its workposts. Type hulp gilde."
+        ],
+        [
+          "loopbaan",
+          "Loopbaan bekijken. Typ help loopbaan voor de vormen.",
+          "Review your career. Type help loopbaan for the syntax."
+        ],
+        [
+          "specialisatie",
+          "Bekijk je specialisaties en wisselkosten",
+          "See your specializations and the cost of changing them."
+        ],
+        [
+          "klasse",
+          "Bekijk acties voor je actieve klassen",
+          "See actions for your active specializations."
+        ],
+        [
+          "gebruik <mantel/amulet/lens>",
+          "Gebruik een magisch voorwerp op de juiste plek",
+          "Use a magical item in the appropriate place."
+        ],
+        [
+          "verzameling [naam]",
+          "Bekijk beloningen, munten en de Speld van Twee Vakken",
+          "See rewards, coins and the Pin of Two Trades."
+        ],
+        [
+          "speld <naam/af>",
+          "Kies of verwijder een tweede specialisatie",
+          "Choose or remove a second specialization."
+        ]
+      ]
+    },
+    "leren": {
+      "title": [
+        "Nederlands leren",
+        "Learning Dutch"
+      ],
+      "entries": [
+        [
+          "oefen",
+          "Nederlands oefenen. Typ help oefen voor de vormen.",
+          "Practise Dutch. Type help oefen for the syntax."
+        ],
+        [
+          "zinnen",
+          "Oefen de volgorde van woorden in een zin.",
+          "Practice sentence construction"
+        ],
+        [
+          "school",
+          "Oefen gesprekken tussen ouders en school (A1–B2).",
+          "Parent-school conversations (A1–B2)"
+        ],
+        [
+          "woorden",
+          "Bekijk de woorden van deze kamer.",
+          "Vocabulary in the current room"
+        ],
+        [
+          "vertaal",
+          "Taalhulp raadplegen. Typ help vertaal voor de vormen.",
+          "Get language help. Type help vertaal for the syntax."
+        ],
+        [
+          "woordenboek <woord>",
+          "Zoek een woord of werkwoord in het spelwoordenboek.",
+          "Look up a word or verb in the game dictionary"
+        ],
+        [
+          "handboek",
+          "Raadpleeg de taalhulp en grammatica",
+          "Consult the language handbook and grammar reference."
+        ],
+        [
+          "lidwoorden aan/uit",
+          "Onderstreep bekende de-woorden in het groen en het-woorden in cyaan.",
+          "Underline known DE (green) / HET (cyan) nouns in a TTY"
+        ]
+      ]
+    }
+  }
+}

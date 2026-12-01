@@ -1,0 +1,28 @@
+{
+  "module": "lighting",
+  "texts": {
+    "handle_print": "Je {name} geeft al licht.",
+    "handle_print_2": "Je hebt geen {name} los bij je.",
+    "handle_print_3": "Je steekt je {name} aan.",
+    "handle_print_4": "Je {source} geeft licht.",
+    "handle_print_5": "Je {name} geeft geen licht.",
+    "handle_print_6": "Resterende brandtijd: {hours} uur en {minutes} minuten.",
+    "handle_print_7": "Je dooft je {name}.",
+    "fresh_return_source": "",
+    "expire_return": "Je fakkel is opgebrand.",
+    "expire_return_2": "Je lantaarn is uit. De lampolie is op.",
+    "item_tags_return": " (Geeft licht)",
+    "extinguish_source": "",
+    "handle_print_8": "Er zit geen lampolie in je lantaarn. Typ vul lantaarn.",
+    "handle_print_9": "De punt van je lichtstaf geeft zacht licht.",
+    "handle_print_10": "Je draagt geen brandende lichtbron. Typ hulp licht.",
+    "handle_print_11": "Je hebt geen lantaarn los bij je.",
+    "handle_print_12": "Doof je lantaarn voor je ze bijvult.",
+    "handle_print_13": "Het licht van je staf dooft.",
+    "handle_print_14": "Er zit nog olie in je lantaarn. Gebruik die eerst op.",
+    "handle_print_15": "Je hebt lampolie nodig. Kijk bij de winkel op de markt.",
+    "handle_print_16": "Je vult je lantaarn met lampolie."
+  },
+  "answers": {},
+  "feedback": {}
+}

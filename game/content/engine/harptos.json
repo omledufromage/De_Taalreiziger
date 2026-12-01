@@ -1,0 +1,27 @@
+{
+  "module": "harptos",
+  "texts": {
+    "label_return": "{name} {year} DR",
+    "months_1": "Hammer",
+    "months_2": "Alturiak",
+    "months_3": "Ches",
+    "months_4": "Tarsakh",
+    "months_5": "Mirtul",
+    "months_6": "Kythorn",
+    "months_7": "Flamerule",
+    "months_8": "Eleasis",
+    "months_9": "Eleint",
+    "months_10": "Marpenoth",
+    "months_11": "Uktar",
+    "months_12": "Nightal",
+    "festivals_1": "Midwinter",
+    "festivals_4": "Greengrass",
+    "festivals_7": "Midsummer",
+    "festivals_9": "Highharvestide",
+    "festivals_11": "Feast of the Moon",
+    "date_on": "Day falls outside the Harptos year",
+    "date_on_return_festival": "Shieldmeet"
+  },
+  "answers": {},
+  "feedback": {}
+}

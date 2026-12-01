@@ -1,0 +1,19 @@
+{
+  "module": "world_clock",
+  "texts": {
+    "daylight_text_return": "Zonsopgang om {morning} · zonsondergang om {evening}.",
+    "weather_info_summary": "{label}, {hour}:{value} · {season} · {period} · {kind}",
+    "weather_text_helder": "De hemel is helder.",
+    "weather_text_bewolkt": "Wolken bedekken de hemel.",
+    "weather_text_regenachtig": "Het regent zacht.",
+    "weather_text_mistig": "Er hangt mist over het landschap.",
+    "weather_text_sneeuwachtig": "Er valt sneeuw.",
+    "weather_text_zonnig": "De zon schijnt.",
+    "weather_text_warm_en_zonnig": "De zon schijnt en het is warm.",
+    "weather_text_winderig": "De wind waait stevig.",
+    "weather_zomer_2": "warm en zonnig",
+    "weather_info_narrative": "Je bevindt je in een afgesloten omgeving met een geregeld binnenklimaat."
+  },
+  "answers": {},
+  "feedback": {}
+}

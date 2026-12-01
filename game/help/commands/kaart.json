@@ -1,0 +1,55 @@
+{
+  "title": [
+    "PLATTEGROND",
+    "LOCAL AND SETTLEMENT MAPS"
+  ],
+  "entries": [
+    [
+      "kaart",
+      "Zie je omgeving met [hier] bij je huidige plek.",
+      "See your surroundings, with [hier] marking your location."
+    ],
+    [
+      "kaart stad",
+      "Bekijk de huidige plaats, met herkenningspunten en wijken.",
+      "See the current settlement, with landmarks and districts."
+    ],
+    [
+      "kaart <stad>",
+      "Open de kaart van een andere nederzetting.",
+      "Open a map of another settlement."
+    ],
+    [
+      "kaart wijk",
+      "Bekijk je huidige wijk.",
+      "View the district around your current location."
+    ],
+    [
+      "kaart wijk <wijkcode>",
+      "Bekijk een wijk. De stadskaart geeft de wijkcodes.",
+      "View a district. The settlement map lists its district codes."
+    ],
+    [
+      "kaart naar <plaats>",
+      "Zie de route en de opdrachten die je zelf typt.",
+      "See the route and the commands to enter step by step."
+    ],
+    [
+      "kaart zoek <naam>",
+      "Zoek een plek en krijg haar routecommando.",
+      "Search for a place and get its route command."
+    ]
+  ],
+  "notes": [
+    [
+      "Probeer kaart Waterdeep, kaart zoek schoolbalie of kaart naar Citadel Adbar.",
+      "Try kaart Waterdeep, kaart zoek schoolbalie or kaart naar Citadel Adbar."
+    ]
+  ],
+  "related": [
+    "atlas",
+    "kijk",
+    "ga",
+    "reisplan"
+  ]
+}

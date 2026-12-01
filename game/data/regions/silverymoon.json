@@ -1,0 +1,2435 @@
+{
+  "area": {
+    "id": 45,
+    "name": "Silverymoon",
+    "level": "A1–B1",
+    "theme": "Stad aan de Rauvin",
+    "grammar": "begrijpen en beslissen",
+    "districts": [
+      "fd_sm_centrum",
+      "fd_sm_tweede_oever"
+    ],
+    "rooms": [
+      "fd_sm_r00",
+      "fd_sm_r01",
+      "fd_sm_r02",
+      "fd_sm_r03",
+      "fd_sm_r04",
+      "fd_sm_r05",
+      "fd_sm_r06",
+      "fd_sm_r07",
+      "fd_sm_r08",
+      "fd_sm_r09",
+      "fd_sm_r10",
+      "fd_sm_r11",
+      "fd_sm_r12",
+      "fd_sm_r13",
+      "fd_sm_r14",
+      "fd_sm_r15",
+      "fd_sm_public_study",
+      "fd_sm_programme_board",
+      "fd_sm_booking_desk",
+      "fd_sm_clock_gallery",
+      "fd_sm_notice_desk",
+      "fd_sm_access_office",
+      "fd_sm_notice_bench",
+      "fd_sm_north_porch",
+      "fd_sm_public_reading",
+      "fd_sm_return_desk",
+      "fd_sm_music_desk",
+      "fd_sm_music_stock",
+      "fd_sm_music_cases",
+      "fd_sm_music_passage",
+      "fd_sm_music_return",
+      "fd_sm_music_workshop",
+      "fd_sm_music_coats",
+      "fd_sm_music_rehearsal",
+      "everyday_sm_queue",
+      "everyday_sm_notice",
+      "witness_sm_desk",
+      "witness_sm_mail",
+      "witness_sm_contact",
+      "medium_notice_public",
+      "medium_notice_public_source",
+      "medium_notice_revision",
+      "medium_notice_revision_source",
+      "witness_sm_relay",
+      "witness_sm_copy",
+      "routebook_sm_compare",
+      "routebook_sm_margin",
+      "routebook_sm_print",
+      "music_meeting_sm_offer",
+      "music_meeting_sm_offer_note",
+      "music_meeting_sm_public",
+      "music_meeting_sm_public_note",
+      "sm_survey_intake",
+      "sm_survey_forms",
+      "sm_survey_comparison",
+      "sm_survey_method",
+      "sm_survey_editor",
+      "sm_survey_records",
+      "sm_survey_public",
+      "fd_sm_ferry_north",
+      "fd_sm_ferry_south"
+    ],
+    "hub": "fd_sm_r00"
+  },
+  "districts": [
+    {
+      "id": "fd_sm_centrum",
+      "area": 45,
+      "name": "De Noordoever",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_sm_r00",
+        "fd_sm_r01",
+        "fd_sm_r02",
+        "fd_sm_r03",
+        "fd_sm_r04",
+        "fd_sm_r05",
+        "fd_sm_r06",
+        "fd_sm_r07",
+        "medium_notice_public",
+        "medium_notice_public_source",
+        "fd_sm_ferry_north",
+        "fd_sm_ferry_south"
+      ],
+      "hub": "fd_sm_r00"
+    },
+    {
+      "id": "fd_sm_tweede_oever",
+      "area": 45,
+      "name": "De Zuidoever",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_sm_r08",
+        "fd_sm_r09",
+        "fd_sm_r10",
+        "fd_sm_r11",
+        "fd_sm_r12",
+        "fd_sm_r13",
+        "fd_sm_r14",
+        "fd_sm_r15",
+        "fd_sm_public_study",
+        "fd_sm_programme_board",
+        "fd_sm_booking_desk",
+        "fd_sm_clock_gallery",
+        "fd_sm_notice_desk",
+        "fd_sm_access_office",
+        "fd_sm_notice_bench",
+        "fd_sm_north_porch",
+        "fd_sm_public_reading",
+        "fd_sm_return_desk",
+        "fd_sm_music_desk",
+        "fd_sm_music_stock",
+        "fd_sm_music_cases",
+        "fd_sm_music_passage",
+        "fd_sm_music_return",
+        "fd_sm_music_workshop",
+        "fd_sm_music_coats",
+        "fd_sm_music_rehearsal",
+        "everyday_sm_queue",
+        "everyday_sm_notice",
+        "witness_sm_desk",
+        "witness_sm_mail",
+        "witness_sm_contact",
+        "medium_notice_revision",
+        "medium_notice_revision_source",
+        "witness_sm_relay",
+        "witness_sm_copy",
+        "routebook_sm_compare",
+        "routebook_sm_margin",
+        "routebook_sm_print",
+        "music_meeting_sm_offer",
+        "music_meeting_sm_offer_note",
+        "music_meeting_sm_public",
+        "music_meeting_sm_public_note",
+        "sm_survey_intake",
+        "sm_survey_forms",
+        "sm_survey_comparison",
+        "sm_survey_method",
+        "sm_survey_editor",
+        "sm_survey_records",
+        "sm_survey_public"
+      ],
+      "hub": "fd_sm_r00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_sm_r00",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 0,
+      "name": "De halte bij de buitenpoort",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r00",
+      "npc": "Voerster Mira",
+      "intro": "De karavaan stopt bij de stenen buitenpoort. Het informatiebord wijst wandelaars naar de noordelijke rivieroever. Voor Adbar en de Silver Road volg je de bergweg tot aan de splitsing. Aan de poort groet Mira een bode van de andere oever.",
+      "focus": [
+        {
+          "nl": "het informatiebord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "oost": "fd_sm_r01",
+        "zuid": "fd_sm_r04",
+        "rivierroute naar everlund": "walk_rauvin_sm",
+        "bergweg naar de splitsing": "walk_pass_bank"
+      },
+      "quests": [],
+      "dialogue": "Lees eerst de halteplaatsen en kies dan je bestemming.",
+      "feature": null,
+      "npc_description": "Mira draagt een lichtgroene reismantel en houdt een lijst met halteplaatsen bij. Ze geeft reizigers duidelijke informatie over de volgende etappe.",
+      "walk_minutes": {
+        "rivierroute naar everlund": 60,
+        "bergweg naar de splitsing": 40
+      },
+      "exit_aliases": {
+        "bergroute naar citadel adbar": "bergweg naar de splitsing"
+      }
+    },
+    {
+      "id": "fd_sm_r01",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 1,
+      "name": "Het plein van de noordelijke oever",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r01",
+      "npc": "",
+      "intro": "Op het plein staan mensen rond een plattegrond. Een medewerker wijst bezoekers op de twee stadsdelen en op de brug die de rivier oversteekt.",
+      "focus": [
+        {
+          "nl": "de plattegrond",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r00",
+        "oost": "fd_sm_r02",
+        "zuid": "fd_sm_r05",
+        "noord": "fd_sm_ferry_north"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r02",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 2,
+      "name": "De toegang tot de Maanbrug",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r02",
+      "npc": "",
+      "intro": "Aan de oever van de Rauvin wachten bezoekers geduldig op hun beurt. Een waarschuwingsbord beschrijft waarom de oversteek bij een ongebruikelijke verstoring tijdelijk kan worden gesloten.",
+      "focus": [
+        {
+          "nl": "het brugbericht",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r01",
+        "oost": "fd_sm_r03",
+        "zuid": "fd_sm_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r03",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 3,
+      "name": "De noordelijke boekhandel",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r03",
+      "npc": "",
+      "intro": "Boekverkopers leggen leerboeken en eenvoudige verhalen in aparte vakken. Een klein etiket vermeldt voor welk leesniveau elk boek bedoeld is en of het mag worden geleend.",
+      "focus": [
+        {
+          "nl": "het boekenetiket",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r02",
+        "zuid": "fd_sm_r07",
+        "noord": "medium_notice_public"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r04",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 4,
+      "name": "De open markt van de studenten",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r04",
+      "npc": "Verkoper Jon",
+      "intro": "Tussen de winkels kopen studenten brood, pennen en papier. Een prijslijst laat zien dat een set goedkoper is dan de losse onderdelen bij elkaar.",
+      "focus": [
+        {
+          "nl": "de setprijs",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_sm_r00",
+        "oost": "fd_sm_r05",
+        "zuid": "fd_sm_r08"
+      },
+      "quests": [],
+      "dialogue": "Wil je één voorwerp of een voordelige set?",
+      "feature": null,
+      "npc_description": "Jon draagt een blauwe schort en legt brood en schrijfmateriaal in aparte bakken. Hij vermeldt de prijs voordat iemand iets koopt."
+    },
+    {
+      "id": "fd_sm_r05",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 5,
+      "name": "Het werkbureau van de stad",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r05",
+      "npc": "Werkgids Roos",
+      "intro": "Een medewerker deelt kleine betaalde opdrachten uit. Ze vraagt bezoekers eerst het doel en de uiterste datum te herhalen om misverstanden te voorkomen.",
+      "focus": [
+        {
+          "nl": "de opdrachtkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r04",
+        "noord": "fd_sm_r01",
+        "oost": "fd_sm_r06",
+        "zuid": "fd_sm_r09"
+      },
+      "quests": [],
+      "dialogue": "Welke gegevens zijn nodig om de opdracht goed uit te voeren?",
+      "feature": null,
+      "npc_description": "Roos heeft een nette tas met werkbriefjes. Ze controleert of de opdracht en de deadline begrepen zijn."
+    },
+    {
+      "id": "fd_sm_r06",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 6,
+      "name": "De riviertrap",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r06",
+      "npc": "",
+      "intro": "Langs een brede stenen trap daal je af naar de Rauvin. Op de steigerkaart staat waar lichte boten mogen aanleggen.",
+      "focus": [
+        {
+          "nl": "de steigerkaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r05",
+        "noord": "fd_sm_r02",
+        "oost": "fd_sm_r07",
+        "zuid": "fd_sm_r10"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r07",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 7,
+      "name": "De toegang tot het studiehuis",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r07",
+      "npc": "",
+      "intro": "Bij de ingang hangen regels voor bezoekers. Een mededeling legt uit dat sommige handschriften alleen onder toezicht en met schone handen bekeken mogen worden. Naast de regels voor handschriften hangt een afschrift zonder zegel.",
+      "focus": [
+        {
+          "nl": "het leesreglement",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r06",
+        "noord": "fd_sm_r03",
+        "zuid": "fd_sm_r11"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r08",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 8,
+      "name": "Het bureau voor onduidelijke meldingen",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r08",
+      "npc": "Coördinator Annelies",
+      "intro": "De verantwoordelijke ontvangt tegenstrijdige berichten over een tijdelijke afsluiting van de brug. Ze vraagt reizigers uit te zoeken welk bericht nog geldig is.",
+      "focus": [
+        {
+          "nl": "het meldingsformulier",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_sm_r04",
+        "oost": "fd_sm_r09",
+        "zuid": "fd_sm_r12",
+        "naar de kast met brugberichten": "fd_sm_r10",
+        "naar het lokaal van de stadswacht": "fd_sm_r11",
+        "west": "medium_notice_revision"
+      },
+      "quests": [],
+      "dialogue": "Twee berichten over de Maanbrug spreken elkaar tegen. Wat is het nieuwste geldige bericht?",
+      "feature": null,
+      "npc_description": "Annelies draagt een donkerblauwe jas en leest een mededeling twee keer voor. Ze wil niemand de brug opsturen zonder de actuele situatie te kennen."
+    },
+    {
+      "id": "fd_sm_r09",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 9,
+      "name": "De zuidelijke oever",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r09",
+      "npc": "Oud-wachtster Ana",
+      "intro": "Aan de overkant van de Rauvin zitten wandelaars op lage muurtjes. Ana wacht bij de rand van de zuidelijke oever. In het water ziet ze het verkeer over de brug weerspiegeld. Een kaart toont waar je de openbare lesruimte en de dichtstbijzijnde halte vindt.",
+      "focus": [
+        {
+          "nl": "de routekaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r08",
+        "noord": "fd_sm_r05",
+        "oost": "fd_sm_r10",
+        "zuid": "fd_sm_r13"
+      },
+      "quests": [],
+      "dialogue": "Ik ben ooit met een hulpgroep naar Sundabar gereden. Ik denk nog vaak aan die rit.",
+      "feature": null,
+      "npc_description": "Ana is een halfelf die vroeger voor de stadswacht reed. Een losse riem houdt haar versleten zadelzak dicht.",
+      "npc_ancestry": "halfelf"
+    },
+    {
+      "id": "fd_sm_r10",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 10,
+      "name": "De kast met brugberichten",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r10",
+      "npc": "Archivaris Bram",
+      "intro": "Hier hangen twee berichten over de oversteek: het oudste kondigt een sluiting aan, het nieuwere noemt een heropening na controle. De datums zijn duidelijk vermeld.",
+      "focus": [
+        {
+          "nl": "het brugverslag",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r09",
+        "noord": "fd_sm_r06",
+        "oost": "fd_sm_r11",
+        "zuid": "fd_sm_r14",
+        "terug naar het bureau voor onduidelijke meldingen": "fd_sm_r08"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar het brugverslag en vergelijk de datums.",
+      "feature": null,
+      "npc_description": "Bram draagt een lichte vest en sorteert nieuwsberichten chronologisch. Hij weet precies welk bericht een oud besluit heeft vervangen."
+    },
+    {
+      "id": "fd_sm_r11",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 11,
+      "name": "Het lokaal van de stadswacht",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r11",
+      "npc": "Wachtster Ilse",
+      "intro": "Ilse schrijft het tijdstip van een brugcontrole naast de naam van de wacht. Meldingen die nog onderzocht worden staan op een apart blad. Naast de tafel hangt een vrij tekenbord voor signalen op de weg naar Everlund.",
+      "focus": [
+        {
+          "nl": "het controleboek",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r10",
+        "noord": "fd_sm_r07",
+        "zuid": "fd_sm_r15",
+        "terug naar het bureau voor onduidelijke meldingen": "fd_sm_r08"
+      },
+      "quests": [],
+      "dialogue": "Ik kan zeggen wanneer de laatste controle plaatsvond.",
+      "feature": null,
+      "npc_description": "Ilse is een elf. In de borstzak van haar grijze uniform zit een dun boekje. Ze houdt een vinger bij de laatste controle voor ze antwoordt.",
+      "npc_ancestry": "elf"
+    },
+    {
+      "id": "fd_sm_r12",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 12,
+      "name": "De rustige leeszaal",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "het bijschrift",
+          "en": "caption"
+        },
+        {
+          "nl": "de bron",
+          "en": "source"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r12",
+      "npc": "Redacteur Ada",
+      "intro": "In de leeszaal ligt een kaart met een voorgedrukt bijschrift. Ada legt haar rode potlood neer bij de zin over de peilschaal. Ze wil die zin pas drukken als ze weet waar de datum vandaan komt. Op Ada’s tafel ligt een verzoek over een gedenktekst uit Felbarr. Ada houdt een tweede map bij voor aanvragen die eventueel verspreid mogen worden.",
+      "focus": [
+        {
+          "nl": "de samenvattingskaart",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "noord": "fd_sm_r08",
+        "oost": "fd_sm_r13",
+        "zuid": "fd_sm_public_study",
+        "west": "witness_sm_desk"
+      },
+      "quests": [],
+      "dialogue": "We hebben een betrouwbaar bijschrift nodig voor de peilschaal. Wil jij het werkplan en het bezoekverslag lezen?",
+      "feature": null,
+      "npc_description": "Ada heeft een rode potloodstreep op haar duim. Ze bewaart de oude ontwerpen onder een steen zodat ze de versies naast elkaar kan leggen."
+    },
+    {
+      "id": "fd_sm_r13",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 13,
+      "name": "De werkplaats van de kaartenmaker",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de waterstand",
+          "en": "water level"
+        },
+        {
+          "nl": "verplaatsen",
+          "en": "relocate"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r13",
+      "npc": "",
+      "intro": "De kaartenmaker heeft het rivierplan met houten latten vastgezet. Op de routewijziging naast het plan staat een maand in potlood. De bijbehorende regel verwijst naar de waterstand.",
+      "focus": [
+        {
+          "nl": "de routewijziging",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r12",
+        "noord": "fd_sm_r09",
+        "oost": "fd_sm_r14",
+        "zuid": "fd_sm_music_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_r14",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 14,
+      "name": "De binnentuin van het studiehuis",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r14",
+      "npc": "Hoge Maarschalk Methrammar Aerasumé",
+      "intro": "Smalle paden lopen tussen planten met etiketten. Methrammar heeft zijn stoel bij de ingang gezet, dicht genoeg om te horen wie er binnenkomt. Op de bank houdt hij plaats vrij voor wie iets wil vragen.",
+      "focus": [
+        {
+          "nl": "het plantenetiket",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r13",
+        "noord": "fd_sm_r10",
+        "oost": "fd_sm_r15",
+        "zuid": "routebook_sm_compare"
+      },
+      "quests": [],
+      "dialogue": "Zeg gerust wie er onderweg hulp nodig heeft. Wie wil dat ik een bericht laat doorgeven, kan me vertellen wie het moet horen.",
+      "feature": null,
+      "npc_description": "Methrammar Aerasumé is een halfelf. Zijn mantel hangt over de leuning. Zodra iemand uit de tuin iets vraagt, draait hij zich met zijn hele stoel naar die persoon.",
+      "npc_ancestry": "halfelf",
+      "npc_aliases": [
+        "Methrammar",
+        "Methrammar Aerasumé"
+      ]
+    },
+    {
+      "id": "fd_sm_r15",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 15,
+      "name": "Het avondplein",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "het verslag",
+          "en": "report"
+        },
+        {
+          "nl": "de oever",
+          "en": "bank"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_sm_r15",
+      "npc": "",
+      "intro": "Op het avondplein krult de hoek van een aankondiging naar voren. Er staat een kort bezoekverslag onder. De schrijver beschrijft wat hij vanaf de trap aan de zuidelijke oever zag.",
+      "focus": [
+        {
+          "nl": "de aankondiging",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_sm_r14",
+        "noord": "fd_sm_r11",
+        "zuid": "fd_sm_music_rehearsal",
+        "oost": "everyday_sm_queue"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_public_study",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 16,
+      "name": "Het loket van de leesgroep",
+      "level": "A1",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "de zalenlijst",
+          "en": "room list"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_public_study",
+      "npc": "Baliebediende Mila",
+      "intro": "Mila zet een stoel naast een kleine tafel. Op de tafel ligt een lijst met zalen. In de gang staat het programma.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_r12",
+        "zuid": "fd_sm_programme_board",
+        "west": "fd_sm_booking_desk"
+      },
+      "quests": [],
+      "dialogue": "We zoeken een zaal voor de leesgroep. Vraag mij eerst wat we vandaag doen.",
+      "feature": null,
+      "npc_description": "Mila trekt haar stoel dichter bij de lamp en volgt de namen op de lijst met haar vinger."
+    },
+    {
+      "id": "fd_sm_programme_board",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 17,
+      "name": "De programmagang",
+      "level": "A1",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het programma",
+          "en": "programme"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_programme_board",
+      "npc": "",
+      "intro": "Een groot blad hangt aan de muur. De letters A en B staan in het rood. Onder het blad liggen twee open boeken. Aan de onderkant van het bord is plaats voor openbare vragen van andere werkplaatsen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_public_study",
+        "west": "fd_sm_clock_gallery"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_booking_desk",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 18,
+      "name": "Het boekingsloket van het studiehuis",
+      "level": "A2",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het boekingsblad",
+          "en": "booking sheet"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_booking_desk",
+      "npc": "Planner Sem",
+      "intro": "Op het loket ligt een boekingsblad met smalle vakken voor de uren. Sem laat één vak leeg. Hij wacht tot hij weet wanneer de groep kan komen.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_public_study",
+        "zuid": "fd_sm_clock_gallery",
+        "west": "fd_sm_notice_desk",
+        "noord": "fd_sm_return_desk"
+      },
+      "quests": [],
+      "dialogue": "Vraag me wanneer de groep aankomt. Het uurrooster hangt in de klokgang.",
+      "feature": null,
+      "npc_description": "Sem houdt een houten liniaal op de regel voor de leesgroep. Er zit een inktvlek op zijn linkerduim."
+    },
+    {
+      "id": "fd_sm_clock_gallery",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 19,
+      "name": "De klokgang",
+      "level": "A2",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het uurrooster",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_clock_gallery",
+      "npc": "",
+      "intro": "Een kleine klok hangt boven de deur. Op het uurrooster naast de klok staan de vrije momenten van zaal A. Een speld houdt het papier op zijn plaats.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_booking_desk",
+        "oost": "fd_sm_programme_board",
+        "west": "fd_sm_access_office"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_notice_desk",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 20,
+      "name": "Het berichtenloket van het studiehuis",
+      "level": "B1",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het leesbericht",
+          "en": "reading notice"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_notice_desk",
+      "npc": "Loketbediende Ibe",
+      "intro": "Ibe vouwt het leesbericht open naast de oude wegwijzer. Op de plank naast hem ligt een potlood. De twee papieren hebben elk een duidelijk tijdstip. Bij de uitgaande briefstukken ligt een begeleidend blad van Taern Hornblade.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_booking_desk",
+        "zuid": "fd_sm_access_office",
+        "west": "fd_sm_north_porch",
+        "noord": "fd_sm_notice_bench"
+      },
+      "quests": [],
+      "dialogue": "Bekijk de oude richting en lees daarna de wijziging. Ik hang pas een nieuw bericht op als de instructie klopt.",
+      "feature": null,
+      "npc_description": "Ibe maakt plaats tussen twee stapels papier. Wanneer hij een datum leest, legt hij zijn potlood precies onder de cijfers."
+    },
+    {
+      "id": "fd_sm_access_office",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 21,
+      "name": "Het lokaal voor wijzigingen",
+      "level": "B1",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "de wijziging",
+          "en": "update"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_access_office",
+      "npc": "",
+      "intro": "Op een smalle plank staan twee houders, een voor oude berichten en een voor nieuwe. De wijziging van vandaag staat vooraan.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_notice_desk",
+        "oost": "fd_sm_clock_gallery"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_notice_bench",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 22,
+      "name": "De bank bij het prikbord",
+      "level": "B1",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het oefenkaartje",
+          "en": "practice card"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_notice_bench",
+      "npc": "",
+      "intro": "Licht valt door een klein raam op de bank. Iemand heeft een oefenkaartje onder een steen gelegd. Het kaartje heeft ruimte voor twee regels tekst.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_sm_notice_desk",
+        "west": "sm_survey_public"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_north_porch",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 23,
+      "name": "Het voorportaal aan de noorddeur",
+      "level": "A2",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het deurkaartje",
+          "en": "door sign"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_north_porch",
+      "npc": "",
+      "intro": "Een haak houdt de deur open. Op de houten rand staat een witte N. De muur dempt de stemmen uit de zaal.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_notice_desk",
+        "west": "fd_sm_public_reading"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_public_reading",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 24,
+      "name": "De zaal voor korte verhalen",
+      "level": "A2",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het blad voor lezers",
+          "en": "reader handout"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_public_reading",
+      "npc": "",
+      "intro": "De stoelen staan in een halve cirkel. Op de voorste stoel ligt een blad voor de lezers. Vanuit deze kring kun je iedereen zien. Na de leesgroep ligt de telfiche met de ingeleverde formulieren op de eerste tafel.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_north_porch",
+        "west": "sm_survey_intake"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_return_desk",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 25,
+      "name": "Het rek voor ingeleverde boeken",
+      "level": "A2",
+      "theme": "Samen lezen in Silverymoon",
+      "grammar": "plaats, tijd en wijzigingen",
+      "words": [
+        {
+          "nl": "het kaartje op het rek",
+          "en": "return-shelf sign"
+        }
+      ],
+      "verb": {
+        "base": "lezen",
+        "present": "lees",
+        "past": "las",
+        "participle": "gelezen"
+      },
+      "item": "item_fd_sm_return_desk",
+      "npc": "",
+      "intro": "Naast een stapel dunne boeken ligt een kaartje. De plank eronder is leeg. Een mand vangt de losse leeskaartjes op.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_sm_booking_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_desk",
+      "name": "Het uitleenloket aan de Zuidoever",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 26,
+      "level": "A2",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de uitleenkaart",
+          "en": "loan card"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_desk",
+      "npc": "Muziekleraar Sam",
+      "intro": "Een klok hangt boven het loket. Sam legt een uitleenkaart en een blad met repetitietijden naast elkaar.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_r13",
+        "zuid": "fd_sm_music_stock",
+        "oost": "fd_sm_music_passage",
+        "west": "fd_sm_ferry_south"
+      },
+      "quests": [],
+      "dialogue": "Nela heeft voor haar repetitie een viool nodig. De uitleenlijst hangt bij het rek.",
+      "feature": null,
+      "npc_description": "Sam draagt een groene trui. Uit zijn borstzak steekt een kort potlood."
+    },
+    {
+      "id": "fd_sm_music_stock",
+      "name": "Het uitleenrek voor violen",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 27,
+      "level": "A2",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de uitleenlijst",
+          "en": "loan list"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_stock",
+      "npc": "",
+      "intro": "Drie vakken hebben elk een letter. Naast het rek hangt de lijst die vóór de reserveringen is opgesteld.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_music_desk",
+        "west": "fd_sm_music_cases"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_cases",
+      "name": "De nis met lege muziekkoffers",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 28,
+      "level": "A1",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "het naamkaartje",
+          "en": "name tag"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_cases",
+      "npc": "",
+      "intro": "Twee lege koffers staan rechtop tegen de muur. Aan het handvat hangt een naamkaartje.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_music_stock"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_passage",
+      "name": "De gang tussen loket en zaal",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 29,
+      "level": "A1",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "direction sign"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_passage",
+      "npc": "",
+      "intro": "Je hoort een viool achter de deur. Aan de muur hangt een bord met twee pijlen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_sm_music_desk",
+        "zuid": "fd_sm_music_return",
+        "oost": "fd_sm_music_rehearsal"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_return",
+      "name": "De inlevertafel voor instrumenten",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 30,
+      "level": "B1",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de terugbrengkaart",
+          "en": "return card"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_return",
+      "npc": "Muzikante Nela",
+      "intro": "Op de tafel ligt een zachte doek. Aan de rand ligt een kaart waarop je problemen met een instrument kunt melden.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_music_passage",
+        "zuid": "fd_sm_music_workshop",
+        "oost": "fd_sm_music_coats"
+      },
+      "quests": [],
+      "dialogue": "Ik wil melden wat er tijdens de repetitie is gebeurd.",
+      "feature": null,
+      "npc_description": "Nela is een gnoom uit Silverymoon. Ze houdt haar viool bij de hals. Als ze naar de stemknop wijst, kantelt ze het instrument zodat je het licht op het hout ziet.",
+      "npc_ancestry": "gnoom"
+    },
+    {
+      "id": "fd_sm_music_workshop",
+      "name": "De werkplaats voor instrumenten",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 31,
+      "level": "B1",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "het afsprakenblad",
+          "en": "sheet with workshop rules"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_workshop",
+      "npc": "",
+      "intro": "Op de werkbank ligt een opgevouwen doek. Aan een spijker boven de bank hangt het blad met de afspraken.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_sm_music_return"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_coats",
+      "name": "De kapstok naast de inlevertafel",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 32,
+      "level": "A1",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de haak",
+          "en": "hook"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_coats",
+      "npc": "",
+      "intro": "Aan een hoge haak hangt een jas. Onder de kapstok staan twee paar natte schoenen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_sm_music_return",
+        "noord": "fd_sm_music_rehearsal",
+        "oost": "music_meeting_sm_public"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_sm_music_rehearsal",
+      "name": "De repetitiezaal bij het avondplein",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 33,
+      "level": "A2",
+      "theme": "Samen muziek maken",
+      "grammar": "beschikbaarheid en gebeurtenissen beschrijven",
+      "words": [
+        {
+          "nl": "de muziekstandaard",
+          "en": "music stand"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_fd_sm_music_rehearsal",
+      "npc": "",
+      "intro": "Drie stoelen staan in een halve kring. Op de middelste stoel ligt een blad met doorgestreepte noten.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_sm_music_coats",
+        "west": "fd_sm_music_passage",
+        "noord": "fd_sm_r15",
+        "oost": "music_meeting_sm_offer"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "everyday_sm_queue",
+      "name": "Het bezoekersloket aan het avondplein",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 34,
+      "level": "A2",
+      "theme": "Een andere rij voor de lezing",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het programma",
+          "en": "event programme"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_sm_queue",
+      "npc": "Medewerker Someya",
+      "npc_description": "Someya legt de ongebruikte kaartjes terug in het kastje. Bij elk kaartje laat ze ruimte voor een korte notitie.",
+      "dialogue": "In de berichtennis hangt onze laatste wijziging. Vergelijk die met het programma.",
+      "intro": "Naast de toonbank hangt het gewone programma. De bezoeker voor je houdt haar kaartje in haar hand en kijkt naar de voordeur.",
+      "exits": {
+        "west": "fd_sm_r15",
+        "oost": "everyday_sm_notice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "everyday_sm_notice",
+      "name": "De nis met wijzigingsberichten",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 35,
+      "level": "A2",
+      "theme": "Een andere rij voor de lezing",
+      "grammar": "praktische informatie begrijpen en doorgeven",
+      "words": [
+        {
+          "nl": "het wijzigingsbericht",
+          "en": "change notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_everyday_sm_notice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een hoekje van de nieuwe aankondiging is nog niet vastgemaakt. Onder het papier is de oude lijst met ingangen te zien.",
+      "exits": {
+        "west": "everyday_sm_queue"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_sm_desk",
+      "name": "De vertrouwelijke leesruimte in Silverymoon",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 36,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de brief van linde",
+          "en": "letter from Linde"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_sm_desk",
+      "npc": "Leeszaalbewaarder Ilan",
+      "npc_description": "Ilan zet een zware zandloper op de hoek van de tafel en laat ruimte voor twee stukken naast elkaar.",
+      "dialogue": "Je mag de brief hier lezen. De kopie en de getuige bevinden zich in de aangrenzende ruimtes.",
+      "intro": "Een smal raam kijkt uit op een binnenmuur. Op de tafel ligt een brief met de vouwen zorgvuldig gladgestreken.",
+      "exits": {
+        "oost": "fd_sm_r12",
+        "noord": "witness_sm_mail",
+        "zuid": "witness_sm_contact"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_sm_mail",
+      "name": "Het postrek naast de leesruimte",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 37,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de kopie van de aanmaning",
+          "en": "copy of the warning"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_sm_mail",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In het middelste vak ligt een vel zonder herkenbare handtekening. De hoeken van het vel zijn licht omgebogen.",
+      "exits": {
+        "zuid": "witness_sm_desk",
+        "west": "witness_sm_relay"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_sm_contact",
+      "name": "De gespreksnis van de leesruimte",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 38,
+      "level": "B2",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het gespreksbriefje",
+          "en": "conversation note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_sm_contact",
+      "npc": "Esra",
+      "npc_description": "Esra zit aan de kant van de nis waar ze de brief op tafel kan leggen. Ze wacht tot je een vraag stelt.",
+      "dialogue": "Vraag me over de kopie. Ik kan zeggen hoe de stukken hier zijn geraakt.",
+      "intro": "In de nis staan twee stoelen tegenover elkaar. Esra heeft haar tas onder de stoel gezet en wacht tot je je vraag stelt.",
+      "exits": {
+        "noord": "witness_sm_desk",
+        "oost": "witness_sm_copy"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_public",
+      "name": "Het programmaloket bij de boekhandel",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 39,
+      "level": "A2",
+      "theme": "Wat hoort de bezoeker?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het lezingenblad",
+          "en": "event programme"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_public",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het programma ligt op een licht hellende lessenaar. De uren van de lezing en de voorbereiding staan in aparte kolommen.",
+      "exits": {
+        "zuid": "fd_sm_r03",
+        "oost": "medium_notice_public_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_public_source",
+      "name": "De programmanis",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 40,
+      "level": "A2",
+      "theme": "Wat hoort de bezoeker?",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het bezoekersbriefje",
+          "en": "visitor note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_public_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In een uitgespaard vak zit een vraagbriefje van een bezoeker. Je kunt het naast het programma houden.",
+      "exits": {
+        "west": "medium_notice_public"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_revision",
+      "name": "De berichttafel bij de zuidelijke oever",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 41,
+      "level": "B2",
+      "theme": "Een aankondiging voor twee lezers",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het oude aankondigingsblad",
+          "en": "old announcement"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_revision",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Vanaf de berichttafel kijk je uit op het pad langs de oever. Een oude aankondiging hangt aan de kant van het water.",
+      "exits": {
+        "terug naar de weg": "fd_sm_r08",
+        "oost": "medium_notice_revision_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_revision_source",
+      "name": "De correctienis",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 42,
+      "level": "B2",
+      "theme": "Een aankondiging voor twee lezers",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de nieuwe mededeling",
+          "en": "new notice"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_revision_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op een haak hangt een nieuw vel met de verandering. Het oude blad is apart weggelegd om mee te vergelijken.",
+      "exits": {
+        "west": "medium_notice_revision"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_sm_relay",
+      "name": "De ontvangsttafel van de vertrouwenspersoon",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 43,
+      "level": "B1",
+      "theme": "De herkomst van een stuk bevestigen",
+      "grammar": "herkomst en toestemming rapporteren",
+      "words": [
+        {
+          "nl": "het begeleidingsbewijs",
+          "en": "handover confirmation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afgeven",
+        "present": "geef af",
+        "past": "gaf af",
+        "participle": "afgegeven"
+      },
+      "item": "item_witness_sm_relay",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de tafel ligt een smal bewijs met ruimte voor een naam en het moment van afgifte. Op de achterkant staat niets.",
+      "exits": {
+        "oost": "witness_sm_mail"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_sm_copy",
+      "name": "De afgiftenis bij de gespreksruimte",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 44,
+      "level": "B1",
+      "theme": "De herkomst van een stuk bevestigen",
+      "grammar": "herkomst en toestemming rapporteren",
+      "words": [
+        {
+          "nl": "het afhaalbewijs",
+          "en": "collection slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "afgeven",
+        "present": "geef af",
+        "past": "gaf af",
+        "participle": "afgegeven"
+      },
+      "item": "item_witness_sm_copy",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Langs een lage richel liggen omslagen met afzonderlijke afhaalbewijzen. Eén vak is gelabeld voor rechtstreeks afgegeven stukken.",
+      "exits": {
+        "west": "witness_sm_contact"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_sm_compare",
+      "name": "De vergelijkingskamer bij het studiehuis",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 45,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het redactiereglement",
+          "en": "editorial rules"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_sm_compare",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee werktafels staan rug aan rug. Op de ene ligt het reglement open bij de regels voor een plaatselijke correctie. Naast de kaarten ligt een afschrift uit Felbarr met een stempel in de marge.",
+      "exits": {
+        "terug naar de binnentuin": "fd_sm_r14",
+        "oost": "routebook_sm_margin",
+        "noord": "routebook_sm_print"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_sm_margin",
+      "name": "De margeplank van het studiehuis",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 46,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de margeschets",
+          "en": "margin sketch"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_sm_margin",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Potloodlijnen verdelen het blad in twee randen. Bij de ene rand is een klein vak voor een bronverwijzing getekend.",
+      "exits": {
+        "west": "routebook_sm_compare"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_sm_print",
+      "name": "De druknis van de vergelijkingskamer",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 47,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de drukproef",
+          "en": "proof sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_sm_print",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bovenste regel van de proef is groter gedrukt dan de rest. Ernaast ligt nog plaats voor een nieuwe titel.",
+      "exits": {
+        "zuid": "routebook_sm_compare"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_sm_offer",
+      "name": "Het overlegloket bij de repetitiezaal in Silverymoon",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 48,
+      "level": "A2",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het repetitieverzoek",
+          "en": "rehearsal request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_sm_offer",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee lessenaars staan voor een lage plank. Onder een klem op de plank ligt een verzoek van de muzikanten.",
+      "exits": {
+        "west": "fd_sm_music_rehearsal",
+        "noord": "music_meeting_sm_offer_note"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_sm_offer_note",
+      "name": "De notitieplank naast het overlegloket",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 49,
+      "level": "A2",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "de deelnemersnotitie",
+          "en": "participant note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_sm_offer_note",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een briefje over goed licht is vastgemaakt met een kleine houten klem. Ernaast staat het publieksuur op een aparte kaart.",
+      "exits": {
+        "zuid": "music_meeting_sm_offer"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_sm_public",
+      "name": "Het publieksloket bij de kapstok in Silverymoon",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 50,
+      "level": "B2",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "de bezoekerslijst",
+          "en": "visitor list"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_sm_public",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast de kapstok hangen twee aparte houders. De lijst in de eerste houder gaat over de bezoekers.",
+      "exits": {
+        "west": "fd_sm_music_coats",
+        "zuid": "music_meeting_sm_public_note"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_sm_public_note",
+      "name": "De verdeelnis bij het publieksloket",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 51,
+      "level": "B2",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het bericht van de organisator",
+          "en": "organiser message"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_sm_public_note",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee kleine klemmen zijn boven elkaar bevestigd. Het bericht van de organisator vermeldt welke informatie apart moet blijven.",
+      "exits": {
+        "noord": "music_meeting_sm_public"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_intake",
+      "name": "Het enquêteloket bij de leeszaal",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2251,
+      "level": "B1",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "aantallen uitgedrukt met van en op",
+      "words": [
+        {
+          "nl": "de telnotitie",
+          "en": "counting note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_intake",
+      "npc": "Ile",
+      "npc_description": "Ile draagt een blauwe mouwbeschermer op de arm waarmee ze schrijft.",
+      "dialogue": "Vraag me over de vragen. Ik weet hoeveel formulieren er terugkwamen.",
+      "intro": "Ile trekt een lijn onder de laatste naam op de presentielijst. De formulieren gaan naar de sorteertafel. De telfiche ligt in de zaal voor korte verhalen.",
+      "exits": {
+        "oost": "fd_sm_public_reading",
+        "west": "sm_survey_forms",
+        "noord": "sm_survey_comparison"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_forms",
+      "name": "De sorteertafel met de ingeleverde formulieren",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2252,
+      "level": "B1",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "ingeleverde formulieren onderscheiden van uitgedeelde formulieren",
+      "words": [
+        {
+          "nl": "het verdeellatje",
+          "en": "sorting strip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_forms",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een houten latje houdt de twee stapels uit elkaar. De losse antwoorden liggen met de tekst naar beneden. In de zaal voor korte verhalen ligt de telfiche met de aantallen.",
+      "exits": {
+        "oost": "sm_survey_intake"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_comparison",
+      "name": "De vergelijkingskamer van de leesgroep",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2253,
+      "level": "B2",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "een lager aantal onderscheiden van een verklaring",
+      "words": [
+        {
+          "nl": "de tweede telling",
+          "en": "second tally"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_comparison",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de wand is met krijt een kolom getrokken voor dinsdag en een voor donderdag. De tweede telling ligt onder een steen tegen de tocht. De redactie vergadert achter de noordelijke deur.",
+      "exits": {
+        "zuid": "sm_survey_intake",
+        "west": "sm_survey_method",
+        "noord": "sm_survey_editor"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_method",
+      "name": "De gespreksbank naast de vergelijkingskamer",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2254,
+      "level": "B2",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "een voorwaarde beschrijven met die en alleen",
+      "words": [
+        {
+          "nl": "het lint",
+          "en": "ribbon"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_method",
+      "npc": "Samira",
+      "npc_description": "Samira heeft kort donker haar en een fijn krijtstreepje op haar duim.",
+      "dialogue": "Vraag me over de vergelijking. Ik was erbij toen we de formulieren uitdeelden.",
+      "intro": "Op de rugleuning zitten twee linten. Samira gebruikte het groene lint om het begin van de telling te markeren. Ze heeft het blauwe pas na afloop uitgehaald.",
+      "exits": {
+        "oost": "sm_survey_comparison"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_editor",
+      "name": "De redactie van het leesonderzoek",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2255,
+      "level": "C1",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "een uitspraak beperken met voorbehoud",
+      "words": [
+        {
+          "nl": "de redactienotitie",
+          "en": "editorial note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_editor",
+      "npc": "Bente",
+      "npc_description": "Bente draagt een vergrootglas aan een smal koord om haar hals.",
+      "dialogue": "Vraag me over bekendmaken. Dan leg ik uit welke keuze de leesgroep ons heeft gegeven.",
+      "intro": "Bente zet een komma in de kop van een ontwerpbericht. In de kantlijn staat hoeveel ruimte het bericht op het bord inneemt. Via de noordelijke gang kan ze het zelf ophangen.",
+      "exits": {
+        "zuid": "sm_survey_comparison",
+        "west": "sm_survey_records",
+        "noord": "sm_survey_public"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_records",
+      "name": "De archieftafel van het leesonderzoek",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2256,
+      "level": "C1",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "een procedure consistent toepassen",
+      "words": [
+        {
+          "nl": "het meetvoorstel",
+          "en": "measurement proposal"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_records",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee gesloten omslagen liggen op een plank onder de archieftafel. Het meetvoorstel ligt open. Er is een extra kolom vrijgelaten om bij een volgende ronde het meetuur te noteren.",
+      "exits": {
+        "oost": "sm_survey_editor"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "sm_survey_public",
+      "name": "De doorgang met het enquêtebord",
+      "area": 45,
+      "district": "fd_sm_tweede_oever",
+      "pos": 2257,
+      "level": "B2",
+      "theme": "Leesonderzoek en rapportage",
+      "grammar": "een voorlopig onderzoeksbericht lezen",
+      "words": [
+        {
+          "nl": "het enquêtebord",
+          "en": "survey noticeboard"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "onderzoeken",
+        "present": "onderzoek",
+        "past": "onderzocht",
+        "participle": "onderzocht"
+      },
+      "item": "item_sm_survey_public",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Bezoekers wachten bij een bord met twee klemmen. Hun jassen strijken langs de stenen boog naar de bank bij het prikbord. De redactie heeft bovenaan ruimte vrijgehouden voor haar eigen bericht.",
+      "exits": {
+        "zuid": "sm_survey_editor",
+        "oost": "fd_sm_notice_bench"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_sm_ferry_north",
+      "name": "De veersteiger aan de Noordoever",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 2377,
+      "level": "A2",
+      "theme": "Een oversteek kiezen",
+      "grammar": "Tijd, prijs en bagagevoorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de veersteiger",
+          "en": "ferry landing"
+        },
+        {
+          "nl": "de oversteek",
+          "en": "crossing"
+        }
+      ],
+      "verb": {
+        "base": "varen",
+        "present": "vaar",
+        "past": "voer",
+        "participle": "gevaren"
+      },
+      "item": "item_fd_sm_ferry_north",
+      "npc": "Veerman Elias",
+      "npc_description": "Elias houdt een hand op de reling en schuift een smalle plank onder de opstap.",
+      "dialogue": "Typ routes voor de rit. Met een kar ga je via de brug. Je kunt ook te voet over de brug.",
+      "intro": "Aan de reling hangt een plank met de veerkaart. Een touw met een houten drijver ligt naast de opstap.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_sm_r01"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_sm_ferry_south",
+      "name": "De veersteiger aan de Zuidoever",
+      "area": 45,
+      "district": "fd_sm_centrum",
+      "pos": 2378,
+      "level": "A2",
+      "theme": "Een oversteek kiezen",
+      "grammar": "Tijd, prijs en bagagevoorwaarden vergelijken",
+      "words": [
+        {
+          "nl": "de veersteiger",
+          "en": "ferry landing"
+        },
+        {
+          "nl": "de oversteek",
+          "en": "crossing"
+        }
+      ],
+      "verb": {
+        "base": "varen",
+        "present": "vaar",
+        "past": "voer",
+        "participle": "gevaren"
+      },
+      "item": "item_fd_sm_ferry_south",
+      "npc": "Veerbediende Nien",
+      "npc_description": "Nien drukt een bon met een glad steentje tegen de plank, zodat de wind hem niet meeneemt.",
+      "dialogue": "Typ routes voor de rit. Met een kar ga je via de brug. Je kunt ook te voet over de brug.",
+      "intro": "Onder een laag afdak staan twee banken. Een bord met twee regels wijst bezoekers naar de boot of naar de brug.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_sm_music_desk"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

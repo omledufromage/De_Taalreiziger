@@ -1,0 +1,150 @@
+{
+  "module": "institution_tasks",
+  "texts": {
+    "ready_for_submission_print": "De drie feiten zijn gecontroleerd. Ga naar {desk} en typ quest inleveren.",
+    "writing_practice_print": "Schrijfoefening [{value}] · {value_2}",
+    "show_choices_print": "{number}. {option}",
+    "handle_print": "\nVraag {value}: ",
+    "tasks_schoolbericht_title": "Een afwezigheid correct melden",
+    "tasks_schoolbericht_source": "OEFENSITUATIE — De afspraken hieronder gelden voor deze fictieve school.\nBERICHT VAN DE SCHOOL — Beste ouders, wanneer uw kind ziek is, verwittigt u de school vóór 09.00 uur via het secretariaat. Vermeld de naam van het kind en de klas. Bij een afwezigheid van meer dan drie opeenvolgende kalenderdagen vraagt de school een doktersattest. Voor een geplande afwezigheid wegens een reis neemt u vooraf contact op met de directie. Een reis is niet automatisch gewettigd.\nSITUATIE — Mila uit klas 2B is vandaag ziek. Het is 08.15 uur. Je wilt de afwezigheid volgens de schoolregels melden.",
+    "tasks_schoolbericht_report": "Meld Mila uit klas 2B ziek bij het secretariaat. De school controleert de gegevens; de melding is geregistreerd.",
+    "tasks_catalogus_title": "Een geschikt boek kiezen",
+    "tasks_catalogus_source": "CATALOGUS — Boek A: “De stad aan zee”, eenvoudig Nederlands (A2), 120 bladzijden; beschikbaar om te lenen. Boek B: “De verborgen berg”, gevorderd Nederlands (B2), 260 bladzijden; momenteel uitgeleend. Boek C: “Brieven uit het bos”, eenvoudig Nederlands (A2), 85 bladzijden; enkel ter plaatse te lezen.\nLEZERSVRAAG — Noor zoekt voor een nieuwe cursist een A2-boek dat hij mee naar huis kan nemen. De cursist wil geen boek van meer dan 150 bladzijden.",
+    "tasks_catalogus_report": "Noor legt boek A klaar om uit te lenen. Je hebt de voorwaarden van de lezer correct toegepast.",
+    "ready_for_submission_desk": "de schoolbalie",
+    "ready_for_submission_desk_2": "de bibliothecaris",
+    "show_choices_print_2": "Antwoord met: quest antwoord <nummer>",
+    "handle_print_2": "Gebruik quest neem, quest lees, quest antwoord <tekst>, quest inleveren.",
+    "tasks_schoolbericht_writing_prompt": "Schrijf als ouder een korte melding aan het secretariaat. Het is 08.15 uur en Mila uit klas 2B is vandaag ziek. Gebruik de gegevens die het schoolbericht vraagt.",
+    "tasks_schoolbericht_writing_model": "Beste medewerker van het secretariaat, Mila uit klas 2B is vandaag ziek en blijft thuis. Met vriendelijke groeten, de ouder van Mila.",
+    "tasks_schoolbericht_writing_checklist": "Is je bericht bestemd voor het secretariaat? Kan de medewerker herkennen om welk kind en welke klas het gaat? Is duidelijk dat Mila vandaag thuisblijft omdat ze ziek is? Past je toon bij een bericht aan de school?",
+    "ready_for_submission_print_2": "Wil je een bericht opstellen? Typ schrijf aan de schoolbalie. Een model voor de zelfcheck staat onder quest voorbeeld.",
+    "writing_practice_print_2": "Ga naar de schoolbalie om je bericht te oefenen.",
+    "writing_practice_print_3": "Beantwoord eerst de drie vragen bij het schoolbericht.",
+    "writing_practice_print_4": "Je oefenpoging is geteld. Het spel bewaart of beoordeelt je tekst niet.",
+    "tasks_schoolbericht_questions_1": "Welke dienst moet je vóór 09.00 uur verwittigen?",
+    "schoolbericht_questions_1_3": "Lees de eerste regel: de school noemt een specifieke dienst, geen klasleerkracht.",
+    "schoolbericht_questions_2_1": "Welke twee gegevens over het kind moet je doorgeven? Noem beide gegevens.",
+    "schoolbericht_questions_2_3": "De school vraagt twee identificatiegegevens. Zoek de zin na “Vermeld”.",
+    "schoolbericht_questions_3_1": "Kan je een geplande reis automatisch als gewettigde afwezigheid beschouwen? Antwoord ja of nee.",
+    "tasks_schoolbericht_questions_3": "Let op “niet automatisch gewettigd”. Bij een reis neem je vooraf contact op met de directie.",
+    "tasks_catalogus_questions_1": "Welk boek voldoet aan alle voorwaarden? Antwoord a, b of c.",
+    "catalogus_questions_1_3": "Controleer niveau, aantal bladzijden én of het boek geleend kan worden.",
+    "catalogus_questions_2_1": "Hoeveel bladzijden heeft dat boek?",
+    "catalogus_questions_2_3": "Lees de catalogusregel van het gekozen boek.",
+    "catalogus_questions_3_1": "Waarom is boek C niet geschikt om mee naar huis te nemen? Antwoord: ter plaatse / uitgeleend / te moeilijk.",
+    "tasks_catalogus_questions_3": "Boek C is wel A2, maar je mag het niet meenemen.",
+    "handle_print_3": "Deze leeropdracht is alleen beschikbaar in de bijbehorende onderwijsruimte.",
+    "handle_print_4": "Deze opdracht is al afgerond. De bronnen blijven beschikbaar.",
+    "handle_print_5": "Deze opdracht is al voltooid.",
+    "handle_print_6": "Antwoord met: quest antwoord <tekst>",
+    "handle_print_7": "Er staat hier geen open vraag. Lees de opdracht en begin in de juiste ruimte.",
+    "handle_print_8": "Er staat hier geen open vraag. Lees de opdracht en begin in de juiste ruimte.",
+    "handle_print_9": "Dit resultaat is al geregistreerd; er is geen tweede betaling.",
+    "handle_print_10": "Controleer eerst alle vragen in de leeromgeving.",
+    "handle_skill": "Nederlandse instructies en voorwaarden toepassen",
+    "handle_assessment_limits": "factual comprehension only, not free Dutch grammar",
+    "handle_print_12": "Je kunt hier verder oefenen met schrijf of quest voorbeeld.",
+    "handle_print_13": "Aan de schoolbalie kun je schrijf of quest voorbeeld gebruiken.",
+    "handle_print_15": "\nBegin met quest neem.",
+    "handle_print_18": "Voor antwoordopties: quest keuzes.",
+    "writing_practice_draft_input": "Jouw oefenbericht (Enter = terug): ",
+    "handle_print_27": "het schoolbericht",
+    "handle_print_28": "de boekencatalogus",
+    "handle_print_29": "Ik kan deze formulering niet automatisch beoordelen. Kies een van de antwoorden.",
+    "handle_print_31": "de schoolbalie",
+    "handle_print_32": "de bibliothecaris",
+    "writing_practice_print_5_message": "Voorbeeld: {value}",
+    "writing_practice_print_6_message": "Zelfcheck: {value}",
+    "handle_print_26_message": "{value} [{value_2}]\n{value_3}",
+    "handle_print_17_message": "{value}\n{value_2}",
+    "handle_print_25_message": "{value} Beloning: {str} koperstukken. Alleen feitelijk begrip is gecontroleerd.",
+    "handle_print_22_message": "Begin bij {value}.",
+    "handle_print_19_message": "Dat klopt. Volgende vraag: {value}",
+    "handle_print_24_message": "Je moet dit indienen bij {value}.",
+    "handle_print_21_message": "\nHuidige vraag: {question}",
+    "handle_print_30_message": "Nog niet juist. {hint} Herlees de informatie met quest lees.",
+    "handle_print_34_message": "Nog niet juist. {hint} Herlees de informatie met quest lees."
+  },
+  "answers": {
+    "accepted_choices_1": [
+      "secretariaat",
+      "het secretariaat",
+      "schoolsecretariaat",
+      "het schoolsecretariaat",
+      "de schooladministratie",
+      "u moet het secretariaat verwittigen",
+      "ik moet het secretariaat verwittigen"
+    ],
+    "accepted_choices_2": [
+      "naam klas",
+      "de naam en de klas",
+      "naam en klas",
+      "naam, klas",
+      "klas en naam",
+      "de klas en de naam",
+      "klas, naam",
+      "klas naam",
+      "de naam van het kind en zijn klas",
+      "de naam van het kind en de klas",
+      "de naam van mijn kind en haar klas"
+    ],
+    "accepted_choices_3": [
+      "nee",
+      "nee, ik moet eerst contact opnemen met de directie",
+      "nee, ik moet vooraf contact opnemen met de directie"
+    ],
+    "accepted_choices_4": [
+      "De directie",
+      "Het secretariaat",
+      "De klasleerkracht"
+    ],
+    "accepted_choices_5": [
+      "directie",
+      "de directie",
+      "leraar",
+      "leerkracht",
+      "klasleerkracht",
+      "de klasleerkracht"
+    ],
+    "accepted_choices_6": [
+      "De naam en het adres",
+      "De geboortedatum en de klas",
+      "De naam en de klas"
+    ],
+    "accepted_choices_7": [
+      "naam en adres",
+      "de naam en het adres",
+      "geboortedatum en klas",
+      "de geboortedatum en de klas"
+    ],
+    "accepted_choices_8": [
+      "Nee",
+      "Ja"
+    ],
+    "accepted_choices_9": [
+      "ja"
+    ],
+    "accepted_choices_10": [
+      "a",
+      "boek a"
+    ],
+    "accepted_choices_11": [
+      "120",
+      "120 bladzijden"
+    ],
+    "accepted_choices_12": [
+      "ter plaatse",
+      "enkel ter plaatse",
+      "alleen ter plaatse"
+    ],
+    "correct_indices": [
+      2,
+      3,
+      1
+    ]
+  },
+  "feedback": {
+    "handle_result": "verified three fixed factual responses"
+  }
+}

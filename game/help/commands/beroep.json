@@ -1,0 +1,18 @@
+{
+  "title": [
+    "BEROEP KIEZEN OF WISSELEN",
+    "CHOOSE OR CHANGE YOUR PROFESSION"
+  ],
+  "entries": [
+    [
+      "beroep [naam]",
+      "Kies je eerste beroep bij een werkpost.",
+      "Choose a first profession at a workpost"
+    ],
+    [
+      "beroep wissel <naam>",
+      "Bevestig een wissel van beroep bij een werkpost.",
+      "Confirm a change of profession at a workpost"
+    ]
+  ]
+}

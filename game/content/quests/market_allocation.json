@@ -1,0 +1,68 @@
+{
+  "module": "market_allocation",
+  "title": "Acht vellen voor de markt",
+  "texts": {
+    "city": "Waterdeep",
+    "school": "De handelsschool krijgt acht vellen. De boekbinder en de werktafel krijgen vandaag niets uit deze levering.",
+    "split": "De boekbinder krijgt vijf vellen en de werktafel drie. Deze levering gaat vandaag niet naar de handelsschool.",
+    "stages_1_title": "Wat mag naar de markt?",
+    "stages_1_goal": "De marktkramers willen weten hoeveel papier ze vandaag kunnen afhalen. Vergelijk de bon met de controlekaart.",
+    "stages_1_prompt": "Typ quest antwoord <aantal voor de markt> <aantal apart>. Gebruik cijfers.",
+    "stages_1_followup": "Ga naar het verdeelloket, ten noorden van het ontvangstloket.",
+    "stages_1_location": "Het ontvangstloket voor papier, ten noorden van het kantoor voor zeetransport",
+    "stages_2_title": "Wie haalt de vellen op?",
+    "stages_2_goal": "Roza heeft drie aanvragen voor dezelfde voorraad. Leg één uitvoerbaar plan vast voor het afhaalbord.",
+    "stages_2_prompt": "Typ quest antwoord school <aantal>, of quest antwoord boekbinder <aantal> werktafel <aantal>. Gebruik cijfers.",
+    "stages_2_followup": "Onderzoek het afhaalbord aan de poort of het marktbericht op de binnenplaats van de rijhuizen.",
+    "stages_2_location": "Het verdeelloket voor papier, ten westen van de afhaalpoort bij de handelswijk",
+    "stages_sources_1_text": "Papier voor de markt, partij 42. Besteld: twaalf vellen. Gelost: twaalf vellen. De telling is afgerond. Controleer de kwaliteit voordat je de partij doorstuurt.",
+    "stages_sources_1_location": "het kantoor voor zeetransport ten zuiden van het ontvangstloket",
+    "1_sources_2_text": "Partij 42: vier vellen hebben natte randen. Houd die apart tot de volgende controle. De overige vellen zijn droog en mogen meteen mee naar de markt.",
+    "1_sources_2_location": "de droogtafel ten oosten van het ontvangstloket",
+    "stages_1_writing_prompt": "Schrijf twee zinnen aan de marktkramer. Meld hoeveel vellen nu meekunnen en waarom de rest achterblijft.",
+    "stages_1_writing_checklist": "Noem beide aantallen. Gebruik bijvoorbeeld omdat om de reden te geven.",
+    "stages_1_writing_model": "Acht vellen kunnen nu mee. Vier vellen blijven hier omdat de randen nog nat zijn.",
+    "2_sources_1_text": "Roza: “De school maakt werkbladen voor vanavond. De boekbinder en de werktafel hebben allebei vandaag werk beloofd. Je mag de school voorrang geven of de twee kleinere aanvragen samen afhandelen. Wie vandaag niets krijgt, wacht op de volgende levering.”",
+    "stages_sources_2_text": "Handelsschool: acht vellen tegelijk. Boekbinder: vijf vellen. Werktafel: drie vellen. Maak één plan met de acht vrijgegeven vellen. De vier natte vellen blijven buiten de verdeling.",
+    "stages_sources_2_location": "de afhaalpoort ten oosten van het verdeelloket",
+    "stages_2_writing_prompt": "Schrijf een afhaalbericht voor wie vandaag papier krijgt en één zin voor wie nog moet wachten.",
+    "stages_2_writing_checklist": "Maak duidelijk wie wat kan afhalen. Vermijd een leverdatum die je niet kunt bevestigen.",
+    "observe_print": "Er is nog geen afhaalplan voor deze levering.",
+    "2_writing_model_1": "De school kan vandaag acht vellen ophalen. De boekbinder en de werktafel moeten op de volgende levering wachten.",
+    "stages_writing_model_2": "De boekbinder kan vijf vellen ophalen en de werktafel drie. De school moet op de volgende levering wachten.",
+    "stages_writing_vocabulary_1": "het vel",
+    "writing_vocabulary_1_2": "Eén stuk papier. Het meervoud is vellen.",
+    "writing_vocabulary_2_1": "lossen",
+    "1_writing_vocabulary_2": "Goederen van een voertuig of schip halen.",
+    "writing_vocabulary_3_1": "apart houden",
+    "writing_vocabulary_3_2": "Gescheiden houden van de rest.",
+    "2_writing_vocabulary_1": "tegelijk",
+    "writing_vocabulary_1_2_2": "Op hetzelfde moment of als één geheel.",
+    "writing_vocabulary_2_1_2": "voorrang geven",
+    "stages_writing_vocabulary_2": "Iemand eerder helpen dan iemand anders.",
+    "writing_vocabulary_3_1_2": "afhalen",
+    "writing_vocabulary_3_2_2": "Iets ophalen op de afgesproken plaats."
+  },
+  "answers": {
+    "stages_1_answers": [
+      "8 4",
+      "8 vrij 4 apart",
+      "8 naar de markt 4 apart"
+    ],
+    "stages_2_answers": [
+      "school 8",
+      "handelsschool 8",
+      "school 8 vellen"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "boekbinder 5 werktafel 3",
+      "boekbinder 5 vellen werktafel 3 vellen",
+      "werktafel 3 boekbinder 5"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Gelost betekent dat het papier van het schip is gehaald. Kijk op de controlekaart hoeveel vellen meteen mee mogen.",
+    "stages_1_result": "Acht vellen zijn vrijgegeven voor de markt. Vier blijven apart tot de volgende controle.",
+    "stages_2_feedback": "De school haalt haar vellen tegelijk op. Kies je de twee kleinere aanvragen, kijk dan welk aantal bij elke klant hoort."
+  }
+}

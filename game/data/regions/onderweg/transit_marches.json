@@ -1,0 +1,239 @@
+{
+  "district": {
+    "id": "transit_marches",
+    "area": 48,
+    "name": "De noordelijke wegen en bergpassen",
+    "level": "A2–B1",
+    "grammar": "reisvoorwaarden en instructies",
+    "rooms": [
+      "transit_moor_arrive",
+      "transit_moor_detail",
+      "transit_rauvin_arrive",
+      "transit_rauvin_detail",
+      "transit_pass_arrive",
+      "transit_pass_detail"
+    ],
+    "hub": "transit_moor_arrive"
+  },
+  "rooms": [
+    {
+      "id": "transit_moor_arrive",
+      "name": "De droge baan rond het natte veld",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 22,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een wijziging op een vrachtbrief interpreteren",
+      "words": [
+        {
+          "nl": "het doorgangsbord",
+          "en": "passage sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_moor_arrive",
+      "npc": "",
+      "intro": "Naast de weg gleimt een diepe plas. Een smal pad loopt rechtdoor over het veld.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_moor_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_yt_stop",
+          "fd_ev_r00"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_moor_detail",
+      "name": "De haltebank bij de afslag",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 23,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "een wijziging op een vrachtbrief interpreteren",
+      "words": [
+        {
+          "nl": "het aangepaste vrachtbriefje",
+          "en": "amended cargo note"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_moor_detail",
+      "npc": "",
+      "intro": "Op een hoek van de bank liggen enkele lege netten. Het aangepaste vrachtbriefje zit onder een steen.",
+      "focus": [],
+      "exits": {
+        "west": "transit_moor_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_rauvin_arrive",
+      "name": "De rustplaats boven de rivier",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 24,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een deadline uit een vertrektijd afleiden",
+      "words": [
+        {
+          "nl": "het rustbord",
+          "en": "rest-stop sign"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_rauvin_arrive",
+      "npc": "",
+      "intro": "Op de picknicktafel zijn de planken nog vochtig. Aan de droge kant brengt een reiziger zijn spullen samen.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_rauvin_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_ev_r00",
+          "fd_sm_r00"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_rauvin_detail",
+      "name": "De houten klokpaal",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 25,
+      "level": "A2",
+      "theme": "Instructies onderweg",
+      "grammar": "een deadline uit een vertrektijd afleiden",
+      "words": [
+        {
+          "nl": "de uurkaart",
+          "en": "time card"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_rauvin_detail",
+      "npc": "",
+      "intro": "Het uur staat groot op een kaart aan de paal. Onder de kaart staat een reiziger met een grote reiskist.",
+      "focus": [],
+      "exits": {
+        "west": "transit_rauvin_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "transit_pass_arrive",
+      "name": "De beschutte bergnis",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 26,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "twee reisvoorwaarden combineren",
+      "words": [
+        {
+          "nl": "het bergbericht",
+          "en": "mountain notice"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_pass_arrive",
+      "npc": "",
+      "intro": "Wind jaagt stof over de bocht. Naast de nis kan één wagen uit de wind staan.",
+      "focus": [],
+      "exits": {
+        "oost": "transit_pass_detail"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "transit_service": {
+        "endpoints": [
+          "fd_sm_r00",
+          "fd_ca_r00"
+        ],
+        "medium": "road"
+      }
+    },
+    {
+      "id": "transit_pass_detail",
+      "name": "Het meldbord bij de bocht",
+      "area": 48,
+      "district": "transit_marches",
+      "pos": 27,
+      "level": "B1",
+      "theme": "Instructies onderweg",
+      "grammar": "twee reisvoorwaarden combineren",
+      "words": [
+        {
+          "nl": "het meldkaartje",
+          "en": "update card"
+        }
+      ],
+      "verb": {
+        "base": "wachten",
+        "present": "wacht",
+        "past": "wachtte",
+        "participle": "gewacht"
+      },
+      "item": "item_transit_pass_detail",
+      "npc": "",
+      "intro": "Twee steentjes houden een kaartje op zijn plaats. Een pijl wijst naar de plek van de opzichter.",
+      "focus": [],
+      "exits": {
+        "west": "transit_pass_arrive"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    }
+  ]
+}

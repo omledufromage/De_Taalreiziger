@@ -1,0 +1,79 @@
+{
+  "module": "highroad_chain",
+  "title": "Een duidelijk bericht langs de Hoge Weg",
+  "texts": {
+    "city": "Waterdeep – Leilon – Neverwinter",
+    "stages_1_title": "Het juiste pad voor wandelaars",
+    "stages_1_goal": "Een reiziger wil te voet naar Leilon. Zoek welk teken het voetpad aangeeft.",
+    "stages_1_prompt": "Welk teken geef je door? Typ quest antwoord <teken>.",
+    "stages_1_followup": "Ga verder naar het noorden. De volgende opdracht begint bij het rustpunt bij het riet.",
+    "stages_1_location": "Het pad voorbij de watergreppel, buiten Waterdeep",
+    "stages_2_title": "De plank of de omweg",
+    "stages_2_goal": "Een wandelaar wil de kortste open route. Vergelijk de kaart met het huidige waterpeil.",
+    "stages_2_prompt": "Kies plank of omweg. Typ quest antwoord <route>.",
+    "stages_2_followup": "Loop via Leilon verder. De volgende opdracht ligt bij de bank vóór de brug.",
+    "stages_2_location": "Het rustpunt bij het riet",
+    "stages_2_self_check": "Schrijf voor jezelf één zin voor iemand die haast heeft. Noem de route en leg uit waarom ze vandaag open is.",
+    "stages_3_title": "Een bijgewerkt brugbericht",
+    "stages_3_goal": "Werk het bericht bij voor wandelaars die bij de brug wachten.",
+    "stages_3_prompt": "Mag je over de brug, en wie krijgt voorrang? Typ quest antwoord <open/dicht> <wie>.",
+    "stages_3_followup": "De laatste opdracht ligt bij het meldpunt op de zuidelijke weg naar Neverwinter.",
+    "stages_3_location": "De bank bij de brugpaal, ten noorden van Leilon",
+    "stages_3_self_check": "Schrijf twee korte regels voor het bord. Staat de toegangsregel los van de voorrangsregel?",
+    "stages_4_title": "Een gerucht en een waarneming",
+    "stages_4_goal": "Maak een bruikbaar bericht voor de halte. Houd de bevestigde waarneming en de andere, nog onbevestigde melding uit elkaar.",
+    "stages_4_prompt": "Typ quest antwoord <voetwegstatus> <status van de gemelde afsluiting>. Gebruik vrij of dicht, gevolgd door bevestigd of onbevestigd.",
+    "stages_4_followup": "Het bijgewerkte bericht is klaar. Typ onderzoek het eindbericht of loop door naar de halte van Neverwinter.",
+    "stages_4_location": "Het meldpunt bij de zuidelijke weg",
+    "stages_4_self_check": "Schrijf voor jezelf een bericht voor iemand die de bronnen niet kent. Kunnen ze zien wat je zou laten controleren?",
+    "stages_sources_1_text": "Wandelbord: Leilon te voet. Ga bij de wegpaal langs het teken voor wandelaars.",
+    "1_sources_2_text": "Witte ring: voetpad naar Leilon. Zwarte streep: wagenspoor naar de laadplaats.",
+    "1_sources_2_location": "de volgende kamer naar het noorden",
+    "2_sources_1_text": "De plankroute is een uur korter. Gebruik de hogere omweg als de plank niet open is. De peilpaal bij de plank bepaalt welke route open is.",
+    "stages_sources_2_text": "De plank is open zolang het water onder de onderste streep blijft. De peilpaal geeft vandaag onder de streep aan.",
+    "stages_sources_2_location": "de plank, één keer naar het noorden",
+    "3_sources_1_text": "Ochtend: voetgangers mogen over de brug. Het bord zegt niets over tegenliggers.",
+    "3_sources_2_text": "Middagcontrole: de brug blijft open voor voetgangers. Laat wie al op de brug is eerst oversteken.",
+    "3_sources_2_location": "op de kleine brug, naar het noorden",
+    "4_sources_1_text": "Register, 15 uur: de opzichter zag zelf dat de voetweg bij de tuinen vrij was. Een reiziger meldde een nieuwe afsluiting aan een andere afslag. Het register vermeldt nog geen eigen controle bij die afslag.",
+    "4_sources_2_text": "Voetweg naar de halte: doorgang vrij. De tuinen zelf zijn alleen toegankelijk voor bewoners.",
+    "4_sources_2_location": "de volgende kamer naar het noorden",
+    "stages_sources_1_location": "het eerste pad buiten Waterdeep",
+    "2_sources_1_location": "het rustpunt bij het riet",
+    "3_sources_1_location": "de bank bij de brugpaal",
+    "4_sources_1_location": "het meldpunt bij de zuidelijke weg"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "witte ring",
+      "de witte ring",
+      "volg de witte ring"
+    ],
+    "stages_2_answers": [
+      "plank",
+      "de plank",
+      "via de plank",
+      "de plankroute"
+    ],
+    "stages_3_answers": [
+      "open personen die al oversteken",
+      "open wie al op de brug is",
+      "open voetgangers op de brug"
+    ],
+    "stages_4_answers": [
+      "vrij onbevestigd",
+      "vrij nog onbevestigd",
+      "vrij niet bevestigd"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "De reiziger gaat te voet. Zoek het teken voor wandelaars op de wegpaal.",
+    "stages_1_result": "De reiziger krijgt de richting: volg de witte ring.",
+    "stages_2_feedback": "Lees het actuele peil. Het water staat onder de streep en de kaart geeft aan welke route korter is.",
+    "stages_2_result": "De routekaart krijgt een aanvulling: de plank is open en vandaag is dat de kortste route.",
+    "stages_3_feedback": "Gebruik de regel van de middagcontrole. De brug blijft open en er geldt een voorrangsregel.",
+    "stages_3_result": "De brug blijft open voor voetgangers. Laat wie al op de brug is eerst oversteken.",
+    "stages_4_feedback": "Het tuinbord bevestigt de voetweg. Het register zegt welke afzonderlijke melding nog op controle wacht.",
+    "stages_4_result": "De voetweg naar de halte is vrij. Een afsluiting bij een andere afslag is gemeld, maar nog niet bevestigd."
+  }
+}

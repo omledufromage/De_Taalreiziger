@@ -1,0 +1,158 @@
+{
+  "module": "language_practice",
+  "texts": {
+    "run_print": "{name} [{level}]",
+    "show_menu_print": "  oefen taal {key} — {name} [{level}]",
+    "run_prefix": "oefen taal",
+    "exercises_doos_name": "Een doos aanwijzen",
+    "exercises_doos_context": "Bij het loket. De doos staat verder weg, naast de deur. Gebruik een aanwijzend woord vóór “doos”.",
+    "exercises_doos_sentence": "Breng {} doos naar het loket, alsjeblieft.",
+    "exercises_doos_hint": "Bij de doos hoort deze of die. Die wijst hier naar wat verder weg staat.",
+    "exercises_pakket_name": "Een pakket aanwijzen",
+    "exercises_pakket_context": "Je houdt een pakket vast. Wijs het aan met één woord vóór “pakket”.",
+    "exercises_pakket_sentence": "{} pakket blijft hier.",
+    "exercises_pakket_hint": "Bij het pakket hoort dit of dat. Dit wijst hier naar wat je zelf vasthoudt.",
+    "exercises_afgeven_name": "Terugverwijzen naar een doos",
+    "exercises_afgeven_context": "De medewerker wijst naar een doos. Antwoord met één woord dat naar de doos verwijst.",
+    "exercises_afgeven_sentence": "Ik geef {} morgen af.",
+    "exercises_afgeven_hint": "Die wijst de doos aan. In België is ze hier heel gewoon. Haar kan ook. In delen van Nederland hoor je vaak hem.",
+    "exercises_ophalen_name": "Terugverwijzen naar een pakket",
+    "exercises_ophalen_context": "Het pakket blijft vandaag bij de balie. Gebruik een persoonlijk voornaamwoord om naar het pakket te verwijzen.",
+    "exercises_ophalen_sentence": "Ik haal {} morgen op.",
+    "exercises_ophalen_hint": "Bij het pakket past het. Ophalen wordt in deze hoofdzin haal … op.",
+    "exercises_doorgeven_name": "Een instructie doorgeven",
+    "exercises_doorgeven_context": "Ors zei tegen jou: “Je moet de doos daar afgeven.” Vertel later aan een collega wat Ors zei. Gebruik de verleden tijd.",
+    "exercises_doorgeven_sentence": "Ors zei dat ik de doos daar {}.",
+    "exercises_doorgeven_hint": "Na dat komt de werkwoordgroep aan het einde. In moest afgeven vormen af en geven één woord.",
+    "exercises_ons_name": "Wiens lokaal?",
+    "exercises_ons_context": "Jij en je collega gebruiken hetzelfde lokaal. Vul het bezittelijk woord in voor jullie beiden.",
+    "exercises_ons_sentence": "De vervanger begint in {} lokaal.",
+    "exercises_ons_hint": "Het is het lokaal. Voor een enkelvoudig het-woord gebruik je ons.",
+    "exercises_onze_name": "Wiens zaal?",
+    "exercises_onze_context": "Jij en je leesgroep hebben samen een zaal gereserveerd. Vul het bezittelijk woord in voor jullie allemaal.",
+    "exercises_onze_sentence": "We gebruiken {} zaal vanaf zes uur.",
+    "exercises_onze_hint": "Het is de zaal. Voor een de-woord gebruik je onze.",
+    "exercises_uw_name": "Een bezoeker beleefd aanspreken",
+    "exercises_uw_context": "Je spreekt één bezoeker aan met u. Het dossier is van die bezoeker. Vul het bezittelijk woord in.",
+    "exercises_uw_sentence": "Het ontvangstbewijs zit bij {} dossier.",
+    "exercises_uw_hint": "Bij de beleefde aanspreekvorm u hoort uw. Het is uw dossier.",
+    "exercises_afspraak_name": "Over welke afspraak gaat het?",
+    "exercises_afspraak_context": "Het gaat om de afspraak van gisteren. Verbind de twee delen met een betrekkelijk voornaamwoord.",
+    "exercises_afspraak_sentence": "De afspraak {} ik gisteren heb gemaakt, gaat door.",
+    "exercises_afspraak_hint": "Bij de afspraak verwijst die terug naar het zelfstandig naamwoord.",
+    "exercises_bericht_name": "Over welk bericht gaat het?",
+    "exercises_bericht_context": "Je hebt het bericht gisteren gekregen. Verbind de twee delen met een betrekkelijk voornaamwoord.",
+    "exercises_bericht_sentence": "Het bericht {} ik gisteren heb gekregen, staat bij uw dossier.",
+    "exercises_bericht_hint": "Bij het bericht verwijst dat terug naar het zelfstandig naamwoord.",
+    "exercises_aanmelden_name": "Zich aanmelden",
+    "exercises_aanmelden_context": "De bezoeker staat bij de steiger. Vul één woord in dat bij aanmelden en de bezoeker hoort.",
+    "exercises_aanmelden_sentence": "Hij meldt {} aan bij de steigerbediende.",
+    "exercises_aanmelden_hint": "Ik meld me aan. Jij meldt je aan. Hij meldt zich aan.",
+    "exercises_elkaar_name": "Afspreken wie wat doet",
+    "exercises_elkaar_context": "Twee collega’s lossen elkaar af. Elk vertelt de ander wat er nog moet gebeuren. Gebruik één woord voor “de ander” in beide richtingen.",
+    "exercises_elkaar_sentence": "Ze vertellen {} wat er nog moet gebeuren.",
+    "exercises_elkaar_hint": "Elkaar laat zien dat de boodschap in beide richtingen gaat.",
+    "exercises_niemand_name": "Wie was erbij?",
+    "exercises_niemand_context": "Er was geen enkele persoon bij het loket. Vervang “geen enkele persoon” door één woord.",
+    "exercises_niemand_sentence": "Er stond {} bij het loket.",
+    "exercises_niemand_hint": "Iemand betekent dat er wel een persoon is. Niemand betekent dat er geen enkele persoon is.",
+    "exercises_erop_name": "Naar een kar verwijzen",
+    "exercises_erop_context": "Een getuige zag de bode een kist op de kar zetten. Vervang “op de kar” door één woord.",
+    "exercises_erop_sentence": "De getuige zag dat de bode de kist {} zette.",
+    "exercises_erop_hint": "Je verwijst naar de kar met er en zet op erbij. Hier schrijf je beide samen.",
+    "exercises_nemen_name": "Vertellen welke weg je nam",
+    "exercises_nemen_context": "Vertel welke route je gisteren koos. Gebruik de onvoltooid verleden tijd van nemen.",
+    "exercises_nemen_sentence": "Gisteren {} ik het pad zonder treden.",
+    "exercises_nemen_hint": "Nemen is onregelmatig. Bij ik hoort nam. Na gisteren staat de persoonsvorm vóór ik.",
+    "exercises_zeggen_name": "Vertellen wat iemand zei",
+    "exercises_zeggen_context": "Gisteren vertelde de medewerker dat het loket later zou openen. Gebruik de verleden tijd van zeggen.",
+    "exercises_zeggen_sentence": "De medewerker {} gisteren dat het loket later zou openen.",
+    "exercises_zeggen_hint": "Zei is de gebruikelijkste vorm. Zegde komt ook voor in België. Na dat staat zou openen aan het einde.",
+    "exercises_worden_name": "Melden wat er gebeurde",
+    "exercises_worden_context": "Gisteren ging de poort na controle open. Vul de verleden tijd van worden in om de handeling te beschrijven.",
+    "exercises_worden_sentence": "De poort {} gisteren na de controle geopend.",
+    "exercises_worden_hint": "Werd geopend beschrijft de handeling. Was open beschrijft de toestand.",
+    "exercises_vergeten_name": "Een afspraak melden",
+    "exercises_vergeten_context": "Je had een repetitie in je agenda staan, maar dacht er niet meer aan. Gebruik het voltooid deelwoord van vergeten.",
+    "exercises_vergeten_sentence": "Ik ben de afspraak {}.",
+    "exercises_vergeten_hint": "Het voltooid deelwoord is vergeten. Het krijgt geen extra ge-.",
+    "exercises_laten_name": "Beleefd om uitleg vragen",
+    "exercises_laten_context": "Je wilt weten welk bedrag klopt. Vul één infinitief in om te vragen of de medewerker je de rekening kan tonen.",
+    "exercises_laten_sentence": "Kunt u mij de rekening {} zien?",
+    "exercises_laten_hint": "Laten zien betekent tonen. Na kunt blijven laten en zien allebei infinitieven.",
+    "show_menu_print_2": "TAALOEFENINGEN — vul zelf het ontbrekende deel in.",
+    "run_print_2": "Kies een oefening uit de lijst. Typ oefen taal.",
+    "run_print_3": "…",
+    "run_print_4": "Die invulling staat niet bij de voorbeelden voor deze zin. Probeer opnieuw of typ ?.",
+    "run_print_5": "Typ oefen taal voor alle taaloefeningen.",
+    "run_reply_input": "Vul alleen het ontbrekende deel in (? = hint, voorbeeld, Enter = terug): ",
+    "run_print_6_message": "Voorbeeld — {value}{value_2}",
+    "run_print_7_message": "Dit past in de zin. {value}{value_2}"
+  },
+  "answers": {
+    "exercises_doos_answers": [
+      "die"
+    ],
+    "exercises_pakket_answers": [
+      "dit"
+    ],
+    "exercises_afgeven_answers": [
+      "die",
+      "ze",
+      "haar",
+      "hem"
+    ],
+    "exercises_ophalen_answers": [
+      "het"
+    ],
+    "exercises_doorgeven_answers": [
+      "moest afgeven",
+      "af moest geven",
+      "afgeven moest"
+    ],
+    "exercises_ons_answers": [
+      "ons"
+    ],
+    "exercises_onze_answers": [
+      "onze"
+    ],
+    "exercises_uw_answers": [
+      "uw"
+    ],
+    "exercises_afspraak_answers": [
+      "die"
+    ],
+    "exercises_bericht_answers": [
+      "dat"
+    ],
+    "exercises_aanmelden_answers": [
+      "zich"
+    ],
+    "exercises_elkaar_answers": [
+      "elkaar"
+    ],
+    "exercises_niemand_answers": [
+      "niemand"
+    ],
+    "exercises_erop_answers": [
+      "erop"
+    ],
+    "exercises_nemen_answers": [
+      "nam"
+    ],
+    "exercises_zeggen_answers": [
+      "zei",
+      "zegde"
+    ],
+    "exercises_worden_answers": [
+      "werd"
+    ],
+    "exercises_vergeten_answers": [
+      "vergeten"
+    ],
+    "exercises_laten_answers": [
+      "laten"
+    ]
+  },
+  "feedback": {}
+}

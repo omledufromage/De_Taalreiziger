@@ -1,0 +1,23 @@
+{
+  "title": [
+    "WERK ZOEKEN EN UITVOEREN",
+    "FIND AND CARRY OUT WORK"
+  ],
+  "entries": [
+    [
+      "werk",
+      "Lees een opdracht bij een werkpost.",
+      "Read an assignment at a workpost"
+    ],
+    [
+      "werk antwoord <tekst>",
+      "Beantwoord een feitelijke vraag bij een werkopdracht.",
+      "Answer a factual Dutch work question"
+    ],
+    [
+      "werk nood",
+      "Vraag bij een werkpost of halte om werk voor je reiskosten.",
+      "Request fare-recovery work at a workpost or stop"
+    ]
+  ]
+}

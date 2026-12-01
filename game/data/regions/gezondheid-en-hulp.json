@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 4,
+    "name": "Gezondheid en Hulp",
+    "level": "A2",
+    "theme": "Het lichaam en hulpdiensten",
+    "grammar": "modale werkwoorden; gebiedende wijs",
+    "districts": [
+      "d4_0",
+      "d4_1",
+      "d4_2",
+      "d4_3"
+    ],
+    "rooms": [
+      "r4_0_0",
+      "r4_0_1",
+      "r4_0_2",
+      "r4_0_3",
+      "r4_0_4",
+      "r4_0_5",
+      "r4_0_6",
+      "r4_0_7",
+      "r4_0_8",
+      "r4_0_9",
+      "r4_0_10",
+      "r4_0_11",
+      "r4_0_12",
+      "r4_0_13",
+      "r4_0_14",
+      "r4_0_15",
+      "r4_1_0",
+      "r4_1_1",
+      "r4_1_2",
+      "r4_1_3",
+      "r4_1_4",
+      "r4_1_5",
+      "r4_1_6",
+      "r4_1_7",
+      "r4_1_8",
+      "r4_1_9",
+      "r4_1_10",
+      "r4_1_11",
+      "r4_1_12",
+      "r4_1_13",
+      "r4_1_14",
+      "r4_1_15",
+      "r4_2_0",
+      "r4_2_1",
+      "r4_2_2",
+      "r4_2_3",
+      "r4_2_4",
+      "r4_2_5",
+      "r4_2_6",
+      "r4_2_7",
+      "r4_2_8",
+      "r4_2_9",
+      "r4_2_10",
+      "r4_2_11",
+      "r4_2_12",
+      "r4_2_13",
+      "r4_2_14",
+      "r4_2_15",
+      "r4_3_0",
+      "r4_3_1",
+      "r4_3_2",
+      "r4_3_3",
+      "r4_3_4",
+      "r4_3_5",
+      "r4_3_6",
+      "r4_3_7",
+      "r4_3_8",
+      "r4_3_9",
+      "r4_3_10",
+      "r4_3_11",
+      "r4_3_12",
+      "r4_3_13",
+      "r4_3_14",
+      "r4_3_15"
+    ],
+    "hub": "r4_0_0"
+  },
+  "districts": [
+    {
+      "id": "d4_0",
+      "area": 4,
+      "name": "De apotheek",
+      "level": "A2",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "rooms": [
+        "r4_0_0",
+        "r4_0_1",
+        "r4_0_2",
+        "r4_0_3",
+        "r4_0_4",
+        "r4_0_5",
+        "r4_0_6",
+        "r4_0_7",
+        "r4_0_8",
+        "r4_0_9",
+        "r4_0_10",
+        "r4_0_11",
+        "r4_0_12",
+        "r4_0_13",
+        "r4_0_14",
+        "r4_0_15"
+      ],
+      "hub": "r4_0_0"
+    },
+    {
+      "id": "d4_1",
+      "area": 4,
+      "name": "Het ziekenhuis",
+      "level": "A2",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "rooms": [
+        "r4_1_0",
+        "r4_1_1",
+        "r4_1_2",
+        "r4_1_3",
+        "r4_1_4",
+        "r4_1_5",
+        "r4_1_6",
+        "r4_1_7",
+        "r4_1_8",
+        "r4_1_9",
+        "r4_1_10",
+        "r4_1_11",
+        "r4_1_12",
+        "r4_1_13",
+        "r4_1_14",
+        "r4_1_15"
+      ],
+      "hub": "r4_1_0"
+    },
+    {
+      "id": "d4_2",
+      "area": 4,
+      "name": "De noodcentrale",
+      "level": "A2",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "rooms": [
+        "r4_2_0",
+        "r4_2_1",
+        "r4_2_2",
+        "r4_2_3",
+        "r4_2_4",
+        "r4_2_5",
+        "r4_2_6",
+        "r4_2_7",
+        "r4_2_8",
+        "r4_2_9",
+        "r4_2_10",
+        "r4_2_11",
+        "r4_2_12",
+        "r4_2_13",
+        "r4_2_14",
+        "r4_2_15"
+      ],
+      "hub": "r4_2_0"
+    },
+    {
+      "id": "d4_3",
+      "area": 4,
+      "name": "Eerste hulp",
+      "level": "A2",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "rooms": [
+        "r4_3_0",
+        "r4_3_1",
+        "r4_3_2",
+        "r4_3_3",
+        "r4_3_4",
+        "r4_3_5",
+        "r4_3_6",
+        "r4_3_7",
+        "r4_3_8",
+        "r4_3_9",
+        "r4_3_10",
+        "r4_3_11",
+        "r4_3_12",
+        "r4_3_13",
+        "r4_3_14",
+        "r4_3_15"
+      ],
+      "hub": "r4_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r4_0_0",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 0,
+      "name": "De ingang — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_0",
+      "npc": "Verpleegkundige Sara",
+      "intro": "In de apotheek vraagt een klant advies over een geneesmiddel. Bij de ingang hangt een bord met de openingsuren.",
+      "focus": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_0_4",
+        "oost": "r4_0_1",
+        "volgende wijk": "r4_1_0",
+        "vorige regio": "r3_0_0",
+        "volgende regio": "r5_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Heb je dat al eens meegemaakt?",
+      "npc_description": "Sara heeft donker haar in een strakke knot en bruine ogen. Er zit een klein kuiltje in haar kin."
+    },
+    {
+      "id": "r4_0_1",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 1,
+      "name": "Het onthaal — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_1",
+      "npc": "",
+      "intro": "Aan het onthaal wordt een afspraak nagekeken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_0_5",
+        "west": "r4_0_0",
+        "oost": "r4_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het onthaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_2",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 2,
+      "name": "De wachtkamer — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_2",
+      "npc": "",
+      "intro": "In de wachtkamer zitten bezoekers rustig te wachten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        },
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_0_6",
+        "west": "r4_0_1",
+        "oost": "r4_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_3",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 3,
+      "name": "De gang — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_3",
+      "npc": "",
+      "intro": "Een bord in de gang wijst de weg naar de juiste ruimte. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_0_7",
+        "west": "r4_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_4",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 4,
+      "name": "De verzorgingshoek — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_4",
+      "npc": "",
+      "intro": "Op de verzorgingstafel ligt schoon materiaal klaar. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_0",
+        "zuid": "r4_0_8",
+        "oost": "r4_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_5",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 5,
+      "name": "De werktafel — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_5",
+      "npc": "",
+      "intro": "De medewerker legt het materiaal netjes op de werktafel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        },
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_1",
+        "zuid": "r4_0_9",
+        "west": "r4_0_4",
+        "oost": "r4_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_6",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 6,
+      "name": "Het loket — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_6",
+      "npc": "",
+      "intro": "Bij het loket wordt een praktische vraag beantwoord. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_2",
+        "zuid": "r4_0_10",
+        "west": "r4_0_5",
+        "oost": "r4_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_7",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 7,
+      "name": "De binnenplaats — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_7",
+      "npc": "",
+      "intro": "Buiten kun je even frisse lucht halen. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_3",
+        "zuid": "r4_0_11",
+        "west": "r4_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_8",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 8,
+      "name": "De informatiehoek — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_8",
+      "npc": "Yassin Maes",
+      "intro": "Hier liggen folders met praktische uitleg. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_4",
+        "zuid": "r4_0_12",
+        "oost": "r4_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Heb je dat al eens meegemaakt?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r4_0_9",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 9,
+      "name": "Het voorraadlokaal — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_9",
+      "npc": "",
+      "intro": "De benodigdheden staan op genummerde planken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_5",
+        "zuid": "r4_0_13",
+        "west": "r4_0_8",
+        "oost": "r4_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het voorraadlokaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_10",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 10,
+      "name": "De spreekruimte — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_10",
+      "npc": "",
+      "intro": "Achter de gesloten deur kan iemand rustig praten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        },
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_6",
+        "zuid": "r4_0_14",
+        "west": "r4_0_9",
+        "oost": "r4_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spreekruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_11",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 11,
+      "name": "De doorgang — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_11",
+      "npc": "",
+      "intro": "De deur leidt naar een andere afdeling. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_7",
+        "zuid": "r4_0_15",
+        "west": "r4_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_12",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 12,
+      "name": "De behandelruimte — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_12",
+      "npc": "",
+      "intro": "De ruimte is voorbereid voor een afspraak. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_8",
+        "oost": "r4_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_13",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 13,
+      "name": "De oefenruimte — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_13",
+      "npc": "",
+      "intro": "Hier kunnen deelnemers een handeling veilig oefenen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        },
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_9",
+        "west": "r4_0_12",
+        "oost": "r4_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_14",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 14,
+      "name": "De adviesbalie — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_14",
+      "npc": "",
+      "intro": "Een medewerker geeft uitleg over de volgende stap. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_10",
+        "west": "r4_0_13",
+        "oost": "r4_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_0_15",
+      "area": 4,
+      "district": "d4_0",
+      "pos": 15,
+      "name": "Het raam — De apotheek",
+      "level": "A2",
+      "theme": "De apotheek",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pijn",
+          "en": "pain"
+        },
+        {
+          "nl": "de hoest",
+          "en": "cough"
+        },
+        {
+          "nl": "de koorts",
+          "en": "fever"
+        },
+        {
+          "nl": "het geneesmiddel",
+          "en": "medicine"
+        },
+        {
+          "nl": "het voorschrift",
+          "en": "prescription"
+        },
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_0_15",
+      "npc": "",
+      "intro": "Door het raam valt zacht licht binnen. In de apotheek vraagt een klant advies over een geneesmiddel.",
+      "focus": [
+        {
+          "nl": "de apotheker",
+          "en": "pharmacist"
+        },
+        {
+          "nl": "de keel",
+          "en": "throat"
+        },
+        {
+          "nl": "de verkoudheid",
+          "en": "cold"
+        }
+      ],
+      "exits": {
+        "noord": "r4_0_11",
+        "west": "r4_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_0",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 0,
+      "name": "De ingang — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_0",
+      "npc": "Verpleegkundige Sara",
+      "intro": "In het ziekenhuis worden bezoekers bij het onthaal geholpen. Bij de ingang hangt een bord met de openingsuren.",
+      "focus": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_1_4",
+        "oost": "r4_1_1",
+        "vorige wijk": "r4_0_0",
+        "volgende wijk": "r4_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Wat is er gisteren gebeurd?",
+      "npc_description": "Sara heeft donker haar in een strakke knot en bruine ogen. Er zit een klein kuiltje in haar kin."
+    },
+    {
+      "id": "r4_1_1",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 1,
+      "name": "Het onthaal — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_1",
+      "npc": "",
+      "intro": "Aan het onthaal wordt een afspraak nagekeken. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_1_5",
+        "west": "r4_1_0",
+        "oost": "r4_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het onthaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_2",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 2,
+      "name": "De wachtkamer — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_2",
+      "npc": "",
+      "intro": "In de wachtkamer zitten bezoekers rustig te wachten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        },
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_1_6",
+        "west": "r4_1_1",
+        "oost": "r4_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_3",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 3,
+      "name": "De gang — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_3",
+      "npc": "",
+      "intro": "Een bord in de gang wijst de weg naar de juiste ruimte. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_1_7",
+        "west": "r4_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_4",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 4,
+      "name": "De verzorgingshoek — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_4",
+      "npc": "",
+      "intro": "Op de verzorgingstafel ligt schoon materiaal klaar. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_0",
+        "zuid": "r4_1_8",
+        "oost": "r4_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_5",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 5,
+      "name": "De werktafel — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_5",
+      "npc": "",
+      "intro": "De medewerker legt het materiaal netjes op de werktafel. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        },
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_1",
+        "zuid": "r4_1_9",
+        "west": "r4_1_4",
+        "oost": "r4_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_6",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 6,
+      "name": "Het loket — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_6",
+      "npc": "",
+      "intro": "Bij het loket wordt een praktische vraag beantwoord. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_2",
+        "zuid": "r4_1_10",
+        "west": "r4_1_5",
+        "oost": "r4_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_7",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 7,
+      "name": "De binnenplaats — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_7",
+      "npc": "",
+      "intro": "Buiten kun je even frisse lucht halen. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_3",
+        "zuid": "r4_1_11",
+        "west": "r4_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_8",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 8,
+      "name": "De informatiehoek — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Hier liggen folders met praktische uitleg. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_4",
+        "zuid": "r4_1_12",
+        "oost": "r4_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Wat is er gisteren gebeurd?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r4_1_9",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 9,
+      "name": "Het voorraadlokaal — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_9",
+      "npc": "",
+      "intro": "De benodigdheden staan op genummerde planken. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_5",
+        "zuid": "r4_1_13",
+        "west": "r4_1_8",
+        "oost": "r4_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het voorraadlokaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_10",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 10,
+      "name": "De spreekruimte — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_10",
+      "npc": "",
+      "intro": "Achter de gesloten deur kan iemand rustig praten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        },
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_6",
+        "zuid": "r4_1_14",
+        "west": "r4_1_9",
+        "oost": "r4_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spreekruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_11",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 11,
+      "name": "De doorgang — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_11",
+      "npc": "",
+      "intro": "De deur leidt naar een andere afdeling. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_7",
+        "zuid": "r4_1_15",
+        "west": "r4_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_12",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 12,
+      "name": "De behandelruimte — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_12",
+      "npc": "",
+      "intro": "De ruimte is voorbereid voor een afspraak. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_8",
+        "oost": "r4_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_13",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 13,
+      "name": "De oefenruimte — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_13",
+      "npc": "",
+      "intro": "Hier kunnen deelnemers een handeling veilig oefenen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        },
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_9",
+        "west": "r4_1_12",
+        "oost": "r4_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_14",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 14,
+      "name": "De adviesbalie — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_14",
+      "npc": "",
+      "intro": "Een medewerker geeft uitleg over de volgende stap. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_10",
+        "west": "r4_1_13",
+        "oost": "r4_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_1_15",
+      "area": 4,
+      "district": "d4_1",
+      "pos": 15,
+      "name": "Het raam — Het ziekenhuis",
+      "level": "A2",
+      "theme": "Het ziekenhuis",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de arts",
+          "en": "doctor"
+        },
+        {
+          "nl": "de verpleegkundige",
+          "en": "nurse"
+        },
+        {
+          "nl": "de patiënt",
+          "en": "patient"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "verb": {
+        "base": "verlenen",
+        "present": "verleen",
+        "past": "verleende",
+        "participle": "verleend"
+      },
+      "item": "item_r4_1_15",
+      "npc": "",
+      "intro": "Door het raam valt zacht licht binnen. In het ziekenhuis worden bezoekers bij het onthaal geholpen.",
+      "focus": [
+        {
+          "nl": "de borst",
+          "en": "chest"
+        },
+        {
+          "nl": "de wond",
+          "en": "wound"
+        },
+        {
+          "nl": "de behandeling",
+          "en": "treatment"
+        }
+      ],
+      "exits": {
+        "noord": "r4_1_11",
+        "west": "r4_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_0",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 0,
+      "name": "De ingang — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_0",
+      "npc": "Verpleegkundige Sara",
+      "intro": "In de noodcentrale nemen medewerkers dringende oproepen aan. Bij de ingang hangt een bord met de openingsuren.",
+      "focus": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_2_4",
+        "oost": "r4_2_1",
+        "vorige wijk": "r4_1_0",
+        "volgende wijk": "r4_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Waarmee kan ik je helpen?",
+      "npc_description": "Sara heeft donker haar in een strakke knot en bruine ogen. Er zit een klein kuiltje in haar kin."
+    },
+    {
+      "id": "r4_2_1",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 1,
+      "name": "Het onthaal — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_1",
+      "npc": "",
+      "intro": "Aan het onthaal wordt een afspraak nagekeken. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_2_5",
+        "west": "r4_2_0",
+        "oost": "r4_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het onthaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_2",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 2,
+      "name": "De wachtkamer — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_2",
+      "npc": "",
+      "intro": "In de wachtkamer zitten bezoekers rustig te wachten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        },
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_2_6",
+        "west": "r4_2_1",
+        "oost": "r4_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_3",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 3,
+      "name": "De gang — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_3",
+      "npc": "",
+      "intro": "Een bord in de gang wijst de weg naar de juiste ruimte. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_2_7",
+        "west": "r4_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_4",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 4,
+      "name": "De verzorgingshoek — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_4",
+      "npc": "",
+      "intro": "Op de verzorgingstafel ligt schoon materiaal klaar. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_0",
+        "zuid": "r4_2_8",
+        "oost": "r4_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_5",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 5,
+      "name": "De werktafel — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_5",
+      "npc": "",
+      "intro": "De medewerker legt het materiaal netjes op de werktafel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        },
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_1",
+        "zuid": "r4_2_9",
+        "west": "r4_2_4",
+        "oost": "r4_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_6",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 6,
+      "name": "Het loket — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_6",
+      "npc": "",
+      "intro": "Bij het loket wordt een praktische vraag beantwoord. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_2",
+        "zuid": "r4_2_10",
+        "west": "r4_2_5",
+        "oost": "r4_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_7",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 7,
+      "name": "De binnenplaats — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_7",
+      "npc": "",
+      "intro": "Buiten kun je even frisse lucht halen. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_3",
+        "zuid": "r4_2_11",
+        "west": "r4_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_8",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 8,
+      "name": "De informatiehoek — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_8",
+      "npc": "Kobe Wouters",
+      "intro": "Hier liggen folders met praktische uitleg. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_4",
+        "zuid": "r4_2_12",
+        "oost": "r4_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Waarmee kan ik je helpen?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r4_2_9",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 9,
+      "name": "Het voorraadlokaal — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_9",
+      "npc": "",
+      "intro": "De benodigdheden staan op genummerde planken. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_5",
+        "zuid": "r4_2_13",
+        "west": "r4_2_8",
+        "oost": "r4_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_10",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 10,
+      "name": "De spreekruimte — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_10",
+      "npc": "",
+      "intro": "Achter de gesloten deur kan iemand rustig praten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        },
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_6",
+        "zuid": "r4_2_14",
+        "west": "r4_2_9",
+        "oost": "r4_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spreekruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_11",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 11,
+      "name": "De doorgang — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_11",
+      "npc": "",
+      "intro": "De deur leidt naar een andere afdeling. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_7",
+        "zuid": "r4_2_15",
+        "west": "r4_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_12",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 12,
+      "name": "De behandelruimte — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_12",
+      "npc": "",
+      "intro": "De ruimte is voorbereid voor een afspraak. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_8",
+        "oost": "r4_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_13",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 13,
+      "name": "De oefenruimte — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_13",
+      "npc": "",
+      "intro": "Hier kunnen deelnemers een handeling veilig oefenen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        },
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_9",
+        "west": "r4_2_12",
+        "oost": "r4_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_14",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 14,
+      "name": "De adviesbalie — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_14",
+      "npc": "",
+      "intro": "Een medewerker geeft uitleg over de volgende stap. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_10",
+        "west": "r4_2_13",
+        "oost": "r4_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_2_15",
+      "area": 4,
+      "district": "d4_2",
+      "pos": 15,
+      "name": "Het raam — De noodcentrale",
+      "level": "A2",
+      "theme": "De noodcentrale",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de hulpdienst",
+          "en": "emergency service"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "het slachtoffer",
+          "en": "victim"
+        },
+        {
+          "nl": "de ambulance",
+          "en": "ambulance"
+        },
+        {
+          "nl": "de noodoproep",
+          "en": "emergency call"
+        },
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "verb": {
+        "base": "bellen",
+        "present": "bel",
+        "past": "belde",
+        "participle": "gebeld"
+      },
+      "item": "item_r4_2_15",
+      "npc": "",
+      "intro": "Door het raam valt zacht licht binnen. In de noodcentrale nemen medewerkers dringende oproepen aan.",
+      "focus": [
+        {
+          "nl": "de locatie",
+          "en": "location"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "de instructie",
+          "en": "instruction"
+        }
+      ],
+      "exits": {
+        "noord": "r4_2_11",
+        "west": "r4_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_0",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 0,
+      "name": "De ingang — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_0",
+      "npc": "Verpleegkundige Sara",
+      "intro": "Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen. Bij de ingang hangt een bord met de openingsuren.",
+      "focus": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_3_4",
+        "oost": "r4_3_1",
+        "vorige wijk": "r4_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Wat ga je nu doen?",
+      "npc_description": "Sara heeft donker haar in een strakke knot en bruine ogen. Er zit een klein kuiltje in haar kin."
+    },
+    {
+      "id": "r4_3_1",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 1,
+      "name": "Het onthaal — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_1",
+      "npc": "",
+      "intro": "Aan het onthaal wordt een afspraak nagekeken. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_3_5",
+        "west": "r4_3_0",
+        "oost": "r4_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het onthaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_2",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 2,
+      "name": "De wachtkamer — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_2",
+      "npc": "",
+      "intro": "In de wachtkamer zitten bezoekers rustig te wachten. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_3_6",
+        "west": "r4_3_1",
+        "oost": "r4_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wachtkamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_3",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 3,
+      "name": "De gang — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_3",
+      "npc": "",
+      "intro": "Een bord in de gang wijst de weg naar de juiste ruimte. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        },
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        }
+      ],
+      "exits": {
+        "zuid": "r4_3_7",
+        "west": "r4_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_4",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 4,
+      "name": "De verzorgingshoek — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_4",
+      "npc": "",
+      "intro": "Op de verzorgingstafel ligt schoon materiaal klaar. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_0",
+        "zuid": "r4_3_8",
+        "oost": "r4_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_5",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 5,
+      "name": "De werktafel — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_5",
+      "npc": "",
+      "intro": "De medewerker legt het materiaal netjes op de werktafel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_1",
+        "zuid": "r4_3_9",
+        "west": "r4_3_4",
+        "oost": "r4_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_6",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 6,
+      "name": "Het loket — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_6",
+      "npc": "",
+      "intro": "Bij het loket wordt een praktische vraag beantwoord. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        },
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_2",
+        "zuid": "r4_3_10",
+        "west": "r4_3_5",
+        "oost": "r4_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_7",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 7,
+      "name": "De binnenplaats — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_7",
+      "npc": "",
+      "intro": "Buiten kun je even frisse lucht halen. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_3",
+        "zuid": "r4_3_11",
+        "west": "r4_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_8",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 8,
+      "name": "De informatiehoek — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_8",
+      "npc": "Robin Goossens",
+      "intro": "Hier liggen folders met praktische uitleg. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_4",
+        "zuid": "r4_3_12",
+        "oost": "r4_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Voel je je niet goed? Vertel me welke klachten je hebt. Wat ga je nu doen?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r4_3_9",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 9,
+      "name": "Het voorraadlokaal — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_9",
+      "npc": "",
+      "intro": "De benodigdheden staan op genummerde planken. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_5",
+        "zuid": "r4_3_13",
+        "west": "r4_3_8",
+        "oost": "r4_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het voorraadlokaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_10",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 10,
+      "name": "De spreekruimte — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_10",
+      "npc": "",
+      "intro": "Achter de gesloten deur kan iemand rustig praten. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_6",
+        "zuid": "r4_3_14",
+        "west": "r4_3_9",
+        "oost": "r4_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spreekruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_11",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 11,
+      "name": "De doorgang — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_11",
+      "npc": "",
+      "intro": "De deur leidt naar een andere afdeling. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_7",
+        "zuid": "r4_3_15",
+        "west": "r4_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_12",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 12,
+      "name": "De behandelruimte — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_12",
+      "npc": "",
+      "intro": "De ruimte is voorbereid voor een afspraak. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_8",
+        "oost": "r4_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r4_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_13",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 13,
+      "name": "De oefenruimte — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_13",
+      "npc": "",
+      "intro": "Hier kunnen deelnemers een handeling veilig oefenen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        },
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_9",
+        "west": "r4_3_12",
+        "oost": "r4_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_14",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 14,
+      "name": "De adviesbalie — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_14",
+      "npc": "",
+      "intro": "Een medewerker geeft uitleg over de volgende stap. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_10",
+        "west": "r4_3_13",
+        "oost": "r4_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r4_3_15",
+      "area": 4,
+      "district": "d4_3",
+      "pos": 15,
+      "name": "Het raam — Eerste hulp",
+      "level": "A2",
+      "theme": "Eerste hulp",
+      "grammar": "modale werkwoorden; gebiedende wijs",
+      "words": [
+        {
+          "nl": "de pleister",
+          "en": "plaster"
+        },
+        {
+          "nl": "het verband",
+          "en": "bandage"
+        },
+        {
+          "nl": "de bloeding",
+          "en": "bleeding"
+        },
+        {
+          "nl": "de hartslag",
+          "en": "heartbeat"
+        },
+        {
+          "nl": "de borstcompressie",
+          "en": "chest compression"
+        },
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        },
+        {
+          "nl": "de nood",
+          "en": "emergency"
+        },
+        {
+          "nl": "de hulpverlener",
+          "en": "first-aider"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r4_3_15",
+      "npc": "",
+      "intro": "Door het raam valt zacht licht binnen. Tijdens de EHBO-les oefenen deelnemers hoe ze iemand veilig kunnen helpen.",
+      "focus": [
+        {
+          "nl": "de reanimatie",
+          "en": "CPR"
+        },
+        {
+          "nl": "het bewustzijn",
+          "en": "consciousness"
+        },
+        {
+          "nl": "de ademhaling",
+          "en": "breathing"
+        }
+      ],
+      "exits": {
+        "noord": "r4_3_11",
+        "west": "r4_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r4_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r4_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

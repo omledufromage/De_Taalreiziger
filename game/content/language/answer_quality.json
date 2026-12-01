@@ -1,0 +1,10 @@
+{
+  "module": "answer_quality",
+  "texts": {
+    "strip_article_return": "^(?:de|het|een) ",
+    "normalize_t": "[.,!?;:\\s]+",
+    "normalize_t_2": "NFC"
+  },
+  "answers": {},
+  "feedback": {}
+}

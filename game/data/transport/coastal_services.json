@@ -1,0 +1,37 @@
+{
+  "ports": {
+    "fd_wd_ext00": {
+      "city": "Waterdeep",
+      "water": "Zee van Zwaarden",
+      "workpost": "fd_wd_guild"
+    },
+    "fd_nw_ext01": {
+      "city": "Neverwinter",
+      "water": "Zee van Zwaarden",
+      "workpost": "fd_nw_guild"
+    },
+    "fd_ls_coast_pier": {
+      "city": "Luskan",
+      "water": "Zee van Zwaarden",
+      "workpost": "fd_ls_guild"
+    }
+  },
+  "lines": [
+    {
+      "ports": [
+        "fd_wd_ext00",
+        "fd_nw_ext01"
+      ],
+      "fare": "economy:coastal.fd_nw_ext01.fd_wd_ext00",
+      "hours": 36
+    },
+    {
+      "ports": [
+        "fd_nw_ext01",
+        "fd_ls_coast_pier"
+      ],
+      "fare": "economy:coastal.fd_ls_coast_pier.fd_nw_ext01",
+      "hours": 26
+    }
+  ]
+}

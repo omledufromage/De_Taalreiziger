@@ -1,0 +1,28 @@
+{
+  "title": [
+    "DATUM EN DAGLICHT",
+    "DATE AND DAYLIGHT"
+  ],
+  "entries": [
+    [
+      "datum",
+      "Bekijk de datum in de kalender van Harptos, het seizoen en de uren waarop de zon opkomt en ondergaat.",
+      "See the Harptos date, season, sunrise, and sunset."
+    ],
+    [
+      "tijd",
+      "Bekijk de huidige tijd en het weer.",
+      "See the current time and weather."
+    ]
+  ],
+  "notes": [
+    [
+      "In Harptos telt elke maand drie tiendaagse periodes. Feestdagen vallen tussen de maanden.",
+      "In Harptos, each month has three tendays. Festivals fall between months."
+    ]
+  ],
+  "related": [
+    "kalender",
+    "licht"
+  ]
+}

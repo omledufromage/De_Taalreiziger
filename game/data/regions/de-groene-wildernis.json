@@ -1,0 +1,4585 @@
+{
+  "area": {
+    "id": 33,
+    "name": "De Groene Wildernis",
+    "level": "A1–B2",
+    "theme": "Bos, weiden, rivieren, planten, dieren en overleven",
+    "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+    "districts": [
+      "wild_d0",
+      "wild_d1",
+      "wild_d2",
+      "wild_d3"
+    ],
+    "rooms": [
+      "wild_0_0",
+      "wild_1_0",
+      "wild_2_0",
+      "wild_3_0",
+      "wild_4_0",
+      "wild_5_0",
+      "wild_6_0",
+      "wild_7_0",
+      "wild_0_1",
+      "wild_1_1",
+      "wild_2_1",
+      "wild_3_1",
+      "wild_4_1",
+      "wild_5_1",
+      "wild_6_1",
+      "wild_7_1",
+      "wild_0_2",
+      "wild_1_2",
+      "wild_2_2",
+      "wild_3_2",
+      "wild_4_2",
+      "wild_5_2",
+      "wild_6_2",
+      "wild_7_2",
+      "wild_0_3",
+      "wild_1_3",
+      "wild_2_3",
+      "wild_3_3",
+      "wild_4_3",
+      "wild_5_3",
+      "wild_6_3",
+      "wild_7_3",
+      "wild_0_4",
+      "wild_1_4",
+      "wild_2_4",
+      "wild_3_4",
+      "wild_4_4",
+      "wild_5_4",
+      "wild_6_4",
+      "wild_7_4",
+      "wild_0_5",
+      "wild_1_5",
+      "wild_2_5",
+      "wild_3_5",
+      "wild_4_5",
+      "wild_5_5",
+      "wild_6_5",
+      "wild_7_5",
+      "wild_0_6",
+      "wild_1_6",
+      "wild_2_6",
+      "wild_3_6",
+      "wild_4_6",
+      "wild_5_6",
+      "wild_6_6",
+      "wild_7_6",
+      "wild_0_7",
+      "wild_1_7",
+      "wild_2_7",
+      "wild_3_7",
+      "wild_4_7",
+      "wild_5_7",
+      "wild_6_7",
+      "wild_7_7"
+    ],
+    "hub": "wild_3_7"
+  },
+  "districts": [
+    {
+      "id": "wild_d0",
+      "area": 33,
+      "name": "De Boomgaard",
+      "level": "A1",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "rooms": [
+        "wild_0_4",
+        "wild_1_4",
+        "wild_2_4",
+        "wild_3_4",
+        "wild_0_5",
+        "wild_1_5",
+        "wild_2_5",
+        "wild_3_5",
+        "wild_0_6",
+        "wild_1_6",
+        "wild_2_6",
+        "wild_3_6",
+        "wild_0_7",
+        "wild_1_7",
+        "wild_2_7",
+        "wild_3_7"
+      ],
+      "hub": "wild_0_4"
+    },
+    {
+      "id": "wild_d1",
+      "area": 33,
+      "name": "De Weiden",
+      "level": "A2",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "rooms": [
+        "wild_4_4",
+        "wild_5_4",
+        "wild_6_4",
+        "wild_7_4",
+        "wild_4_5",
+        "wild_5_5",
+        "wild_6_5",
+        "wild_7_5",
+        "wild_4_6",
+        "wild_5_6",
+        "wild_6_6",
+        "wild_7_6",
+        "wild_4_7",
+        "wild_5_7",
+        "wild_6_7",
+        "wild_7_7"
+      ],
+      "hub": "wild_4_4"
+    },
+    {
+      "id": "wild_d2",
+      "area": 33,
+      "name": "Het Rivierland",
+      "level": "B1",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "rooms": [
+        "wild_0_0",
+        "wild_1_0",
+        "wild_2_0",
+        "wild_3_0",
+        "wild_0_1",
+        "wild_1_1",
+        "wild_2_1",
+        "wild_3_1",
+        "wild_0_2",
+        "wild_1_2",
+        "wild_2_2",
+        "wild_3_2",
+        "wild_0_3",
+        "wild_1_3",
+        "wild_2_3",
+        "wild_3_3"
+      ],
+      "hub": "wild_0_0"
+    },
+    {
+      "id": "wild_d3",
+      "area": 33,
+      "name": "Het Oude Woud",
+      "level": "B2",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "rooms": [
+        "wild_4_0",
+        "wild_5_0",
+        "wild_6_0",
+        "wild_7_0",
+        "wild_4_1",
+        "wild_5_1",
+        "wild_6_1",
+        "wild_7_1",
+        "wild_4_2",
+        "wild_5_2",
+        "wild_6_2",
+        "wild_7_2",
+        "wild_4_3",
+        "wild_5_3",
+        "wild_6_3",
+        "wild_7_3"
+      ],
+      "hub": "wild_4_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "wild_0_0",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 0,
+      "name": "Het Rivierland: 1,8",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_0",
+      "npc": "Noor Claes",
+      "intro": "Het water beweegt langzaam langs de oever. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_0_1",
+        "oost": "wild_1_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het droge takje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 0,
+      "wy": 0,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Noor heeft donkerrood haar tot aan haar schouders en lichte ogen. Haar linkerwang heeft een opvallend kuiltje."
+    },
+    {
+      "id": "wild_1_0",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 1,
+      "name": "Het Rivierland: 2,8",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_0",
+      "npc": "",
+      "intro": "In het ondiepe water weerspiegelt de lucht zich. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_1_1",
+        "west": "wild_0_0",
+        "oost": "wild_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de boomstam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "boomstam",
+      "wx": 1,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_0",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 2,
+      "name": "Het Rivierland: 3,8",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_0",
+      "npc": "",
+      "intro": "Een smalle brug verbindt de twee oevers. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_2_1",
+        "west": "wild_1_0",
+        "oost": "wild_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de eik. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "eik",
+      "wx": 2,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_0",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 3,
+      "name": "Het Rivierland: 4,8",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_0",
+      "npc": "",
+      "intro": "Tussen de stenen groeit riet. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_3_1",
+        "west": "wild_2_0",
+        "oost": "wild_4_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "wegwijzer",
+      "wx": 3,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_0",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 0,
+      "name": "Het Oude Woud: 5,8",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_0",
+      "npc": "Lina Wouters",
+      "intro": "Het pad ligt onder een dicht bladerdak. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_4_1",
+        "west": "wild_3_0",
+        "oost": "wild_5_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het droge takje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gevallen tak",
+      "wx": 4,
+      "wy": 0,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Lina heeft koperkleurig haar en donkere wenkbrauwen. Net onder haar rechteroor zit een moedervlek."
+    },
+    {
+      "id": "wild_5_0",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 1,
+      "name": "Het Oude Woud: 6,8",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_0",
+      "npc": "",
+      "intro": "Tussen de wortels ligt een oude, met mos bedekte steen. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_5_1",
+        "west": "wild_4_0",
+        "oost": "wild_6_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het gras. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gras",
+      "wx": 5,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_0",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 2,
+      "name": "Het Oude Woud: 7,8",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_0",
+      "npc": "",
+      "intro": "Een specht tikt ergens tegen een stam. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_6_1",
+        "west": "wild_5_0",
+        "oost": "wild_7_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bank",
+      "wx": 6,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_0",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 3,
+      "name": "Het Oude Woud: 8,8",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_0",
+      "npc": "",
+      "intro": "Onder de bomen groeien varens en mos. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "zuid": "wild_7_1",
+        "west": "wild_6_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_0",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bessenstruik. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bessenstruik",
+      "wx": 7,
+      "wy": 0,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_1",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 4,
+      "name": "Het Rivierland: 1,7",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_1",
+      "npc": "",
+      "intro": "Tussen de stenen groeit riet. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_0",
+        "zuid": "wild_0_2",
+        "oost": "wild_1_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_1",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de dennenappel en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bessenstruik",
+      "wx": 0,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_1_1",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 5,
+      "name": "Het Rivierland: 2,7",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_1",
+      "npc": "",
+      "intro": "Het water beweegt langzaam langs de oever. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_0",
+        "zuid": "wild_1_2",
+        "west": "wild_0_1",
+        "oost": "wild_2_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bloemen",
+      "wx": 1,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_1",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 6,
+      "name": "Het Rivierland: 3,7",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het mos",
+          "en": "moss"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_1",
+      "npc": "",
+      "intro": "In het ondiepe water weerspiegelt de lucht zich. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "het mos",
+          "en": "moss"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_0",
+        "zuid": "wild_2_2",
+        "west": "wild_1_1",
+        "oost": "wild_3_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mos. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "mos",
+      "wx": 2,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_1",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 7,
+      "name": "Het Rivierland: 4,7",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_1",
+      "npc": "",
+      "intro": "Een smalle brug verbindt de twee oevers. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_0",
+        "zuid": "wild_3_2",
+        "west": "wild_2_1",
+        "oost": "wild_4_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bron. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bron",
+      "wx": 3,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_1",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 4,
+      "name": "Het Oude Woud: 5,7",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_1",
+      "npc": "",
+      "intro": "Onder de bomen groeien varens en mos. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_0",
+        "zuid": "wild_4_2",
+        "west": "wild_3_1",
+        "oost": "wild_5_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_1",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de dennenappel en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "waterput",
+      "wx": 4,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_5_1",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 5,
+      "name": "Het Oude Woud: 6,7",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_1",
+      "npc": "",
+      "intro": "Het pad ligt onder een dicht bladerdak. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_0",
+        "zuid": "wild_5_2",
+        "west": "wild_4_1",
+        "oost": "wild_6_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het riet. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "riet",
+      "wx": 5,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_1",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 6,
+      "name": "Het Oude Woud: 7,7",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_1",
+      "npc": "",
+      "intro": "Tussen de wortels ligt een oude, met mos bedekte steen. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_0",
+        "zuid": "wild_6_2",
+        "west": "wild_5_1",
+        "oost": "wild_7_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 6,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_1",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 7,
+      "name": "Het Oude Woud: 8,7",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_1",
+      "npc": "",
+      "intro": "Een specht tikt ergens tegen een stam. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_0",
+        "zuid": "wild_7_2",
+        "west": "wild_6_1"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de steen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "steen",
+      "wx": 7,
+      "wy": 1,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_2",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 8,
+      "name": "Het Rivierland: 1,6",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_2",
+      "npc": "Lotte Claes",
+      "intro": "Een smalle brug verbindt de twee oevers. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_1",
+        "zuid": "wild_0_3",
+        "oost": "wild_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_2",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kiezelsteen en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "steen",
+      "wx": 0,
+      "wy": 2,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "wild_1_2",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 9,
+      "name": "Het Rivierland: 2,6",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de vijver",
+          "en": "pond"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_2",
+      "npc": "",
+      "intro": "Tussen de stenen groeit riet. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de vijver",
+          "en": "pond"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_1",
+        "zuid": "wild_1_3",
+        "west": "wild_0_2",
+        "oost": "wild_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de vijver. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "vijver",
+      "wx": 1,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_2",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 10,
+      "name": "Het Rivierland: 3,6",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_2",
+      "npc": "",
+      "intro": "Het water beweegt langzaam langs de oever. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_1",
+        "zuid": "wild_2_3",
+        "west": "wild_1_2",
+        "oost": "wild_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 2,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_2",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 11,
+      "name": "Het Rivierland: 4,6",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_2",
+      "npc": "",
+      "intro": "In het ondiepe water weerspiegelt de lucht zich. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_1",
+        "zuid": "wild_3_3",
+        "west": "wild_2_2",
+        "oost": "wild_4_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de boomstam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "boomstam",
+      "wx": 3,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_2",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 8,
+      "name": "Het Oude Woud: 5,6",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_2",
+      "npc": "Kobe Wouters",
+      "intro": "Een specht tikt ergens tegen een stam. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_1",
+        "zuid": "wild_4_3",
+        "west": "wild_3_2",
+        "oost": "wild_5_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_2",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kiezelsteen en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "eik",
+      "wx": 4,
+      "wy": 2,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "wild_5_2",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 9,
+      "name": "Het Oude Woud: 6,6",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_2",
+      "npc": "",
+      "intro": "Onder de bomen groeien varens en mos. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_1",
+        "zuid": "wild_5_3",
+        "west": "wild_4_2",
+        "oost": "wild_6_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "wegwijzer",
+      "wx": 5,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_2",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 10,
+      "name": "Het Oude Woud: 7,6",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_2",
+      "npc": "",
+      "intro": "Het pad ligt onder een dicht bladerdak. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_1",
+        "zuid": "wild_6_3",
+        "west": "wild_5_2",
+        "oost": "wild_7_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 6,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_2",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 11,
+      "name": "Het Oude Woud: 8,6",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_2",
+      "npc": "",
+      "intro": "Tussen de wortels ligt een oude, met mos bedekte steen. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_1",
+        "zuid": "wild_7_3",
+        "west": "wild_6_2"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het gras. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gras",
+      "wx": 7,
+      "wy": 2,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_3",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 12,
+      "name": "Het Rivierland: 1,5",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_3",
+      "npc": "",
+      "intro": "In het ondiepe water weerspiegelt de lucht zich. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_2",
+        "zuid": "wild_0_4",
+        "oost": "wild_1_3",
+        "west": "r7_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_3",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het gevallen blad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gras",
+      "wx": 0,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_1_3",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 13,
+      "name": "Het Rivierland: 2,5",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_3",
+      "npc": "",
+      "intro": "Een smalle brug verbindt de twee oevers. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_2",
+        "zuid": "wild_1_4",
+        "west": "wild_0_3",
+        "oost": "wild_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bank",
+      "wx": 1,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_3",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 14,
+      "name": "Het Rivierland: 3,5",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_3",
+      "npc": "",
+      "intro": "Tussen de stenen groeit riet. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_2",
+        "zuid": "wild_2_4",
+        "west": "wild_1_3",
+        "oost": "wild_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bessenstruik. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bessenstruik",
+      "wx": 2,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_3",
+      "area": 33,
+      "district": "wild_d2",
+      "pos": 15,
+      "name": "Het Rivierland: 4,5",
+      "level": "B1",
+      "theme": "Water, bruggen en de natuur",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_3",
+      "npc": "",
+      "intro": "Het water beweegt langzaam langs de oever. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_2",
+        "zuid": "wild_3_4",
+        "west": "wild_2_3",
+        "oost": "wild_4_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bloemen",
+      "wx": 3,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_3",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 12,
+      "name": "Het Oude Woud: 5,5",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_3",
+      "npc": "",
+      "intro": "Tussen de wortels ligt een oude, met mos bedekte steen. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_2",
+        "zuid": "wild_4_4",
+        "west": "wild_3_3",
+        "oost": "wild_5_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_3",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het gevallen blad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 4,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_5_3",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 13,
+      "name": "Het Oude Woud: 6,5",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_3",
+      "npc": "",
+      "intro": "Een specht tikt ergens tegen een stam. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_2",
+        "zuid": "wild_5_4",
+        "west": "wild_4_3",
+        "oost": "wild_6_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bron. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bron",
+      "wx": 5,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_3",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 14,
+      "name": "Het Oude Woud: 7,5",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_3",
+      "npc": "",
+      "intro": "Onder de bomen groeien varens en mos. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_2",
+        "zuid": "wild_6_4",
+        "west": "wild_5_3",
+        "oost": "wild_7_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterput. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "waterput",
+      "wx": 6,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_3",
+      "area": 33,
+      "district": "wild_d3",
+      "pos": 15,
+      "name": "Het Oude Woud: 8,5",
+      "level": "B2",
+      "theme": "Bos, dieren en natuurbescherming",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_3",
+      "npc": "",
+      "intro": "Het pad ligt onder een dicht bladerdak. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_2",
+        "zuid": "wild_7_4",
+        "west": "wild_6_3"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het riet. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "riet",
+      "wx": 7,
+      "wy": 3,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_4",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 0,
+      "name": "De Boomgaard: 1,4",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_4",
+      "npc": "Noor Claes",
+      "intro": "Onder de fruitbomen hangt een lichte geur van rijpe appels. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "het riet",
+          "en": "reeds"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_3",
+        "zuid": "wild_0_5",
+        "oost": "wild_1_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het droge takje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "riet",
+      "wx": 0,
+      "wy": 4,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat zie je hier?",
+      "npc_description": "Noor heeft donkerrood haar tot aan haar schouders en lichte ogen. Haar linkerwang heeft een opvallend kuiltje."
+    },
+    {
+      "id": "wild_1_4",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 1,
+      "name": "De Boomgaard: 2,4",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_4",
+      "npc": "",
+      "intro": "In het gras liggen bladeren en kleine twijgen. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_3",
+        "zuid": "wild_1_5",
+        "west": "wild_0_4",
+        "oost": "wild_2_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 1,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_4",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 2,
+      "name": "De Boomgaard: 3,4",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_4",
+      "npc": "",
+      "intro": "Een smal pad loopt tussen de stammen. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_3",
+        "zuid": "wild_2_5",
+        "west": "wild_1_4",
+        "oost": "wild_3_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de steen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "steen",
+      "wx": 2,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_4",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 3,
+      "name": "De Boomgaard: 4,4",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_4",
+      "npc": "",
+      "intro": "Een vogel schiet tussen de takken weg. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_3",
+        "zuid": "wild_3_5",
+        "west": "wild_2_4",
+        "oost": "wild_4_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 3,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_4",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 0,
+      "name": "De Weiden: 5,4",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_4",
+      "npc": "Lina Wouters",
+      "intro": "De wind beweegt het lange gras langs de weide. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_3",
+        "zuid": "wild_4_5",
+        "west": "wild_3_4",
+        "oost": "wild_5_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het droge takje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 4,
+      "wy": 4,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat is er gisteren gebeurd?",
+      "npc_description": "Lina heeft koperkleurig haar en donkere wenkbrauwen. Net onder haar rechteroor zit een moedervlek."
+    },
+    {
+      "id": "wild_5_4",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 1,
+      "name": "De Weiden: 6,4",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_4",
+      "npc": "",
+      "intro": "Een zandweg loopt langs de rand van het weiland. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_3",
+        "zuid": "wild_5_5",
+        "west": "wild_4_4",
+        "oost": "wild_6_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de boomstam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "boomstam",
+      "wx": 5,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_4",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 2,
+      "name": "De Weiden: 7,4",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_4",
+      "npc": "",
+      "intro": "Boven het veld vliegen zwaluwen laag over. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de eik",
+          "en": "oak"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_3",
+        "zuid": "wild_6_5",
+        "west": "wild_5_4",
+        "oost": "wild_7_4"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de eik. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "eik",
+      "wx": 6,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_4",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 3,
+      "name": "De Weiden: 8,4",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_4",
+      "npc": "",
+      "intro": "Verderop staat een houten hek half open. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_3",
+        "zuid": "wild_7_5",
+        "west": "wild_6_4",
+        "oost": "r12_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_4",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "wegwijzer",
+      "wx": 7,
+      "wy": 4,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_5",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 4,
+      "name": "De Boomgaard: 1,3",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_5",
+      "npc": "",
+      "intro": "Een vogel schiet tussen de takken weg. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_4",
+        "zuid": "wild_0_6",
+        "oost": "wild_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_5",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de dennenappel en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "wegwijzer",
+      "wx": 0,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_1_5",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 5,
+      "name": "De Boomgaard: 2,3",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_5",
+      "npc": "",
+      "intro": "Onder de fruitbomen hangt een lichte geur van rijpe appels. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_4",
+        "zuid": "wild_1_6",
+        "west": "wild_0_5",
+        "oost": "wild_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen tak. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gevallen tak",
+      "wx": 1,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_5",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 6,
+      "name": "De Boomgaard: 3,3",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_5",
+      "npc": "",
+      "intro": "In het gras liggen bladeren en kleine twijgen. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_4",
+        "zuid": "wild_2_6",
+        "west": "wild_1_5",
+        "oost": "wild_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het gras. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gras",
+      "wx": 2,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_5",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 7,
+      "name": "De Boomgaard: 4,3",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_5",
+      "npc": "",
+      "intro": "Een smal pad loopt tussen de stammen. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de bank",
+          "en": "bench"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_4",
+        "zuid": "wild_3_6",
+        "west": "wild_2_5",
+        "oost": "wild_4_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bank",
+      "wx": 3,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_5",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 4,
+      "name": "De Weiden: 5,3",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_5",
+      "npc": "",
+      "intro": "Verderop staat een houten hek half open. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_4",
+        "zuid": "wild_4_6",
+        "west": "wild_3_5",
+        "oost": "wild_5_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_5",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de dennenappel en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bessenstruik",
+      "wx": 4,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_5_5",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 5,
+      "name": "De Weiden: 6,3",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_5",
+      "npc": "",
+      "intro": "De wind beweegt het lange gras langs de weide. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_4",
+        "zuid": "wild_5_6",
+        "west": "wild_4_5",
+        "oost": "wild_6_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bloemen",
+      "wx": 5,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_5",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 6,
+      "name": "De Weiden: 7,3",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het mos",
+          "en": "moss"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_5",
+      "npc": "",
+      "intro": "Een zandweg loopt langs de rand van het weiland. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "het mos",
+          "en": "moss"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_4",
+        "zuid": "wild_6_6",
+        "west": "wild_5_5",
+        "oost": "wild_7_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het mos. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "mos",
+      "wx": 6,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_5",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 7,
+      "name": "De Weiden: 8,3",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_5",
+      "npc": "",
+      "intro": "Boven het veld vliegen zwaluwen laag over. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_4",
+        "zuid": "wild_7_6",
+        "west": "wild_6_5"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bron. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bron",
+      "wx": 7,
+      "wy": 5,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_6",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 8,
+      "name": "De Boomgaard: 1,2",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_6",
+      "npc": "Lotte Claes",
+      "intro": "Een smal pad loopt tussen de stammen. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de bron",
+          "en": "spring"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_5",
+        "zuid": "wild_0_7",
+        "oost": "wild_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_6",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kiezelsteen en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bron",
+      "wx": 0,
+      "wy": 6,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat zie je hier?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "wild_1_6",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 9,
+      "name": "De Boomgaard: 2,2",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_6",
+      "npc": "",
+      "intro": "Een vogel schiet tussen de takken weg. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de waterput",
+          "en": "well"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_5",
+        "zuid": "wild_1_7",
+        "west": "wild_0_6",
+        "oost": "wild_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterput. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "waterput",
+      "wx": 1,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_6",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 10,
+      "name": "De Boomgaard: 3,2",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_6",
+      "npc": "",
+      "intro": "Onder de fruitbomen hangt een lichte geur van rijpe appels. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_5",
+        "zuid": "wild_2_7",
+        "west": "wild_1_6",
+        "oost": "wild_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 2,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_6",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 11,
+      "name": "De Boomgaard: 4,2",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_6",
+      "npc": "",
+      "intro": "In het gras liggen bladeren en kleine twijgen. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de beek",
+          "en": "stream"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_5",
+        "zuid": "wild_3_7",
+        "west": "wild_2_6",
+        "oost": "wild_4_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "beek",
+      "wx": 3,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_6",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 8,
+      "name": "De Weiden: 5,2",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_6",
+      "npc": "Kobe Wouters",
+      "intro": "Boven het veld vliegen zwaluwen laag over. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de steen",
+          "en": "stone"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_5",
+        "zuid": "wild_4_7",
+        "west": "wild_3_6",
+        "oost": "wild_5_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_6",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kiezelsteen en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "steen",
+      "wx": 4,
+      "wy": 6,
+      "dialogue": "Kijk goed naar de omgeving: sporen van dieren zijn niet altijd gemakkelijk te herkennen. Wat is er gisteren gebeurd?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "wild_5_6",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 9,
+      "name": "De Weiden: 6,2",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_6",
+      "npc": "",
+      "intro": "Verderop staat een houten hek half open. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_5",
+        "zuid": "wild_5_7",
+        "west": "wild_4_6",
+        "oost": "wild_6_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 5,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_6",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 10,
+      "name": "De Weiden: 7,2",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_6",
+      "npc": "",
+      "intro": "De wind beweegt het lange gras langs de weide. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_5",
+        "zuid": "wild_6_7",
+        "west": "wild_5_6",
+        "oost": "wild_7_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 6,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_6",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 11,
+      "name": "De Weiden: 8,2",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_6",
+      "npc": "",
+      "intro": "Een zandweg loopt langs de rand van het weiland. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_5",
+        "zuid": "wild_7_7",
+        "west": "wild_6_6"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de boomstam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "boomstam",
+      "wx": 7,
+      "wy": 6,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_0_7",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 12,
+      "name": "De Boomgaard: 1,1",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_0_7",
+      "npc": "",
+      "intro": "In het gras liggen bladeren en kleine twijgen. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "de boomstam",
+          "en": "tree trunk"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_0_6",
+        "oost": "wild_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_0_7",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het gevallen blad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "boomstam",
+      "wx": 0,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_1_7",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 13,
+      "name": "De Boomgaard: 2,1",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_1_7",
+      "npc": "",
+      "intro": "Een smal pad loopt tussen de stammen. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_1_6",
+        "west": "wild_0_7",
+        "oost": "wild_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 1,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_2_7",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 14,
+      "name": "De Boomgaard: 3,1",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_2_7",
+      "npc": "",
+      "intro": "Een vogel schiet tussen de takken weg. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de wegwijzer",
+          "en": "signpost"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_2_6",
+        "west": "wild_1_7",
+        "oost": "wild_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "wegwijzer",
+      "wx": 2,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_3_7",
+      "area": 33,
+      "district": "wild_d0",
+      "pos": 15,
+      "name": "De Boomgaard: 4,1",
+      "level": "A1",
+      "theme": "Bomen, fruit en dagelijkse handelingen",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_3_7",
+      "npc": "",
+      "intro": "Onder de fruitbomen hangt een lichte geur van rijpe appels. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de tak",
+          "en": "branch"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_3_6",
+        "west": "wild_2_7",
+        "oost": "wild_4_7",
+        "zuid": "r0_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_wild_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen tak. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gevallen tak",
+      "wx": 3,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_4_7",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 12,
+      "name": "De Weiden: 5,1",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_4_7",
+      "npc": "",
+      "intro": "Een zandweg loopt langs de rand van het weiland. Hier is het rustig genoeg om even te luisteren.",
+      "focus": [
+        {
+          "nl": "het gras",
+          "en": "grass"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_4_6",
+        "west": "wild_3_7",
+        "oost": "wild_5_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_4_7",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het gevallen blad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_wild_4_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "gras",
+      "wx": 4,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_5_7",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 13,
+      "name": "De Weiden: 6,1",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_5_7",
+      "npc": "",
+      "intro": "Boven het veld vliegen zwaluwen laag over. De omgeving verandert langzaam terwijl je verdergaat.",
+      "focus": [
+        {
+          "nl": "de appelboom",
+          "en": "apple tree"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_5_6",
+        "west": "wild_4_7",
+        "oost": "wild_6_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_5_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de appelboom. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_5_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "appelboom",
+      "wx": 5,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_6_7",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 14,
+      "name": "De Weiden: 7,1",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_6_7",
+      "npc": "",
+      "intro": "Verderop staat een houten hek half open. Het pad buigt verderop af naar links.",
+      "focus": [
+        {
+          "nl": "de bessenstruik",
+          "en": "berry bush"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_6_6",
+        "west": "wild_5_7",
+        "oost": "wild_7_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_6_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bessenstruik. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_6_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bessenstruik",
+      "wx": 6,
+      "wy": 7,
+      "dialogue": ""
+    },
+    {
+      "id": "wild_7_7",
+      "area": 33,
+      "district": "wild_d1",
+      "pos": 15,
+      "name": "De Weiden: 8,1",
+      "level": "A2",
+      "theme": "Weidelandschap, boerderijen en dieren",
+      "grammar": "gebiedende wijs; verleden tijd; bijzinnen",
+      "words": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "verb": {
+        "base": "wandelen",
+        "present": "wandel",
+        "past": "wandelde",
+        "participle": "gewandeld"
+      },
+      "item": "item_wild_7_7",
+      "npc": "",
+      "intro": "De wind beweegt het lange gras langs de weide. Je kunt in de verte een andere doorgang zien.",
+      "focus": [
+        {
+          "nl": "de bloem",
+          "en": "flower"
+        },
+        {
+          "nl": "het bos",
+          "en": "forest"
+        },
+        {
+          "nl": "de wandeling",
+          "en": "walk"
+        }
+      ],
+      "exits": {
+        "noord": "wild_7_6",
+        "west": "wild_6_7"
+      },
+      "quests": [
+        {
+          "id": "find_wild_7_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemen. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_wild_7_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie vragen."
+        }
+      ],
+      "feature": "bloemen",
+      "wx": 7,
+      "wy": 7,
+      "dialogue": ""
+    }
+  ]
+}

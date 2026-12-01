@@ -1,0 +1,305 @@
+{
+  "area": {
+    "id": 50,
+    "name": "Sundabar",
+    "level": "A1–B2",
+    "theme": "De beschadigde bovenstad en de bewaakte toegang",
+    "grammar": "instructies lezen en bronnen beoordelen",
+    "districts": [
+      "fd_su_surface",
+      "fd_su_threshold"
+    ],
+    "rooms": [
+      "fd_su_stop",
+      "fd_su_gatehouse",
+      "fd_su_ruins",
+      "fd_su_circle",
+      "fd_su_exchange",
+      "fd_su_provisions",
+      "marches_sundabar_hearth"
+    ],
+    "hub": "fd_su_stop"
+  },
+  "districts": [
+    {
+      "id": "fd_su_surface",
+      "area": 50,
+      "name": "De bovenstad en de ontvangstroute",
+      "level": "A1–B2",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_su_stop",
+        "fd_su_gatehouse",
+        "fd_su_ruins",
+        "fd_su_circle",
+        "marches_sundabar_hearth"
+      ],
+      "hub": "fd_su_stop"
+    },
+    {
+      "id": "fd_su_threshold",
+      "area": 50,
+      "name": "Het uitwisselingspunt voor de benedenstad",
+      "level": "A1–B2",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_su_exchange",
+        "fd_su_provisions"
+      ],
+      "hub": "fd_su_exchange"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_su_stop",
+      "name": "De aankomststrook voor de herstelde muur",
+      "area": 50,
+      "district": "fd_su_surface",
+      "pos": 2349,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de aankomststrook",
+          "en": "arrival lane"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_stop",
+      "npc": "Wachter Ors",
+      "npc_description": "Ors staat met één voet buiten de poort. Hij houdt de loopstrook vrij voor bezoekers.",
+      "dialogue": "Voor het ontvangstloket ga je naar het noorden. De doorgaande wagens blijven buiten de oude poort.",
+      "intro": "De bovenste stenen van de muur zijn opnieuw gevoegd. Daaronder zitten nog donkere plekken. Ors gebaart dat twee wagens hun dissel van de doorgang weg moeten draaien. Achter de poort zie je kapotte dakranden. Op de aankomststrook houdt Ors een routekaart klaar voor een bezorger.",
+      "exits": {
+        "noord": "fd_su_gatehouse",
+        "oost": "fd_su_ruins",
+        "silver road naar auvandell": "walk_felbarr_vale",
+        "handelsweg naar citadel felbarr": "walk_felbarr_redrun"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "silver road naar auvandell": 120,
+        "handelsweg naar citadel felbarr": 6240
+      }
+    },
+    {
+      "id": "fd_su_gatehouse",
+      "name": "Het ontvangstloket bij de oude poort",
+      "area": 50,
+      "district": "fd_su_surface",
+      "pos": 2350,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de bezoekersstrook",
+          "en": "visitors’ lane"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_gatehouse",
+      "npc": "Klerk Sef",
+      "npc_description": "Sef houdt het poortbord droog. Voor bezoekers ligt een afschrift van de opvanglijst klaar.",
+      "dialogue": "Je kunt te voet naar het uitwisselingsloket. Voorbij de binnenpoort mogen bezoekers niet.",
+      "intro": "Sef helpt bezoekers door een houten loket in de oude poort. Achter hem gaat een gang onder een gesloten deur naar beneden. Boven kunnen bezoekers op de vrijgemaakte strook blijven. De opvanglijst, het bezoekersschema en de vraag om stutten liggen naast het register.",
+      "exits": {
+        "zuid": "fd_su_stop",
+        "oost": "fd_su_circle"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_su_ruins",
+      "name": "De strook langs de beschadigde gevels",
+      "area": 50,
+      "district": "fd_su_surface",
+      "pos": 2351,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de omheining",
+          "en": "fence"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_ruins",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Tussen twee staande gevels ligt het oude pleisterwerk op de grond. Een lage omheining houdt bezoekers op de vrijgemaakte strook. Volg de krijtstreep naar de ontvangstplaats. Aan de oostkant liggen twee ronde stenen bij de oude oven.",
+      "exits": {
+        "west": "fd_su_stop",
+        "noord": "fd_su_circle",
+        "oost": "marches_sundabar_hearth"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_su_circle",
+      "name": "De afgezette ontvangstplaats bij de Cirkel",
+      "area": 50,
+      "district": "fd_su_surface",
+      "pos": 2352,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de afzetting",
+          "en": "barrier"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_circle",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De gebroken stenen van de oude zaal liggen achter lage palen in een boog. Iemand zet een mand neer onder het afdak waar een koerier wacht. Naast hen liggen de leenafspraak en een voorlopige kop uit Silverymoon.",
+      "exits": {
+        "west": "fd_su_gatehouse",
+        "zuid": "fd_su_ruins",
+        "noord": "fd_su_exchange"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_su_exchange",
+      "name": "Het uitwisselingsloket van Sundabar",
+      "area": 50,
+      "district": "fd_su_threshold",
+      "pos": 2353,
+      "level": "B2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "bronnen afbakenen",
+      "words": [
+        {
+          "nl": "het binnenhek",
+          "en": "inner gate"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_exchange",
+      "npc": "Runa",
+      "npc_description": "Runa is een dwerg uit de benedenstad. Ze herkent veel bezoekers aan hun stem voor ze bij haar tafel staan. Runa controleert aan de bezoekerskant welke stukken een koerier mag meenemen en welke namen ze moet afschermen.",
+      "dialogue": "Voor de opvanglijst kan ik een samenvatting laten meegeven. De namen blijven bij het loket.",
+      "intro": "Runa zit aan de bezoekerskant van het binnenhek. Aan de andere kant hoor je kisten op de vloer schuiven. Runa kan je de openbare afschriften doorgeven. Voor haar liggen een brief, een plaats voor een handtekening en een bericht dat is teruggekomen.",
+      "exits": {
+        "zuid": "fd_su_circle",
+        "oost": "fd_su_provisions"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "fd_su_provisions",
+      "name": "Het bevoorradingsrek in de voorkelder",
+      "area": 50,
+      "district": "fd_su_threshold",
+      "pos": 2354,
+      "level": "A1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "vragen naar plaats en hoeveelheid",
+      "words": [
+        {
+          "nl": "de waterkan",
+          "en": "water jug"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_su_provisions",
+      "npc": "Verkoper Loek",
+      "npc_description": "Loek is een dwerg. Vanachter zijn rek kan hij de wagens buiten niet zien. Hij weet wanneer ze aankomen doordat hij hun wielen over de vrijgemaakte strook hoort rijden.",
+      "dialogue": "Brood en water staan vooraan. Zeg maar wat je nodig hebt.",
+      "intro": "Bij de deur staan een broodmand en twee waterkannen. Achter het rek loopt een doorgang naar het personeel. Voor klanten is alleen de ruimte bij de plank vrij.",
+      "exits": {
+        "west": "fd_su_exchange"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "marches_sundabar_hearth",
+      "name": "De muur bij de oude oven",
+      "area": 50,
+      "district": "fd_su_surface",
+      "pos": 2384,
+      "level": "B1",
+      "theme": "Herinnering en plaatsen herkennen",
+      "grammar": "vroeger en nu onderscheiden",
+      "words": [
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "overeind staan",
+          "en": "remain standing"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_marches_sundabar_hearth",
+      "npc": "Gids Eske",
+      "npc_description": "Eske is een dwerg uit Sundabar. Ze brengt soms gasten langs het deel van de bovenstad waar je nog kunt lopen.",
+      "dialogue": "Ik wacht hier tot de bezoekers de twee ronde stenen zien. Dan weten ze waar ze kunnen blijven staan.",
+      "intro": "Van de huizen rond de oven staat nog één muur overeind. Verderop ligt los puin achter een hek. Op de ijzeren klep van de oven ligt een rand bleek stof.",
+      "exits": {
+        "west": "fd_su_ruins"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    }
+  ]
+}

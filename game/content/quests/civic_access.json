@@ -1,0 +1,38 @@
+{
+  "module": "civic_access",
+  "quest_id": "civic:waterdeep_access",
+  "title": "Ruimte voor de buren",
+  "level": "B1",
+  "texts": {
+    "progress_return": "[{value}/3 bronnen]",
+    "perform_print": "Oskar hangt het bericht op en betaalt {REWARD} koperstukken.",
+    "resident_notice": "Bewonersbrief: “Voetgangers moeten altijd bij onze voordeur kunnen. Voor brede karren blijft de doorgang liefst ook vrij. Tussen 12 en 14 uur willen we geen lawaai op de binnenplaats.”",
+    "offers": "Werkrooster: “Aan de westpoort kunnen we van 10 tot 11 uur lossen. Dan rollen we de karren via de binnenplaats tot aan het magazijn. Aan de oostpoort kan het van 14 tot 15 uur. Daar dragen we de kisten naar binnen.”",
+    "conditions": "Jasmin: “Via de westpoort werken is sneller. We kunnen een smalle strook afzetten voor voetgangers. Wie met een brede kar komt, moet dan wachten. Via de oostpoort blijft de hele doorgang vrij. Het werk duurt daar langer.”",
+    "plans_westpoort_notice": "Van 10 tot 11 uur lossen we aan de westpoort. Er blijft een strook vrij voor voetgangers. Brede karren moeten wachten.",
+    "plans_westpoort_reaction": "Nadia: “Ik laat de bewoners weten dat ze tussen 10 en 11 uur te voet kunnen passeren.”",
+    "plans_oostpoort_notice": "Van 14 tot 15 uur lossen we aan de oostpoort. De hele doorgang blijft vrij, ook voor brede karren.",
+    "plans_oostpoort_reaction": "Nadia: “Ik laat de bewoners weten dat ze ook met een brede kar kunnen passeren.”",
+    "progress_return_2": "[bericht klaar voor publicatie]",
+    "perform_print_2": "Gebruik quest lees, quest adviseer of quest inleveren.",
+    "perform_print_3": "Het werkrooster hangt op het buurtbord.",
+    "perform_print_4": "Lees de bewonersbrief bij de ingang. Bekijk het werkrooster bij de laadplaats en praat met Jasmin over lossen.",
+    "perform_print_5": "Geef bij Oskar je voorstel: quest adviseer <poort> <van> <tot> <snelheid/doorgang>.",
+    "perform_print_6": "Kies één voordeel om voorop te stellen. Controleer het bericht en hang het op met quest inleveren.",
+    "perform_print_7": "Bespreek het voorstel met Oskar op de binnenplaats.",
+    "perform_match": "adviseer (westpoort|oostpoort) (?:van )?([0-9]{1,2})(?::00|\\.00| uur)? (?:tot )?([0-9]{1,2})(?::00|\\.00| uur)? (snelheid|doorgang)",
+    "perform_print_8": "Kijk opnieuw naar de uren en het voordeel van elke poort. De snelle route houdt alleen een strook vrij.",
+    "observe_print": "Buurtbord: het nieuwe werkrooster is nog niet bekendgemaakt.",
+    "perform_print_spoken_line": "Oskar: “De bewoners willen weten wanneer er wordt gelost en of ze nog door kunnen. Help je een bericht opstellen?”",
+    "perform_print_9": "Lees de bewonersbrief en het werkrooster en vraag Jasmin wat er bij elke poort verandert.",
+    "perform_print_10": "Bespreek eerst een voorstel met Oskar.",
+    "perform_assessment_limits": "Vaste keuzes; geen vrije grammatica of schrijfvaardigheid beoordeeld.",
+    "observe_print_spoken_line": "Nadia: “Lees onze brief bij de ingang. Daar staat wanneer de binnenplaats rustig moet blijven.”",
+    "perform_print_11_message": "Voorstel voor het buurtbord: {value}"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "laadvenster en gevolg voor de doorgang juist toegepast"
+  },
+  "reward": "economy:quest.civic_access"
+}

@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 21,
+    "name": "Recht en Samenleving",
+    "level": "B2",
+    "theme": "Recht, overleg en burgerschap",
+    "grammar": "indirecte rede; passief",
+    "districts": [
+      "d21_0",
+      "d21_1",
+      "d21_2",
+      "d21_3"
+    ],
+    "rooms": [
+      "r21_0_0",
+      "r21_0_1",
+      "r21_0_2",
+      "r21_0_3",
+      "r21_0_4",
+      "r21_0_5",
+      "r21_0_6",
+      "r21_0_7",
+      "r21_0_8",
+      "r21_0_9",
+      "r21_0_10",
+      "r21_0_11",
+      "r21_0_12",
+      "r21_0_13",
+      "r21_0_14",
+      "r21_0_15",
+      "r21_1_0",
+      "r21_1_1",
+      "r21_1_2",
+      "r21_1_3",
+      "r21_1_4",
+      "r21_1_5",
+      "r21_1_6",
+      "r21_1_7",
+      "r21_1_8",
+      "r21_1_9",
+      "r21_1_10",
+      "r21_1_11",
+      "r21_1_12",
+      "r21_1_13",
+      "r21_1_14",
+      "r21_1_15",
+      "r21_2_0",
+      "r21_2_1",
+      "r21_2_2",
+      "r21_2_3",
+      "r21_2_4",
+      "r21_2_5",
+      "r21_2_6",
+      "r21_2_7",
+      "r21_2_8",
+      "r21_2_9",
+      "r21_2_10",
+      "r21_2_11",
+      "r21_2_12",
+      "r21_2_13",
+      "r21_2_14",
+      "r21_2_15",
+      "r21_3_0",
+      "r21_3_1",
+      "r21_3_2",
+      "r21_3_3",
+      "r21_3_4",
+      "r21_3_5",
+      "r21_3_6",
+      "r21_3_7",
+      "r21_3_8",
+      "r21_3_9",
+      "r21_3_10",
+      "r21_3_11",
+      "r21_3_12",
+      "r21_3_13",
+      "r21_3_14",
+      "r21_3_15"
+    ],
+    "hub": "r21_0_0"
+  },
+  "districts": [
+    {
+      "id": "d21_0",
+      "area": 21,
+      "name": "Burgerzaken",
+      "level": "B2",
+      "grammar": "indirecte rede; passief",
+      "rooms": [
+        "r21_0_0",
+        "r21_0_1",
+        "r21_0_2",
+        "r21_0_3",
+        "r21_0_4",
+        "r21_0_5",
+        "r21_0_6",
+        "r21_0_7",
+        "r21_0_8",
+        "r21_0_9",
+        "r21_0_10",
+        "r21_0_11",
+        "r21_0_12",
+        "r21_0_13",
+        "r21_0_14",
+        "r21_0_15"
+      ],
+      "hub": "r21_0_0"
+    },
+    {
+      "id": "d21_1",
+      "area": 21,
+      "name": "Bemiddeling",
+      "level": "B2",
+      "grammar": "indirecte rede; passief",
+      "rooms": [
+        "r21_1_0",
+        "r21_1_1",
+        "r21_1_2",
+        "r21_1_3",
+        "r21_1_4",
+        "r21_1_5",
+        "r21_1_6",
+        "r21_1_7",
+        "r21_1_8",
+        "r21_1_9",
+        "r21_1_10",
+        "r21_1_11",
+        "r21_1_12",
+        "r21_1_13",
+        "r21_1_14",
+        "r21_1_15"
+      ],
+      "hub": "r21_1_0"
+    },
+    {
+      "id": "d21_2",
+      "area": 21,
+      "name": "Gemeenteraad",
+      "level": "B2",
+      "grammar": "indirecte rede; passief",
+      "rooms": [
+        "r21_2_0",
+        "r21_2_1",
+        "r21_2_2",
+        "r21_2_3",
+        "r21_2_4",
+        "r21_2_5",
+        "r21_2_6",
+        "r21_2_7",
+        "r21_2_8",
+        "r21_2_9",
+        "r21_2_10",
+        "r21_2_11",
+        "r21_2_12",
+        "r21_2_13",
+        "r21_2_14",
+        "r21_2_15"
+      ],
+      "hub": "r21_2_0"
+    },
+    {
+      "id": "d21_3",
+      "area": 21,
+      "name": "Verantwoordelijkheid",
+      "level": "B2",
+      "grammar": "indirecte rede; passief",
+      "rooms": [
+        "r21_3_0",
+        "r21_3_1",
+        "r21_3_2",
+        "r21_3_3",
+        "r21_3_4",
+        "r21_3_5",
+        "r21_3_6",
+        "r21_3_7",
+        "r21_3_8",
+        "r21_3_9",
+        "r21_3_10",
+        "r21_3_11",
+        "r21_3_12",
+        "r21_3_13",
+        "r21_3_14",
+        "r21_3_15"
+      ],
+      "hub": "r21_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r21_0_0",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 0,
+      "name": "De ingang — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_0",
+      "npc": "Bemiddelaar Karim",
+      "intro": "Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_0_4",
+        "oost": "r21_0_1",
+        "volgende wijk": "r21_1_0",
+        "vorige regio": "r20_0_0",
+        "volgende regio": "r22_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Karim heeft donker krullend haar en een korte baard. Onder zijn linkerwenkbrauw zit een klein litteken."
+    },
+    {
+      "id": "r21_0_1",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 1,
+      "name": "Het informatiepunt — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_0_5",
+        "west": "r21_0_0",
+        "oost": "r21_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_2",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 2,
+      "name": "De zitruimte — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_0_6",
+        "west": "r21_0_1",
+        "oost": "r21_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_3",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 3,
+      "name": "De zijdoorgang — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "het dossier",
+          "en": "file"
+        },
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_0_7",
+        "west": "r21_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_4",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 4,
+      "name": "De hoek bij het raam — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_0",
+        "zuid": "r21_0_8",
+        "oost": "r21_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_5",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 5,
+      "name": "De werktafel — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_1",
+        "zuid": "r21_0_9",
+        "west": "r21_0_4",
+        "oost": "r21_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_6",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 6,
+      "name": "Het loket — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        },
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_2",
+        "zuid": "r21_0_10",
+        "west": "r21_0_5",
+        "oost": "r21_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_7",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 7,
+      "name": "De binnenplaats — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_3",
+        "zuid": "r21_0_11",
+        "west": "r21_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_8",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 8,
+      "name": "De leesplek — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_8",
+      "npc": "Lotte Claes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_4",
+        "zuid": "r21_0_12",
+        "oost": "r21_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Welk bewijs vind je het overtuigendst?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r21_0_9",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 9,
+      "name": "De berging — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_5",
+        "zuid": "r21_0_13",
+        "west": "r21_0_8",
+        "oost": "r21_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_10",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_6",
+        "zuid": "r21_0_14",
+        "west": "r21_0_9",
+        "oost": "r21_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_11",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 11,
+      "name": "De verbindingsgang — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_7",
+        "zuid": "r21_0_15",
+        "west": "r21_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_12",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 12,
+      "name": "De kleine zaal — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_8",
+        "oost": "r21_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_13",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 13,
+      "name": "De oefenplek — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "het dossier",
+          "en": "file"
+        },
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_9",
+        "west": "r21_0_12",
+        "oost": "r21_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_14",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 14,
+      "name": "De advieshoek — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_10",
+        "west": "r21_0_13",
+        "oost": "r21_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_0_15",
+      "area": 21,
+      "district": "d21_0",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Burgerzaken",
+      "level": "B2",
+      "theme": "Burgerzaken",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "het burgerschap",
+          "en": "citizenship"
+        },
+        {
+          "nl": "de gemeente",
+          "en": "municipality"
+        },
+        {
+          "nl": "de aanvraag",
+          "en": "application"
+        },
+        {
+          "nl": "het bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "de vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        },
+        {
+          "nl": "de dienst",
+          "en": "service"
+        },
+        {
+          "nl": "het dossier",
+          "en": "file"
+        }
+      ],
+      "verb": {
+        "base": "aanvragen",
+        "present": "vraag aan",
+        "past": "vroeg aan",
+        "participle": "aangevraagd"
+      },
+      "item": "item_r21_0_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Bij de dienst burgerzaken kunnen inwoners officiële documenten aanvragen.",
+      "focus": [
+        {
+          "nl": "de verplichting",
+          "en": "obligation"
+        },
+        {
+          "nl": "het recht",
+          "en": "right"
+        },
+        {
+          "nl": "de procedure",
+          "en": "procedure"
+        }
+      ],
+      "exits": {
+        "noord": "r21_0_11",
+        "west": "r21_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_0",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 0,
+      "name": "De ingang — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_0",
+      "npc": "Bemiddelaar Karim",
+      "intro": "Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_1_4",
+        "oost": "r21_1_1",
+        "vorige wijk": "r21_0_0",
+        "volgende wijk": "r21_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Karim heeft donker krullend haar en een korte baard. Onder zijn linkerwenkbrauw zit een klein litteken."
+    },
+    {
+      "id": "r21_1_1",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_1_5",
+        "west": "r21_1_0",
+        "oost": "r21_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_2",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 2,
+      "name": "De zitruimte — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_1_6",
+        "west": "r21_1_1",
+        "oost": "r21_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_3",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_1_7",
+        "west": "r21_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_4",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_0",
+        "zuid": "r21_1_8",
+        "oost": "r21_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_5",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 5,
+      "name": "De werktafel — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_1",
+        "zuid": "r21_1_9",
+        "west": "r21_1_4",
+        "oost": "r21_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_6",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 6,
+      "name": "Het loket — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_2",
+        "zuid": "r21_1_10",
+        "west": "r21_1_5",
+        "oost": "r21_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_7",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 7,
+      "name": "De binnenplaats — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_3",
+        "zuid": "r21_1_11",
+        "west": "r21_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_8",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 8,
+      "name": "De leesplek — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_8",
+      "npc": "Milan Willems",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_4",
+        "zuid": "r21_1_12",
+        "oost": "r21_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Welke gevolgen zouden we moeten afwegen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r21_1_9",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 9,
+      "name": "De berging — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_5",
+        "zuid": "r21_1_13",
+        "west": "r21_1_8",
+        "oost": "r21_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_10",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_6",
+        "zuid": "r21_1_14",
+        "west": "r21_1_9",
+        "oost": "r21_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_11",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_7",
+        "zuid": "r21_1_15",
+        "west": "r21_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_12",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 12,
+      "name": "De kleine zaal — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_8",
+        "oost": "r21_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_13",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 13,
+      "name": "De oefenplek — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        },
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_9",
+        "west": "r21_1_12",
+        "oost": "r21_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_14",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 14,
+      "name": "De advieshoek — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_10",
+        "west": "r21_1_13",
+        "oost": "r21_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_1_15",
+      "area": 21,
+      "district": "d21_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Bemiddeling",
+      "level": "B2",
+      "theme": "Bemiddeling",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de bemiddeling",
+          "en": "mediation"
+        },
+        {
+          "nl": "het meningsverschil",
+          "en": "disagreement"
+        },
+        {
+          "nl": "het standpunt",
+          "en": "viewpoint"
+        },
+        {
+          "nl": "het compromis",
+          "en": "compromise"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "agreement"
+        },
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        },
+        {
+          "nl": "het overleg",
+          "en": "consultation"
+        },
+        {
+          "nl": "de verzoening",
+          "en": "reconciliation"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r21_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Tijdens een bemiddelingsgesprek proberen twee partijen elkaar te begrijpen.",
+      "focus": [
+        {
+          "nl": "de oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "de betrokkenen",
+          "en": "people involved"
+        },
+        {
+          "nl": "de klacht",
+          "en": "complaint"
+        }
+      ],
+      "exits": {
+        "noord": "r21_1_11",
+        "west": "r21_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_0",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 0,
+      "name": "De ingang — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_0",
+      "npc": "Bemiddelaar Karim",
+      "intro": "In de gemeenteraad wordt een voorstel toegelicht. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_2_4",
+        "oost": "r21_2_1",
+        "vorige wijk": "r21_1_0",
+        "volgende wijk": "r21_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Karim heeft donker krullend haar en een korte baard. Onder zijn linkerwenkbrauw zit een klein litteken."
+    },
+    {
+      "id": "r21_2_1",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 1,
+      "name": "Het informatiepunt — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_2_5",
+        "west": "r21_2_0",
+        "oost": "r21_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_2",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 2,
+      "name": "De zitruimte — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_2_6",
+        "west": "r21_2_1",
+        "oost": "r21_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_3",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 3,
+      "name": "De zijdoorgang — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        },
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_2_7",
+        "west": "r21_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_4",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 4,
+      "name": "De hoek bij het raam — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_0",
+        "zuid": "r21_2_8",
+        "oost": "r21_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_5",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 5,
+      "name": "De werktafel — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_1",
+        "zuid": "r21_2_9",
+        "west": "r21_2_4",
+        "oost": "r21_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_6",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 6,
+      "name": "Het loket — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        },
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_2",
+        "zuid": "r21_2_10",
+        "west": "r21_2_5",
+        "oost": "r21_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_7",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 7,
+      "name": "De binnenplaats — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_3",
+        "zuid": "r21_2_11",
+        "west": "r21_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_8",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 8,
+      "name": "De leesplek — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_8",
+      "npc": "Yassin Maes",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_4",
+        "zuid": "r21_2_12",
+        "oost": "r21_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r21_2_9",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 9,
+      "name": "De berging — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_5",
+        "zuid": "r21_2_13",
+        "west": "r21_2_8",
+        "oost": "r21_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_10",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_6",
+        "zuid": "r21_2_14",
+        "west": "r21_2_9",
+        "oost": "r21_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_11",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 11,
+      "name": "De verbindingsgang — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_7",
+        "zuid": "r21_2_15",
+        "west": "r21_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_12",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 12,
+      "name": "De kleine zaal — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_8",
+        "oost": "r21_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_13",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 13,
+      "name": "De oefenplek — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        },
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_9",
+        "west": "r21_2_12",
+        "oost": "r21_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_14",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 14,
+      "name": "De advieshoek — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_10",
+        "west": "r21_2_13",
+        "oost": "r21_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_2_15",
+      "area": 21,
+      "district": "d21_2",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Gemeenteraad",
+      "level": "B2",
+      "theme": "Gemeenteraad",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de gemeenteraad",
+          "en": "municipal council"
+        },
+        {
+          "nl": "het besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "de stemming",
+          "en": "vote"
+        },
+        {
+          "nl": "het voorstel",
+          "en": "proposal"
+        },
+        {
+          "nl": "de meerderheid",
+          "en": "majority"
+        },
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        },
+        {
+          "nl": "het debat",
+          "en": "debate"
+        },
+        {
+          "nl": "de begroting",
+          "en": "budget"
+        }
+      ],
+      "verb": {
+        "base": "stemmen",
+        "present": "stem",
+        "past": "stemde",
+        "participle": "gestemd"
+      },
+      "item": "item_r21_2_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de gemeenteraad wordt een voorstel toegelicht.",
+      "focus": [
+        {
+          "nl": "de minderheid",
+          "en": "minority"
+        },
+        {
+          "nl": "het beleid",
+          "en": "policy"
+        },
+        {
+          "nl": "de openbare ruimte",
+          "en": "public space"
+        }
+      ],
+      "exits": {
+        "noord": "r21_2_11",
+        "west": "r21_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_0",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 0,
+      "name": "De ingang — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_0",
+      "npc": "Bemiddelaar Karim",
+      "intro": "Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_3_4",
+        "oost": "r21_3_1",
+        "vorige wijk": "r21_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Karim heeft donker krullend haar en een korte baard. Onder zijn linkerwenkbrauw zit een klein litteken."
+    },
+    {
+      "id": "r21_3_1",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 1,
+      "name": "Het informatiepunt — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_3_5",
+        "west": "r21_3_0",
+        "oost": "r21_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_2",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 2,
+      "name": "De zitruimte — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_3_6",
+        "west": "r21_3_1",
+        "oost": "r21_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_3",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 3,
+      "name": "De zijdoorgang — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        },
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "zuid": "r21_3_7",
+        "west": "r21_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_4",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 4,
+      "name": "De hoek bij het raam — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_0",
+        "zuid": "r21_3_8",
+        "oost": "r21_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_5",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 5,
+      "name": "De werktafel — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_1",
+        "zuid": "r21_3_9",
+        "west": "r21_3_4",
+        "oost": "r21_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_6",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 6,
+      "name": "Het loket — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        },
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_2",
+        "zuid": "r21_3_10",
+        "west": "r21_3_5",
+        "oost": "r21_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_7",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 7,
+      "name": "De binnenplaats — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_3",
+        "zuid": "r21_3_11",
+        "west": "r21_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_8",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 8,
+      "name": "De leesplek — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_4",
+        "zuid": "r21_3_12",
+        "oost": "r21_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij een meningsverschil is het belangrijk om beide partijen te horen. Hoe zou je jouw standpunt onderbouwen?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r21_3_9",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 9,
+      "name": "De berging — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_5",
+        "zuid": "r21_3_13",
+        "west": "r21_3_8",
+        "oost": "r21_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_10",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Aan de hand van de aanwijzingen kun je reconstrueren wat hier eerder is gebeurd.",
+      "focus": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_6",
+        "zuid": "r21_3_14",
+        "west": "r21_3_9",
+        "oost": "r21_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_11",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 11,
+      "name": "De verbindingsgang — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_7",
+        "zuid": "r21_3_15",
+        "west": "r21_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_12",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 12,
+      "name": "De kleine zaal — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_8",
+        "oost": "r21_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r21_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_13",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 13,
+      "name": "De oefenplek — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        },
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_9",
+        "west": "r21_3_12",
+        "oost": "r21_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_14",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 14,
+      "name": "De advieshoek — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Niet alles wordt rechtstreeks uitgelegd; sommige betekenissen blijken pas uit het verband.",
+      "focus": [
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_10",
+        "west": "r21_3_13",
+        "oost": "r21_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r21_3_15",
+      "area": 21,
+      "district": "d21_3",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Verantwoordelijkheid",
+      "level": "B2",
+      "theme": "Verantwoordelijkheid",
+      "grammar": "indirecte rede; passief",
+      "words": [
+        {
+          "nl": "de aansprakelijkheid",
+          "en": "liability"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de wet",
+          "en": "law"
+        },
+        {
+          "nl": "het toezicht",
+          "en": "oversight"
+        },
+        {
+          "nl": "de bevoegdheid",
+          "en": "competence"
+        },
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        },
+        {
+          "nl": "de overtreding",
+          "en": "violation"
+        },
+        {
+          "nl": "de sanctie",
+          "en": "sanction"
+        }
+      ],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_r21_3_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Tijdens een hoorzitting wordt besproken wie voor een beslissing verantwoordelijk is.",
+      "focus": [
+        {
+          "nl": "de maatregel",
+          "en": "measure"
+        },
+        {
+          "nl": "de veiligheid",
+          "en": "safety"
+        },
+        {
+          "nl": "het gevolg",
+          "en": "consequence"
+        }
+      ],
+      "exits": {
+        "noord": "r21_3_11",
+        "west": "r21_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r21_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r21_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

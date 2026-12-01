@@ -1,0 +1,64 @@
+{
+  "module": "marches_adbar",
+  "texts": {
+    "lamp": "Dagna vraagt Fenn één lamp naar de openbare wachtstrook te sturen. De andere lamp blijft bij de woonhal.",
+    "guide": "Dagna vraagt een begeleider bij de openbare wachtstrook. De lampen blijven allebei in Adbar.",
+    "delivered_lamp": "Fenn levert één lamp aan de voerman. Daarmee kan die de aankomende groep bij het wachten helpen.",
+    "delivered_guide": "Brina stuurt een begeleider naar de wachtstrook. Die brengt de aankomende groep tot aan de openbare ingang.",
+    "stages_return_1": "Wat kan Adbar missen?",
+    "stages_return_1_2": "Kies een bijdrage die Adbar kan geven zonder de bewoners of de andere bezoekers achter te laten.",
+    "stages_return_1_3": "Typ quest antwoord <lamp/gids> <woonhal/openbare ingang>.",
+    "stages_return_1_4": "Eén lamp moet in de woonhal blijven. Hoever mag de begeleider een groep brengen?",
+    "stages_return_1_5": "Volg via het wachtvak de weg naar het afdak van de wachtstrook. Daar controleer je of de afspraak wordt uitgevoerd.",
+    "stages_return_1_6": "De gemeenschappelijke eetzaal in Citadel Adbar",
+    "stages_return_2": "Komt de hulp ook echt?",
+    "stages_return_2_2": "Breng Roan en Brina bij dezelfde afspraak. Geef aan wat er nu moet gebeuren en waar de hulp naartoe gaat.",
+    "stages_return_2_3": "Typ quest antwoord <lamp/gids> <wachtstrook/mijnpoort>.",
+    "stages_return_2_4": "Lees je akkoord uit de eetzaal opnieuw. De afspraak geldt alleen bij de openbare wachtstrook.",
+    "stages_return_2_5": "Volg Eske’s spoor naar de bank voor familieverhalen in Felbarr.",
+    "stages_return_2_6": "Het afdak aan de wachtstrook in Citadel Adbar",
+    "observe_print_spoken_line": "Drorn Waranvil: “Ik heb bij Adbar én Felbarr gediend. Vragen om hulp is iets anders dan beloven dat je elke stad zult verdedigen. Eerst wil ik zien wie iemand helpt als het moeilijk wordt.”",
+    "stages_return_1_text": "Dagna: “Mijn buurvrouw kent de weg hier, maar in de woonhal moet één lamp blijven. Een tweede lamp kunnen we tijdelijk missen. Als ze geen lamp nodig hebben, kan mijn neef één groep tot aan de openbare ingang begeleiden.”",
+    "return_1_2_text": "Fenn: “De voerman kan één lamp meenemen. Eén begeleider kan ook. Voorlopig spreken we alleen af wat aan de openbare wachtstrook gebeurt. De groep krijgt daarmee geen toegang tot de mijn.”",
+    "return_1_2_location": "De werkpost voor herstel in Citadel Adbar",
+    "return_1_writing_prompt": "Leg aan de voerman uit wat Adbar aanbiedt en welke grens blijft gelden.",
+    "return_1_writing_checklist": "Noem de bijdrage, de beperking en de plek.",
+    "return_2_1_text": "Roan: “Eén groep is er bijna. Stuur de afgesproken hulp naar de wachtstrook. Bij de mijnpoort kunnen ze niets aanvangen.”",
+    "stages_return_2_text": "Brina: “Ik bevestig alleen de bijdrage die aan de eetzaal is afgesproken. Voor aankomende reizigers blijft de openbare ingang het eindpunt.”",
+    "stages_return_2_location": "Het ontvangstloket bij de Karavaanpoort in Citadel Adbar",
+    "return_2_writing_prompt": "Geef de afspraak kort door aan de aankomende groep.",
+    "return_2_writing_checklist": "Noem de afgesproken hulp en de openbare wachtstrook.",
+    "observe_print_spoken_line_2": "Fenn: “Drorn kwam langs. Hij zei dat een kleine afspraak alleen telt als je ze ook nakomt.”",
+    "return_writing_model_1": "Adbar leent één lamp uit aan de wachtstrook. De andere lamp blijft in de woonhal.",
+    "1_writing_model_2": "Een begeleider brengt jullie tot aan de openbare ingang. De mijn blijft gesloten voor bezoekers.",
+    "2_writing_model_1": "Bij de openbare wachtstrook staat straks een lamp voor jullie klaar.",
+    "return_writing_model_2": "Bij de openbare wachtstrook wacht iemand die jullie begeleidt tot aan de ingang.",
+    "return_writing_vocabulary_1": "iets kunnen missen",
+    "writing_vocabulary_1_2": "be able to spare something",
+    "writing_vocabulary_2_1": "tot aan",
+    "1_writing_vocabulary_2": "as far as",
+    "2_writing_vocabulary_1": "afspreken",
+    "writing_vocabulary_1_2_2": "agree on",
+    "writing_vocabulary_2_1_2": "de wachtstrook",
+    "return_writing_vocabulary_2": "waiting area"
+  },
+  "answers": {
+    "stages_return_1_7_answers": [
+      "lamp woonhal",
+      "een lamp woonhal"
+    ],
+    "stages_return_2_1_answers": [
+      "lamp wachtstrook",
+      "een lamp naar de wachtstrook"
+    ],
+    "stages_return_alternatives_1_answers": [
+      "gids openbare ingang",
+      "gids tot de openbare ingang"
+    ],
+    "return_2_alternatives_1_answers": [
+      "gids wachtstrook",
+      "gids naar de wachtstrook"
+    ]
+  },
+  "feedback": {}
+}

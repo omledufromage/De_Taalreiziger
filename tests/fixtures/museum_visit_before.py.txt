@@ -1,0 +1,94 @@
+"""Plan a museum visit by interpreting a condition and an exception."""
+from game.engine import foundation
+
+KEY = 'museum:guided_visit'
+TITLE = 'Een bezoek voor twee groepen'
+LEVEL = 'A2'
+START = 'fd_wd_museum'
+GALLERY = 'fd_wd_memorial_gallery'
+REWARD = 24
+NOTICE = (
+    'OEFENSITUATIE — Op woensdag is er om 10 uur en om 14 uur een rondleiding. '
+    'Groepen met meer dan zes personen moeten reserveren. Kleine groepen mogen '
+    'zonder reservatie komen, behalve om 14 uur: dan moet iedereen reserveren.'
+)
+REQUEST = (
+    'Ivo: “In de voormiddag komt er een groep van zes. De andere groep telt '
+    'vier personen en kan pas na de middag komen. Ada wil weten voor welke '
+    'groep ze een reservatie moet maken.”'
+)
+PLAN = (
+    'De groep van zes komt om 10 uur zonder reservatie. Voor de groep van vier '
+    'reserveren we de rondleiding van 14 uur.'
+)
+ANSWERS = ('nee ja', 'zonder met', 'zonder reservatie met reservatie')
+SOURCES = frozenset({'notice', 'request'})
+
+
+def state(s):
+    return foundation.initialize(s).setdefault('museum_visit', {})
+
+
+def progress(s):
+    task = state(s)
+    if task.get('draft'):
+        return '[bezoek gepland]'
+    return f'[{len(SOURCES.intersection(task))}/2 bronnen]'
+
+
+def observe(g, command):
+    room = g.s['room']
+    if room == START and command in {'onderzoek bezoekbord', 'onderzoek het bezoekbord'}:
+        key, message = 'notice', NOTICE
+        if state(g.s).get('complete'):
+            message += '\nBezoekersplanning: ' + PLAN
+    elif room == GALLERY and command == 'praat ivo over groepsbezoek':
+        key, message = 'request', REQUEST
+    else:
+        return False
+    print(message)
+    task = state(g.s)
+    if KEY in g.s.get('acceptedQuests', []) and key not in task:
+        task[key] = True
+        g.save()
+    return True
+
+
+def perform(g, action):
+    task = state(g.s)
+    if task.get('complete'):
+        print('De bezoekersplanning hangt aan het bezoekbord.')
+    elif action in {'start', 'lees'}:
+        print('Ada verwacht twee groepen. Onderzoek het bezoekbord in de hal. '
+              'Praat met Ivo over groepsbezoek in de Zaal van Getuigenissen.')
+        print('Geef bij Ada voor elke groep aan of ze moet reserveren, eerst voor '
+              'de groep van zes, dan voor de groep van vier. Typ quest plan <ja/nee> <ja/nee>.')
+    elif g.s['room'] != START:
+        print('Ga naar Ada in de museumhal om de bezoeken te plannen.')
+    elif action.startswith('plan '):
+        if not SOURCES.issubset(task):
+            print('Lees het bezoekbord en vraag Ivo naar het groepsbezoek.')
+        else:
+            task['attempts'] = task.get('attempts', 0) + 1
+            answer = ' '.join(action[5:].rstrip('.!?').split())
+            if answer in ANSWERS:
+                task['draft'] = True
+                print('Voorstel: ' + PLAN + ' Typ quest inleveren om het op te hangen.')
+            else:
+                print('“Meer dan zes” sluit zes uit. Lees ook wanneer er een uitzondering geldt.')
+            g.save()
+    elif action == 'inleveren':
+        if not task.get('draft'):
+            print('Leg Ada eerst een juist voorstel voor.')
+        else:
+            task['complete'] = True
+            foundation.finish_paid_quest(g.s, 'geleerde', REWARD, {
+                'task': KEY, 'attempts': task['attempts'],
+                'result': 'voorwaarde en uitzondering juist toegepast',
+                'assessment_limits': 'Vaste antwoorden; geen vrije taalproductie beoordeeld.',
+            })
+            g.save()
+            print(f'Ada hangt de bezoekersplanning op. Je krijgt {REWARD} koperstukken.')
+    else:
+        print('Gebruik quest lees, quest plan of quest inleveren.')
+    return True

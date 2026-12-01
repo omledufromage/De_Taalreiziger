@@ -1,0 +1,40 @@
+{
+  "title": [
+    "KLEDING",
+    "CLOTHING"
+  ],
+  "entries": [
+    [
+      "kleding",
+      "Bekijk je garderobe en zie wat je aanhebt.",
+      "See your wardrobe and what you have on."
+    ],
+    [
+      "draag <kledingstuk>",
+      "Trek een kledingstuk aan. Probeer draag hemd.",
+      "Put on a garment. Try draag hemd."
+    ],
+    [
+      "doe <kledingstuk> uit",
+      "Trek een kledingstuk uit.",
+      "Take off a garment."
+    ]
+  ],
+  "notes": [
+    [
+      "Je begint met een linnen hemd, een wollen broek en leren laarzen.",
+      "You start in a linen shirt, wool trousers and leather boots."
+    ],
+    [
+      "Koop gewone kleding op de markt met koop <kledingstuk>. Je krijgt het uniformstuk bij 3 XP en het gilde-insigne bij 8 XP in dat beroep.",
+      "Buy ordinary clothes at a market with koop <kledingstuk>. You earn the uniform piece at 3 XP and the guild insignia at 8 XP in that profession."
+    ]
+  ],
+  "related": [
+    "koop",
+    "prijzen",
+    "bekijk",
+    "beschrijf",
+    "beroep"
+  ]
+}

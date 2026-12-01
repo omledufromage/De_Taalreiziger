@@ -1,0 +1,32 @@
+{
+  "koerier": {
+    "name": "Koeriersgilde",
+    "badge": "koeriersinsigne",
+    "rooms": ["fd_wd_guild", "fd_df_guild", "fd_tr_r08"],
+    "greeting": "Die witte wegpaal ken ik. Welkom, collega-koerier.",
+    "prompt": "Op de envelop lees je dat alleen de geadresseerde het stuk mag aannemen en tekenen. De geadresseerde is niet thuis. Een huisgenoot doet open.",
+    "choices": ["Ik geef de envelop af en laat de huisgenoot tekenen.", "Ik neem de envelop mee terug en spreek een nieuw bezorgmoment af."],
+    "answer": 2,
+    "feedback": "Alleen de geadresseerde mag de envelop aannemen. Spreek af wanneer je die persoon kunt bereiken."
+  },
+  "handelaar": {
+    "name": "Handelaarsgilde",
+    "badge": "handelaarsinsigne",
+    "rooms": ["fd_bg_r05", "fd_ls_guild"],
+    "greeting": "Een gouden weegschaal! Welkom, collega-handelaar.",
+    "prompt": "De bestelling vraagt drie ongeopende zakken meel. Eén zak is gescheurd, maar het meel is droog.",
+    "choices": ["Ik vervang de gescheurde zak vóór vertrek.", "Ik stuur de zak mee omdat het meel droog is."],
+    "answer": 1,
+    "feedback": "De klant vraagt ongeopende zakken. Een droge zak met een scheur voldoet dus niet."
+  },
+  "geleerde": {
+    "name": "Geleerdengilde",
+    "badge": "geleerdeninsigne",
+    "rooms": ["fd_nw_guild", "fd_mi_r08", "fd_fe_workbench"],
+    "greeting": "Ik herken het open boek. Welkom, collega-geleerde.",
+    "prompt": "Op een oud afschrift ontbreekt het laatste woord. Een collega stelt een woord voor dat in de zin zou passen.",
+    "choices": ["Ik vul het woord in alsof het op het afschrift staat.", "Ik noteer de leemte en vermeld het voorstel apart."],
+    "answer": 2,
+    "feedback": "Houd waarneming en vermoeden apart. Je weet wat ontbreekt. Het voorgestelde woord blijft een vermoeden."
+  }
+}

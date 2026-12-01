@@ -1,0 +1,28 @@
+{
+  "community_interior_door": {
+    "nl": "de binnendeur",
+    "kind": "door"
+  },
+  "community_side_door": {
+    "nl": "de zijdeur",
+    "kind": "door"
+  },
+  "dorpsplein_wayfinding": {
+    "nl": "de wegwijzer",
+    "en": "wayfinding sign",
+    "kind": "sign",
+    "action": "local_map",
+    "map_rows": [
+      ["wild_3_7", null],
+      ["r0_0_0", "fd_wd_gate"],
+      ["r0_0_4", "fd_wd_knowledge_court"],
+      ["r0_0_8", "fd_wd_language_hall"],
+      ["r0_0_12", "fd_wd_modern_studio"],
+      ["r0_1_0", null]
+    ],
+    "map_labels": {
+      "wild_3_7": "De Boomgaard",
+      "r0_1_0": "Het buurthuis"
+    }
+  }
+}

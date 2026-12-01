@@ -1,0 +1,43 @@
+{
+  "module": "repair_coordination",
+  "quest_id": "repair:neverwinter",
+  "title": "Een droge gang voor Noor",
+  "level": "A2–B1",
+  "texts": {
+    "progress_return": "[{value}/3 berichten gelezen]",
+    "perform_print": "{value} Je krijgt {REWARD} koperstukken voor de coördinatie.",
+    "perform_print_spoken_line": "Noor: “Afgesproken, {day} om {hour} uur. Ik ben thuis.” Meld de afspraak bij de wijkraad.",
+    "notice": "De voetbrug blijft vandaag dicht. Volg vandaag de omleiding via het stadsplein. Morgen mag je de voetbrug weer gebruiken.",
+    "offers": "Bij een noodherstelling komt de ploeg vandaag om 16 uur. Ze dicht het lek voorlopig. Begin je liever meteen aan de definitieve herstelling? Dan komt de ploeg morgen om 9 uur.",
+    "report": "Er drupt water in de gang. Vandaag ben ik vanaf 15 uur thuis. Morgen moet ik om 10 uur vertrekken. Als jullie morgen komen, zet ik vanavond een emmer onder het lek.",
+    "outcomes_noodherstelling": "De ploeg dicht het lek voorlopig. Noor vraagt later een afspraak voor de definitieve herstelling.",
+    "outcomes_definitief": "Noor zet vanavond een emmer klaar. De ploeg vervangt morgen de lekkende buis.",
+    "progress_return_2": "[afspraak bevestigd]",
+    "progress_return_3": "[afspraak voorleggen aan Noor]",
+    "perform_print_2": "Gebruik quest lees, quest plan, quest bevestig of quest inleveren.",
+    "perform_print_3": "Noor woont ergens anders zolang haar huis wordt hersteld. Nu lekt er ook een buis in de gang van haar tijdelijke woning. De wijkraad wil een ploeg sturen. Lees eerst drie berichten:",
+    "perform_print_4": "  Markt voor herstellingen: praat mira over herstellingen.",
+    "perform_print_5": "  Loket voor tijdelijke huisvesting: praat noor over het lek.",
+    "perform_print_6": "  Brugwachterspost: onderzoek de brugrichtlijn.",
+    "perform_print_7": "Kies bij de wijkraad een oplossing en geef de ploeg de juiste route.",
+    "perform_print_8": "Typ quest plan <noodherstelling/definitief> <vandaag/morgen> <uur> <stadsplein/voetbrug>.",
+    "perform_print_9": "De berichten horen bij dezelfde agenda. Vandaag en morgen verwijzen naar die agenda.",
+    "perform_match": "plan (noodherstelling|definitief|definitieve herstelling) (vandaag|morgen) (?:om )?(\\d{1,2})(?:(?:[.:]00)| uur)? (?:via )?(?:(?:de|het) )?(stadsplein|voetbrug)",
+    "perform_print_10": "Bevestig bij Noor met quest bevestig <vandaag/morgen> <uur>. Meld de afspraak daarna bij de wijkraad met quest inleveren.",
+    "perform_print_11": "Bespreek je plan aan de tafel van de wijkraad.",
+    "perform_print_12": "Lees eerst de offerte, het bericht van Noor en de brugrichtlijn. Typ quest lees voor de vindplaatsen.",
+    "perform_print_13": "Kijk wanneer Mira kan komen, of Noor dan thuis is en welke route die dag open is. Je kunt opnieuw kiezen.",
+    "perform_print_14": "De wijkraad houdt een ploeg vrij. Bevestig aan Noor wanneer de ploeg komt: quest bevestig <vandaag/morgen> <uur>.",
+    "perform_print_15": "Maak eerst een plan bij de wijkraad. Bevestig de afspraak daarna bij Noor aan het loket.",
+    "perform_print_16": "Noor vraagt opnieuw op welke dag en om hoe laat de ploeg komt. Typ quest lees voor je notities.",
+    "perform_print_17": "Bevestig eerst de afspraak persoonlijk bij Noor. Meld ze daarna bij de wijkraad.",
+    "perform_assessment_limits": "Alleen vaste gegevens gecontroleerd; geen vrije tekst of grammatica beoordeeld.",
+    "observe_print_message": "Noor: {value}",
+    "perform_print_18_message": "  In je notities: {source}"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "dag, uur, beschikbaarheid en toegang toegepast op een afspraak"
+  },
+  "reward": "economy:quest.repair_coordination"
+}

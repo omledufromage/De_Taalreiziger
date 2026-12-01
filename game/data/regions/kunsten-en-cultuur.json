@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 17,
+    "name": "Kunsten en Cultuur",
+    "level": "B1",
+    "theme": "Kunst, film, theater en muziek",
+    "grammar": "perfectum; meningen formuleren",
+    "districts": [
+      "d17_0",
+      "d17_1",
+      "d17_2",
+      "d17_3"
+    ],
+    "rooms": [
+      "r17_0_0",
+      "r17_0_1",
+      "r17_0_2",
+      "r17_0_3",
+      "r17_0_4",
+      "r17_0_5",
+      "r17_0_6",
+      "r17_0_7",
+      "r17_0_8",
+      "r17_0_9",
+      "r17_0_10",
+      "r17_0_11",
+      "r17_0_12",
+      "r17_0_13",
+      "r17_0_14",
+      "r17_0_15",
+      "r17_1_0",
+      "r17_1_1",
+      "r17_1_2",
+      "r17_1_3",
+      "r17_1_4",
+      "r17_1_5",
+      "r17_1_6",
+      "r17_1_7",
+      "r17_1_8",
+      "r17_1_9",
+      "r17_1_10",
+      "r17_1_11",
+      "r17_1_12",
+      "r17_1_13",
+      "r17_1_14",
+      "r17_1_15",
+      "r17_2_0",
+      "r17_2_1",
+      "r17_2_2",
+      "r17_2_3",
+      "r17_2_4",
+      "r17_2_5",
+      "r17_2_6",
+      "r17_2_7",
+      "r17_2_8",
+      "r17_2_9",
+      "r17_2_10",
+      "r17_2_11",
+      "r17_2_12",
+      "r17_2_13",
+      "r17_2_14",
+      "r17_2_15",
+      "r17_3_0",
+      "r17_3_1",
+      "r17_3_2",
+      "r17_3_3",
+      "r17_3_4",
+      "r17_3_5",
+      "r17_3_6",
+      "r17_3_7",
+      "r17_3_8",
+      "r17_3_9",
+      "r17_3_10",
+      "r17_3_11",
+      "r17_3_12",
+      "r17_3_13",
+      "r17_3_14",
+      "r17_3_15"
+    ],
+    "hub": "r17_0_0"
+  },
+  "districts": [
+    {
+      "id": "d17_0",
+      "area": 17,
+      "name": "Museum",
+      "level": "B1",
+      "grammar": "perfectum; meningen formuleren",
+      "rooms": [
+        "r17_0_0",
+        "r17_0_1",
+        "r17_0_2",
+        "r17_0_3",
+        "r17_0_4",
+        "r17_0_5",
+        "r17_0_6",
+        "r17_0_7",
+        "r17_0_8",
+        "r17_0_9",
+        "r17_0_10",
+        "r17_0_11",
+        "r17_0_12",
+        "r17_0_13",
+        "r17_0_14",
+        "r17_0_15"
+      ],
+      "hub": "r17_0_0"
+    },
+    {
+      "id": "d17_1",
+      "area": 17,
+      "name": "Theater",
+      "level": "B1",
+      "grammar": "perfectum; meningen formuleren",
+      "rooms": [
+        "r17_1_0",
+        "r17_1_1",
+        "r17_1_2",
+        "r17_1_3",
+        "r17_1_4",
+        "r17_1_5",
+        "r17_1_6",
+        "r17_1_7",
+        "r17_1_8",
+        "r17_1_9",
+        "r17_1_10",
+        "r17_1_11",
+        "r17_1_12",
+        "r17_1_13",
+        "r17_1_14",
+        "r17_1_15"
+      ],
+      "hub": "r17_1_0"
+    },
+    {
+      "id": "d17_2",
+      "area": 17,
+      "name": "Concertgebouw",
+      "level": "B1",
+      "grammar": "perfectum; meningen formuleren",
+      "rooms": [
+        "r17_2_0",
+        "r17_2_1",
+        "r17_2_2",
+        "r17_2_3",
+        "r17_2_4",
+        "r17_2_5",
+        "r17_2_6",
+        "r17_2_7",
+        "r17_2_8",
+        "r17_2_9",
+        "r17_2_10",
+        "r17_2_11",
+        "r17_2_12",
+        "r17_2_13",
+        "r17_2_14",
+        "r17_2_15"
+      ],
+      "hub": "r17_2_0"
+    },
+    {
+      "id": "d17_3",
+      "area": 17,
+      "name": "Bioscoop",
+      "level": "B1",
+      "grammar": "perfectum; meningen formuleren",
+      "rooms": [
+        "r17_3_0",
+        "r17_3_1",
+        "r17_3_2",
+        "r17_3_3",
+        "r17_3_4",
+        "r17_3_5",
+        "r17_3_6",
+        "r17_3_7",
+        "r17_3_8",
+        "r17_3_9",
+        "r17_3_10",
+        "r17_3_11",
+        "r17_3_12",
+        "r17_3_13",
+        "r17_3_14",
+        "r17_3_15"
+      ],
+      "hub": "r17_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r17_0_0",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_0",
+      "npc": "Conservator Iris",
+      "intro": "In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_0_4",
+        "oost": "r17_0_1",
+        "volgende wijk": "r17_1_0",
+        "vorige regio": "r16_0_0",
+        "volgende regio": "r18_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Iris draagt haar bruine haar achter één oor. Ze heeft lichtgrijze ogen en lange vingers."
+    },
+    {
+      "id": "r17_0_1",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 1,
+      "name": "De kaartentafel — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_0_5",
+        "west": "r17_0_0",
+        "oost": "r17_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_2",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 2,
+      "name": "De getuigenissenhoek — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_0_6",
+        "west": "r17_0_1",
+        "oost": "r17_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_3",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 3,
+      "name": "De verbindingszaal — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_0_7",
+        "west": "r17_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_4",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 4,
+      "name": "De fotowand — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_0",
+        "zuid": "r17_0_8",
+        "oost": "r17_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_5",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 5,
+      "name": "De documententafel — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_1",
+        "zuid": "r17_0_9",
+        "west": "r17_0_4",
+        "oost": "r17_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_6",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 6,
+      "name": "Het informatiepunt — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_2",
+        "zuid": "r17_0_10",
+        "west": "r17_0_5",
+        "oost": "r17_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_7",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 7,
+      "name": "De stille binnenplaats — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_3",
+        "zuid": "r17_0_11",
+        "west": "r17_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_8",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 8,
+      "name": "De leesruimte — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_8",
+      "npc": "Kobe Wouters",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_4",
+        "zuid": "r17_0_12",
+        "oost": "r17_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r17_0_9",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 9,
+      "name": "Het archiefdepot — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_5",
+        "zuid": "r17_0_13",
+        "west": "r17_0_8",
+        "oost": "r17_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_10",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 10,
+      "name": "De discussieplek — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_6",
+        "zuid": "r17_0_14",
+        "west": "r17_0_9",
+        "oost": "r17_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_11",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 11,
+      "name": "De overgangszaal — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_7",
+        "zuid": "r17_0_15",
+        "west": "r17_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_12",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 12,
+      "name": "De projectiezaal — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_8",
+        "oost": "r17_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_13",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 13,
+      "name": "De onderzoeksplek — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        },
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_9",
+        "west": "r17_0_12",
+        "oost": "r17_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_14",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 14,
+      "name": "De herdenkingsruimte — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_10",
+        "west": "r17_0_13",
+        "oost": "r17_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_0_15",
+      "area": 17,
+      "district": "d17_0",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — Museum",
+      "level": "B1",
+      "theme": "Museum",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het schilderij",
+          "en": "painting"
+        },
+        {
+          "nl": "het beeldhouwwerk",
+          "en": "sculpture"
+        },
+        {
+          "nl": "de zaal",
+          "en": "room"
+        },
+        {
+          "nl": "de kunstenaar",
+          "en": "artist"
+        },
+        {
+          "nl": "de tentoonstelling",
+          "en": "exhibition"
+        },
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        },
+        {
+          "nl": "het museum",
+          "en": "museum"
+        },
+        {
+          "nl": "het ticket",
+          "en": "ticket"
+        }
+      ],
+      "verb": {
+        "base": "zien",
+        "present": "zie",
+        "past": "zag",
+        "participle": "gezien"
+      },
+      "item": "item_r17_0_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. In het museum bekijken bezoekers schilderijen en voorwerpen uit de collectie.",
+      "focus": [
+        {
+          "nl": "de collectie",
+          "en": "collection"
+        },
+        {
+          "nl": "de audiogids",
+          "en": "audio guide"
+        },
+        {
+          "nl": "het kunstwerk",
+          "en": "artwork"
+        }
+      ],
+      "exits": {
+        "noord": "r17_0_11",
+        "west": "r17_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_0",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 0,
+      "name": "De ingang — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_0",
+      "npc": "Conservator Iris",
+      "intro": "In het theater worden de laatste voorbereidingen voor een voorstelling getroffen. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_1_4",
+        "oost": "r17_1_1",
+        "vorige wijk": "r17_0_0",
+        "volgende wijk": "r17_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Welke oplossing zou je voorstellen?",
+      "npc_description": "Iris draagt haar bruine haar achter één oor. Ze heeft lichtgrijze ogen en lange vingers."
+    },
+    {
+      "id": "r17_1_1",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 1,
+      "name": "Het informatiepunt — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_1_5",
+        "west": "r17_1_0",
+        "oost": "r17_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_2",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 2,
+      "name": "De zitruimte — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_1_6",
+        "west": "r17_1_1",
+        "oost": "r17_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_3",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 3,
+      "name": "De zijdoorgang — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        },
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_1_7",
+        "west": "r17_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_4",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 4,
+      "name": "De hoek bij het raam — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_0",
+        "zuid": "r17_1_8",
+        "oost": "r17_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_5",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 5,
+      "name": "De werktafel — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_1",
+        "zuid": "r17_1_9",
+        "west": "r17_1_4",
+        "oost": "r17_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_6",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 6,
+      "name": "Het loket — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        },
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_2",
+        "zuid": "r17_1_10",
+        "west": "r17_1_5",
+        "oost": "r17_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_7",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 7,
+      "name": "De binnenplaats — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_3",
+        "zuid": "r17_1_11",
+        "west": "r17_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_8",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 8,
+      "name": "De leesplek — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_8",
+      "npc": "Robin Goossens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_4",
+        "zuid": "r17_1_12",
+        "oost": "r17_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Welke oplossing zou je voorstellen?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r17_1_9",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 9,
+      "name": "De berging — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_5",
+        "zuid": "r17_1_13",
+        "west": "r17_1_8",
+        "oost": "r17_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_10",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_6",
+        "zuid": "r17_1_14",
+        "west": "r17_1_9",
+        "oost": "r17_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_11",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 11,
+      "name": "De verbindingsgang — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_7",
+        "zuid": "r17_1_15",
+        "west": "r17_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_12",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 12,
+      "name": "De kleine zaal — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_8",
+        "oost": "r17_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_13",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 13,
+      "name": "De oefenplek — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        },
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_9",
+        "west": "r17_1_12",
+        "oost": "r17_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_14",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 14,
+      "name": "De advieshoek — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_10",
+        "west": "r17_1_13",
+        "oost": "r17_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_1_15",
+      "area": 17,
+      "district": "d17_1",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Theater",
+      "level": "B1",
+      "theme": "Theater",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "het toneel",
+          "en": "stage"
+        },
+        {
+          "nl": "de acteur",
+          "en": "actor"
+        },
+        {
+          "nl": "de actrice",
+          "en": "actress"
+        },
+        {
+          "nl": "de voorstelling",
+          "en": "performance"
+        },
+        {
+          "nl": "het publiek",
+          "en": "audience"
+        },
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "het stuk",
+          "en": "play"
+        },
+        {
+          "nl": "de regisseur",
+          "en": "director"
+        }
+      ],
+      "verb": {
+        "base": "spelen",
+        "present": "speel",
+        "past": "speelde",
+        "participle": "gespeeld"
+      },
+      "item": "item_r17_1_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In het theater worden de laatste voorbereidingen voor een voorstelling getroffen.",
+      "focus": [
+        {
+          "nl": "het applaus",
+          "en": "applause"
+        },
+        {
+          "nl": "het gordijn",
+          "en": "curtain"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        }
+      ],
+      "exits": {
+        "noord": "r17_1_11",
+        "west": "r17_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_0",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 0,
+      "name": "De ingang — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_0",
+      "npc": "Conservator Iris",
+      "intro": "In de concertzaal stemmen musici hun instrumenten voor het optreden. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_2_4",
+        "oost": "r17_2_1",
+        "vorige wijk": "r17_1_0",
+        "volgende wijk": "r17_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Iris draagt haar bruine haar achter één oor. Ze heeft lichtgrijze ogen en lange vingers."
+    },
+    {
+      "id": "r17_2_1",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 1,
+      "name": "Het informatiepunt — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_2_5",
+        "west": "r17_2_0",
+        "oost": "r17_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_2",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 2,
+      "name": "De zitruimte — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_2_6",
+        "west": "r17_2_1",
+        "oost": "r17_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_3",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 3,
+      "name": "De zijdoorgang — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_2_7",
+        "west": "r17_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_4",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 4,
+      "name": "De hoek bij het raam — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_0",
+        "zuid": "r17_2_8",
+        "oost": "r17_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_5",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 5,
+      "name": "De werktafel — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_1",
+        "zuid": "r17_2_9",
+        "west": "r17_2_4",
+        "oost": "r17_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_6",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 6,
+      "name": "Het loket — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de partituur",
+          "en": "score"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_2",
+        "zuid": "r17_2_10",
+        "west": "r17_2_5",
+        "oost": "r17_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_7",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 7,
+      "name": "De binnenplaats — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_3",
+        "zuid": "r17_2_11",
+        "west": "r17_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_8",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 8,
+      "name": "De leesplek — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_8",
+      "npc": "Lotte Peeters",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_4",
+        "zuid": "r17_2_12",
+        "oost": "r17_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r17_2_9",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 9,
+      "name": "De berging — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_5",
+        "zuid": "r17_2_13",
+        "west": "r17_2_8",
+        "oost": "r17_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_10",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_6",
+        "zuid": "r17_2_14",
+        "west": "r17_2_9",
+        "oost": "r17_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_11",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 11,
+      "name": "De verbindingsgang — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_7",
+        "zuid": "r17_2_15",
+        "west": "r17_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_12",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 12,
+      "name": "De kleine zaal — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_8",
+        "oost": "r17_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_13",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 13,
+      "name": "De oefenplek — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        },
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_9",
+        "west": "r17_2_12",
+        "oost": "r17_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_14",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 14,
+      "name": "De advieshoek — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_10",
+        "west": "r17_2_13",
+        "oost": "r17_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_2_15",
+      "area": 17,
+      "district": "d17_2",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Concertgebouw",
+      "level": "B1",
+      "theme": "Concertgebouw",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de partituur",
+          "en": "score"
+        },
+        {
+          "nl": "de dirigent",
+          "en": "conductor"
+        },
+        {
+          "nl": "het orkest",
+          "en": "orchestra"
+        },
+        {
+          "nl": "de solist",
+          "en": "soloist"
+        },
+        {
+          "nl": "de klank",
+          "en": "sound"
+        },
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        },
+        {
+          "nl": "het tempo",
+          "en": "tempo"
+        },
+        {
+          "nl": "de repetitie",
+          "en": "rehearsal"
+        }
+      ],
+      "verb": {
+        "base": "luisteren",
+        "present": "luister",
+        "past": "luisterde",
+        "participle": "geluisterd"
+      },
+      "item": "item_r17_2_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. In de concertzaal stemmen musici hun instrumenten voor het optreden.",
+      "focus": [
+        {
+          "nl": "het instrument",
+          "en": "instrument"
+        },
+        {
+          "nl": "de pauze",
+          "en": "intermission"
+        },
+        {
+          "nl": "de melodie",
+          "en": "melody"
+        }
+      ],
+      "exits": {
+        "noord": "r17_2_11",
+        "west": "r17_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_0",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 0,
+      "name": "De ingang — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_0",
+      "npc": "Conservator Iris",
+      "intro": "Bij de bioscoop wachten bezoekers op het begin van de film. Bij de ingang hangt een bord met praktische informatie.",
+      "focus": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_3_4",
+        "oost": "r17_3_1",
+        "vorige wijk": "r17_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Iris draagt haar bruine haar achter één oor. Ze heeft lichtgrijze ogen en lange vingers."
+    },
+    {
+      "id": "r17_3_1",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 1,
+      "name": "Het informatiepunt — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_1",
+      "npc": "",
+      "intro": "Aan het informatiepunt liggen folders voor bezoekers. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_3_5",
+        "west": "r17_3_0",
+        "oost": "r17_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_2",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 2,
+      "name": "De zitruimte — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_2",
+      "npc": "",
+      "intro": "Een paar stoelen staan naast een raam. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_3_6",
+        "west": "r17_3_1",
+        "oost": "r17_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_3",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 3,
+      "name": "De zijdoorgang — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_3",
+      "npc": "",
+      "intro": "Via een rustige doorgang bereik je een ander deel van de wijk. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        },
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        }
+      ],
+      "exits": {
+        "zuid": "r17_3_7",
+        "west": "r17_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zijdoorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_4",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 4,
+      "name": "De hoek bij het raam — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_4",
+      "npc": "",
+      "intro": "Het licht valt hier op de vensterbank. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_0",
+        "zuid": "r17_3_8",
+        "oost": "r17_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_5",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 5,
+      "name": "De werktafel — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_5",
+      "npc": "",
+      "intro": "Op de werktafel ligt een stapel materiaal klaar. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_1",
+        "zuid": "r17_3_9",
+        "west": "r17_3_4",
+        "oost": "r17_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de werktafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_6",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 6,
+      "name": "Het loket — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_6",
+      "npc": "",
+      "intro": "Bij het loket schuift de rij langzaam vooruit. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        },
+        {
+          "nl": "de film",
+          "en": "film"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_2",
+        "zuid": "r17_3_10",
+        "west": "r17_3_5",
+        "oost": "r17_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het loket. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_7",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 7,
+      "name": "De binnenplaats — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_7",
+      "npc": "",
+      "intro": "De binnenplaats biedt even rust tussen de gebouwen. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_3",
+        "zuid": "r17_3_11",
+        "west": "r17_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_8",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 8,
+      "name": "De leesplek — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_8",
+      "npc": "Milan Janssens",
+      "intro": "Op een bankje ligt een tijdschrift dat iemand heeft achtergelaten. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_4",
+        "zuid": "r17_3_12",
+        "oost": "r17_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Hoewel de voorstelling kort was, bleef de laatste scène lang bij me. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r17_3_9",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 9,
+      "name": "De berging — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_9",
+      "npc": "",
+      "intro": "Achter een deur worden voorraden netjes opgeborgen. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_5",
+        "zuid": "r17_3_13",
+        "west": "r17_3_8",
+        "oost": "r17_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de berging. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_10",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 10,
+      "name": "De ontmoetingsruimte — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_10",
+      "npc": "",
+      "intro": "Twee bezoekers wisselen rustig nieuws uit. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_6",
+        "zuid": "r17_3_14",
+        "west": "r17_3_9",
+        "oost": "r17_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_11",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 11,
+      "name": "De verbindingsgang — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_11",
+      "npc": "",
+      "intro": "De gang verbindt deze ruimte met de rest van het gebouw. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_7",
+        "zuid": "r17_3_15",
+        "west": "r17_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de verbindingsgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_12",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 12,
+      "name": "De kleine zaal — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_12",
+      "npc": "",
+      "intro": "In de kleine zaal wordt een activiteit voorbereid. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_8",
+        "oost": "r17_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r17_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_13",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 13,
+      "name": "De oefenplek — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_13",
+      "npc": "",
+      "intro": "Hier kan je iets uitproberen zonder iemand te storen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        },
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_9",
+        "west": "r17_3_12",
+        "oost": "r17_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_14",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 14,
+      "name": "De advieshoek — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_14",
+      "npc": "",
+      "intro": "Een bord legt uit waar je met vragen terechtkunt. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_10",
+        "west": "r17_3_13",
+        "oost": "r17_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de advieshoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r17_3_15",
+      "area": 17,
+      "district": "d17_3",
+      "pos": 15,
+      "name": "Het uitzichtpunt — Bioscoop",
+      "level": "B1",
+      "theme": "Bioscoop",
+      "grammar": "perfectum; meningen formuleren",
+      "words": [
+        {
+          "nl": "de film",
+          "en": "film"
+        },
+        {
+          "nl": "de trailer",
+          "en": "trailer"
+        },
+        {
+          "nl": "de ondertiteling",
+          "en": "subtitle"
+        },
+        {
+          "nl": "het genre",
+          "en": "genre"
+        },
+        {
+          "nl": "de hoofdrol",
+          "en": "leading role"
+        },
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        },
+        {
+          "nl": "de recensie",
+          "en": "review"
+        },
+        {
+          "nl": "de bioscoop",
+          "en": "cinema"
+        }
+      ],
+      "verb": {
+        "base": "vertellen",
+        "present": "vertel",
+        "past": "vertelde",
+        "participle": "verteld"
+      },
+      "item": "item_r17_3_15",
+      "npc": "",
+      "intro": "Van hieruit overzie je de omgeving. Bij de bioscoop wachten bezoekers op het begin van de film.",
+      "focus": [
+        {
+          "nl": "de vertoning",
+          "en": "screening"
+        },
+        {
+          "nl": "het scherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de scène",
+          "en": "scene"
+        }
+      ],
+      "exits": {
+        "noord": "r17_3_11",
+        "west": "r17_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r17_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzichtpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r17_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

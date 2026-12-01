@@ -1,0 +1,61 @@
+{
+  "module": "adbar_chain",
+  "title": "Van poort tot leeszaal",
+  "texts": {
+    "city": "Citadel Adbar",
+    "stages_1_title": "Een ingang voor bezoekers",
+    "stages_1_goal": "Brina wil weten aan welke kant je je moet melden voor een bezoek.",
+    "stages_1_prompt": "Kies een kant. Typ quest antwoord <links/rechts>.",
+    "stages_1_followup": "Loop naar het westen voor de helling. Verder naar het westen vind je het vrachtloket.",
+    "stages_1_location": "Het ontvangstloket bij de Karavaanpoort",
+    "stages_2_title": "Een plaats voor de levering",
+    "stages_2_goal": "Edda wil de kar met zand op de juiste laadplaats inschrijven.",
+    "stages_2_prompt": "Geef de letter van de laadplaats en het totale gewicht. Typ quest antwoord <a/b/c> <gewicht>.",
+    "stages_2_followup": "Loop vanuit het vrachtloket naar het westen voor de volgende opdracht.",
+    "stages_2_location": "Het vrachtloket onder de poort",
+    "stages_3_title": "Welke gang mag open?",
+    "stages_3_goal": "Drorn vraagt hulp bij een bericht voor de bewoners en genodigden.",
+    "stages_3_prompt": "Noem de doorgang die mag openen en geef de voorwaarde waaraan is voldaan. Typ quest antwoord <gang/mijntrap> <korte reden>.",
+    "stages_3_followup": "Ga naar het westen. De bewonerslanding en leeszaal zijn nu bereikbaar.",
+    "stages_3_location": "Het controleloket bij de oefenruimte",
+    "stages_3_self_check": "Schrijf zelf een kort bericht met “omdat” en “tot”. Vermeld wat er bij beide doorgangen verandert. Vergelijk met het voorbeeld. Dit is een zelfcheck.",
+    "stages_sources_1_text": "Brina: “Je bent hier op bezoek. Je brengt geen goederen mee.”",
+    "1_sources_2_text": "Bord: Bezoekers melden zich links. Leveranciers melden zich rechts.",
+    "1_sources_2_location": "het wachtvak ten noorden van het ontvangstloket",
+    "2_sources_1_text": "Vrachtbrief: één kar, twee zakken zand van twintig kilo per zak. De kar komt om 14 uur aan.",
+    "2_sources_1_location": "de weegplaats ten zuiden van het vrachtloket",
+    "stages_sources_2_text": "Laadbord: laadplaats A is open van 13 tot 14 uur en ontvangt karren tot vijftig kilo vracht. Laadplaats B is open van 14 tot 15 uur en ontvangt karren tot vijftig kilo vracht. Laadplaats C is open van 14 tot 15 uur en ontvangt hoogstens dertig kilo vracht. Meld de kar aan vóór het einde van het tijdvak.",
+    "stages_sources_2_location": "de laadnis ten noorden van het vrachtloket",
+    "3_sources_1_text": "Drorn: “Ik zag beide zakken bij laadplaats B. Daarna is het zand in de oefenruimte gestort. Dat heb ik zelf gezien. Over de controle van de mijntrap kan ik niets zeggen.”",
+    "3_sources_2_text": "Verslag: Zodra het zand op de oefenvloer ligt, mag de bewonersgang naast de zaal weer open voor genodigden. De mijntrap blijft dicht tot een inspecteur de leuning heeft nagekeken.",
+    "3_sources_2_location": "de verslagkamer ten noorden van het controleloket"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "links",
+      "aan de linkerkant",
+      "ik meld me links"
+    ],
+    "stages_2_answers": [
+      "b 40",
+      "b 40 kilo",
+      "b veertig",
+      "b veertig kilo",
+      "laadplaats b 40 kilo"
+    ],
+    "stages_3_answers": [
+      "gang zand ligt op de oefenvloer",
+      "gang omdat het zand op de oefenvloer ligt",
+      "gang zand is gestort",
+      "bewonersgang zand is gestort"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Zoek op het bord waar bezoekers zich melden.",
+    "stages_1_result": "Brina zet je naam op de bezoekerslijst. Je mag via de helling naar het vrachtloket.",
+    "stages_2_feedback": "Tel het gewicht van beide zakken op. Controleer welke laadplaats op het aankomstuur open is en veertig kilo kan ontvangen.",
+    "stages_2_result": "Edda schrijft de levering van veertig kilo in voor laadplaats B. Je mag de ontvangst bij het controleloket melden.",
+    "stages_3_feedback": "Vergelijk de twee voorwaarden in het verslag. Welke handeling heeft Drorn zelf gezien? Wie moet de leuning nog nakijken?",
+    "stages_3_result": "De bewonersgang mag open voor genodigden omdat het zand op de oefenvloer ligt. De mijntrap blijft dicht tot de leuning gecontroleerd is."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "module": "museum_counts",
+  "quest_id": "research:waterdeep_counts",
+  "title": "Meer bezoeken of meer bezoekers?",
+  "level": "B1",
+  "texts": {
+    "perform_print": "Esra hangt het bijschrift op. Je krijgt {REWARD} koperstukken en 1 beroepservaring als geleerde.",
+    "figure": "OEFENTELLING — In april registreerden we 80 bezoeken, in mei 100.",
+    "method": "Telnotitie van Ivo: “De teller gaat bij elk bezoek één keer omhoog. Mensen die terugkomen, tellen opnieuw mee. We houden niet bij wie er binnenkomt.”",
+    "choices_bezoeken_2": "In mei waren er twintig bezoeken meer dan in april. Herhaalbezoeken tellen mee.",
+    "choices_personen_2": "We weten niet of er meer verschillende personen kwamen. De telling gaat over bezoeken.",
+    "progress_return": "[tekst nagekeken]",
+    "progress_return_2": "[grafiek en telmethode vergelijken]",
+    "perform_print_2": "Gebruik quest lees, quest duid of quest inleveren.",
+    "perform_print_3": "Het bijschrift staat naast de grafiek in het atelier.",
+    "perform_print_4": "Esra wil een bijschrift bij de telling. Onderzoek de grafiek en praat met Ivo over de telling in de Zaal van Getuigenissen.",
+    "perform_print_5": "Kies bij Esra wat het bijschrift uitlegt: een verandering in het aantal bezoeken of wat we weten over het aantal personen.",
+    "perform_print_6": "Gebruik quest duid <bezoeken/personen> <verschil/onbekend> en daarna quest inleveren.",
+    "perform_print_7": "Bespreek het bijschrift met Esra in het Onderzoeksatelier.",
+    "perform_print_8": "Esra geeft je een kladblaadje om je waarneming en je interpretatie apart te noteren.",
+    "perform_print_9": "Lees eerst de grafiek en vraag Ivo hoe hij geteld heeft.",
+    "perform_print_10": "Controleer het verschil tussen de twee maanden. Kun je uit bezoeken afleiden om hoeveel verschillende personen het gaat?",
+    "perform_print_11": "Bespreek eerst een bijschrift met Esra.",
+    "perform_assessment_limits": "Vaste keuze; geen vrije grammatica.",
+    "perform_print_12_message": "Voorstel: {value}"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "verschil of beperking van de telling juist geïnterpreteerd"
+  },
+  "reward": "economy:quest.museum_counts"
+}

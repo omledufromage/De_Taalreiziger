@@ -1,0 +1,763 @@
+{
+  "area": {
+    "id": 38,
+    "name": "Leilon",
+    "level": "A1–B1",
+    "theme": "Reizen, openbare veiligheid en herstel",
+    "grammar": "waarschuwingen en gevolgen begrijpen",
+    "districts": [
+      "fd_leilon"
+    ],
+    "rooms": [
+      "fd_ll_gate",
+      "fd_ll_square",
+      "fd_ll_market",
+      "fd_ll_stop",
+      "fd_ll_guild",
+      "fd_ll_inn",
+      "fd_ll_workshop",
+      "fd_ll_shrine",
+      "fd_ll_outskirts",
+      "fd_ll_roadside",
+      "fd_ll_case_start",
+      "fd_ll_clue1",
+      "fd_ll_clue2",
+      "crate_ll_desk",
+      "crate_ll_bench",
+      "crate_ll_register",
+      "routebook_leilon_field",
+      "loan_ll_permission",
+      "loan_ll_terms",
+      "loan_ll_models",
+      "fd_ll_hire_stable",
+      "fd_ll_hire_terms"
+    ],
+    "hub": "fd_ll_gate"
+  },
+  "districts": [
+    {
+      "id": "fd_leilon",
+      "area": 38,
+      "name": "Het centrum en de omgeving",
+      "level": "A1–B1",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "rooms": [
+        "fd_ll_gate",
+        "fd_ll_square",
+        "fd_ll_market",
+        "fd_ll_stop",
+        "fd_ll_guild",
+        "fd_ll_inn",
+        "fd_ll_workshop",
+        "fd_ll_shrine",
+        "fd_ll_outskirts",
+        "fd_ll_roadside",
+        "fd_ll_case_start",
+        "fd_ll_clue1",
+        "fd_ll_clue2",
+        "crate_ll_desk",
+        "crate_ll_bench",
+        "crate_ll_register",
+        "routebook_leilon_field",
+        "loan_ll_permission",
+        "loan_ll_terms",
+        "loan_ll_models",
+        "fd_ll_hire_stable",
+        "fd_ll_hire_terms"
+      ],
+      "hub": "fd_ll_gate"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_ll_gate",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2220,
+      "name": "De zuidelijke toegang",
+      "level": "A1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_gate",
+      "npc": "Poortwachter Froukje",
+      "intro": "Aan de zuidelijke toegang van Leilon staan nieuwe palen langs de weg. Een bord vertelt welke doorgangen open zijn.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ll_square",
+        "oost": "fd_ll_stop"
+      },
+      "quests": [],
+      "dialogue": "De markt ligt vlakbij. Vraag gerust welke weg vandaag open is.",
+      "npc_description": "Froukje draagt een grijze mantel met een messing gesp. Ze houdt het verkeersbord droog onder een afdak.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_square",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2221,
+      "name": "Het dorpsplein",
+      "level": "A1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_square",
+      "npc": "Bewoner Fedde",
+      "intro": "Op het plein praten bewoners over de reparatie van een houten brug. Bij de waterput staat een bank waarop reizigers even uitrusten.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ll_gate",
+        "oost": "fd_ll_market",
+        "noord": "fd_ll_inn",
+        "west": "fd_ll_workshop"
+      },
+      "quests": [],
+      "dialogue": "De brug wordt onderzocht. Volg de aanwijzingen voordat je verderloopt.",
+      "npc_description": "Fedde heeft een warme muts en een jas met een zorgvuldig verstelde mouw. Hij wijst bezoekers naar de werkplaats.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_market",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2222,
+      "name": "De weekmarkt",
+      "level": "A1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_market",
+      "npc": "Marktkoopvrouw Janna",
+      "intro": "De marktkooplieden zetten broden en appels onder een stoffen afdak. Prijzen staan duidelijk op kleine bordjes naast de manden.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ll_square",
+        "oost": "fd_ll_guild"
+      },
+      "quests": [],
+      "dialogue": "Een brood kost acht koperstukken. Bekijk de prijzen voordat je iets koopt.",
+      "npc_description": "Janna is een halfling. Haar krullen komen onder een groene doek uit. Ze telt het wisselgeld hardop en zet het brood dat ze wil meenemen apart.",
+      "feature": null,
+      "npc_ancestry": "halfling"
+    },
+    {
+      "id": "fd_ll_stop",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2223,
+      "name": "De halte aan de Hoge Weg",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_stop",
+      "npc": "Koetsier Mees",
+      "intro": "De koetsier leest een dienstregeling voor. Op het vertrekbord staan de bestemmingen en de reistijden van de karavanen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ll_gate",
+        "noord": "fd_ll_roadside",
+        "hoge weg naar waterdeep": "walk_hoge_ll_south",
+        "hoge weg naar neverwinter": "walk_hoge_ll_north",
+        "oost": "fd_ll_hire_stable"
+      },
+      "quests": [],
+      "dialogue": "Je kunt naar Waterdeep of Neverwinter reizen. Vergelijk prijs en reisduur.",
+      "npc_description": "Mees heeft lange laarzen, een brede hoed en een notitieboek aan zijn riem. Hij telt de plaatsen in de wagen.",
+      "feature": null,
+      "walk_minutes": {
+        "hoge weg naar waterdeep": 50,
+        "hoge weg naar neverwinter": 25
+      }
+    },
+    {
+      "id": "fd_ll_guild",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2224,
+      "name": "De werkpost",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_guild",
+      "npc": "Werkmeester Bart",
+      "intro": "De werkpost heeft een tafel met opdrachten voor reizigers. Een medewerker vraagt je eerst een instructie te lezen voordat je betaald werk aanneemt.",
+      "focus": [],
+      "exits": {
+        "west": "fd_ll_market",
+        "zuid": "fd_ll_workshop"
+      },
+      "quests": [],
+      "dialogue": "Lees de opdracht goed. Je verdient geld voor correct uitgevoerde taken.",
+      "npc_description": "Bart draagt een bruine trui met opgerolde mouwen. Hij houdt het werkrooster bij en let op duidelijke afspraken.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_inn",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2225,
+      "name": "De herberg aan de weg",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_inn",
+      "npc": "Herbergier Nienke",
+      "intro": "Reizigers hangen hun natte mantels op. Bij het raam bespreekt een gezelschap hoe de nieuwe brug de handelsroute zal veranderen.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ll_square",
+        "noord": "fd_ll_shrine",
+        "oost": "routebook_leilon_field"
+      },
+      "quests": [],
+      "dialogue": "Wie iets wil weten over de weg, kan het best de berichten bij de brug lezen.",
+      "npc_description": "Nienke draagt een rode sjaal en heeft een krijtje in haar hand. Ze schrijft de dagsoep op een lei.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_workshop",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2226,
+      "name": "De timmerwerkplaats",
+      "level": "B1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_workshop",
+      "npc": "Timmerman Sjoerd",
+      "intro": "In de werkplaats liggen houten balken met krijtstrepen. Een voorman controleert de maten voordat de nieuwe onderdelen worden vervoerd. Naast de meetlat liggen de uitleenvoorwaarden voor Dena’s werkblad.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ll_square",
+        "zuid": "fd_ll_outskirts",
+        "noord": "fd_ll_guild",
+        "west": "loan_ll_permission"
+      },
+      "quests": [],
+      "dialogue": "Een brug herstellen begint met een goede meting. Een haastige beslissing kan gevaarlijk zijn.",
+      "npc_description": "Sjoerd draagt een leren voorschoot. Er zit zaagsel in zijn baard en hij houdt zijn meetlat steeds bij zich.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_shrine",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2227,
+      "name": "Het rustige voorplein",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_shrine",
+      "npc": "Vrijwilligster Merel",
+      "intro": "Voor een klein gebouw groeien kruiden langs een stenen pad. Een vrijwilliger laat een oudere bezoeker rustig voorgaan.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ll_inn"
+      },
+      "quests": [],
+      "dialogue": "Let op de gladde stenen. Neem de tijd als je over het plein loopt.",
+      "npc_description": "Merel heeft een vlecht en draagt een lichte jas. Ze veegt de natte tegels voorzichtig schoon.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_outskirts",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2228,
+      "name": "Het weiland bij de weg",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_outskirts",
+      "npc": "Landbouwer Bas",
+      "intro": "Achter de laatste huizen ligt een nat weiland. Een sloot voert regenwater af, maar verderop is de grond tijdelijk onbegaanbaar.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_ll_workshop",
+        "west": "fd_ll_case_start"
+      },
+      "quests": [],
+      "dialogue": "Blijf op het pad. Het weiland is na de regen nog te drassig.",
+      "npc_description": "Bas draagt hoge laarzen en een versleten hoed. Hij wijst naar de plekken waar het water nog blijft staan.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_roadside",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2229,
+      "name": "Het pad langs de halte",
+      "level": "A2",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_roadside",
+      "npc": "Wegwerker Lies",
+      "intro": "Jonge bomen staan tussen de weg en een lage stenen muur. Een wegwijzer maakt onderscheid tussen de karavaanroute en het wandelpad.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_ll_stop",
+        "noord": "crate_ll_desk"
+      },
+      "quests": [],
+      "dialogue": "Het wandelpad eindigt bij de afgesloten brug. Volg het nieuwe informatiebord.",
+      "npc_description": "Lies draagt een felgekleurde omslagdoek en stevige handschoenen. Ze vervangt een beschadigd bord.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_case_start",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2230,
+      "name": "Het veiligheidsbureau",
+      "level": "B1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_case_start",
+      "npc": "Coördinator Imke",
+      "intro": "Een coördinator verzamelt meldingen over schade na zware regen. Op tafel liggen twee rapporten die elkaar op het eerste gezicht tegenspreken.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_ll_outskirts",
+        "brugverslag": "fd_ll_clue1",
+        "weerbericht": "fd_ll_clue2"
+      },
+      "quests": [],
+      "dialogue": "We moeten kiezen welke route veilig genoeg is voor de herstelploeg. Verzamel eerst de gegevens.",
+      "npc_description": "Imke draagt een eenvoudige blauwe jas en heeft een stapel formulieren bij de hand. Ze luistert eerst voordat ze antwoord geeft.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_clue1",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2231,
+      "name": "De beschadigde oversteek",
+      "level": "B1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_clue1",
+      "npc": "Inspecteur Joris",
+      "intro": "Bij de beek is een houten voetbrug met lint afgezet. Een inspecteur vergelijkt de scheuren in het hout met zijn aantekeningen.",
+      "focus": [],
+      "exits": {
+        "terug naar het veiligheidsbureau": "fd_ll_case_start"
+      },
+      "quests": [],
+      "dialogue": "Lees de officiële waarschuwing. De oversteek blijft gesloten tot er toestemming is.",
+      "npc_description": "Joris draagt een waterdichte jas en knielt om de onderkant van een plank te bekijken. Hij schrijft voorzichtig een tijdstip op.",
+      "feature": null
+    },
+    {
+      "id": "fd_ll_clue2",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2232,
+      "name": "Het waarschuwingsbord",
+      "level": "B1",
+      "theme": "Reizen, openbare veiligheid en herstel",
+      "grammar": "waarschuwingen en gevolgen begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_ll_clue2",
+      "npc": "Begeleidster Alma",
+      "intro": "Aan de hogere weg hangt een nieuw weerbericht. Een verkeersbegeleider wijst een droge route naar het magazijn.",
+      "focus": [],
+      "exits": {
+        "terug naar het veiligheidsbureau": "fd_ll_case_start"
+      },
+      "quests": [],
+      "dialogue": "Controleer wanneer de waarschuwing geldt en welke route open blijft.",
+      "npc_description": "Alma draagt een dikke jas en houdt een gelamineerde routekaart omhoog. Ze controleert of bezoekers de omleiding begrijpen.",
+      "feature": null
+    },
+    {
+      "id": "crate_ll_desk",
+      "name": "De tussenbalie in Leilon",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 13,
+      "level": "B1",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "het zoekbriefje",
+          "en": "search slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_ll_desk",
+      "npc": "Tussenbediende Marit",
+      "npc_description": "Marit draagt een korte wollen jas en houdt een dun potlood bij de kantlijn van het zoekbriefje.",
+      "dialogue": "Dina zit bij de bank. Het register ligt aan de andere kant van de balie. Kies welk spoor je eerst volgt.",
+      "intro": "Twee doorgangen komen uit bij de balie. Links hoor je een bank over de vloer schuiven. Rechts draait iemand een zware bladzijde om.",
+      "exits": {
+        "zuid": "fd_ll_roadside",
+        "west": "crate_ll_bench",
+        "oost": "crate_ll_register"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_ll_bench",
+      "name": "De gespreksbank naast de tussenbalie",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 14,
+      "level": "B1",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "de volmacht",
+          "en": "letter of authority"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_ll_bench",
+      "npc": "Dina",
+      "npc_description": "Dina heeft haar werkjas uitgedaan en maakt de gespen van haar werkschoenen los. Ze wijst aan waar de kist die ochtend stond.",
+      "dialogue": "Vraag me gerust wat ik zelf heb gezien. Ik kan ook zeggen wat ik pas later heb gehoord.",
+      "intro": "Onder de bank staan twee droge laarzen. Ernaast ligt een gevouwen volmacht op een smal bankje.",
+      "exits": {
+        "oost": "crate_ll_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "crate_ll_register",
+      "name": "De overdrachtstafel van Leilon",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 15,
+      "level": "B1",
+      "theme": "Een zoekgeraakte ontvangstmelding",
+      "grammar": "bron en conclusie onderscheiden",
+      "words": [
+        {
+          "nl": "het overdrachtsregister",
+          "en": "handover register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "controleren",
+        "present": "controleer",
+        "past": "controleerde",
+        "participle": "gecontroleerd"
+      },
+      "item": "item_crate_ll_register",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het register ligt op een schuine plank zodat twee mensen tegelijk kunnen lezen. De bewaarinstructie zit in een klem daarnaast.",
+      "exits": {
+        "west": "crate_ll_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_leilon_field",
+      "name": "De waarnemingsbank naast de herberg",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 16,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de kustwaarneming",
+          "en": "coastal field observation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_leilon_field",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Vanaf de bank zie je het lage pad en de ingang voor wagens afzonderlijk. Een droog blad onder de bank bewaart de waarneming.",
+      "exits": {
+        "west": "fd_ll_inn"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_ll_permission",
+      "name": "Dena’s zijatelier in Leilon",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2281,
+      "level": "B2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een beperking koppelen aan een keuze",
+      "words": [
+        {
+          "nl": "de toestemming",
+          "en": "authorization note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_ll_permission",
+      "npc": "Dena",
+      "npc_description": "Dena draagt een kort schort met een apart zakje voor haar potlood.",
+      "dialogue": "Vraag me over het werkblad. Dan leg ik uit hoe ik het wil delen.",
+      "intro": "Dena legt de punt van haar potlood op een getekende bocht. Achter haar hangt een plank met twee voorbeelden voor bezoekers.",
+      "exits": {
+        "oost": "fd_ll_workshop",
+        "noord": "loan_ll_terms",
+        "zuid": "loan_ll_models"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_ll_terms",
+      "name": "De schrijftafel naast Dena’s atelier",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2282,
+      "level": "B2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "een toestemming met voorwaarden lezen",
+      "words": [
+        {
+          "nl": "het maatblok",
+          "en": "measuring block"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_ll_terms",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een zwaar maatblok houdt een leeg blad op de schrijftafel. Dena gebruikt het om aan te geven welke randen recht moeten blijven. De uitleenvoorwaarden liggen in de timmerwerkplaats.",
+      "exits": {
+        "zuid": "loan_ll_permission"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "loan_ll_models",
+      "name": "Het rek met oefenpatronen",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2283,
+      "level": "A2",
+      "theme": "Bruikleen, toestemming en tentoonstelling",
+      "grammar": "het verschil tussen een lijn en een rand beschrijven",
+      "words": [
+        {
+          "nl": "het oefenpatroon",
+          "en": "practice pattern"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "tonen",
+        "present": "toon",
+        "past": "toonde",
+        "participle": "getoond"
+      },
+      "item": "item_loan_ll_models",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de onderste plank ligt papier met brede bochten. Een strook stof bedekt een ander patroon. Dit is de plek waar Dena laat zien hoe iemand een afdruk aan een tafel kan gebruiken.",
+      "exits": {
+        "noord": "loan_ll_permission"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_ll_hire_stable",
+      "name": "De verhuurstal bij de halte in Leilon",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2307,
+      "level": "B1",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "een overdracht na aankomst uitleggen",
+      "words": [
+        {
+          "nl": "de huurbevestiging",
+          "en": "hire confirmation"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_fd_ll_hire_stable",
+      "npc": "Bram",
+      "npc_description": "Bram draagt een zandkleurige jas met een versleten kraag en houdt een zachte borstel in zijn linkerhand.",
+      "dialogue": "Vraag me over de aankomst, of typ routes als je wilt terugrijden.",
+      "intro": "Bram legt een hand tegen de brede deur. Aan de westkant lopen reizigers naar de halte. In het noorden staat een ontvangstbank.",
+      "exits": {
+        "west": "fd_ll_stop",
+        "noord": "fd_ll_hire_terms"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_ll_hire_terms",
+      "name": "De ontvangstbank van de verhuurstal",
+      "area": 38,
+      "district": "fd_leilon",
+      "pos": 2308,
+      "level": "B1",
+      "theme": "Vervoer huren en aankomst afspreken",
+      "grammar": "een rit onderscheiden van een retour",
+      "words": [
+        {
+          "nl": "de huurvoorwaarden",
+          "en": "hire terms"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "rijden",
+        "present": "rijd",
+        "past": "reed",
+        "participle": "gereden"
+      },
+      "item": "item_fd_ll_hire_terms",
+      "npc": "Lot",
+      "npc_description": "Lot heeft een opgerolde wollen deken naast haar op de bank en vouwt de hoek ervan terug.",
+      "dialogue": "Bij de halte staat de weg naar Waterdeep aangegeven. Als je terug wilt zonder rit te kopen, kun je daar de wandelroute nemen.",
+      "intro": "De korte huurvoorwaarden liggen tussen twee latten zodat het blad blijft liggen wanneer de staldeur opengaat. Een apart vak vermeldt de terugrit.",
+      "exits": {
+        "zuid": "fd_ll_hire_stable"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

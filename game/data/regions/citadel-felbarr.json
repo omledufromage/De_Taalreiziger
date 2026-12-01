@@ -1,0 +1,533 @@
+{
+  "area": {
+    "id": 51,
+    "name": "Citadel Felbarr",
+    "level": "A1–C1",
+    "theme": "De herwonnen vesting aan de Redrun",
+    "grammar": "instructies lezen en bronnen beoordelen",
+    "districts": [
+      "fd_fe_court_district",
+      "fd_fe_craft_district",
+      "fd_fe_records_district"
+    ],
+    "rooms": [
+      "fd_fe_stop",
+      "fd_fe_gate",
+      "fd_fe_court",
+      "fd_fe_monument",
+      "fd_fe_notice",
+      "fd_fe_market",
+      "fd_fe_workbench",
+      "fd_fe_lowroad",
+      "fd_fe_archive",
+      "fd_fe_families",
+      "fd_fe_registry",
+      "fd_fe_audience",
+      "marches_felbarr_quiet_room"
+    ],
+    "hub": "fd_fe_stop"
+  },
+  "districts": [
+    {
+      "id": "fd_fe_court_district",
+      "area": 51,
+      "name": "De poort en de openbare binnenplaats",
+      "level": "A1–C1",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_fe_stop",
+        "fd_fe_gate",
+        "fd_fe_court",
+        "fd_fe_monument",
+        "fd_fe_notice"
+      ],
+      "hub": "fd_fe_stop"
+    },
+    {
+      "id": "fd_fe_craft_district",
+      "area": 51,
+      "name": "De werkplaatsen bij de rivierwand",
+      "level": "A1–C1",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_fe_market",
+        "fd_fe_workbench",
+        "fd_fe_lowroad"
+      ],
+      "hub": "fd_fe_market"
+    },
+    {
+      "id": "fd_fe_records_district",
+      "area": 51,
+      "name": "De bewaarde stukken en de spreekbank",
+      "level": "A1–C1",
+      "grammar": "instructies lezen en bronnen beoordelen",
+      "rooms": [
+        "fd_fe_archive",
+        "fd_fe_families",
+        "fd_fe_registry",
+        "fd_fe_audience",
+        "marches_felbarr_quiet_room"
+      ],
+      "hub": "fd_fe_archive"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_fe_stop",
+      "name": "De halte boven de Redrun",
+      "area": 51,
+      "district": "fd_fe_court_district",
+      "pos": 2355,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de rij",
+          "en": "queue"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_stop",
+      "npc": "Voerman Tal",
+      "npc_description": "Tal rijdt tussen het dal en Sundabar. Hij houdt de rij voor de poort vrij van grote koffers.",
+      "dialogue": "Voor Sundabar volg je de weg boven de rivier. De mensen voor Felbarr wachten hier aan de kant.",
+      "intro": "De weg komt boven de rivier uit op een vlakke strook. Vanaf de halte zie je de poort van Felbarr hogerop. Reizigers zetten hun koffers in een rij langs de kant.",
+      "exits": {
+        "noord": "fd_fe_gate",
+        "handelsweg naar sundabar": "walk_felbarr_redrun"
+      },
+      "quests": [],
+      "feature": null,
+      "walk_minutes": {
+        "handelsweg naar sundabar": 360
+      }
+    },
+    {
+      "id": "fd_fe_gate",
+      "name": "De bezoekerspoort van Felbarr",
+      "area": 51,
+      "district": "fd_fe_court_district",
+      "pos": 2356,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "het poortbord",
+          "en": "gate sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_gate",
+      "npc": "Poortwachter Sten",
+      "npc_description": "Sten controleert of de brede opening vrij blijft en wijst bezoekers de weg naar de openbare binnenplaats.",
+      "dialogue": "Op het plein hangen de openbare berichten. Voor het archief ga je daar naar het oosten.",
+      "intro": "Tussen de stenen blokken schijnt het licht van de Redrun tot op de vloer. Sten wijst naar de pijlen op het ijzeren bord. Ga voor een openbaar bezoek eerst naar de binnenplaats.",
+      "exits": {
+        "zuid": "fd_fe_stop",
+        "noord": "fd_fe_court"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_court",
+      "name": "De binnenplaats voor ontvangst",
+      "area": 51,
+      "district": "fd_fe_court_district",
+      "pos": 2357,
+      "level": "B1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "instructies en herinneringen vergelijken",
+      "words": [
+        {
+          "nl": "de schrijftafel",
+          "en": "writing table"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_court",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bleke vloerstenen bij de poort zijn pas gelegd. Ernaast herken je de rand van de oude doorgang. Een paar stoelen en een schrijftafel staan buiten de weg van twee mensen die op elkaar wachten.",
+      "exits": {
+        "zuid": "fd_fe_gate",
+        "west": "fd_fe_market",
+        "oost": "fd_fe_archive",
+        "noord": "fd_fe_monument"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_monument",
+      "name": "De muurnis met de gedenksteen",
+      "area": 51,
+      "district": "fd_fe_court_district",
+      "pos": 2358,
+      "level": "B2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "bronnen afbakenen",
+      "words": [
+        {
+          "nl": "de gedenksteen",
+          "en": "memorial stone"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_monument",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De gedenksteen vangt licht op de plaats waar vroeger een hoek van de poortmuur stond. Onder de nis is plek voor één paar voeten. Wie wacht, laat de doorgang vrij.",
+      "exits": {
+        "zuid": "fd_fe_court",
+        "oost": "fd_fe_families",
+        "west": "fd_fe_notice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_notice",
+      "name": "De wand met de proefafdrukken",
+      "area": 51,
+      "district": "fd_fe_court_district",
+      "pos": 2359,
+      "level": "B1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "instructies en herinneringen vergelijken",
+      "words": [
+        {
+          "nl": "de proefafdruk",
+          "en": "proof print"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_notice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Iedere proefafdruk hangt aan twee klemmen. Naast de stukken die nog ter bespreking liggen, is een gleuf voor opmerkingen. De letters zijn groot genoeg om vanuit de doorgang te lezen. Een kaart vermeldt de kleinste letters die vanaf de deur leesbaar zijn.",
+      "exits": {
+        "oost": "fd_fe_monument",
+        "zuid": "fd_fe_market"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_market",
+      "name": "Het broodrek bij de binnenplaats",
+      "area": 51,
+      "district": "fd_fe_craft_district",
+      "pos": 2360,
+      "level": "A1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "vragen naar plaats en hoeveelheid",
+      "words": [
+        {
+          "nl": "het broodrek",
+          "en": "bread rack"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_market",
+      "npc": "Bakker Jora",
+      "npc_description": "Jora schuift een lege mand weg om plaats te maken voor de volgende klant.",
+      "dialogue": "Een brood of wat water? Kijk maar op de plank.",
+      "intro": "Brood staat vooraan op een laag rek. Aan het uiteinde staan twee kruiken water. Er is plaats voor een tas op de onderste plank.",
+      "exits": {
+        "oost": "fd_fe_court",
+        "noord": "fd_fe_notice",
+        "zuid": "fd_fe_workbench"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_workbench",
+      "name": "De werkbank voor opschriften",
+      "area": 51,
+      "district": "fd_fe_craft_district",
+      "pos": 2361,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "het proefstuk",
+          "en": "test piece"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_workbench",
+      "npc": "Steenhouwer Rim",
+      "npc_description": "Rim bereidt de steen voor en gebruikt losse stukken om de leesbaarheid van de letters te testen.",
+      "dialogue": "Korte zinnen passen goed. Begin pas aan de steen zodra de tekst vastligt.",
+      "intro": "Een houten strook houdt de letters op gelijke hoogte. Rim tekent een nieuwe letter op een los stuk steen. Op de bank liggen een waterdoek en twee schone proefstukken. Voor het bord bij de doorgang liggen twee proeven naast elkaar.",
+      "exits": {
+        "noord": "fd_fe_market",
+        "west": "fd_fe_lowroad"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_lowroad",
+      "name": "De afsluiting bij de oude ondergrondse weg",
+      "area": 51,
+      "district": "fd_fe_craft_district",
+      "pos": 2362,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "het rooster",
+          "en": "grate"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_lowroad",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee roetstrepen komen boven de stenen boog bij elkaar. Er zit een rooster over de oude opening. Wie hier staat, voelt langs de vloer koele lucht.",
+      "exits": {
+        "oost": "fd_fe_workbench"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_archive",
+      "name": "Het stenenarchief van Felbarr",
+      "area": 51,
+      "district": "fd_fe_records_district",
+      "pos": 2363,
+      "level": "B2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "bronnen afbakenen",
+      "words": [
+        {
+          "nl": "het archiefstuk",
+          "en": "archival document"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_archive",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In de muur zitten ondiepe vakken voor de archiefstukken. Het oude poortverslag ligt open op een kussen. Door het glas zie je op welke positie de schrijvers hun telling hebben afgebroken. Het eerdere voorstel ligt ter inzage naast het poortverslag.",
+      "exits": {
+        "west": "fd_fe_court",
+        "noord": "fd_fe_families",
+        "oost": "fd_fe_registry"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_families",
+      "name": "De bank voor familieverhalen",
+      "area": 51,
+      "district": "fd_fe_records_district",
+      "pos": 2364,
+      "level": "B2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "bronnen afbakenen",
+      "words": [
+        {
+          "nl": "de familiebrief",
+          "en": "family letter"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_families",
+      "npc": "Bera",
+      "npc_description": "Bera helpt haar familie de gebeurtenissen op volgorde te zetten. Aan haar verschillende brieven ziet ze waar de herinneringen uiteenlopen.",
+      "dialogue": "Mijn moeder en mijn tante schrijven over verschillende plekken. Ze waren die dag niet samen.",
+      "intro": "Een smalle bank staat onder het raam van het archief. Bera legt twee brieven naast elkaar op haar knie. Van buiten hoor je af en toe de steenhouwer een proefstuk neerzetten. Bij Bera’s brieven staat ook de naam van Drorn Waranvil. Aan de noordkant staat de deur naar een kamer waar je rustig kunt praten.",
+      "exits": {
+        "zuid": "fd_fe_archive",
+        "west": "fd_fe_monument",
+        "oost": "fd_fe_audience",
+        "noord": "marches_felbarr_quiet_room"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_registry",
+      "name": "Het stukkenloket van het archief",
+      "area": 51,
+      "district": "fd_fe_records_district",
+      "pos": 2365,
+      "level": "A2",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "plaats en voorwaarden beschrijven",
+      "words": [
+        {
+          "nl": "de aanvraagstrook",
+          "en": "request slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_registry",
+      "npc": "Schrijver Lise",
+      "npc_description": "Lise houdt bij welke stukken klaar zijn voor inzage en schuift ieder nummer terug zodra het stuk is ingeleverd.",
+      "dialogue": "Welk nummer zoek je? Het poortverslag ligt al open in de zaal hiernaast.",
+      "intro": "Voor het loket liggen smalle stroken met een nummer. In het achterste vak bewaart de schrijver stukken die klaar zijn voor inzage. Boven het glas zit een koperen spreekopening.",
+      "exits": {
+        "west": "fd_fe_archive",
+        "noord": "fd_fe_audience"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "fd_fe_audience",
+      "name": "De spreekbank van koningin Tithmel",
+      "area": 51,
+      "district": "fd_fe_records_district",
+      "pos": 2366,
+      "level": "C1",
+      "theme": "Bezoek, terugkeer en berichtgeving in de noordelijke vestingen",
+      "grammar": "voorwaarden afwegen en beargumenteren",
+      "words": [
+        {
+          "nl": "de bundel",
+          "en": "bundle"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_fd_fe_audience",
+      "npc": "Koningin Tithmel",
+      "npc_description": "Tithmel is een dwerg en regeert samen met koning Morinn over Felbarr. Tithmel leest de aantekeningen bij Morinns afschrift. De namen van de opgevangen gezinnen zijn apart opgeborgen.",
+      "dialogue": "Voor ik instem, wil ik duidelijk weten wat we samen kunnen bevestigen.",
+      "intro": "Koningin Tithmel heeft een stoel laten bijzetten. Op haar spreekbank ligt één bundel met twee gekleurde linten. Buiten houdt iemand een tweede afdruk vast, klaar om die op verzoek binnen te brengen.",
+      "exits": {
+        "west": "fd_fe_families",
+        "zuid": "fd_fe_registry"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    },
+    {
+      "id": "marches_felbarr_quiet_room",
+      "name": "De stille kamer bij de familieverhalen",
+      "area": 51,
+      "district": "fd_fe_records_district",
+      "pos": 2386,
+      "level": "B1",
+      "theme": "Moeilijk nieuws delen",
+      "grammar": "een keuze in de tijd geven",
+      "words": [
+        {
+          "nl": "de kan",
+          "en": "jug"
+        },
+        {
+          "nl": "de stilte",
+          "en": "silence"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "bewaren",
+        "present": "bewaar",
+        "past": "bewaarde",
+        "participle": "bewaard"
+      },
+      "item": "item_marches_felbarr_quiet_room",
+      "npc": "Verzorgster Hilde",
+      "npc_description": "Hilde is een dwerg die tijdens de oorlog zieken verzorgde. Ze houdt de stille kamer vrij voor wie iets moeilijks moet vertellen.",
+      "dialogue": "Neem gerust plaats. Als Bera je hierheen stuurde, wil ik je vertellen wat ik zelf heb meegemaakt.",
+      "intro": "De vloer is bedekt met een wollen kleed. Twee stoelen staan schuin bij elkaar. Achter een dik gordijn hoor je de stemmen van de gang nauwelijks.",
+      "exits": {
+        "zuid": "fd_fe_families"
+      },
+      "quests": [],
+      "feature": null,
+      "npc_ancestry": "dwerg"
+    }
+  ]
+}

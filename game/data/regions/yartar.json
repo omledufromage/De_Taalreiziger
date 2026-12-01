@@ -1,0 +1,1542 @@
+{
+  "area": {
+    "id": 41,
+    "name": "Yartar",
+    "level": "A1–B1",
+    "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+    "grammar": "begrijpen, vergelijken en verantwoord uitleggen",
+    "districts": [
+      "fd_yt_centrum",
+      "fd_yt_omgeving"
+    ],
+    "rooms": [
+      "fd_yt_r00",
+      "fd_yt_r01",
+      "fd_yt_r02",
+      "fd_yt_r03",
+      "fd_yt_r04",
+      "fd_yt_r05",
+      "fd_yt_r06",
+      "fd_yt_r07",
+      "fd_yt_r08",
+      "fd_yt_r09",
+      "fd_yt_r10",
+      "fd_yt_r11",
+      "fd_yt_r12",
+      "fd_yt_r13",
+      "fd_yt_r14",
+      "fd_yt_r15",
+      "fd_yt_r16",
+      "fd_yt_r17",
+      "fd_yt_r18",
+      "fd_yt_r19",
+      "fd_yt_r20",
+      "fd_yt_r21",
+      "fd_yt_r22",
+      "fd_yt_r23",
+      "fd_yt_r24",
+      "fd_yt_stop",
+      "witness_yt_desk",
+      "witness_yt_copy",
+      "witness_yt_dispatch",
+      "medium_detail_match",
+      "medium_detail_match_source",
+      "routebook_yt_copy",
+      "routebook_yt_tray",
+      "routebook_yt_book"
+    ],
+    "hub": "fd_yt_r02"
+  },
+  "districts": [
+    {
+      "id": "fd_yt_centrum",
+      "area": 41,
+      "name": "De handelspoorten",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_yt_r00",
+        "fd_yt_r01",
+        "fd_yt_r02",
+        "fd_yt_r03",
+        "fd_yt_r04",
+        "fd_yt_r05",
+        "fd_yt_r06",
+        "fd_yt_r07",
+        "fd_yt_r08",
+        "fd_yt_r09",
+        "fd_yt_r10",
+        "fd_yt_r11",
+        "fd_yt_r12",
+        "fd_yt_r13",
+        "fd_yt_r14",
+        "fd_yt_stop",
+        "witness_yt_desk",
+        "witness_yt_copy",
+        "witness_yt_dispatch",
+        "medium_detail_match",
+        "medium_detail_match_source",
+        "routebook_yt_copy",
+        "routebook_yt_tray",
+        "routebook_yt_book"
+      ],
+      "hub": "fd_yt_r02"
+    },
+    {
+      "id": "fd_yt_omgeving",
+      "area": 41,
+      "name": "De rivierkade en de oevers",
+      "level": "A1–B1",
+      "grammar": "instructies en informatie begrijpen",
+      "rooms": [
+        "fd_yt_r15",
+        "fd_yt_r16",
+        "fd_yt_r17",
+        "fd_yt_r18",
+        "fd_yt_r19",
+        "fd_yt_r20",
+        "fd_yt_r21",
+        "fd_yt_r22",
+        "fd_yt_r23",
+        "fd_yt_r24"
+      ],
+      "hub": "fd_yt_r30"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_yt_r00",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 0,
+      "name": "De westelijke toegang",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r00",
+      "npc": "",
+      "intro": "Bij de westpoort komen reizigers vanuit Triboar aan. Een opzichter controleert papieren en vraagt of de bagage voor de markt of de rivierkade is bestemd.",
+      "focus": [
+        {
+          "nl": "het toegangsbewijs",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r05",
+        "oost": "fd_yt_r01"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r01",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 1,
+      "name": "De smalle koopmansstraat",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r01",
+      "npc": "",
+      "intro": "De straat is te smal voor twee grote karren naast elkaar. Een bord met aankomsturen helpt bewoners hun leveringen buiten de drukste momenten te plannen.",
+      "focus": [
+        {
+          "nl": "het urenbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r06",
+        "west": "fd_yt_r00",
+        "oost": "fd_yt_r02"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r02",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 2,
+      "name": "De poort met de rivierkaart",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r02",
+      "npc": "Wachter Niels",
+      "intro": "Op een stenen muur hangt een kaart waarop de veilige aanlegplaatsen staan aangeduid. Naast de kaart waarschuwt een bericht voor hoogwater na zware regen.",
+      "focus": [
+        {
+          "nl": "de rivierkaart",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r07",
+        "west": "fd_yt_r01",
+        "oost": "fd_yt_r03",
+        "noord": "fd_yt_stop"
+      },
+      "quests": [],
+      "dialogue": "Heb je je bestemming op de rivierkaart teruggevonden?",
+      "feature": null,
+      "npc_description": "Niels is een jonge poortwachter met een kort kapsel en een schrift aan een riem. Hij leest elke bestemmingsnaam hardop na voordat hij iemand doorlaat."
+    },
+    {
+      "id": "fd_yt_r03",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 3,
+      "name": "Het huis van de weegschaal",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r03",
+      "npc": "",
+      "intro": "Grote zakken graan worden gewogen voordat ze naar de schepen gaan. Een ambtenaar noteert het nettogewicht en vraagt de vervoerder de cijfers te bevestigen.",
+      "focus": [
+        {
+          "nl": "de weegschaal",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r08",
+        "west": "fd_yt_r02",
+        "oost": "fd_yt_r04",
+        "noord": "witness_yt_desk"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r04",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 4,
+      "name": "Het plein van de graanhandel",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r04",
+      "npc": "",
+      "intro": "In open stallen vergelijken kopers verschillende partijen graan. Een lijst vermeldt zowel de prijs per zak als de extra kost voor vervoer over het water.",
+      "focus": [
+        {
+          "nl": "de graanlijst",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r09",
+        "west": "fd_yt_r03",
+        "noord": "medium_detail_match"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r05",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 5,
+      "name": "De broodkraam aan de hoek",
+      "level": "A1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r05",
+      "npc": "",
+      "intro": "Een verkoopster snijdt brood en wikkelt de stukken in papier. Een klant vraagt hoeveel er nog beschikbaar is voor de late overtocht.",
+      "focus": [
+        {
+          "nl": "het broodmandje",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r00",
+        "zuid": "fd_yt_r10",
+        "oost": "fd_yt_r06"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r06",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 6,
+      "name": "De wachtruimte van de veerboot",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r06",
+      "npc": "",
+      "intro": "Op houten banken zitten mensen met manden en kleine koffers. Een briefje legt uit dat de overtocht bij sterke stroming tijdelijk wordt uitgesteld.",
+      "focus": [
+        {
+          "nl": "het veerbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r01",
+        "zuid": "fd_yt_r11",
+        "west": "fd_yt_r05",
+        "oost": "fd_yt_r07"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r07",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 7,
+      "name": "De riviermarkt",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r07",
+      "npc": "Vishandelaar Merel",
+      "intro": "Vissers brengen hun vangst in ondiepe bakken naar de marktkramen. Op het prijzenbord staat ook wanneer de vis vandaag is aangekomen.",
+      "focus": [
+        {
+          "nl": "het prijzenbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r02",
+        "zuid": "fd_yt_r12",
+        "west": "fd_yt_r06",
+        "oost": "fd_yt_r08",
+        "naar de kopieerbalie": "routebook_yt_copy"
+      },
+      "quests": [],
+      "dialogue": "Vraag gerust hoe oud de vangst is en hoeveel een portie kost.",
+      "feature": null,
+      "npc_description": "Merel is een mens uit Yartar. Op haar blauwe schort zitten druppels. Ze legt de vis van vandaag in een ondiepe bak dicht bij het bord met de vangstdatum.",
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "fd_yt_r08",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 8,
+      "name": "Het kantoor van de schippers",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r08",
+      "npc": "Schipper Otto",
+      "intro": "Een schipper vraagt een medewerker om de laadruimte van twee boten te vergelijken. Op een tafel liggen formulieren met het gewicht en de bestemming van elke lading.",
+      "focus": [
+        {
+          "nl": "het laadformulier",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r03",
+        "zuid": "fd_yt_r13",
+        "west": "fd_yt_r07",
+        "oost": "fd_yt_r09"
+      },
+      "quests": [],
+      "dialogue": "De bestemming en het gewicht moeten allebei kloppen.",
+      "feature": null,
+      "npc_description": "Otto heeft een verweerde hoed en een klein houten meetlatje in zijn zak. Hij controleert ladingen eerst op gewicht voordat hij een afspraak bevestigt."
+    },
+    {
+      "id": "fd_yt_r09",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 9,
+      "name": "De herberg bij de brug",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r09",
+      "npc": "",
+      "intro": "Vanuit de eetzaal kun je de wagens op de brug zien wachten. Bij de deur hangt een bericht over de avondmaaltijd en de mogelijkheid om een kamer te huren.",
+      "focus": [
+        {
+          "nl": "het avondbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r04",
+        "zuid": "fd_yt_r14",
+        "west": "fd_yt_r08"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r10",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 10,
+      "name": "De kruidenierswinkel",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r10",
+      "npc": "",
+      "intro": "Kleine zakjes zout en gedroogde kruiden liggen op een lage plank. De winkelier zet een streep onder producten die voor het einde van de week moeten worden verkocht.",
+      "focus": [
+        {
+          "nl": "het voorraadlijstje",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r05",
+        "zuid": "fd_yt_r15",
+        "oost": "fd_yt_r11"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r11",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 11,
+      "name": "Het herstelatelier voor netten",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r11",
+      "npc": "",
+      "intro": "Een vrouw legt de beschadigde mazen van een visnet uit elkaar. Ze toont hoe je controleert of een reparatie stevig genoeg is voor de volgende vaart.",
+      "focus": [
+        {
+          "nl": "het visnet",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r06",
+        "zuid": "fd_yt_r16",
+        "west": "fd_yt_r10",
+        "oost": "fd_yt_r12"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r12",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 12,
+      "name": "Het loket voor handelsmeldingen",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r12",
+      "npc": "Inspecteur Salma",
+      "intro": "Aan het loket kan iemand een klacht over een levering indienen. Een medewerker bewaart de gegevens van beide partijen apart totdat de feiten zijn nagekeken.",
+      "focus": [
+        {
+          "nl": "het klachtenformulier",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r07",
+        "zuid": "fd_yt_r17",
+        "west": "fd_yt_r11",
+        "oost": "fd_yt_r13",
+        "naar het magazijn met vergunningen": "fd_yt_r16",
+        "naar het kantoor van de marktinspectie": "fd_yt_r18"
+      },
+      "quests": [],
+      "dialogue": "Een vergunning wordt betwist. Kun jij de feiten nagaan zonder iemand meteen te beschuldigen?",
+      "feature": null,
+      "npc_description": "Salma heeft donker krullend haar en draagt een eenvoudige grijze jas. Ze legt beide partijen rustig uit welke bewijsstukken ze nodig heeft."
+    },
+    {
+      "id": "fd_yt_r13",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 13,
+      "name": "Het overdekte boekhoudkantoor",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r13",
+      "npc": "",
+      "intro": "Een boekhouder ordent rekeningen op datum en bestemming. Een voorbeeld aan de muur toont wat je moet controleren voordat je een factuur goedkeurt.",
+      "focus": [
+        {
+          "nl": "de voorbeeldfactuur",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r08",
+        "zuid": "fd_yt_r18",
+        "west": "fd_yt_r12",
+        "oost": "fd_yt_r14"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r14",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 14,
+      "name": "De brugwachterskamer",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r14",
+      "npc": "",
+      "intro": "Vanuit het raam ziet de brugwachter wanneer grote boten de doorgang naderen. Een klok en een waarschuwingsbel helpen hem het verkeer op elkaar af te stemmen.",
+      "focus": [
+        {
+          "nl": "de waarschuwingsbel",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r09",
+        "zuid": "fd_yt_r19",
+        "west": "fd_yt_r13"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r15",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 15,
+      "name": "De eerste aanlegsteiger",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r15",
+      "npc": "",
+      "intro": "Het hout van de steiger is nat van de ochtendmist. Een touw ligt opgerold naast een bord dat aangeeft waar kleine boten mogen aanmeren.",
+      "focus": [
+        {
+          "nl": "het aanmeerbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r10",
+        "zuid": "fd_yt_r20",
+        "oost": "fd_yt_r16"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r16",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 16,
+      "name": "Het magazijn met vergunningen",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r16",
+      "npc": "Registerhouder Freek",
+      "intro": "In het magazijn hangt een overzicht van geldige handelsvergunningen. Eén nummer op het bord is doorgestreept; de reden staat op een afzonderlijk bericht.",
+      "focus": [
+        {
+          "nl": "het vergunningenregister",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r11",
+        "zuid": "fd_yt_r21",
+        "west": "fd_yt_r15",
+        "oost": "fd_yt_r17",
+        "terug naar het loket voor handelsmeldingen": "fd_yt_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag mij naar de vergunning. Niet elk nummer op het bord is nog geldig.",
+      "feature": null,
+      "npc_description": "Freek heeft een smal gezicht en draagt een leren map onder zijn arm. Hij houdt oude en nieuwe vergunningsnummers zorgvuldig gescheiden."
+    },
+    {
+      "id": "fd_yt_r17",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 17,
+      "name": "De lage kade",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r17",
+      "npc": "",
+      "intro": "Een visser repareert een mand terwijl het water tegen de stenen slaat. Een witte streep geeft aan hoe hoog het water bij de vorige storm stond.",
+      "focus": [
+        {
+          "nl": "de waterstreep",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r12",
+        "zuid": "fd_yt_r22",
+        "west": "fd_yt_r16",
+        "oost": "fd_yt_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r18",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 18,
+      "name": "Het kantoor van de marktinspectie",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r18",
+      "npc": "Controleur Dina",
+      "intro": "Twee verklaringen over een betwiste vergunning liggen open op een bureau. De controleur vraagt bezoekers eerst de datum van uitgifte te vergelijken.",
+      "focus": [
+        {
+          "nl": "het inspectierapport",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r13",
+        "zuid": "fd_yt_r23",
+        "west": "fd_yt_r17",
+        "oost": "fd_yt_r19",
+        "terug naar het loket voor handelsmeldingen": "fd_yt_r12"
+      },
+      "quests": [],
+      "dialogue": "Vraag naar de datum van controle, dan kan ik uitleggen wat ik heb vastgesteld.",
+      "feature": null,
+      "npc_description": "Dina draagt een lichte mantel en houdt haar bril vast wanneer ze documenten leest. Ze vergelijkt steeds de datum op het papier met de registratie."
+    },
+    {
+      "id": "fd_yt_r19",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 19,
+      "name": "De overdekte vissershut",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r19",
+      "npc": "",
+      "intro": "Tussen de opgehangen netten ligt een schaal met gereinigde vis. Een opschrift vertelt dat verse waar koel moet blijven en nog dezelfde dag wordt verkocht.",
+      "focus": [
+        {
+          "nl": "de visschaal",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r14",
+        "zuid": "fd_yt_r24",
+        "west": "fd_yt_r18"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r20",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 20,
+      "name": "De kleine scheepshelling",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r20",
+      "npc": "",
+      "intro": "Hier trekt een ploeg een boot langzaam op het droge. De voorman telt de stappen hardop, zodat niemand tegelijk aan het verkeerde touw trekt.",
+      "focus": [
+        {
+          "nl": "de scheepshelling",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r15",
+        "oost": "fd_yt_r21"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_r21",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 21,
+      "name": "De bomen langs het oeverpad",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r21",
+      "npc": "",
+      "intro": "Onder de bomen is de grond donker van het vocht. Een houten bord adviseert wandelaars na regen niet dicht bij de afbrokkelende rand te lopen.",
+      "focus": [
+        {
+          "nl": "het oeverbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r16",
+        "west": "fd_yt_r20",
+        "oost": "fd_yt_r22"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_yt_r22",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 22,
+      "name": "De rietkraag",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r22",
+      "npc": "",
+      "intro": "Naast een rustige bocht groeien hoge rietstengels. Een natuurwachter heeft een bord geplaatst dat uitlegt waarom vogels in de broedtijd niet mogen worden gestoord.",
+      "focus": [
+        {
+          "nl": "het natuurbord",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r17",
+        "west": "fd_yt_r21",
+        "oost": "fd_yt_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_yt_r23",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 23,
+      "name": "Het uitzicht op de samenvloeiing",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r23",
+      "npc": "",
+      "intro": "Vanaf een veilige verhoging zie je hoe twee waterlopen samenkomen. Een eenvoudige tekening legt uit dat stroming op verschillende plaatsen sterk kan verschillen.",
+      "focus": [
+        {
+          "nl": "de stromingsschets",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r18",
+        "west": "fd_yt_r22",
+        "oost": "fd_yt_r24"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": "",
+      "lighting": "outdoor"
+    },
+    {
+      "id": "fd_yt_r24",
+      "area": 41,
+      "district": "fd_yt_omgeving",
+      "pos": 24,
+      "name": "De zuidelijke aanlegplaats",
+      "level": "B1",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "verstaan, vergelijken en vragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de plaats",
+          "en": "place"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_yt_r24",
+      "npc": "",
+      "intro": "Een veerman vergelijkt het weerbericht met de toestand van zijn boot. Hij zegt dat een vertrek pas verantwoord is wanneer de zichtbaarheid voldoende is.",
+      "focus": [
+        {
+          "nl": "het weerbericht",
+          "en": "local scenery"
+        }
+      ],
+      "exits": {
+        "noord": "fd_yt_r19",
+        "west": "fd_yt_r23"
+      },
+      "quests": [],
+      "dialogue": "",
+      "feature": null,
+      "npc_description": ""
+    },
+    {
+      "id": "fd_yt_stop",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 25,
+      "name": "De overlandhalte van Yartar",
+      "level": "A2",
+      "theme": "Rivierhandel, contracten en verantwoorde bewijsvoering",
+      "grammar": "reistijden, voorwaarden en routes lezen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "reizen",
+        "present": "reis",
+        "past": "reisde",
+        "participle": "gereisd"
+      },
+      "item": "item_fd_yt_stop",
+      "npc": "Voerman Tariq",
+      "intro": "Op de vertrekplaats buiten de westpoort vertrekken wagens naar Triboar. Een affiche vermeldt de normale reistijd en vraagt reizigers hun bestemming vóór het instappen te controleren. De vaarroutes op de rivier worden hier niet als directe karavaanverbinding verkocht. Naar het westen loopt het voetpad naar Triboar. In het oosten begint de vlonder richting Everlund.",
+      "focus": [
+        {
+          "nl": "het vertrekbord",
+          "en": "departure board"
+        }
+      ],
+      "exits": {
+        "zuid": "fd_yt_r02",
+        "evermoorweg naar triboar": "walk_river_yt",
+        "evermoorweg naar everlund": "walk_moor_rail"
+      },
+      "quests": [],
+      "dialogue": "Vandaag gaat deze wagen naar Triboar, niet over het water.",
+      "feature": null,
+      "npc_description": "Tariq is een brede man met een kort vest en modder op zijn laarzen. Hij laat iedereen eerst de route naar Triboar controleren.",
+      "walk_minutes": {
+        "evermoorweg naar triboar": 60,
+        "evermoorweg naar everlund": 40
+      }
+    },
+    {
+      "id": "witness_yt_desk",
+      "name": "Het briefkantoor bij de weegschaal",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 26,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het verzendboek",
+          "en": "dispatch ledger"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_yt_desk",
+      "npc": "Schrijver Pol",
+      "npc_description": "Pol heeft het verzendboek met een lat opengehouden. Hij wijst naar de verschillende kolommen.",
+      "dialogue": "Ik heb de reserveerbladen en de verklaringen apart ingeschreven. Hier kun je de nummers nakijken.",
+      "intro": "Het boek met verzendnummers ligt naast een rij vaste gewichten. Twee nummerreeksen staan op afzonderlijke bladzijden.",
+      "exits": {
+        "zuid": "fd_yt_r03",
+        "oost": "witness_yt_copy",
+        "noord": "witness_yt_dispatch"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_yt_copy",
+      "name": "De afschrifttafel bij het briefkantoor",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 27,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het afschrift",
+          "en": "copy"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_yt_copy",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op een brede tafel liggen twee vellen met dezelfde breedte. Het afschrift heeft een donkerder rand waar het is bijgesneden.",
+      "exits": {
+        "west": "witness_yt_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_yt_dispatch",
+      "name": "De verzendnis van het briefkantoor",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 28,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de ontvangstbevestiging",
+          "en": "receipt acknowledgement"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_yt_dispatch",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een touw hangt tussen twee haken. Bevestigingen zitten per bestemming op het touw vast.",
+      "exits": {
+        "zuid": "witness_yt_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_match",
+      "name": "Het zoekloket bij de graanhandel",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 29,
+      "level": "B1",
+      "theme": "Een gevonden kar, met voorbehoud",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het aankomstregister",
+          "en": "arrival register"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_match",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op het plein stopt het wagenspoor bij een nis. Binnen ligt het aankomstregister open op een houten steun.",
+      "exits": {
+        "zuid": "fd_yt_r04",
+        "oost": "medium_detail_match_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_detail_match_source",
+      "name": "De nis voor gevonden goederen",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 30,
+      "level": "B1",
+      "theme": "Een gevonden kar, met voorbehoud",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "de inventarisopmerking",
+          "en": "inventory note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_detail_match_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Naast een leeg vak voor gevonden goederen ligt een korte opmerking over wat al is genoteerd.",
+      "exits": {
+        "west": "medium_detail_match"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_yt_copy",
+      "name": "De kopieerbalie bij de riviermarkt",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 31,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de zetinstructie",
+          "en": "copying rules"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_yt_copy",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een onvolledig vel ligt naast een zware klem. De zetinstructie is op de muur achter de klem bevestigd.",
+      "exits": {
+        "terug naar de riviermarkt": "fd_yt_r07",
+        "oost": "routebook_yt_tray",
+        "noord": "routebook_yt_book"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_yt_tray",
+      "name": "Het droogrek achter de kopieerbalie",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 32,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de proefdruk",
+          "en": "proof"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_yt_tray",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan een houten lat hangt een proefdruk. Naast de eerste regel staat een korte aantekening met potlood.",
+      "exits": {
+        "west": "routebook_yt_copy"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_yt_book",
+      "name": "De boekenkast van de kopieerbalie",
+      "area": 41,
+      "district": "fd_yt_centrum",
+      "pos": 33,
+      "level": "B2",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "de bezorglijst",
+          "en": "distribution record"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_yt_book",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "In een lage kast ligt een strook papier waarop bestemmingen zijn genoteerd. De oude gids heeft een eigen vak.",
+      "exits": {
+        "zuid": "routebook_yt_copy"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

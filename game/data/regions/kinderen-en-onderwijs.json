@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 18,
+    "name": "Kinderen en Onderwijs",
+    "level": "B1",
+    "theme": "Opgroeien, onderwijs en gezin",
+    "grammar": "bijzinnen; adviezen",
+    "districts": [
+      "d18_0",
+      "d18_1",
+      "d18_2",
+      "d18_3"
+    ],
+    "rooms": [
+      "r18_0_0",
+      "r18_0_1",
+      "r18_0_2",
+      "r18_0_3",
+      "r18_0_4",
+      "r18_0_5",
+      "r18_0_6",
+      "r18_0_7",
+      "r18_0_8",
+      "r18_0_9",
+      "r18_0_10",
+      "r18_0_11",
+      "r18_0_12",
+      "r18_0_13",
+      "r18_0_14",
+      "r18_0_15",
+      "r18_1_0",
+      "r18_1_1",
+      "r18_1_2",
+      "r18_1_3",
+      "r18_1_4",
+      "r18_1_5",
+      "r18_1_6",
+      "r18_1_7",
+      "r18_1_8",
+      "r18_1_9",
+      "r18_1_10",
+      "r18_1_11",
+      "r18_1_12",
+      "r18_1_13",
+      "r18_1_14",
+      "r18_1_15",
+      "r18_2_0",
+      "r18_2_1",
+      "r18_2_2",
+      "r18_2_3",
+      "r18_2_4",
+      "r18_2_5",
+      "r18_2_6",
+      "r18_2_7",
+      "r18_2_8",
+      "r18_2_9",
+      "r18_2_10",
+      "r18_2_11",
+      "r18_2_12",
+      "r18_2_13",
+      "r18_2_14",
+      "r18_2_15",
+      "r18_3_0",
+      "r18_3_1",
+      "r18_3_2",
+      "r18_3_3",
+      "r18_3_4",
+      "r18_3_5",
+      "r18_3_6",
+      "r18_3_7",
+      "r18_3_8",
+      "r18_3_9",
+      "r18_3_10",
+      "r18_3_11",
+      "r18_3_12",
+      "r18_3_13",
+      "r18_3_14",
+      "r18_3_15"
+    ],
+    "hub": "r18_0_0"
+  },
+  "districts": [
+    {
+      "id": "d18_0",
+      "area": 18,
+      "name": "Kinderopvang",
+      "level": "B1",
+      "grammar": "bijzinnen; adviezen",
+      "rooms": [
+        "r18_0_0",
+        "r18_0_1",
+        "r18_0_2",
+        "r18_0_3",
+        "r18_0_4",
+        "r18_0_5",
+        "r18_0_6",
+        "r18_0_7",
+        "r18_0_8",
+        "r18_0_9",
+        "r18_0_10",
+        "r18_0_11",
+        "r18_0_12",
+        "r18_0_13",
+        "r18_0_14",
+        "r18_0_15"
+      ],
+      "hub": "r18_0_0"
+    },
+    {
+      "id": "d18_1",
+      "area": 18,
+      "name": "Kleuterschool",
+      "level": "B1",
+      "grammar": "bijzinnen; adviezen",
+      "rooms": [
+        "r18_1_0",
+        "r18_1_1",
+        "r18_1_2",
+        "r18_1_3",
+        "r18_1_4",
+        "r18_1_5",
+        "r18_1_6",
+        "r18_1_7",
+        "r18_1_8",
+        "r18_1_9",
+        "r18_1_10",
+        "r18_1_11",
+        "r18_1_12",
+        "r18_1_13",
+        "r18_1_14",
+        "r18_1_15"
+      ],
+      "hub": "r18_1_0"
+    },
+    {
+      "id": "d18_2",
+      "area": 18,
+      "name": "Oudercontact",
+      "level": "B1",
+      "grammar": "bijzinnen; adviezen",
+      "rooms": [
+        "r18_2_0",
+        "r18_2_1",
+        "r18_2_2",
+        "r18_2_3",
+        "r18_2_4",
+        "r18_2_5",
+        "r18_2_6",
+        "r18_2_7",
+        "r18_2_8",
+        "r18_2_9",
+        "r18_2_10",
+        "r18_2_11",
+        "r18_2_12",
+        "r18_2_13",
+        "r18_2_14",
+        "r18_2_15"
+      ],
+      "hub": "r18_2_0"
+    },
+    {
+      "id": "d18_3",
+      "area": 18,
+      "name": "Huiswerkhoek",
+      "level": "B1",
+      "grammar": "bijzinnen; adviezen",
+      "rooms": [
+        "r18_3_0",
+        "r18_3_1",
+        "r18_3_2",
+        "r18_3_3",
+        "r18_3_4",
+        "r18_3_5",
+        "r18_3_6",
+        "r18_3_7",
+        "r18_3_8",
+        "r18_3_9",
+        "r18_3_10",
+        "r18_3_11",
+        "r18_3_12",
+        "r18_3_13",
+        "r18_3_14",
+        "r18_3_15"
+      ],
+      "hub": "r18_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r18_0_0",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 0,
+      "name": "De schoolpoort — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_0",
+      "npc": "Juf An",
+      "intro": "In de kinderopvang spelen jonge kinderen op een zachte mat. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_0_4",
+        "oost": "r18_0_1",
+        "volgende wijk": "r18_1_0",
+        "vorige regio": "r17_0_0",
+        "volgende regio": "r19_0_0",
+        "terug naar de instelling": "fd_wd_language_hall"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "An heeft rossig haar in een losse knot en groene ogen. Rond haar neus zitten kleine sproeten."
+    },
+    {
+      "id": "r18_0_1",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 1,
+      "name": "Het prikbord — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_0_5",
+        "west": "r18_0_0",
+        "oost": "r18_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_2",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 2,
+      "name": "De kapstok — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_0_6",
+        "west": "r18_0_1",
+        "oost": "r18_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_3",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 3,
+      "name": "De gang — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        },
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_0_7",
+        "west": "r18_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_4",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 4,
+      "name": "De speelhoek — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_0",
+        "zuid": "r18_0_8",
+        "oost": "r18_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_5",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 5,
+      "name": "De knutseltafel — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_1",
+        "zuid": "r18_0_9",
+        "west": "r18_0_4",
+        "oost": "r18_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_6",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 6,
+      "name": "Het secretariaat — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        },
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_2",
+        "zuid": "r18_0_10",
+        "west": "r18_0_5",
+        "oost": "r18_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_7",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 7,
+      "name": "De speelplaats — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_3",
+        "zuid": "r18_0_11",
+        "west": "r18_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_8",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 8,
+      "name": "De boekenhoek — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_8",
+      "npc": "Lotte Peeters",
+      "intro": "Op de lage plank staan prentenboeken. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_4",
+        "zuid": "r18_0_12",
+        "oost": "r18_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Kun je uitleggen waarom dat belangrijk is?",
+      "npc_description": "Lotte heeft donkerblond haar in een vlecht en blauwe ogen. Op haar neus zitten sproeten."
+    },
+    {
+      "id": "r18_0_9",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 9,
+      "name": "De materiaalkast — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_5",
+        "zuid": "r18_0_13",
+        "west": "r18_0_8",
+        "oost": "r18_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de materiaalkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_10",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 10,
+      "name": "De kring — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_6",
+        "zuid": "r18_0_14",
+        "west": "r18_0_9",
+        "oost": "r18_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_11",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 11,
+      "name": "De doorgang — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_7",
+        "zuid": "r18_0_15",
+        "west": "r18_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_12",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 12,
+      "name": "De rustige klas — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_8",
+        "oost": "r18_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_13",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 13,
+      "name": "De oefentafel — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        },
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_9",
+        "west": "r18_0_12",
+        "oost": "r18_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_14",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 14,
+      "name": "Het afsprakenbord — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_10",
+        "west": "r18_0_13",
+        "oost": "r18_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_0_15",
+      "area": 18,
+      "district": "d18_0",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — Kinderopvang",
+      "level": "B1",
+      "theme": "Kinderopvang",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de crèche",
+          "en": "daycare"
+        },
+        {
+          "nl": "de begeleider",
+          "en": "caregiver"
+        },
+        {
+          "nl": "het dutje",
+          "en": "nap"
+        },
+        {
+          "nl": "de luier",
+          "en": "diaper"
+        },
+        {
+          "nl": "het speelgoed",
+          "en": "toy"
+        },
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        },
+        {
+          "nl": "de inschrijving",
+          "en": "registration"
+        },
+        {
+          "nl": "de wenperiode",
+          "en": "settling-in period"
+        }
+      ],
+      "verb": {
+        "base": "helpen",
+        "present": "help",
+        "past": "hielp",
+        "participle": "geholpen"
+      },
+      "item": "item_r18_0_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. In de kinderopvang spelen jonge kinderen op een zachte mat.",
+      "focus": [
+        {
+          "nl": "de maaltijd",
+          "en": "meal"
+        },
+        {
+          "nl": "het ophalen",
+          "en": "pickup"
+        },
+        {
+          "nl": "de opvang",
+          "en": "care"
+        }
+      ],
+      "exits": {
+        "noord": "r18_0_11",
+        "west": "r18_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_0",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 0,
+      "name": "De schoolpoort — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_0",
+      "npc": "Juf An",
+      "intro": "Aan de kleuterschool hangen kleine jassen aan lage kapstokken. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_1_4",
+        "oost": "r18_1_1",
+        "vorige wijk": "r18_0_0",
+        "volgende wijk": "r18_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Welke oplossing zou je voorstellen?",
+      "npc_description": "An heeft rossig haar in een losse knot en groene ogen. Rond haar neus zitten kleine sproeten."
+    },
+    {
+      "id": "r18_1_1",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 1,
+      "name": "Het prikbord — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_1_5",
+        "west": "r18_1_0",
+        "oost": "r18_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_2",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 2,
+      "name": "De kapstok — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_1_6",
+        "west": "r18_1_1",
+        "oost": "r18_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_3",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 3,
+      "name": "De gang — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        },
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_1_7",
+        "west": "r18_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_4",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 4,
+      "name": "De speelhoek — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_0",
+        "zuid": "r18_1_8",
+        "oost": "r18_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_5",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 5,
+      "name": "De knutseltafel — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_1",
+        "zuid": "r18_1_9",
+        "west": "r18_1_4",
+        "oost": "r18_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_6",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 6,
+      "name": "Het secretariaat — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        },
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_2",
+        "zuid": "r18_1_10",
+        "west": "r18_1_5",
+        "oost": "r18_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_7",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 7,
+      "name": "De speelplaats — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_3",
+        "zuid": "r18_1_11",
+        "west": "r18_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_8",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 8,
+      "name": "De boekenhoek — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_8",
+      "npc": "Milan Janssens",
+      "intro": "Op de lage plank staan prentenboeken. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_4",
+        "zuid": "r18_1_12",
+        "oost": "r18_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Welke oplossing zou je voorstellen?",
+      "npc_description": "Milan heeft donker krullend haar en een fijn gezicht. Op zijn kin zit een klein litteken."
+    },
+    {
+      "id": "r18_1_9",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 9,
+      "name": "De materiaalkast — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Een medewerker heeft hier eerder een kleine uitleg gegeven.",
+      "focus": [
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_5",
+        "zuid": "r18_1_13",
+        "west": "r18_1_8",
+        "oost": "r18_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de materiaalkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_10",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 10,
+      "name": "De kring — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_6",
+        "zuid": "r18_1_14",
+        "west": "r18_1_9",
+        "oost": "r18_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_11",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 11,
+      "name": "De doorgang — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_7",
+        "zuid": "r18_1_15",
+        "west": "r18_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_12",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 12,
+      "name": "De rustige klas — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_8",
+        "oost": "r18_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_13",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 13,
+      "name": "De oefentafel — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Een kort gesprek in de buurt maakt duidelijk waar je terechtkunt.",
+      "focus": [
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        },
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_9",
+        "west": "r18_1_12",
+        "oost": "r18_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_14",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 14,
+      "name": "Het afsprakenbord — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_10",
+        "west": "r18_1_13",
+        "oost": "r18_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_1_15",
+      "area": 18,
+      "district": "d18_1",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — Kleuterschool",
+      "level": "B1",
+      "theme": "Kleuterschool",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "de kleuter",
+          "en": "preschooler"
+        },
+        {
+          "nl": "de juf",
+          "en": "teacher"
+        },
+        {
+          "nl": "de kring",
+          "en": "circle time"
+        },
+        {
+          "nl": "de klas",
+          "en": "classroom"
+        },
+        {
+          "nl": "de rugzak",
+          "en": "backpack"
+        },
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        },
+        {
+          "nl": "de tekening",
+          "en": "drawing"
+        },
+        {
+          "nl": "de knutseltafel",
+          "en": "craft table"
+        }
+      ],
+      "verb": {
+        "base": "leren",
+        "present": "leer",
+        "past": "leerde",
+        "participle": "geleerd"
+      },
+      "item": "item_r18_1_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. Aan de kleuterschool hangen kleine jassen aan lage kapstokken.",
+      "focus": [
+        {
+          "nl": "het knutselwerk",
+          "en": "craft"
+        },
+        {
+          "nl": "het liedje",
+          "en": "song"
+        },
+        {
+          "nl": "de speelplaats",
+          "en": "playground"
+        }
+      ],
+      "exits": {
+        "noord": "r18_1_11",
+        "west": "r18_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_0",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 0,
+      "name": "De schoolpoort — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_0",
+      "npc": "Juf An",
+      "intro": "Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_2_4",
+        "oost": "r18_2_1",
+        "vorige wijk": "r18_1_0",
+        "volgende wijk": "r18_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "An heeft rossig haar in een losse knot en groene ogen. Rond haar neus zitten kleine sproeten."
+    },
+    {
+      "id": "r18_2_1",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 1,
+      "name": "Het prikbord — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_2_5",
+        "west": "r18_2_0",
+        "oost": "r18_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_2",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 2,
+      "name": "De kapstok — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_2_6",
+        "west": "r18_2_1",
+        "oost": "r18_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_3",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 3,
+      "name": "De gang — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        },
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_2_7",
+        "west": "r18_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_4",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 4,
+      "name": "De speelhoek — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_0",
+        "zuid": "r18_2_8",
+        "oost": "r18_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_5",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 5,
+      "name": "De knutseltafel — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_1",
+        "zuid": "r18_2_9",
+        "west": "r18_2_4",
+        "oost": "r18_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_6",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 6,
+      "name": "Het secretariaat — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        },
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_2",
+        "zuid": "r18_2_10",
+        "west": "r18_2_5",
+        "oost": "r18_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_7",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 7,
+      "name": "De speelplaats — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_3",
+        "zuid": "r18_2_11",
+        "west": "r18_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_8",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 8,
+      "name": "De boekenhoek — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_8",
+      "npc": "Yassin Vermeulen",
+      "intro": "Op de lage plank staan prentenboeken. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_4",
+        "zuid": "r18_2_12",
+        "oost": "r18_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Wat heb je tot nu toe ontdekt?",
+      "npc_description": "Yassin heeft dik donker haar en bruine ogen. Zijn linkerwenkbrauw heeft een smal streepje."
+    },
+    {
+      "id": "r18_2_9",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 9,
+      "name": "De materiaalkast — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Je kunt hier oefenen met vragen stellen en goed luisteren.",
+      "focus": [
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_5",
+        "zuid": "r18_2_13",
+        "west": "r18_2_8",
+        "oost": "r18_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_10",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 10,
+      "name": "De kring — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_6",
+        "zuid": "r18_2_14",
+        "west": "r18_2_9",
+        "oost": "r18_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_11",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 11,
+      "name": "De doorgang — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_7",
+        "zuid": "r18_2_15",
+        "west": "r18_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_12",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 12,
+      "name": "De rustige klas — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_8",
+        "oost": "r18_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_13",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 13,
+      "name": "De oefentafel — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Je merkt dat bezoekers rustig de tijd nemen om rond te kijken.",
+      "focus": [
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        },
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_9",
+        "west": "r18_2_12",
+        "oost": "r18_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_14",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 14,
+      "name": "Het afsprakenbord — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_10",
+        "west": "r18_2_13",
+        "oost": "r18_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_2_15",
+      "area": 18,
+      "district": "d18_2",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — Oudercontact",
+      "level": "B1",
+      "theme": "Oudercontact",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het oudercontact",
+          "en": "parent-teacher meeting"
+        },
+        {
+          "nl": "de vooruitgang",
+          "en": "progress"
+        },
+        {
+          "nl": "de ontwikkeling",
+          "en": "development"
+        },
+        {
+          "nl": "de moeilijkheid",
+          "en": "difficulty"
+        },
+        {
+          "nl": "de aandacht",
+          "en": "attention"
+        },
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        },
+        {
+          "nl": "de ondersteuning",
+          "en": "support"
+        }
+      ],
+      "verb": {
+        "base": "bespreken",
+        "present": "bespreek",
+        "past": "besprak",
+        "participle": "besproken"
+      },
+      "item": "item_r18_2_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. Tijdens het oudercontact bespreekt de leerkracht de ontwikkeling van een kind.",
+      "focus": [
+        {
+          "nl": "de observatie",
+          "en": "observation"
+        },
+        {
+          "nl": "het gedrag",
+          "en": "behavior"
+        },
+        {
+          "nl": "het advies",
+          "en": "advice"
+        }
+      ],
+      "exits": {
+        "noord": "r18_2_11",
+        "west": "r18_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_0",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 0,
+      "name": "De schoolpoort — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_0",
+      "npc": "Juf An",
+      "intro": "In de huiswerkhoek maken kinderen oefeningen aan een grote tafel. Bij de schoolpoort komen ouders met hun kinderen aan.",
+      "focus": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_3_4",
+        "oost": "r18_3_1",
+        "vorige wijk": "r18_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Kun je beschrijven hoe het werkt?",
+      "npc_description": "An heeft rossig haar in een losse knot en groene ogen. Rond haar neus zitten kleine sproeten."
+    },
+    {
+      "id": "r18_3_1",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 1,
+      "name": "Het prikbord — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_1",
+      "npc": "",
+      "intro": "Op het prikbord hangt het programma voor deze week. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_3_5",
+        "west": "r18_3_0",
+        "oost": "r18_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het prikbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_2",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 2,
+      "name": "De kapstok — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_2",
+      "npc": "",
+      "intro": "Kleine jassen hangen onder de namen van de kinderen. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_3_6",
+        "west": "r18_3_1",
+        "oost": "r18_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_3",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 3,
+      "name": "De gang — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_3",
+      "npc": "",
+      "intro": "In de gang hoor je stemmen uit verschillende lokalen. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "zuid": "r18_3_7",
+        "west": "r18_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_4",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 4,
+      "name": "De speelhoek — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_4",
+      "npc": "",
+      "intro": "Op een laag tapijt liggen bouwblokken en puzzels. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_0",
+        "zuid": "r18_3_8",
+        "oost": "r18_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_5",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 5,
+      "name": "De knutseltafel — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_5",
+      "npc": "",
+      "intro": "Papier en kleurpotloden liggen klaar op tafel. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_1",
+        "zuid": "r18_3_9",
+        "west": "r18_3_4",
+        "oost": "r18_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de knutseltafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_6",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 6,
+      "name": "Het secretariaat — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_6",
+      "npc": "",
+      "intro": "Bij het secretariaat kun je een praktische vraag stellen. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_2",
+        "zuid": "r18_3_10",
+        "west": "r18_3_5",
+        "oost": "r18_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het secretariaat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_7",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 7,
+      "name": "De speelplaats — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_7",
+      "npc": "",
+      "intro": "Buiten spelen kinderen onder toezicht. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_3",
+        "zuid": "r18_3_11",
+        "west": "r18_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_8",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 8,
+      "name": "De boekenhoek — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_8",
+      "npc": "Thomas De Smet",
+      "intro": "Op de lage plank staan prentenboeken. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_4",
+        "zuid": "r18_3_12",
+        "oost": "r18_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Als je kind voor het eerst naar school gaat, kan een vast afscheid helpen. Kun je beschrijven hoe het werkt?",
+      "npc_description": "Thomas is slank gebouwd en heeft kort blond haar. Zijn wenkbrauwen zijn opvallend donker."
+    },
+    {
+      "id": "r18_3_9",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 9,
+      "name": "De materiaalkast — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_9",
+      "npc": "",
+      "intro": "De leerkracht bewaart hier schriften en knutselmateriaal. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_5",
+        "zuid": "r18_3_13",
+        "west": "r18_3_8",
+        "oost": "r18_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de materiaalkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_10",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 10,
+      "name": "De kring — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_10",
+      "npc": "",
+      "intro": "De stoelen staan in een kring voor het gesprek. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_6",
+        "zuid": "r18_3_14",
+        "west": "r18_3_9",
+        "oost": "r18_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kring. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_11",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 11,
+      "name": "De doorgang — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_11",
+      "npc": "",
+      "intro": "De deur leidt naar een ander klaslokaal. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_7",
+        "zuid": "r18_3_15",
+        "west": "r18_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_12",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 12,
+      "name": "De rustige klas — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_12",
+      "npc": "",
+      "intro": "Het lokaal is ingericht om geconcentreerd te werken. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_8",
+        "oost": "r18_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r18_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_13",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 13,
+      "name": "De oefentafel — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_13",
+      "npc": "",
+      "intro": "Hier kunnen kinderen een opdracht rustig proberen. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        },
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_9",
+        "west": "r18_3_12",
+        "oost": "r18_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de oefentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_14",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 14,
+      "name": "Het afsprakenbord — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_14",
+      "npc": "",
+      "intro": "Op het bord staan praktische afspraken voor de klas. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_10",
+        "west": "r18_3_13",
+        "oost": "r18_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het afsprakenbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r18_3_15",
+      "area": 18,
+      "district": "d18_3",
+      "pos": 15,
+      "name": "Het raam aan de speelplaats — Huiswerkhoek",
+      "level": "B1",
+      "theme": "Huiswerkhoek",
+      "grammar": "bijzinnen; adviezen",
+      "words": [
+        {
+          "nl": "het huiswerk",
+          "en": "homework"
+        },
+        {
+          "nl": "de oefening",
+          "en": "exercise"
+        },
+        {
+          "nl": "de verbetering",
+          "en": "correction"
+        },
+        {
+          "nl": "het antwoord",
+          "en": "answer"
+        },
+        {
+          "nl": "de uitleg",
+          "en": "explanation"
+        },
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        },
+        {
+          "nl": "de toets",
+          "en": "test"
+        },
+        {
+          "nl": "de planning",
+          "en": "schedule"
+        }
+      ],
+      "verb": {
+        "base": "oefenen",
+        "present": "oefen",
+        "past": "oefende",
+        "participle": "geoefend"
+      },
+      "item": "item_r18_3_15",
+      "npc": "",
+      "intro": "Door het raam kun je de speelplaats zien. In de huiswerkhoek maken kinderen oefeningen aan een grote tafel.",
+      "focus": [
+        {
+          "nl": "het schrift",
+          "en": "notebook"
+        },
+        {
+          "nl": "de les",
+          "en": "lesson"
+        },
+        {
+          "nl": "de herhaling",
+          "en": "repetition"
+        }
+      ],
+      "exits": {
+        "noord": "r18_3_11",
+        "west": "r18_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r18_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de speelplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r18_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "module": "marches_authority",
+  "texts": {
+    "person": "Hoge Maarschalk Methrammar Aerasumé",
+    "observe_print_spoken_line": "Methrammar: “Als de Herenalliantie bijeenkomt, spreekt Taern voor onze stad. Ik laat hem weten wat de inwoners hier nodig hebben. Vraag hem wat hij daar zelf heeft gehoord.”",
+    "observe_replies": "Ilse vraagt nu aan de andere plaatsen wie elk sein heeft ontvangen. Als dat niet duidelijk is, laat ik het bericht opnieuw doorgeven.",
+    "observe_replies_2": "Ilse geeft waarschuwingen door aan Everlund. Over opvang aan de poort beslist Sundabar zelf.",
+    "observe_replies_3": "Ilse bewaakt de berichten op onze eigen route. Als Sef iets wil melden, kan hij met haar spreken.",
+    "observe_print_spoken_line_2": "”",
+    "local_scene_return": "Methrammar houdt tijd vrij voor vragen. Typ ",
+    "observe_print_spoken_line_3": "Methrammar: “",
+    "gate_witness_request": "Ik wil van de mensen aan de poort horen wat ze zelf hebben meegemaakt. De wacht kan alvast een vrij pad aanwijzen."
+  },
+  "answers": {},
+  "feedback": {}
+}

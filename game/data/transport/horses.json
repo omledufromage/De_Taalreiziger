@@ -1,0 +1,25 @@
+{
+  "stables": {
+    "fd_wd_hire_stable": "Waterdeep",
+    "fd_ll_hire_stable": "Leilon",
+    "fd_nw_high_stable": "Neverwinter"
+  },
+  "legs": [
+    {
+      "endpoints": [
+        "fd_wd_hire_stable",
+        "fd_ll_hire_stable"
+      ],
+      "fare": "economy:riding.fd_ll_hire_stable.fd_wd_hire_stable",
+      "hours": 12
+    },
+    {
+      "endpoints": [
+        "fd_ll_hire_stable",
+        "fd_nw_high_stable"
+      ],
+      "fare": "economy:riding.fd_ll_hire_stable.fd_nw_high_stable",
+      "hours": 13
+    }
+  ]
+}

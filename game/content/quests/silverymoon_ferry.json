@@ -1,0 +1,57 @@
+{
+  "module": "silverymoon_ferry",
+  "title": "Een snelle oversteek zonder kar",
+  "texts": {
+    "stages_1_result": "Simeon kiest de boot voor {FARE} koperstukken. Hij houdt zijn schoudertas bij zich.",
+    "stages_answers_1": "veer {FARE}",
+    "stages_1_answers_2": "overzetboot {FARE}",
+    "stages_1_answers_3": "veer {FARE} koperstukken",
+    "stages_sources_1_text": "Overzetboot: {FARE} koperstukken per reiziger, {MINUTES} minuten van steiger tot steiger. Een tas die je zelf draagt mag mee. Karren en paarden gaan over de brug. De brug is gratis.",
+    "stages_1_writing_model": "Neem de overzetboot. De rit kost {FARE} koperstukken en duurt {MINUTES} minuten.",
+    "stages_2_writing_model": "Met een tas kun je met de boot mee voor {FARE} koperstukken. Met een kar steek je gratis over via de brug.",
+    "city": "Silverymoon",
+    "stages_1_title": "Welke oversteek past bij de reiziger?",
+    "stages_1_goal": "Help Simeon kiezen. Noem de oversteek en geef de prijs.",
+    "stages_1_prompt": "Typ quest antwoord <veer/brug> <0/4>.",
+    "stages_1_followup": "Aan de overkant ligt een ontwerp voor een bericht over de oversteek.",
+    "stages_1_location": "De veersteiger aan de Noordoever",
+    "stages_2_title": "Een bericht voor twee soorten reizigers",
+    "stages_2_goal": "Verbeter het bericht voor mensen met een kar zonder het tarief voor de boot ermee te verwarren.",
+    "stages_2_prompt": "Typ quest antwoord <kar brug/kar boot> <gratis/4 koper>.",
+    "stages_2_followup": "Je krijgt één veerbon. Die wordt gebruikt bij je volgende overtocht.",
+    "stages_2_location": "De veersteiger aan de Zuidoever",
+    "1_sources_2_text": "Ik heb één schoudertas bij me. Ik moet over twintig minuten aan de steiger aan de overkant zijn. Ik wil maximaal vijf koperstukken betalen. Te voet kom ik te laat.",
+    "1_sources_2_location": "het plein van de noordelijke oever",
+    "stages_1_writing_prompt": "Schrijf een kort reisadvies aan Simeon.",
+    "stages_1_writing_checklist": "Noem het vaarmiddel, de prijs en de tijd in minuten.",
+    "2_sources_1_text": "Voor reizigers met een tas: neem de overzetboot. Wie een kar meebrengt, moet ergens anders oversteken. Voeg toe waar die mensen terechtkunnen en wat ze daar betalen.",
+    "stages_sources_2_text": "De brug is vrij toegankelijk en gratis. Wie met een handkar komt, neemt de afrit bij de brug en laat de noodstrook vrij.",
+    "stages_sources_2_location": "de toegang tot de Maanbrug",
+    "stages_2_writing_prompt": "Schrijf twee aanwijzingen voor de volgende bezoekers.",
+    "stages_2_writing_checklist": "Houd reizigers met handbagage en mensen met een kar apart.",
+    "stages_writing_vocabulary_1": "de oversteek",
+    "writing_vocabulary_1_2": "crossing",
+    "writing_vocabulary_2_1": "de handbagage",
+    "1_writing_vocabulary_2": "carry-on luggage",
+    "writing_vocabulary_3_1": "maximaal",
+    "writing_vocabulary_3_2": "at most",
+    "2_writing_vocabulary_1": "afzonderlijk",
+    "writing_vocabulary_1_2_2": "separately",
+    "writing_vocabulary_2_1_2": "langsheen",
+    "stages_writing_vocabulary_2": "along",
+    "writing_vocabulary_3_1_2": "de noodstrook",
+    "writing_vocabulary_3_2_2": "emergency lane"
+  },
+  "answers": {
+    "stages_2_answers": [
+      "kar brug gratis",
+      "kar via de brug gratis",
+      "kar over de brug gratis"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Vergelijk zijn tijd en budget met het tarief. Heeft hij alleen handbagage?",
+    "stages_2_feedback": "Lees welke oversteek voor karren bedoeld is en of die route een tarief heeft.",
+    "stages_2_result": "Het veerbericht stuurt mensen met een kar naar de gratis brugroute. Het veertarief blijft op een afzonderlijke regel staan."
+  }
+}

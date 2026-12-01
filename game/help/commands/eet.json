@@ -1,0 +1,18 @@
+{
+  "title": [
+    "ETEN",
+    "EAT FOOD"
+  ],
+  "entries": [
+    [
+      "eet brood",
+      "Eet gekocht brood om je honger te stillen.",
+      "Eat purchased bread to reduce hunger"
+    ],
+    [
+      "eet appel",
+      "Eet een appel uit je voorraad.",
+      "Eat an apple in your food inventory"
+    ]
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "module": "silverymoon_music",
+  "title": "Een viool voor de repetitie",
+  "texts": {
+    "city": "Silverymoon",
+    "stages_1_title": "Welke viool kan mee?",
+    "stages_1_goal": "Zoek voor Nela een viool die past en tijdens de hele repetitie beschikbaar is.",
+    "stages_1_prompt": "Geef de letter en het uur waarop Nela klaar is. Typ quest antwoord <a/b/c> <einduur>.",
+    "stages_1_followup": "Loop oost en dan zuid naar de inlevertafel voor de volgende opdracht.",
+    "stages_1_location": "Het uitleenloket aan de Zuidoever",
+    "stages_2_title": "De snaar bij het terugbrengen",
+    "stages_2_goal": "Maak een juiste melding over Nela’s viool, zodat de volgende speler een nagekeken instrument krijgt.",
+    "stages_2_prompt": "Noem waar de viool naartoe moet en wat er losging of brak. Typ quest antwoord <werkplaats/rek> <losse stemknop/gebroken snaar>.",
+    "stages_2_followup": "De terugbrengkaart blijft beschikbaar. Loop oost en dan noord naar de repetitiezaal.",
+    "stages_2_location": "De inlevertafel voor instrumenten",
+    "stages_2_self_check": "Schrijf een korte melding met “tijdens” en “daarna”. Zelfcheck: “Tijdens de repetitie ging de stemknop los. Daarna heb ik de viool niet meer gebruikt. Willen jullie de viool nakijken?”",
+    "stages_sources_1_text": "Sam: “Nela heeft een kleine viool nodig. Ze oefent van 16 tot 17 uur.”",
+    "1_sources_2_text": "Lijst vóór de reservering: viool A is klein en vrij tot 16.30 uur. Viool B is groot en vrij tot 18 uur. Viool C is klein en vrij tot 17.30 uur.",
+    "1_sources_2_location": "het uitleenrek ten zuiden van het loket",
+    "2_sources_1_text": "Nela: “De snaar klonk eerst normaal. Tijdens de repetitie ging de stemknop los. Ik heb de viool daarna niet meer gebruikt. De snaar is niet gebroken.”",
+    "stages_sources_2_text": "Op het blad van gastdocent Forell Luekuan staat: “Bij een losse stemknop geef je het instrument aan de werkplaats. Bij een gebroken snaar noteer je ook welke snaar vervangen moet worden. Leg een instrument pas terug in het rek als de werkplaats het heeft nagekeken.”",
+    "stages_sources_2_location": "de werkplaats ten zuiden van de inlevertafel"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "c 17",
+      "c 17 uur",
+      "viool c 17 uur",
+      "c 17.00",
+      "c 17:00",
+      "c zeventien uur"
+    ],
+    "stages_2_answers": [
+      "werkplaats losse stemknop",
+      "de werkplaats losse stemknop",
+      "naar de werkplaats losse stemknop",
+      "werkplaats de stemknop ging los"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Vergelijk het formaat en de eindtijd. De viool moet de hele repetitie vrij zijn.",
+    "stages_1_result": "De uitleenkaart reserveert viool C voor Nela tot 17 uur.",
+    "stages_2_feedback": "Lees wat Nela zegt over de stemknop en de snaar. Zoek daarna waar de viool moet wachten.",
+    "stages_2_result": "Op de terugbrengkaart staat dat de stemknop losging en dat viool C voor controle naar de werkplaats is gebracht."
+  }
+}

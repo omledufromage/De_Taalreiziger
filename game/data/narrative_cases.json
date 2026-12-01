@@ -1,0 +1,952 @@
+{
+  "verdwijning": {
+    "title": "De verdwenen kaartenmaker",
+    "level": "B1",
+    "type": "verdwijning",
+    "start": "fd_case_wd_start",
+    "reward": "economy:case:verdwijning",
+    "npc": "Havenmeester Nola",
+    "goal": "Een kaartenmaker is na zijn vertrek uit de haven niet op zijn afspraak verschenen. Zijn zus wil weten of hij veilig is.",
+    "transfer": "Een vermissing melden, tegenstrijdige berichten vergelijken en een tijdlijn reconstrueren.",
+    "objectives": [
+      "Tijdsaanduidingen en getuigenverklaringen lezen",
+      "Feiten onderscheiden van vermoedens",
+      "Een conclusie aan de juiste persoon doorgeven"
+    ],
+    "clues": [
+      {
+        "id": "fd_case_wd_inn",
+        "name": "De herberg aan de kade",
+        "kind": "urban",
+        "feature": "het gastenregister",
+        "npc": "Herbergier Roos",
+        "desc": "Roos draagt een geruite sjaal en heeft een potlood achter haar oor. Ze legt haar gastenboek open op de balie.",
+        "intro": "In de herberg hangt de geur van vers brood. Het gastenregister ligt open naast een kop thee.",
+        "text": "GASTENREGISTER — Donderdag, 18.20 uur: kaartenmaker Elian heeft hier een kamer geboekt. Hij schreef: “Ik vertrek vrijdagochtend naar de oude uitkijktoren.”",
+        "ordinal": 1,
+        "topic": "tijd",
+        "testimony": "Ik heb Elian donderdag zelf zijn naam zien schrijven. Zijn vertrekplan stond in zijn eigen handschrift."
+      },
+      {
+        "id": "fd_case_wd_watch",
+        "name": "De oude uitkijktoren",
+        "kind": "urban",
+        "feature": "het wachtverslag",
+        "npc": "Wachter Ilse",
+        "desc": "Ilse heeft een regenjas en een korte vlecht. Ze houdt bij wie de toren betreedt en verlaat.",
+        "intro": "Vanaf de toren zie je schepen langs de kade. Een wachtverslag ligt op een houten lessenaar.",
+        "text": "WACHTVERSLAG — Vrijdag, 09.10 uur: Elian is bij de toren aangekomen. Vrijdag, 10.30 uur: hij vertrok met een gids richting de noordelijke wandelroute. De gids meldde later dat ze allebei veilig bij de volgende halte zijn aangekomen.",
+        "ordinal": 2,
+        "topic": "route",
+        "testimony": "Ik zag Elian vrijdagochtend bij de toren. De gids heeft later bij mij gemeld dat ze de volgende halte veilig bereikten; ik heb hen daar niet zelf gezien."
+      }
+    ],
+    "questions": [
+      [
+        "Waar verbleef Elian donderdagavond?",
+        [
+          "in de herberg",
+          "herberg",
+          "de herberg"
+        ],
+        "Het gastenregister vermeldt de overnachting."
+      ],
+      [
+        "Waar was Elian vrijdagochtend om 09.10 uur?",
+        [
+          "bij de uitkijktoren",
+          "de uitkijktoren",
+          "uitkijktoren",
+          "bij de toren"
+        ],
+        "Controleer het wachtverslag."
+      ],
+      [
+        "Wat blijkt uit het laatste bericht: is Elian veilig of nog vermist?",
+        [
+          "veilig",
+          "hij is veilig",
+          "veilig aangekomen"
+        ],
+        "Het verslag vertelt wat de gids later bevestigde."
+      ]
+    ],
+    "outcome": "Nola kan de zus informeren dat Elian veilig de volgende halte bereikte. Niemand doet alsof hij al thuis is.",
+    "town": "Waterdeep",
+    "start_name": "Het bureau voor vermiste reizigers",
+    "conclusion": {
+      "choice": "veilig",
+      "source": "wachtverslag",
+      "explanation": "Het wachtverslag bevestigt dat Elian samen met de gids veilig de halte bereikte; zijn thuiskomst is niet bevestigd."
+    },
+    "followup": {
+      "fixture": "vervolgbericht",
+      "prompt": "Elian was veilig bij de halte. Zijn thuiskomst is nog niet bevestigd. Kies wie Nola eerst schrijft: quest vervolg <familie/wachtpost>.",
+      "options": {
+        "familie": "Nola schrijft Elians zus dat hij veilig bij de volgende halte is aangekomen. Zijn thuiskomst is nog niet bevestigd.",
+        "wachtpost": "Nola vraagt de wachtpost om een vervolgbericht over Elians thuiskomst. Tot dat bericht komt, is zijn laatste bevestigde plek de halte."
+      }
+    }
+  },
+  "vrijspraak": {
+    "title": "De onterecht beschuldigde bootsman",
+    "level": "B1",
+    "type": "onschuld",
+    "start": "fd_case_ls_start",
+    "reward": "economy:case:vrijspraak",
+    "npc": "Haveninspecteur Mira",
+    "goal": "Een bootsman wordt beschuldigd van diefstal uit een magazijn. Onderzoek waar hij op het tijdstip van de diefstal was.",
+    "transfer": "Een klacht beoordelen, een tijdlijn vergelijken en een onderbouwd bezwaar formuleren.",
+    "objectives": [
+      "Tijdstip en identiteit uit twee onafhankelijke registraties vergelijken",
+      "Een alibi op feiten baseren",
+      "Geen onbewezen schuld of onschuld aannemen"
+    ],
+    "clues": [
+      {
+        "id": "fd_case_ls_registry",
+        "name": "Het veerregister",
+        "kind": "water",
+        "feature": "het passagiersregister",
+        "npc": "Schipper Aaf",
+        "desc": "Aaf draagt een wollen muts en een donkerblauwe jas. Ze controleert iedere naam voordat iemand aan boord gaat.",
+        "intro": "Aan de aanlegsteiger ligt het register van het veer. Naast de tafel hangt een bel.",
+        "text": "PASSAGIERSREGISTER — Woensdag om 14.00 uur vertrok het veer naar de overkant. Bootsman Daan was aan boord. De schipper heeft zijn naam en handtekening gecontroleerd.",
+        "ordinal": 1,
+        "topic": "gegeven",
+        "testimony": "Ik controleerde Daans handtekening toen hij aan boord kwam. Het veer vertrok om twee uur, zonder tussenstop."
+      },
+      {
+        "id": "fd_case_ls_warehouse",
+        "name": "Het magazijnkantoor",
+        "kind": "urban",
+        "feature": "het incidentverslag",
+        "npc": "Magazijnbediende Fer",
+        "desc": "Fer heeft een vlek inkt op zijn mouw. Hij sorteert facturen en houdt het magazijnboek bij.",
+        "intro": "Het kantoor ruikt naar hout en inkt. Het incidentverslag ligt naast een stapel rekeningen.",
+        "text": "INCIDENTVERSLAG — De kist verdween woensdag tussen 14.10 en 14.20 uur. Het magazijn ligt aan de zuidkade; de veerboot bereikt de overkant pas om 14.40 uur.",
+        "ordinal": 2,
+        "topic": "tijd",
+        "testimony": "Ik heb vastgesteld wanneer de kist ontbrak, maar ik heb niemand zien stelen. Dat staat ook niet in het incidentverslag."
+      }
+    ],
+    "questions": [
+      [
+        "Hoe laat vertrok het veer met Daan?",
+        [
+          "14.00",
+          "14:00",
+          "14 uur",
+          "om 14.00 uur"
+        ],
+        "Controleer de vertrektijd in het register."
+      ],
+      [
+        "Wanneer verdween de kist?",
+        [
+          "tussen 14.10 en 14.20",
+          "14.10-14.20",
+          "14:10-14:20",
+          "14.10 tot 14.20"
+        ],
+        "Lees het tijdvak in het incidentverslag."
+      ],
+      [
+        "Is dit alibi verenigbaar met een diefstal in het magazijn op dat moment?",
+        [
+          "nee",
+          "niet verenigbaar",
+          "nee, hij zat op het veer"
+        ],
+        "Het veer was onderweg en kwam pas later aan."
+      ]
+    ],
+    "outcome": "Mira legt de tegenstrijdige tijdgegevens vast en schort de beschuldiging tegen Daan op. Een verder onderzoek blijft nodig.",
+    "town": "Luskan",
+    "start_name": "Het onderzoeksloket",
+    "conclusion": {
+      "choice": "alibi",
+      "source": "passagiersregister",
+      "explanation": "De registraties tonen dat Daan op de veerboot was toen de kist verdween; verdere verificatie blijft nodig."
+    }
+  },
+  "kruid": {
+    "title": "Een zeldzame plant voor de genezer",
+    "level": "A2",
+    "type": "natuur",
+    "start": "fd_case_df_start",
+    "reward": "economy:case:kruid",
+    "npc": "Genezer Lotte",
+    "goal": "Een genezer zoekt een toegestane stek voor een kruidenbed. Wildplukken is verboden in het beschermde bos.",
+    "transfer": "Een plantenbeschrijving volgen, veiligheidsvoorschriften lezen en verantwoord materiaal kiezen.",
+    "objectives": [
+      "Uiterlijke kenmerken vergelijken",
+      "Verboden en toegestane handelingen onderscheiden",
+      "Een verantwoorde keuze uitleggen"
+    ],
+    "clues": [
+      {
+        "id": "fd_case_df_wood",
+        "name": "Het beschermde bosrandpad",
+        "kind": "woodland",
+        "feature": "het natuurbord",
+        "npc": "Boswachter Noor",
+        "desc": "Noor heeft stevige wandelschoenen en een groene mantel. Ze wijst bezoekers op de beschermde planten.",
+        "intro": "Aan de bosrand groeien varens en kleine witte bloemen. Een bord vraagt bezoekers op het pad te blijven.",
+        "text": "NATUURBORD — In het bos groeit de zeldzame maanbloem: kleine witte bloemen en smalle bladeren. Ze is beschermd. Pluk hier GEEN bloemen en graaf GEEN planten uit.",
+        "ordinal": 1,
+        "topic": "bescherming",
+        "testimony": "De maanbloem staat op onze lijst van beschermde planten. Een foto maken mag, maar een plant plukken niet."
+      },
+      {
+        "id": "fd_case_df_garden",
+        "name": "De kruidentuin",
+        "kind": "countryside",
+        "feature": "het teeltregister",
+        "npc": "Tuinier Bram",
+        "desc": "Bram draagt een strohoed en heeft tuinaarde aan zijn handen. Hij labelt de plantbakken zorgvuldig.",
+        "intro": "In een beschutte tuin staan plantenbakken op lage tafels. Een teeltregister vertelt welke stekken beschikbaar zijn.",
+        "text": "TEELTREGISTER — Bak A: maanbloem, witte bloemen, smalle bladeren; gekweekte stekken mogen worden meegenomen met toestemming. Bak B: schaduwblad, gele bloemen, brede bladeren; niet gevraagd. De tuinier geeft alleen stekken uit bak A mee.",
+        "ordinal": 2,
+        "topic": "toestemming",
+        "testimony": "De planten uit bak A zijn in deze tuin gekweekt. Ik mag één stek meegeven, mits je uitlegt waarom je niet in het bos mag plukken."
+      }
+    ],
+    "questions": [
+      [
+        "Welke kleur hebben de bloemen van de maanbloem?",
+        [
+          "wit",
+          "witte",
+          "wit van kleur"
+        ],
+        "Lees het natuurbord."
+      ],
+      [
+        "Mag je de beschermde plant in het bos plukken?",
+        [
+          "nee",
+          "nee dat mag niet",
+          "niet plukken"
+        ],
+        "Het verbod op het natuurbord is duidelijk."
+      ],
+      [
+        "Uit welke bak mag de tuinier een gekweekte stek meegeven?",
+        [
+          "a",
+          "bak a",
+          "uit bak a"
+        ],
+        "Vergelijk de beschrijving met het teeltregister."
+      ]
+    ],
+    "outcome": "Lotte krijgt via de tuinier een toegestane gekweekte stek. De beschermde planten in het bos blijven staan.",
+    "town": "Daggerford",
+    "start_name": "De spreekkamer van de genezer",
+    "conclusion": {
+      "choice": "gekweekte stek",
+      "source": "teeltregister",
+      "explanation": "Alleen de gekweekte stek uit bak A mag met toestemming worden meegenomen; wilde maanbloemen zijn beschermd."
+    }
+  },
+  "overstroming": {
+    "title": "Herstel na de storm",
+    "level": "B1",
+    "type": "ramp",
+    "start": "fd_case_nw_start",
+    "reward": "economy:case:overstroming",
+    "npc": "Coördinator Evi",
+    "goal": "Een storm heeft een wijk getroffen. Het herstelteam moet veilige prioriteiten bepalen op basis van twee actuele berichten.",
+    "transfer": "Noodberichten lezen, risico’s prioriteren en duidelijke veiligheidsinstructies doorgeven.",
+    "objectives": [
+      "Waarschuwingen en voorwaarden herkennen",
+      "Veiligheid boven snelheid stellen",
+      "Een taakvolgorde afleiden uit tijdgevoelige informatie"
+    ],
+    "clues": [
+      {
+        "id": "fd_case_nw_bridge",
+        "name": "De beschadigde brug",
+        "kind": "water",
+        "feature": "het veiligheidsbericht",
+        "npc": "Brugwachter Tessa",
+        "desc": "Tessa draagt een felgekleurde mantel en houdt een afsluitlint vast. Ze vraagt iedereen afstand te houden.",
+        "intro": "Het water staat hoog onder de brug. Een veiligheidsbericht is aan het hek bevestigd.",
+        "text": "VEILIGHEIDSBERICHT — De brug is afgesloten wegens instortingsgevaar. Niemand mag oversteken tot een deskundige de constructie heeft gecontroleerd. De wijk ten oosten van de rivier is bereikbaar via de hoge weg.",
+        "ordinal": 1,
+        "topic": "veiligheid",
+        "testimony": "De brug is afgezet omdat de constructie gevaarlijk is. Ik heb geen toestemming gegeven om over te steken."
+      },
+      {
+        "id": "fd_case_nw_shelter",
+        "name": "Het tijdelijke opvangpunt",
+        "kind": "urban",
+        "feature": "het hulpverleningsbericht",
+        "npc": "Vrijwilliger Jens",
+        "desc": "Jens draagt droge dekens en een lijst met namen. Hij helpt bezoekers rustig naar de juiste tafel.",
+        "intro": "In de zaal staan veldbedden en kannen drinkwater. Bij de ingang hangt een lijst met dringende hulpvragen.",
+        "text": "HULPVERLENINGSBERICHT — De opvang heeft dringend drinkwater en dekens nodig. Vrijwilligers kunnen via de hoge weg komen. Elektrische toestellen in overstroomde huizen mogen pas na controle opnieuw worden gebruikt.",
+        "ordinal": 2,
+        "topic": "hulp",
+        "testimony": "De opvang is open, maar de vrijwilligers mogen alleen via de hoge weg komen. Drinkwater en dekens zijn de eerste prioriteit."
+      }
+    ],
+    "questions": [
+      [
+        "Mag iemand de beschadigde brug nu oversteken?",
+        [
+          "nee",
+          "nee dat mag niet",
+          "niet oversteken"
+        ],
+        "Lees het verbod op het veiligheidsbericht."
+      ],
+      [
+        "Via welke route kunnen vrijwilligers het opvangpunt bereiken?",
+        [
+          "de hoge weg",
+          "hoge weg",
+          "via de hoge weg"
+        ],
+        "Zoek de veilige alternatieve route."
+      ],
+      [
+        "Welke twee zaken zijn nu dringend nodig in de opvang?",
+        [
+          "drinkwater en dekens",
+          "dekens en drinkwater",
+          "water en dekens",
+          "dekens en water"
+        ],
+        "Lees de dringende hulpvragen op het opvangbericht."
+      ]
+    ],
+    "outcome": "Evi stuurt het team langs de hoge weg met water en dekens. De brug blijft afgesloten tot een deskundige controle.",
+    "town": "Neverwinter",
+    "start_name": "Het coördinatiepunt voor noodhulp",
+    "conclusion": {
+      "choice": "hoge weg",
+      "source": "veiligheidsbericht",
+      "explanation": "De brug is afgesloten en de hoge weg blijft de veilige route voor hulpverleners."
+    }
+  },
+  "brug": {
+    "title": "De onveilige oversteek",
+    "level": "B1",
+    "type": "veiligheid",
+    "start": "fd_ll_case_start",
+    "reward": "economy:case:brug",
+    "npc": "Coördinator Imke",
+    "town": "Leilon",
+    "start_name": "Het veiligheidsbureau",
+    "goal": "Na zware regen moet een ploeg materiaal vervoeren. Onderzoek of de lage brug of de hoge weg veilig is.",
+    "transfer": "Veiligheidsberichten lezen, advies vergelijken, oorzaken benoemen en een verantwoorde route kiezen.",
+    "objectives": [
+      "Een officiële waarschuwing begrijpen",
+      "Een route op basis van voorwaarden kiezen",
+      "Een conclusie met verwijzing naar bewijs formuleren"
+    ],
+    "clues": [
+      {
+        "id": "fd_ll_clue1",
+        "name": "De beschadigde oversteek",
+        "kind": "water",
+        "feature": "het inspectieverslag",
+        "npc": "Inspecteur Joris",
+        "desc": "Joris is een zorgvuldige inspecteur met een regenjas.",
+        "text": "INSPECTIEVERSLAG — 08.00 uur: de lage brug is afgesloten wegens scheuren in het hout. Geen personen of karren mogen de brug gebruiken vóór een nieuwe controle.",
+        "ordinal": 1,
+        "topic": "brug",
+        "testimony": "Ik heb scheuren in de lage brug gezien. Er is geen veilige oversteek voordat een inspectie de schade opnieuw beoordeelt."
+      },
+      {
+        "id": "fd_ll_clue2",
+        "name": "Het waarschuwingsbord",
+        "kind": "countryside",
+        "feature": "het weerbericht",
+        "npc": "Begeleidster Alma",
+        "desc": "Alma wijst voorbijgangers naar de droge hoge weg.",
+        "text": "WEERBERICHT — 10.00 uur: de hoge weg is open voor voetgangers en lichte wagens. De lage brug blijft gesloten, ook nadat de regen is opgehouden.",
+        "ordinal": 2,
+        "topic": "omleiding",
+        "testimony": "De hoge weg is voor lichte wagens open. De omleiding blijft van kracht zolang de lage brug is afgesloten."
+      }
+    ],
+    "questions": [
+      [
+        "Mag de ploeg vandaag over de lage brug?",
+        [
+          "nee",
+          "niet over de lage brug"
+        ],
+        "De inspecteur verbiedt elke oversteek."
+      ],
+      [
+        "Welke weg is open voor lichte wagens?",
+        [
+          "de hoge weg",
+          "hoge weg",
+          "via de hoge weg"
+        ],
+        "Controleer het bericht van 10.00 uur."
+      ],
+      [
+        "Geldt de afsluiting ook wanneer de regen stopt?",
+        [
+          "ja",
+          "ook na de regen"
+        ],
+        "De waarschuwing zegt dat de brug gesloten blijft."
+      ]
+    ],
+    "outcome": "Imke laat de ploeg veilig via de hoge weg rijden. De lage brug blijft afgesloten.",
+    "conclusion": {
+      "choice": "hoge weg",
+      "source": "inspectieverslag",
+      "explanation": "De lage brug is afgesloten wegens schade en de hoge weg is beschikbaar voor lichte wagens."
+    }
+  },
+  "paard": {
+    "title": "Een verantwoord huurcontract",
+    "level": "B1",
+    "type": "dierenwelzijn",
+    "start": "fd_am_case_start",
+    "reward": "economy:case:paard",
+    "npc": "Stalhouder Fenna",
+    "town": "Amphail",
+    "start_name": "Het bureau van de stalmeester",
+    "goal": "Een reiziger moet een last vervoeren, maar één paard mag niet zwaar belast worden. Kies een veilige en betaalbare oplossing.",
+    "transfer": "Contractvoorwaarden, medische adviezen, kosten en alternatieven op een verantwoorde manier vergelijken.",
+    "objectives": [
+      "Afstand en gewicht uit een huurcontract halen",
+      "Een dierenartsadvies correct interpreteren",
+      "Een veilige keuze aan de hand van bronnen onderbouwen"
+    ],
+    "clues": [
+      {
+        "id": "fd_am_clue1",
+        "name": "Het kantoor met huurvoorwaarden",
+        "kind": "urban",
+        "feature": "het contractblad",
+        "npc": "Verhuurster Evi",
+        "desc": "Evi vergelijkt huurcontracten en afstandslimieten.",
+        "text": "HUURCONTRACT — Paard A kost 15 koperstukken per dag, mag maximaal 10 kilometer lopen en geen zware lading trekken. Wagen B kost 22 koperstukken per dag en kan een zware kist over 18 kilometer vervoeren.",
+        "ordinal": 1,
+        "topic": "contract",
+        "testimony": "Volgens contract A is de maximale afstand tien kilometer, maar die grens maakt het paard niet automatisch gezond."
+      },
+      {
+        "id": "fd_am_clue2",
+        "name": "De spreekkamer van de dierenarts",
+        "kind": "urban",
+        "feature": "het gezondheidsrapport",
+        "npc": "Dierenarts Maud",
+        "desc": "Maud raadt rust aan voor paard A.",
+        "text": "GEZONDHEIDSRAPPORT — Paard A heeft een pijnlijke hoef en moet drie dagen rust krijgen. De reis is 18 kilometer lang en de kist is zwaar. Voor deze reis is wagen B de veilige keuze.",
+        "ordinal": 2,
+        "topic": "gezondheid",
+        "testimony": "Ik heb paard A onderzocht en drie dagen rust aanbevolen. Een zwaar beladen wagen mag vandaag niet door dit paard worden getrokken."
+      }
+    ],
+    "questions": [
+      [
+        "Hoeveel kilometer mag paard A volgens het contract maximaal lopen?",
+        [
+          "10",
+          "10 kilometer",
+          "tien"
+        ],
+        "Lees de afstandsbeperking van paard A."
+      ],
+      [
+        "Hoeveel dagen rust heeft paard A nodig?",
+        [
+          "3",
+          "3 dagen",
+          "drie dagen",
+          "drie"
+        ],
+        "Lees het gezondheidsrapport."
+      ],
+      [
+        "Welke optie is geschikt voor de zware kist over 18 kilometer?",
+        [
+          "wagen b",
+          "b",
+          "de wagen b"
+        ],
+        "Vergelijk de afstand, het gewicht en het dierenartsadvies."
+      ]
+    ],
+    "outcome": "Fenna regelt wagen B en geeft paard A de nodige rust. De klant hoort waarom deze oplossing verantwoord is.",
+    "conclusion": {
+      "choice": "wagen b",
+      "source": "gezondheidsrapport",
+      "explanation": "Het paard moet rusten en de wagen voldoet aan de eisen voor afstand en gewicht."
+    }
+  },
+  "karavaan": {
+    "title": "De verdwenen transportkist",
+    "level": "B1",
+    "type": "verdwijning",
+    "start_name": "Het bureau voor vermiste bagage",
+    "reward": "economy:case:karavaan",
+    "goal": "Een transportkist werd als vermist gemeld. Vergelijk het vertrekregister met de getuigenverklaring voordat je iemand beschuldigt.",
+    "transfer": "Tijdstippen uit formulieren vergelijken, ontbrekende goederen melden en onderscheid maken tussen een vermissing en een bewezen diefstal.",
+    "objectives": [
+      "Tijdstippen en bestemmingen in een register vinden",
+      "Getuigeninformatie van administratie onderscheiden",
+      "Een voorzichtige conclusie met een controleerbare bron onderbouwen"
+    ],
+    "clues": [
+      {
+        "name": "De registratieruimte",
+        "kind": "urban",
+        "feature": "het vertrekregister",
+        "topic": "vertrek",
+        "text": "VERTREKREGISTER — 09.10 uur: wagen 4 vertrok met drie gelabelde kisten. Om 09.35 uur werd kist B overgeladen op wagen 7 naar het magazijn. Het register vermeldt geen diefstal.",
+        "testimony": "Ik heb om 09.35 uur de verplaatsing van kist B naar wagen 7 genoteerd. De tweede bestemming was het magazijn, niet de markt.",
+        "id": "fd_tr_r16",
+        "npc": "Archivaris Koen",
+        "desc": "Koen is een stille man met een net hemd en inkt aan zijn vingers. Hij controleert het vertrekregister regel voor regel en legt afwijkingen apart.",
+        "ordinal": 1
+      },
+      {
+        "name": "De wachtruimte van de getuige",
+        "kind": "urban",
+        "feature": "de getuigenverklaring",
+        "topic": "kist",
+        "text": "VERKLARING — 09.30 uur: ik zag een medewerker kist B van wagen 4 naar een andere wagen brengen. Hij droeg een officieel laadbewijs en reed niet naar de markt.",
+        "testimony": "Ik zag dat de medewerker het laadbewijs liet zien. Dat bewijst geen diefstal, maar wel dat de kist bewust werd overgeladen.",
+        "id": "fd_tr_r18",
+        "npc": "Reizigster Linde",
+        "desc": "Linde heeft een groene jas en modder op haar schoenen. Ze keek vanaf de wachtruimte uit op het laadperron en vertelt zorgvuldig wat ze zelf zag.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Hoe laat werd kist B volgens het register overgeladen?",
+        [
+          "09.35",
+          "09:35",
+          "9.35",
+          "9:35"
+        ],
+        "Zoek het tweede tijdstip in het vertrekregister."
+      ],
+      [
+        "Naar welke plaats ging de tweede wagen?",
+        [
+          "het magazijn",
+          "magazijn"
+        ],
+        "Let op de bestemming na de overlading."
+      ],
+      [
+        "Is er volgens de bronnen al bewijs voor diefstal?",
+        [
+          "nee",
+          "geen bewijs",
+          "niet bewezen"
+        ],
+        "Een vermissing is niet automatisch een diefstal."
+      ]
+    ],
+    "conclusion": {
+      "choice": "overgeladen",
+      "source": "vertrekregister",
+      "explanation": "Beide bronnen wijzen op een geregistreerde overlading; de eindbestemming moet nog worden nagegaan."
+    },
+    "outcome": "Hanne laat het magazijn contacteren en voorkomt een ongefundeerde beschuldiging.",
+    "start": "fd_tr_r12",
+    "npc": "Onderzoekster Hanne",
+    "town": "Triboar"
+  },
+  "vergunning": {
+    "title": "De betwiste handelsvergunning",
+    "level": "B1",
+    "type": "administratief onderzoek",
+    "start_name": "Het loket voor handelsmeldingen",
+    "reward": "economy:case:vergunning",
+    "goal": "Een verkoper mag zijn goederen voorlopig niet aanbieden. Bepaal welke vergunning geldig is en waarom het loket verdere verkoop moet uitstellen.",
+    "transfer": "Vergunningen, geldigheidsdata en inspectieberichten lezen en een zakelijke beslissing uitleggen.",
+    "objectives": [
+      "Documentnummers en datums controleren",
+      "Een oud document van de actuele beslissing onderscheiden",
+      "Een administratieve maatregel op grond van een bron verantwoorden"
+    ],
+    "clues": [
+      {
+        "name": "Het magazijn met vergunningen",
+        "kind": "urban",
+        "feature": "het vergunningenregister",
+        "topic": "vergunning",
+        "text": "REGISTER — Vergunning Y-17 liep af op 12 juni. De aanvraag voor Y-18 is op 13 juni ontvangen, maar op 15 juni nog niet goedgekeurd. Tot goedkeuring geldt geen geldige verkooptoestemming.",
+        "testimony": "De aanvraag is ontvangen, maar dat is niet hetzelfde als toestemming. Het nieuwe nummer is nog niet actief.",
+        "id": "fd_yt_r16",
+        "npc": "Registerhouder Freek",
+        "desc": "Freek heeft een smal gezicht en draagt een leren map onder zijn arm. Hij houdt oude en nieuwe vergunningsnummers zorgvuldig gescheiden.",
+        "ordinal": 1
+      },
+      {
+        "name": "Het kantoor van de marktinspectie",
+        "kind": "urban",
+        "feature": "het inspectierapport",
+        "topic": "datum",
+        "text": "INSPECTIE — 15 juni: de verkoper toonde vergunning Y-17. Omdat deze op 12 juni verliep, is de verkoop voorlopig stilgelegd. De inspecteur noteerde geen fraude; een nieuwe beslissing volgt later.",
+        "testimony": "Ik heb enkel gecontroleerd of er op 15 juni een geldige vergunning was. Over opzettelijke misleiding heb ik geen bewijs.",
+        "id": "fd_yt_r18",
+        "npc": "Controleur Dina",
+        "desc": "Dina draagt een lichte mantel en houdt haar bril vast wanneer ze documenten leest. Ze vergelijkt steeds de datum op het papier met de registratie.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Wanneer verliep de oude vergunning?",
+        [
+          "12 juni",
+          "12/06",
+          "12"
+        ],
+        "Lees de regel bij vergunning Y-17."
+      ],
+      [
+        "Is de nieuwe vergunning al goedgekeurd?",
+        [
+          "nee",
+          "nog niet"
+        ],
+        "Een aanvraag indienen is niet hetzelfde als goedkeuring krijgen."
+      ],
+      [
+        "Wat moet voorlopig gebeuren?",
+        [
+          "verkoop stoppen",
+          "niet verkopen",
+          "verkoop uitstellen"
+        ],
+        "De inspectie heeft een tijdelijke maatregel genoteerd."
+      ]
+    ],
+    "conclusion": {
+      "choice": "uitstellen",
+      "source": "inspectierapport",
+      "explanation": "Zonder geldige toestemming mag de verkoop niet worden hervat, maar fraude is niet vastgesteld."
+    },
+    "outcome": "Salma vraagt de verkoper de nieuwe beslissing af te wachten en vermijdt een onterechte beschuldiging.",
+    "start": "fd_yt_r12",
+    "npc": "Inspecteur Salma",
+    "town": "Yartar"
+  },
+  "plantenadvies": {
+    "title": "Een voorzichtig plantenadvies",
+    "level": "B1",
+    "type": "zorg en natuureducatie",
+    "start_name": "De spreekkamer van de dorpsraad",
+    "reward": "economy:case:plantenadvies",
+    "goal": "Twee gelijkende planten worden met elkaar verward. Leg uit waarom de dorpsraad voorlopig geen zelfbereide middelen mag aanbevelen.",
+    "transfer": "Etiketten, veiligheidsadviezen en onzekerheid rond gezondheid zorgvuldig communiceren.",
+    "objectives": [
+      "Een waarschuwing op een etiket begrijpen",
+      "Twee kenmerken met onzekerheid beschrijven",
+      "Een veilig advies op basis van bronnen kiezen"
+    ],
+    "clues": [
+      {
+        "name": "De kleine apotheekkast",
+        "kind": "urban",
+        "feature": "het waarschuwingsetiket",
+        "topic": "etiket",
+        "text": "WAARSCHUWING — Een plant met smalle bladeren kan op twee verschillende soorten lijken. Gebruik geen onbekende bladeren in een drank of zalf. Vraag eerst een deskundige om de soort te bepalen.",
+        "testimony": "Zonder betrouwbare identificatie raad ik geen gebruik aan. Ook een kleine hoeveelheid kan voor sommige planten onveilig zijn.",
+        "id": "fd_lo_r16",
+        "npc": "Apotheker Inez",
+        "desc": "Inez draagt een schoon linnen schort en schrijft de namen van planten volledig uit. Ze vraagt bij elk advies eerst waar de plant vandaan komt.",
+        "ordinal": 1
+      },
+      {
+        "name": "De consultatieplek voor planten",
+        "kind": "woodland",
+        "feature": "de determinatiekaart",
+        "topic": "herkenning",
+        "text": "DETERMINATIEKAART — Bloemkleur alleen is onvoldoende. Voor identificatie zijn onder meer bladstand en groeiplaats nodig. Op de meegebrachte foto ontbreken die gegevens.",
+        "testimony": "De foto laat de bladstand niet zien. Ik kan de soort dus niet met zekerheid herkennen en raad verder onderzoek aan.",
+        "id": "fd_lo_r18",
+        "npc": "Tuinier David",
+        "desc": "David heeft een groene jas met zakken vol etiketten. Hij vergelijkt bladeren en bloemen voordat hij een plant op naam brengt.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Is bloemkleur alleen voldoende voor identificatie?",
+        [
+          "nee",
+          "niet voldoende"
+        ],
+        "Bekijk de determinatiekaart."
+      ],
+      [
+        "Welk gegeven ontbreekt volgens de tuinier op de foto?",
+        [
+          "bladstand",
+          "de bladstand"
+        ],
+        "Kijk naar het kenmerk dat niet op de foto te zien is."
+      ],
+      [
+        "Wat moet je vóór gebruik van een onbekende plant doen?",
+        [
+          "deskundige raadplegen",
+          "vraag een deskundige",
+          "een deskundige vragen"
+        ],
+        "Het etiket zegt wie je moet raadplegen."
+      ]
+    ],
+    "conclusion": {
+      "choice": "niet gebruiken",
+      "source": "waarschuwingsetiket",
+      "explanation": "Zonder voldoende kenmerken kan de soort niet worden vastgesteld; een veiligheidsadvies is nodig."
+    },
+    "outcome": "Lotte laat een duidelijk waarschuwingsbericht opstellen en verwijst bewoners naar een deskundige.",
+    "start": "fd_lo_r12",
+    "npc": "Raadsvrouw Lotte",
+    "town": "Longsaddle"
+  },
+  "steunbalk": {
+    "title": "De afgesloten werkgang",
+    "level": "B1",
+    "type": "veiligheidsinspectie",
+    "start_name": "Het veiligheidsbureau",
+    "reward": "economy:case:steunbalk",
+    "goal": "Twee rapporten verschillen in datum. Bepaal of een werkploeg al terug mag naar een gang met een beschadigde steunbalk.",
+    "transfer": "Chronologische veiligheidsinformatie lezen, voorwaardelijke toegang beoordelen en een risicomelding uitleggen.",
+    "objectives": [
+      "Twee inspectiedatums ordenen",
+      "Een verbod en de voorwaarde voor heropening begrijpen",
+      "Een veilige beslissing met bronverwijzing vastleggen"
+    ],
+    "clues": [
+      {
+        "name": "De kamer met inspectieverslagen",
+        "kind": "urban",
+        "feature": "het inspectieverslag",
+        "topic": "verslag",
+        "text": "INSPECTIEVERSLAG — 4 september: barst in steunbalk C gevonden. 5 september: gang gesloten voor alle werknemers. Heropening alleen na herstel en een nieuwe schriftelijke veiligheidscontrole.",
+        "testimony": "Het meest recente verslag is van 5 september. Zonder reparatie en nieuwe controle blijft de gang dicht.",
+        "id": "fd_mi_r16",
+        "npc": "Controleur Mees",
+        "desc": "Mees draagt een stevige riem met meetgereedschap en wijst op het verschil tussen een oude melding en een recente controle.",
+        "ordinal": 1
+      },
+      {
+        "name": "De waarnemingspost",
+        "kind": "mountain",
+        "feature": "het getuigenrapport",
+        "topic": "afzetting",
+        "text": "GETUIGENRAPPORT — 5 september om 10.20 uur is een lint voor de werkgang geplaatst. Op 6 september was het lint nog aanwezig. Er is geen schriftelijke heropeningsmelding.",
+        "testimony": "Ik zag het lint op 6 september nog hangen. Ik heb geen bericht ontvangen dat de doorgang opnieuw veilig is.",
+        "id": "fd_mi_r18",
+        "npc": "Toezichter Dina",
+        "desc": "Dina heeft een lichtgrijze jas met stof op de mouwen. Ze noteert wanneer iemand het waarschuwingslint ophing en wat daarna is veranderd.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Op welke datum werd de gang gesloten?",
+        [
+          "5 september",
+          "05 september",
+          "5/9"
+        ],
+        "Zoek de tweede regel in het inspectieverslag."
+      ],
+      [
+        "Wat is vóór heropening noodzakelijk?",
+        [
+          "herstel en controle",
+          "reparatie en controle",
+          "nieuwe veiligheidscontrole"
+        ],
+        "Het eerste document noemt twee voorwaarden."
+      ],
+      [
+        "Was er op 6 september al een heropeningsmelding?",
+        [
+          "nee",
+          "geen melding"
+        ],
+        "Bekijk het laatste deel van het getuigenrapport."
+      ]
+    ],
+    "conclusion": {
+      "choice": "gesloten",
+      "source": "inspectieverslag",
+      "explanation": "De gang blijft gesloten totdat herstel en een nieuwe schriftelijke controle zijn uitgevoerd."
+    },
+    "outcome": "Elsa laat de ingang afgesloten en vraagt een herstelploeg met een nieuwe inspecteur.",
+    "start": "fd_mi_r12",
+    "npc": "Inspectrice Elsa",
+    "town": "Mirabar"
+  },
+  "havenrekening": {
+    "title": "De betwiste havenrekening",
+    "level": "B1",
+    "type": "civiele klachtenbehandeling",
+    "start_name": "Het bureau voor handelsklachten",
+    "reward": "economy:case:havenrekening",
+    "goal": "Een leverancier betwist een extra opslagtoeslag in de haven. Controleer contract en ontvangstlijst voor een zorgvuldig antwoord.",
+    "transfer": "Een rekening, contractvoorwaarden en bewijsstukken vergelijken zonder voorbarige beschuldiging.",
+    "objectives": [
+      "Voorwaarden in een contract lezen",
+      "Een oorzaak van extra kosten afleiden uit bronnen",
+      "Een terugbetalingsverzoek onderbouwen"
+    ],
+    "clues": [
+      {
+        "name": "Het kantoor van de rederij",
+        "kind": "urban",
+        "feature": "het vrachtcontract",
+        "topic": "contract",
+        "text": "VRACHTCONTRACT — Ondertekend op 2 mei. Afgesproken opslagkost: 12 koperstukken voor drie dagen. Extra kosten alleen bij een verblijf van meer dan drie dagen.",
+        "testimony": "Het contract noemt twaalf koperstukken voor maximaal drie dagen. Een toeslag kan pas volgen na een langere verblijfsduur.",
+        "id": "fd_bg_r10",
+        "npc": "Boekhouder Floris",
+        "desc": "Floris draagt een leren schoudertas en heeft inktvlekken op zijn vingers. Hij laat bezoekers de contractdatum zelf terugzoeken.",
+        "ordinal": 1
+      },
+      {
+        "name": "Het magazijn van de getuige",
+        "kind": "urban",
+        "feature": "de opslaglijst",
+        "topic": "levering",
+        "text": "OPSLAGLIJST — Aankomst op 7 mei om 09.00 uur. Ophaling op 9 mei om 16.00 uur. Op de rekening staat 20 koperstukken, waaronder 8 extra voor een vierde dag.",
+        "testimony": "Ik zag de goederen op 9 mei vertrekken. Dat is minder dan drie volle dagen na aankomst.",
+        "id": "fd_bg_r11",
+        "npc": "Magazijnchef Dana",
+        "desc": "Dana heeft opgerolde hemdsmouwen en schrijft de aantallen op een plank. Ze telt de zakken voordat zij een levering bevestigt.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Hoeveel opslagkost staat in het contract?",
+        [
+          "12",
+          "12 koperstukken",
+          "twaalf"
+        ],
+        "Lees de afgesproken prijs in het vrachtcontract."
+      ],
+      [
+        "Op welke datum werd de lading opgehaald?",
+        [
+          "9 mei",
+          "09 mei",
+          "9/5"
+        ],
+        "Zoek de ophaaldatum in de opslaglijst."
+      ],
+      [
+        "Was de opslag langer dan drie dagen?",
+        [
+          "nee",
+          "niet langer",
+          "minder dan drie dagen"
+        ],
+        "Vergelijk aankomst 7 mei met ophaling 9 mei."
+      ]
+    ],
+    "conclusion": {
+      "choice": "toeslag betwisten",
+      "source": "vrachtcontract",
+      "explanation": "Het contract staat de toeslag pas toe na meer dan drie dagen; de goederen bleven korter."
+    },
+    "outcome": "Selma opent een zorgvuldig onderbouwd bezwaar en vraagt de rederij de extra kost opnieuw te beoordelen.",
+    "start": "fd_bg_r08",
+    "npc": "Bemiddelaar Selma",
+    "town": "Baldur's Gate"
+  },
+  "maanbrug": {
+    "title": "Welk brugbericht geldt?",
+    "level": "B1",
+    "type": "controle van openbare informatie",
+    "start_name": "Het bureau voor onduidelijke meldingen",
+    "reward": "economy:case:maanbrug",
+    "goal": "Twee berichten over de Maanbrug spreken elkaar tegen. Zoek uit welke instructie nu geldt zonder onnodig risico te nemen.",
+    "transfer": "Actuele veiligheidsmededelingen van oudere berichten onderscheiden en bronnen verifiëren.",
+    "objectives": [
+      "Datums en volgorde begrijpen",
+      "Een tijdelijke maatregel onderscheiden van een herroeping",
+      "Een toegangsadvies met de nieuwste controle onderbouwen"
+    ],
+    "clues": [
+      {
+        "name": "De kast met brugberichten",
+        "kind": "urban",
+        "feature": "het brugverslag",
+        "topic": "bericht",
+        "text": "MEDEDELINGEN — 10 maart: de Maanbrug tijdelijk afgesloten voor inspectie. 12 maart: na een nieuwe controle opnieuw geopend voor voetgangers vanaf 14.00 uur.",
+        "testimony": "Het bericht van 12 maart vervangt de tijdelijke afsluiting van 10 maart, maar noemt uitdrukkelijk een tijdstip.",
+        "id": "fd_sm_r10",
+        "npc": "Archivaris Bram",
+        "desc": "Bram draagt een lichte vest en sorteert nieuwsberichten chronologisch. Hij weet precies welk bericht een oud besluit heeft vervangen.",
+        "ordinal": 1
+      },
+      {
+        "name": "Het lokaal van de stadswacht",
+        "kind": "urban",
+        "feature": "het controleboek",
+        "topic": "controle",
+        "text": "CONTROLEBOEK — Op 12 maart om 13.15 uur vond de herkeuring plaats. De controleur gaf toestemming voor voetgangers vanaf 14.00 uur; zwaar vervoer blijft verboden.",
+        "testimony": "Ik heb de toestemming voor voetgangers gezien. Voor zware wagens geldt deze toestemming niet.",
+        "id": "fd_sm_r11",
+        "npc": "Wachtster Ilse",
+        "desc": "Ilse draagt een grijze uniformjas en heeft een klein controleboekje. Ze beschrijft alleen welke inspecties zij zelf heeft meegemaakt.",
+        "ordinal": 2
+      }
+    ],
+    "questions": [
+      [
+        "Wanneer werd de brug tijdelijk gesloten?",
+        [
+          "10 maart",
+          "10/3"
+        ],
+        "Zoek het oudste brugbericht."
+      ],
+      [
+        "Vanaf welk uur mocht een voetganger weer oversteken?",
+        [
+          "14.00",
+          "14:00",
+          "14 uur",
+          "veertien uur"
+        ],
+        "Lees de heropeningsvoorwaarde van 12 maart."
+      ],
+      [
+        "Mogen zware wagens volgens het controleboek oversteken?",
+        [
+          "nee",
+          "niet toegestaan"
+        ],
+        "Het controleboek maakt onderscheid tussen voetgangers en vracht."
+      ]
+    ],
+    "conclusion": {
+      "choice": "voetgangers vanaf 14 uur",
+      "source": "controleboek",
+      "explanation": "De controle gaf vanaf 14 uur toegang aan voetgangers, niet aan zwaar vervoer."
+    },
+    "outcome": "Annelies laat het oudere sluitingsbericht verwijderen en hangt een duidelijke, tijdgebonden veiligheidsmelding op.",
+    "start": "fd_sm_r08",
+    "npc": "Coördinator Annelies",
+    "town": "Silverymoon"
+  }
+}

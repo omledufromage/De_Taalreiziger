@@ -1,0 +1,5775 @@
+{
+  "area": {
+    "id": 2,
+    "name": "Thuis en Huishouden",
+    "level": "A1",
+    "theme": "Wonen en dagelijkse gewoonten",
+    "grammar": "scheidbare werkwoorden",
+    "districts": [
+      "d2_0",
+      "d2_1",
+      "d2_2",
+      "d2_3"
+    ],
+    "rooms": [
+      "r2_0_0",
+      "r2_0_1",
+      "r2_0_2",
+      "r2_0_3",
+      "r2_0_4",
+      "r2_0_5",
+      "r2_0_6",
+      "r2_0_7",
+      "r2_0_8",
+      "r2_0_9",
+      "r2_0_10",
+      "r2_0_11",
+      "r2_0_12",
+      "r2_0_13",
+      "r2_0_14",
+      "r2_0_15",
+      "r2_1_0",
+      "r2_1_1",
+      "r2_1_2",
+      "r2_1_3",
+      "r2_1_4",
+      "r2_1_5",
+      "r2_1_6",
+      "r2_1_7",
+      "r2_1_8",
+      "r2_1_9",
+      "r2_1_10",
+      "r2_1_11",
+      "r2_1_12",
+      "r2_1_13",
+      "r2_1_14",
+      "r2_1_15",
+      "r2_2_0",
+      "r2_2_1",
+      "r2_2_2",
+      "r2_2_3",
+      "r2_2_4",
+      "r2_2_5",
+      "r2_2_6",
+      "r2_2_7",
+      "r2_2_8",
+      "r2_2_9",
+      "r2_2_10",
+      "r2_2_11",
+      "r2_2_12",
+      "r2_2_13",
+      "r2_2_14",
+      "r2_2_15",
+      "r2_3_0",
+      "r2_3_1",
+      "r2_3_2",
+      "r2_3_3",
+      "r2_3_4",
+      "r2_3_5",
+      "r2_3_6",
+      "r2_3_7",
+      "r2_3_8",
+      "r2_3_9",
+      "r2_3_10",
+      "r2_3_11",
+      "r2_3_12",
+      "r2_3_13",
+      "r2_3_14",
+      "r2_3_15"
+    ],
+    "hub": "r2_0_0"
+  },
+  "districts": [
+    {
+      "id": "d2_0",
+      "area": 2,
+      "name": "De woonkamer",
+      "level": "A1",
+      "grammar": "scheidbare werkwoorden",
+      "rooms": [
+        "r2_0_0",
+        "r2_0_1",
+        "r2_0_2",
+        "r2_0_3",
+        "r2_0_4",
+        "r2_0_5",
+        "r2_0_6",
+        "r2_0_7",
+        "r2_0_8",
+        "r2_0_9",
+        "r2_0_10",
+        "r2_0_11",
+        "r2_0_12",
+        "r2_0_13",
+        "r2_0_14",
+        "r2_0_15"
+      ],
+      "hub": "r2_0_0"
+    },
+    {
+      "id": "d2_1",
+      "area": 2,
+      "name": "De keuken",
+      "level": "A1",
+      "grammar": "scheidbare werkwoorden",
+      "rooms": [
+        "r2_1_0",
+        "r2_1_1",
+        "r2_1_2",
+        "r2_1_3",
+        "r2_1_4",
+        "r2_1_5",
+        "r2_1_6",
+        "r2_1_7",
+        "r2_1_8",
+        "r2_1_9",
+        "r2_1_10",
+        "r2_1_11",
+        "r2_1_12",
+        "r2_1_13",
+        "r2_1_14",
+        "r2_1_15"
+      ],
+      "hub": "r2_1_0"
+    },
+    {
+      "id": "d2_2",
+      "area": 2,
+      "name": "De slaapkamer",
+      "level": "A1",
+      "grammar": "scheidbare werkwoorden",
+      "rooms": [
+        "r2_2_0",
+        "r2_2_1",
+        "r2_2_2",
+        "r2_2_3",
+        "r2_2_4",
+        "r2_2_5",
+        "r2_2_6",
+        "r2_2_7",
+        "r2_2_8",
+        "r2_2_9",
+        "r2_2_10",
+        "r2_2_11",
+        "r2_2_12",
+        "r2_2_13",
+        "r2_2_14",
+        "r2_2_15"
+      ],
+      "hub": "r2_2_0"
+    },
+    {
+      "id": "d2_3",
+      "area": 2,
+      "name": "Badkamer en poetsen",
+      "level": "A1",
+      "grammar": "scheidbare werkwoorden",
+      "rooms": [
+        "r2_3_0",
+        "r2_3_1",
+        "r2_3_2",
+        "r2_3_3",
+        "r2_3_4",
+        "r2_3_5",
+        "r2_3_6",
+        "r2_3_7",
+        "r2_3_8",
+        "r2_3_9",
+        "r2_3_10",
+        "r2_3_11",
+        "r2_3_12",
+        "r2_3_13",
+        "r2_3_14",
+        "r2_3_15"
+      ],
+      "hub": "r2_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r2_0_0",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 0,
+      "name": "De voordeur — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_0",
+      "npc": "Lina",
+      "intro": "In de woonkamer staat een zachte zetel naast het raam. Bij de voordeur staat een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_0_4",
+        "oost": "r2_0_1",
+        "volgende wijk": "r2_1_0",
+        "vorige regio": "r1_0_0",
+        "volgende regio": "r3_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wat zie je hier?",
+      "npc_description": "Lina heeft lang donker haar en een smal gezicht. Haar bruine ogen staan dicht bij elkaar."
+    },
+    {
+      "id": "r2_0_1",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 1,
+      "name": "De kapstok — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_1",
+      "npc": "",
+      "intro": "Aan de kapstok hangen een jas en een sjaal. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_0_5",
+        "west": "r2_0_0",
+        "oost": "r2_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_2",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 2,
+      "name": "De zitplek — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_2",
+      "npc": "",
+      "intro": "Een zacht kussen ligt op een stoel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_0_6",
+        "west": "r2_0_1",
+        "oost": "r2_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_3",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 3,
+      "name": "De doorgang — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_3",
+      "npc": "",
+      "intro": "Door de open deur zie je de volgende kamer. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_0_7",
+        "west": "r2_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_4",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 4,
+      "name": "Het raam — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_4",
+      "npc": "",
+      "intro": "Door het raam valt daglicht naar binnen. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_0",
+        "zuid": "r2_0_8",
+        "oost": "r2_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_5",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 5,
+      "name": "De tafel — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_5",
+      "npc": "",
+      "intro": "Op tafel staat een glas water. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_1",
+        "zuid": "r2_0_9",
+        "west": "r2_0_4",
+        "oost": "r2_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_6",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 6,
+      "name": "De kast — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_6",
+      "npc": "",
+      "intro": "In een lage kast zijn spullen netjes opgeborgen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_2",
+        "zuid": "r2_0_10",
+        "west": "r2_0_5",
+        "oost": "r2_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_7",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 7,
+      "name": "De hoek bij de deur — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_7",
+      "npc": "",
+      "intro": "De vloer is hier schoon en droog. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_3",
+        "zuid": "r2_0_11",
+        "west": "r2_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de hoek bij de deur. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_8",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 8,
+      "name": "De boekenplank — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_8",
+      "npc": "Kobe Dubois",
+      "intro": "Een paar boeken staan naast elkaar op de plank. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_4",
+        "zuid": "r2_0_12",
+        "oost": "r2_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wat zie je hier?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r2_0_9",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 9,
+      "name": "De opbergruimte — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_9",
+      "npc": "",
+      "intro": "Op de planken liggen spullen die niet elke dag nodig zijn. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_5",
+        "zuid": "r2_0_13",
+        "west": "r2_0_8",
+        "oost": "r2_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de opbergruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_10",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 10,
+      "name": "De familietafel — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_10",
+      "npc": "",
+      "intro": "Aan tafel is genoeg plaats voor een rustig gesprek. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_6",
+        "zuid": "r2_0_14",
+        "west": "r2_0_9",
+        "oost": "r2_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de familietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_11",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 11,
+      "name": "De gang — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_11",
+      "npc": "",
+      "intro": "In de gang hoor je iemand door het huis lopen. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_7",
+        "zuid": "r2_0_15",
+        "west": "r2_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_12",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 12,
+      "name": "De lichte kamer — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_12",
+      "npc": "",
+      "intro": "Een open raam laat frisse lucht binnen. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_8",
+        "oost": "r2_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_13",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 13,
+      "name": "De rustige hoek — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_13",
+      "npc": "",
+      "intro": "Hier kun je ongestoord lezen of iets afwerken. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        },
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_9",
+        "west": "r2_0_12",
+        "oost": "r2_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustige hoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_14",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 14,
+      "name": "De huishoudkast — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_14",
+      "npc": "",
+      "intro": "Schoonmaakmateriaal staat veilig opgeborgen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_10",
+        "west": "r2_0_13",
+        "oost": "r2_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de huishoudkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_0_15",
+      "area": 2,
+      "district": "d2_0",
+      "pos": 15,
+      "name": "Het achterraam — De woonkamer",
+      "level": "A1",
+      "theme": "De woonkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de bank",
+          "en": "sofa"
+        },
+        {
+          "nl": "de kast",
+          "en": "cupboard"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "het raam",
+          "en": "window"
+        },
+        {
+          "nl": "de deur",
+          "en": "door"
+        },
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_0_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit op de tuin of de straat. In de woonkamer staat een zachte zetel naast het raam.",
+      "focus": [
+        {
+          "nl": "de lamp",
+          "en": "lamp"
+        },
+        {
+          "nl": "het tapijt",
+          "en": "carpet"
+        },
+        {
+          "nl": "de sleutel",
+          "en": "key"
+        }
+      ],
+      "exits": {
+        "noord": "r2_0_11",
+        "west": "r2_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterraam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_0",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 0,
+      "name": "De voordeur — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_0",
+      "npc": "Lina",
+      "intro": "In de keuken staan borden en glazen klaar op het aanrecht. Bij de voordeur staat een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_1_4",
+        "oost": "r2_1_1",
+        "vorige wijk": "r2_0_0",
+        "volgende wijk": "r2_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Heb je een vraag?",
+      "npc_description": "Lina heeft lang donker haar en een smal gezicht. Haar bruine ogen staan dicht bij elkaar."
+    },
+    {
+      "id": "r2_1_1",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 1,
+      "name": "De kapstok — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_1",
+      "npc": "",
+      "intro": "Aan de kapstok hangen een jas en een sjaal. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_1_5",
+        "west": "r2_1_0",
+        "oost": "r2_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_2",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 2,
+      "name": "De zitplek — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_2",
+      "npc": "",
+      "intro": "Een zacht kussen ligt op een stoel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "het bord",
+          "en": "plate"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_1_6",
+        "west": "r2_1_1",
+        "oost": "r2_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_3",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 3,
+      "name": "De doorgang — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_3",
+      "npc": "",
+      "intro": "Door de open deur zie je de volgende kamer. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_1_7",
+        "west": "r2_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_4",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 4,
+      "name": "Het raam — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_4",
+      "npc": "",
+      "intro": "Door het raam valt daglicht naar binnen. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_0",
+        "zuid": "r2_1_8",
+        "oost": "r2_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_5",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 5,
+      "name": "De tafel — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_5",
+      "npc": "",
+      "intro": "Op tafel staat een glas water. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_1",
+        "zuid": "r2_1_9",
+        "west": "r2_1_4",
+        "oost": "r2_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_6",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 6,
+      "name": "De kast — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_6",
+      "npc": "",
+      "intro": "In een lage kast zijn spullen netjes opgeborgen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_2",
+        "zuid": "r2_1_10",
+        "west": "r2_1_5",
+        "oost": "r2_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_7",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 7,
+      "name": "De hoek bij de deur — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_7",
+      "npc": "",
+      "intro": "De vloer is hier schoon en droog. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_3",
+        "zuid": "r2_1_11",
+        "west": "r2_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de hoek bij de deur. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_8",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 8,
+      "name": "De boekenplank — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "Een paar boeken staan naast elkaar op de plank. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_4",
+        "zuid": "r2_1_12",
+        "oost": "r2_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Heb je een vraag?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r2_1_9",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 9,
+      "name": "De opbergruimte — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_9",
+      "npc": "",
+      "intro": "Op de planken liggen spullen die niet elke dag nodig zijn. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_5",
+        "zuid": "r2_1_13",
+        "west": "r2_1_8",
+        "oost": "r2_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de opbergruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_10",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 10,
+      "name": "De familietafel — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_10",
+      "npc": "",
+      "intro": "Aan tafel is genoeg plaats voor een rustig gesprek. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "het bord",
+          "en": "plate"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_6",
+        "zuid": "r2_1_14",
+        "west": "r2_1_9",
+        "oost": "r2_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de familietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_11",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 11,
+      "name": "De gang — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_11",
+      "npc": "",
+      "intro": "In de gang hoor je iemand door het huis lopen. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_7",
+        "zuid": "r2_1_15",
+        "west": "r2_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_12",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 12,
+      "name": "De lichte kamer — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_12",
+      "npc": "",
+      "intro": "Een open raam laat frisse lucht binnen. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_8",
+        "oost": "r2_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_13",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 13,
+      "name": "De rustige hoek — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_13",
+      "npc": "",
+      "intro": "Hier kun je ongestoord lezen of iets afwerken. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_9",
+        "west": "r2_1_12",
+        "oost": "r2_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustige hoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_14",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 14,
+      "name": "De huishoudkast — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_14",
+      "npc": "",
+      "intro": "Schoonmaakmateriaal staat veilig opgeborgen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_10",
+        "west": "r2_1_13",
+        "oost": "r2_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de huishoudkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_1_15",
+      "area": 2,
+      "district": "d2_1",
+      "pos": 15,
+      "name": "Het achterraam — De keuken",
+      "level": "A1",
+      "theme": "De keuken",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bord",
+          "en": "plate"
+        },
+        {
+          "nl": "de pan",
+          "en": "pan"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het mes",
+          "en": "knife"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "verb": {
+        "base": "koken",
+        "present": "kook",
+        "past": "kookte",
+        "participle": "gekookt"
+      },
+      "item": "item_r2_1_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit op de tuin of de straat. In de keuken staan borden en glazen klaar op het aanrecht.",
+      "focus": [
+        {
+          "nl": "de koelkast",
+          "en": "fridge"
+        },
+        {
+          "nl": "de oven",
+          "en": "oven"
+        },
+        {
+          "nl": "het recept",
+          "en": "recipe"
+        }
+      ],
+      "exits": {
+        "noord": "r2_1_11",
+        "west": "r2_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterraam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_0",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 0,
+      "name": "De voordeur — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_0",
+      "npc": "Lina",
+      "intro": "In de slaapkamer ligt een deken op het opgemaakte bed. Bij de voordeur staat een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_2_4",
+        "oost": "r2_2_1",
+        "vorige wijk": "r2_1_0",
+        "volgende wijk": "r2_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wil je even kijken?",
+      "npc_description": "Lina heeft lang donker haar en een smal gezicht. Haar bruine ogen staan dicht bij elkaar."
+    },
+    {
+      "id": "r2_2_1",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 1,
+      "name": "De kapstok — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_1",
+      "npc": "",
+      "intro": "Aan de kapstok hangen een jas en een sjaal. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_2_5",
+        "west": "r2_2_0",
+        "oost": "r2_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_2",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 2,
+      "name": "De zitplek — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_2",
+      "npc": "",
+      "intro": "Een zacht kussen ligt op een stoel. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        },
+        {
+          "nl": "het bed",
+          "en": "bed"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_2_6",
+        "west": "r2_2_1",
+        "oost": "r2_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_3",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 3,
+      "name": "De doorgang — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_3",
+      "npc": "",
+      "intro": "Door de open deur zie je de volgende kamer. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_2_7",
+        "west": "r2_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_4",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 4,
+      "name": "Het raam — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_4",
+      "npc": "",
+      "intro": "Door het raam valt daglicht naar binnen. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_0",
+        "zuid": "r2_2_8",
+        "oost": "r2_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_5",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 5,
+      "name": "De tafel — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_5",
+      "npc": "",
+      "intro": "Op tafel staat een glas water. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de nacht",
+          "en": "night"
+        },
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_1",
+        "zuid": "r2_2_9",
+        "west": "r2_2_4",
+        "oost": "r2_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_6",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 6,
+      "name": "De kast — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_6",
+      "npc": "",
+      "intro": "In een lage kast zijn spullen netjes opgeborgen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_2",
+        "zuid": "r2_2_10",
+        "west": "r2_2_5",
+        "oost": "r2_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_7",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 7,
+      "name": "De hoek bij de deur — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_7",
+      "npc": "",
+      "intro": "De vloer is hier schoon en droog. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_3",
+        "zuid": "r2_2_11",
+        "west": "r2_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de hoek bij de deur. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_8",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 8,
+      "name": "De boekenplank — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_8",
+      "npc": "Lotte Claes",
+      "intro": "Een paar boeken staan naast elkaar op de plank. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_4",
+        "zuid": "r2_2_12",
+        "oost": "r2_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wil je even kijken?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r2_2_9",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 9,
+      "name": "De opbergruimte — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_9",
+      "npc": "",
+      "intro": "Op de planken liggen spullen die niet elke dag nodig zijn. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_5",
+        "zuid": "r2_2_13",
+        "west": "r2_2_8",
+        "oost": "r2_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_10",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 10,
+      "name": "De familietafel — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_10",
+      "npc": "",
+      "intro": "Aan tafel is genoeg plaats voor een rustig gesprek. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        },
+        {
+          "nl": "het bed",
+          "en": "bed"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_6",
+        "zuid": "r2_2_14",
+        "west": "r2_2_9",
+        "oost": "r2_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de familietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_11",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 11,
+      "name": "De gang — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_11",
+      "npc": "",
+      "intro": "In de gang hoor je iemand door het huis lopen. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_7",
+        "zuid": "r2_2_15",
+        "west": "r2_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_12",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 12,
+      "name": "De lichte kamer — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_12",
+      "npc": "",
+      "intro": "Een open raam laat frisse lucht binnen. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_8",
+        "oost": "r2_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_13",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 13,
+      "name": "De rustige hoek — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_13",
+      "npc": "",
+      "intro": "Hier kun je ongestoord lezen of iets afwerken. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de nacht",
+          "en": "night"
+        },
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_9",
+        "west": "r2_2_12",
+        "oost": "r2_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustige hoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_14",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 14,
+      "name": "De huishoudkast — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_14",
+      "npc": "",
+      "intro": "Schoonmaakmateriaal staat veilig opgeborgen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_10",
+        "west": "r2_2_13",
+        "oost": "r2_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de huishoudkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_2_15",
+      "area": 2,
+      "district": "d2_2",
+      "pos": 15,
+      "name": "Het achterraam — De slaapkamer",
+      "level": "A1",
+      "theme": "De slaapkamer",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "het bed",
+          "en": "bed"
+        },
+        {
+          "nl": "het kussen",
+          "en": "pillow"
+        },
+        {
+          "nl": "de deken",
+          "en": "blanket"
+        },
+        {
+          "nl": "de wekker",
+          "en": "alarm clock"
+        },
+        {
+          "nl": "het laken",
+          "en": "sheet"
+        },
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "verb": {
+        "base": "opstaan",
+        "present": "sta op",
+        "past": "stond op",
+        "participle": "opgestaan"
+      },
+      "item": "item_r2_2_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit op de tuin of de straat. In de slaapkamer ligt een deken op het opgemaakte bed.",
+      "focus": [
+        {
+          "nl": "de slaap",
+          "en": "sleep"
+        },
+        {
+          "nl": "de pyjama",
+          "en": "pajamas"
+        },
+        {
+          "nl": "de nacht",
+          "en": "night"
+        }
+      ],
+      "exits": {
+        "noord": "r2_2_11",
+        "west": "r2_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterraam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_0",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 0,
+      "name": "De voordeur — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_0",
+      "npc": "Lina",
+      "intro": "In de badkamer staat een mand met schone handdoeken. Bij de voordeur staat een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_3_4",
+        "oost": "r2_3_1",
+        "vorige wijk": "r2_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wat wil je doen?",
+      "npc_description": "Lina heeft lang donker haar en een smal gezicht. Haar bruine ogen staan dicht bij elkaar."
+    },
+    {
+      "id": "r2_3_1",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 1,
+      "name": "De kapstok — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_1",
+      "npc": "",
+      "intro": "Aan de kapstok hangen een jas en een sjaal. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_3_5",
+        "west": "r2_3_0",
+        "oost": "r2_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kapstok. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_2",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 2,
+      "name": "De zitplek — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_2",
+      "npc": "",
+      "intro": "Een zacht kussen ligt op een stoel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_3_6",
+        "west": "r2_3_1",
+        "oost": "r2_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de zitplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_3",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 3,
+      "name": "De doorgang — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_3",
+      "npc": "",
+      "intro": "Door de open deur zie je de volgende kamer. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        }
+      ],
+      "exits": {
+        "zuid": "r2_3_7",
+        "west": "r2_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_4",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 4,
+      "name": "Het raam — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_4",
+      "npc": "",
+      "intro": "Door het raam valt daglicht naar binnen. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_0",
+        "zuid": "r2_3_8",
+        "oost": "r2_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_5",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 5,
+      "name": "De tafel — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_5",
+      "npc": "",
+      "intro": "Op tafel staat een glas water. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_1",
+        "zuid": "r2_3_9",
+        "west": "r2_3_4",
+        "oost": "r2_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_6",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 6,
+      "name": "De kast — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_6",
+      "npc": "",
+      "intro": "In een lage kast zijn spullen netjes opgeborgen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_2",
+        "zuid": "r2_3_10",
+        "west": "r2_3_5",
+        "oost": "r2_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_7",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 7,
+      "name": "De hoek bij de deur — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_7",
+      "npc": "",
+      "intro": "De vloer is hier schoon en droog. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_3",
+        "zuid": "r2_3_11",
+        "west": "r2_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de hoek bij de deur. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_8",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 8,
+      "name": "De boekenplank — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_8",
+      "npc": "Milan Willems",
+      "intro": "Een paar boeken staan naast elkaar op de plank. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_4",
+        "zuid": "r2_3_12",
+        "oost": "r2_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De keuken is daar. Heb je alles voor het avondeten? Wat wil je doen?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r2_3_9",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 9,
+      "name": "De opbergruimte — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_9",
+      "npc": "",
+      "intro": "Op de planken liggen spullen die niet elke dag nodig zijn. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_5",
+        "zuid": "r2_3_13",
+        "west": "r2_3_8",
+        "oost": "r2_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de opbergruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_10",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 10,
+      "name": "De familietafel — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_10",
+      "npc": "",
+      "intro": "Aan tafel is genoeg plaats voor een rustig gesprek. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_6",
+        "zuid": "r2_3_14",
+        "west": "r2_3_9",
+        "oost": "r2_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de familietafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_11",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 11,
+      "name": "De gang — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_11",
+      "npc": "",
+      "intro": "In de gang hoor je iemand door het huis lopen. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_7",
+        "zuid": "r2_3_15",
+        "west": "r2_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_12",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 12,
+      "name": "De lichte kamer — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_12",
+      "npc": "",
+      "intro": "Een open raam laat frisse lucht binnen. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_8",
+        "oost": "r2_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r2_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_13",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 13,
+      "name": "De rustige hoek — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_13",
+      "npc": "",
+      "intro": "Hier kun je ongestoord lezen of iets afwerken. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        },
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_9",
+        "west": "r2_3_12",
+        "oost": "r2_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rustige hoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_14",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 14,
+      "name": "De huishoudkast — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_14",
+      "npc": "",
+      "intro": "Schoonmaakmateriaal staat veilig opgeborgen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_10",
+        "west": "r2_3_13",
+        "oost": "r2_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de huishoudkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r2_3_15",
+      "area": 2,
+      "district": "d2_3",
+      "pos": 15,
+      "name": "Het achterraam — Badkamer en poetsen",
+      "level": "A1",
+      "theme": "Badkamer en poetsen",
+      "grammar": "scheidbare werkwoorden",
+      "words": [
+        {
+          "nl": "de douche",
+          "en": "shower"
+        },
+        {
+          "nl": "de kraan",
+          "en": "tap"
+        },
+        {
+          "nl": "de handdoek",
+          "en": "towel"
+        },
+        {
+          "nl": "de spiegel",
+          "en": "mirror"
+        },
+        {
+          "nl": "de zeep",
+          "en": "soap"
+        },
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        },
+        {
+          "nl": "het toilet",
+          "en": "toilet"
+        },
+        {
+          "nl": "de emmer",
+          "en": "bucket"
+        }
+      ],
+      "verb": {
+        "base": "openen",
+        "present": "open",
+        "past": "opende",
+        "participle": "geopend"
+      },
+      "item": "item_r2_3_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit op de tuin of de straat. In de badkamer staat een mand met schone handdoeken.",
+      "focus": [
+        {
+          "nl": "de tandenborstel",
+          "en": "toothbrush"
+        },
+        {
+          "nl": "de tandpasta",
+          "en": "toothpaste"
+        },
+        {
+          "nl": "de wasbak",
+          "en": "sink"
+        }
+      ],
+      "exits": {
+        "noord": "r2_3_11",
+        "west": "r2_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r2_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterraam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r2_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

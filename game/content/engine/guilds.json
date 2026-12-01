@@ -1,0 +1,17 @@
+{
+  "module": "guilds",
+  "texts": {
+    "handle_print": "{value} · {role} · insigne bij {BONUS_XP} XP",
+    "handle_print_2": "{number}. {choice}",
+    "handle_print_3": "  {value} · {value_2}",
+    "greet_print": "Typ gilde gesprek voor een korte gespreksoefening.",
+    "handle_print_4": "Draag het insigne bij een van deze werkposten. Typ daar gilde gesprek.",
+    "handle_print_5": "Ga met het juiste insigne naar een werkpost van je gilde.",
+    "handle_print_6": "Typ gilde antwoord 1 of gilde antwoord 2.",
+    "handle_print_7": "Kies 1 of 2. Typ gilde gesprek om de keuzes te lezen.",
+    "handle_print_8_message": "Dat past bij de afspraak. {value}",
+    "handle_print_10_message": "Lees de afspraak nog eens. {value} Je kunt opnieuw kiezen."
+  },
+  "answers": {},
+  "feedback": {}
+}

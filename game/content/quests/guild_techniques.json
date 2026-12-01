@@ -1,0 +1,31 @@
+{
+  "module": "guild_techniques",
+  "texts": {
+    "notebook_print": "{number}. {value} — {value_3}",
+    "notebook_print_2": "Je notitieboek heeft {NOTE_CAPACITY} afschriften. Wis eerst een notitie die je niet meer nodig hebt.",
+    "dry_copy": "De bode brengt een afschrift in je gewaxte verzendkoker. “De onafgewerkte proef zat bij de stapel voor bezoekers. De oorspronkelijke gids ligt in Yartar ter inzage.”",
+    "courier_print": "Maak eerst je gewaxte verzendkoker. Typ loopbaan vakwerk.",
+    "kit_print": "Maak eerst je proefpakket bij het gilde. Typ loopbaan vakwerk.",
+    "notebook_print_3": "Maak eerst een geannoteerde afdruk bij Rim. Typ loopbaan vakwerk.",
+    "notebook_print_4": "Lees terug met notities <nummer>. Wis een eigen notitie met wis notitie <nummer>.",
+    "notebook_print_5": "Kies een nummer uit notities.",
+    "courier_print_2": "De bode kan in Yartar bij Een korte tekst verandert van betekenis een droog afschrift in je koker bezorgen.",
+    "notebook_print_6": "Je notitieboek is leeg. Typ noteer bron <nummer> bij een gevolgde opdracht.",
+    "notebook_print_7": "Kies een bronnummer uit quest route bron bij de gevolgde opdracht.",
+    "notebook_print_8": "Lees de bron ter plaatse voordat je er een afschrift van maakt.",
+    "notebook_print_9": "Dit afschrift staat al in je notitieboek.",
+    "notebook_print_10": "Je wist het afschrift uit je eigen notitieboek.",
+    "handle_print": "Typ noteer bron <nummer>. De nummers staan bij quest route bron.",
+    "kit_print_2": "Je hebt geen reispakket. Typ maak reispakket voor het recept.",
+    "kit_print_3": "Je eet het brood en drinkt het water uit je reispakket.",
+    "kit_print_4": "Recept voor één dag: twee porties drinkwater en één brood. Typ maak reispakket 2 water 1 brood.",
+    "notebook_print_11": "Afschrift bewaard. Typ notities om het terug te lezen.",
+    "kit_print_5": "Het dagpakket gebruikt twee porties water en één brood. Typ maak reispakket voor het recept.",
+    "kit_print_6": "Je hebt al een reispakket klaarliggen. Gebruik dat eerst.",
+    "kit_print_7": "Je hebt twee porties drinkwater en één brood nodig. Je voorraad blijft zoals hij was.",
+    "kit_print_8": "Je stelt een reispakket samen uit je eigen voorraad. Typ gebruik reispakket wanneer je het nodig hebt.",
+    "notebook_print_12_message": "{value} — {value_2}"
+  },
+  "answers": {},
+  "feedback": {}
+}

@@ -1,0 +1,219 @@
+{
+  "module": "class_actions",
+  "texts": {
+    "handle_print": "Geef twee delen: klasse {key} <keuze> | <onderbouwing>.",
+    "handle_print_2": "{display}: {value} opdrachten.",
+    "handle_print_3": "{key} [{level}] · {value} · {value_4}",
+    "handle_print_4": "Bron {index} · {source}",
+    "handle_print_5": " Typ klasse {key} <keuze> | <onderbouwing>.",
+    "handle_print_6": "Optionele schrijfoefening: klasse oefen {key}.",
+    "finish": " Extra beloning: {reward} koperstukken.",
+    "handle_effect": "extra uitkomst en {reward} koperstukken",
+    "handle_print_7": "  {value} [{level}]: {effect}.",
+    "handle_print_8": "  Extra gesprek: {value}.",
+    "handle_print_9": "Vrij schrijven voor zelfcontrole. Vergelijk daarna met klasse voorbeeld {key}.",
+    "labels_ontdekkingsreiziger": "Ontdekkingsreiziger",
+    "labels_onderzoeker": "Onderzoeker",
+    "labels_onderhandelaar": "Onderhandelaar",
+    "labels_bemiddelaar": "Bemiddelaar",
+    "labels_ambachtsmens": "Ambachtsmens",
+    "actions_1_3": "Noteer de route voor de ploeg en leg uit waarom het smalle pad afvalt.",
+    "actions_1_4": "Kijk op het bord wie het smalle pad mag gebruiken. Vergelijk dat met wat de ploeg bij zich heeft.",
+    "actions_1_5": "Schrijf één zin met de route en één zin over het smalle pad.",
+    "actions_1_6": "Ga met de kar via het stadsplein. Op het smalle pad mag je alleen te voet.",
+    "actions_1_7": "de regels op een omleidingsbord toepassen op een bezorging met een bakfiets",
+    "actions_1_8": "Op de routekaart staat nu apart welke omleiding geschikt is voor een kar.",
+    "actions_2_2": "Geef de route voor de heenrit en noem de beperking die de kortste weg uitsluit.",
+    "actions_2_3": "Het verschil gaat over wat de kar op de heenrit vervoert. Zoek de beperking op de kortste weg.",
+    "actions_2_4": "Schrijf een kort routebericht voor de heenrit en vermeld wanneer de steiger wel gebruikt kan worden.",
+    "actions_2_5": "Rijd met de volle kar langs de loods. Terug mag je over de steiger als de kar leeg is.",
+    "actions_2_6": "een bezorginstructie schrijven wanneer een doorgang alleen voor bepaalde voertuigen open is",
+    "actions_2_7": "De herstelploeg krijgt een afzonderlijke routeaanwijzing voor beladen karren.",
+    "actions_3": "Waar slaat 16 uur op, en wat moet de wacht bij de waarneming noteren?",
+    "actions_3_3": "Zoek op welk vak is ingevuld. Een ingevulde gesprekstijd zegt niets over de tijd waarop iets gebeurde.",
+    "actions_3_4": "Schrijf een rechtzetting voor het dossier in twee zinnen.",
+    "actions_3_5": "Om 16 uur is de getuige gesproken. Het is niet bekend hoe laat die de kaartenmaker zag.",
+    "actions_3_6": "een gespreksverslag en een incidentmelding vergelijken zonder een onbevestigd tijdstip over te nemen",
+    "actions_3_7": "De dossiernotitie maakt duidelijk dat vier uur het gesprek dateert.",
+    "actions_4": "Noem welk document ook moet worden aangepast en welk gegeven daar aanleiding toe geeft.",
+    "actions_4_3": "Vergelijk de twee stukken op het bord. De vraag gaat over de publieke toeschrijving aan een persoon.",
+    "actions_4_4": "Schrijf een korte instructie aan degene die de stukken op het bord beheert. Laat de naam weg.",
+    "actions_4_5": "Pas ook het afschrift op het magazijnbord aan. Daar wordt de koerier bij naam beschuldigd. De lijst met kistnummers hoeft niet te veranderen.",
+    "actions_4_6": "een onjuiste toeschrijving laten corrigeren in alle publiek verspreide kopieën",
+    "actions_4_7": "Sela laat ook het afschrift op het magazijnbord rechtzetten.",
+    "actions_5": "Welke toestemming moet je vragen, en waarom geldt die ook voor deze afhaling?",
+    "actions_5_3": "Vergelijk de afhaaltijd met het sluitingsuur. Zoek daarna wie moet instemmen met de extra opslag.",
+    "actions_5_4": "Schrijf een kort bericht waarin je de ontvanger om toestemming vraagt en de tijden vermeldt.",
+    "actions_5_5": "U haalt de rol om 18.30 uur op, maar het magazijn sluit om 18 uur. Gaat u akkoord met opslag na sluitingstijd?",
+    "actions_5_6": "openingstijden en contractvoorwaarden vergelijken en tijdig een bevestiging vragen",
+    "actions_5_7": "De opslagnotitie vermeldt wanneer er toestemming nodig is.",
+    "actions_6": "Vraag om voldoende wachttijd. Vermeld wanneer de afspraak moet worden vastgelegd.",
+    "actions_6_3": "Vijf minuten zijn minder dan de mogelijke vertraging. Zoek ook wanneer Arne de langere afspraak kan vastleggen.",
+    "actions_6_4": "Schrijf een beleefde vraag aan Arne met de duur, prijsvoorwaarde en afspraak over de bon.",
+    "actions_6_5": "Kunt u vóór vertrek tien minuten extra wachttijd zonder toeslag op de bon zetten?",
+    "actions_6_6": "onderhandelen over een haalbare wachttijd zonder de afgesproken prijs te verhogen",
+    "actions_6_7": "Arne zet tien minuten wachttijd zonder toeslag op de verhuurbon.",
+    "actions_7": "Kies de zaal en het begintijdstip die bij beide wensen passen.",
+    "actions_7_3": "Zoek een zaal die om 16 uur vrij is. De gang valt af omdat daar gelezen wordt.",
+    "actions_7_4": "Schrijf een zin voor Nela en een zin voor de lezers.",
+    "actions_7_5": "Nela kan om 16 uur oefenen in de kleine zaal. In de gang blijft het rustig om te lezen.",
+    "actions_7_6": "een gedeelde ruimte kiezen op basis van een reserveringslijst en twee verschillende behoeften",
+    "actions_7_7": "Sam wijst de kleine oefenzaal aan en houdt de gang stil.",
+    "actions_8": "Stel een ontmoetingsplek voor en leg uit hoe die beide problemen oplost.",
+    "actions_8_3": "De plek moet zowel beschut zijn als buiten de route van de gereedschapskar liggen.",
+    "actions_8_4": "Schrijf een bericht waarin je de plek voorstelt en voor elk van beide partijen de reden noemt.",
+    "actions_8_5": "Laten we afspreken in het overdekte portaal. Noor hoeft dan niet buiten te wachten en de gang blijft vrij voor de kar.",
+    "actions_8_6": "bij onderhoudswerken een ontmoetingsplek afspreken die toegankelijk blijft en een doorgang vrijlaat",
+    "actions_8_7": "Noor en de ploeg spreken af in het portaal en houden de gang vrij.",
+    "actions_9": "Geef door wat moet worden vastgezet en wanneer de kist weg mag.",
+    "actions_9_3": "Zoek in de inspectie welk onderdeel beweegt. Lees op het ontvangstkaartje welke voorwaarde geldt voor de verplaatsing.",
+    "actions_9_4": "Schrijf een werkinstructie met eerst en pas als.",
+    "actions_9_5": "Zet eerst het rechterhandvat vast. Verplaats de kist pas als beide handvatten stevig vastzitten.",
+    "actions_9_6": "een inspectienotitie koppelen aan de vrijgavevoorwaarde uit een werkinstructie",
+    "actions_9_7": "Het werkbericht vermeldt welke controle nodig is vóór de kist wordt verplaatst.",
+    "actions_10": "Kies een ingreep en noem de waarneming die verklaart waarom een nieuwe snaar hier niet helpt.",
+    "actions_10_3": "Vergelijk wat Nela over de snaar én de knop zegt met de twee gevallen op de werkplaatskaart.",
+    "actions_10_4": "Schrijf een kort bericht aan de werkplaats. Meld wat je waarnam, vraag om de ingreep en vraag om een controle voordat de viool naar het rek gaat.",
+    "actions_10_5": "De snaar is heel, maar de stemknop draait terug, ook na het stemmen. Kunnen jullie de knop vervangen en controleren of de viool daarna gestemd blijft?",
+    "actions_10_6": "een storingsmelding vergelijken met een onderhoudsfiche en een passende reparatie aanvragen",
+    "actions_10_7": "De werkplaats vervangt de stemknop en zet viool C na controle terug in het uitleenrek.",
+    "actions_1_9": "Brief van de ploeg: “We duwen een kar met gereedschap. Vandaag is de voetbrug dicht.”",
+    "actions_1_2_2": "Omleidingsbord: “Smal pad: alleen te voet. Via het stadsplein: voetgangers en karren.”",
+    "actions_2_1_2": "Nele: “De kar brengt vanaf het depot een volle lading naar de aanlegplaats. Leeg terugrijden is pas daarna aan de orde.”",
+    "actions_2_8": "Havenkaart: “De steiger is korter, maar daar mogen alleen voetgangers en lege karren over. Het pad langs de loods is breed genoeg en ook voor volle karren open.”",
+    "actions_3_1_2": "Formulier: “Getuige gesproken om 16 uur. Tijdstip van de waarneming: niet ingevuld.”",
+    "actions_3_2_2": "Verzoek van de wacht: “In het dossier staat dat de getuige de kaartenmaker om 16 uur zag. Verifieer die zin.”",
+    "actions_4_1_2": "Sela: “Het origineel is in behandeling. Als dezelfde toeschrijving elders publiek staat, moeten we die daar ook rechtzetten.”",
+    "actions_4_2_2": "Roel: “De lijst op het magazijnbord bevat alleen kistnummers. Ernaast hangt een afschrift waarop de koerier bij naam wordt genoemd als degene die de kist meenam.”",
+    "actions_5_1_2": "Bericht van de ontvanger: “Ik haal de rol om 18.30 uur op. Ik heb nog geen extra opslag goedgekeurd.”",
+    "actions_5_2_2": "Opslagvoorwaarde: “Het magazijn sluit om 18 uur. Apart bewaren is gratis tot sluitingstijd. Voor opslag daarna moet de ontvanger vooraf toestemming geven.”",
+    "actions_6_1_2": "Werkbrief: “Bij het laden kunnen we maximaal acht minuten vertraging oplopen. De rit mag niet duurder worden.”",
+    "actions_6_2_2": "Arne: “Ik kan vijf minuten extra geven na vertrek. Als we het vóór vertrek op de bon zetten, kan ik tien minuten toestaan zonder toeslag, zowel bij afhalen als bij bezorgen.”",
+    "actions_7_1_2": "Verzoek van Sam: “Nela wil om 16 uur binnen oefenen. In de gang willen de lezers stilte.”",
+    "actions_7_2_2": "Zalenlijst: “Kleine oefenzaal: vrij vanaf 16 uur. Grote oefenzaal: vrij vanaf 17 uur. In de gang wordt gelezen.”",
+    "actions_8_1_2": "Noor: “Ik wil de ploeg persoonlijk spreken. Buiten wachten lukt me niet.” De ploeg: “Onze gereedschapskar moet zonder omweg door de gang kunnen.”",
+    "actions_8_2_2": "Overzicht van de ontvangstruimtes: “Het portaal is overdekt en ligt naast de gang. De hal ligt in de doorgang. De buitenkoer is alleen via de trap bereikbaar en ligt in de openlucht.”",
+    "actions_9_1_2": "Ontvangstkaartje: “Verplaats de kist pas als beide handvatten stevig vastzitten.”",
+    "actions_9_2_2": "Inspectienotitie: “Het rechterhandvat beweegt als je eraan trekt. Links zit alles vast. Het deksel sluit goed.”",
+    "actions_10_1_2": "Nela: “Dezelfde toon zakt telkens. De snaar is heel. Ook na het stemmen draait de knop terug.”",
+    "actions_10_2_2": "Werkplaatskaart: “Een gebroken snaar kun je vervangen. Een knop die na afstelling nog terugdraait, houdt zijn stand niet. Voor viool C is een passende reserveknop beschikbaar.”",
+    "handle_print_10": "Typ klasse <naam> om het bericht te lezen en klasse uitkomsten voor afgeronde acties.",
+    "handle_print_11": "Die klasseactie is hier niet beschikbaar voor je actieve klassen en aangenomen opdrachten.",
+    "finish_assessment_limits": "Geen beoordeling van vrije tekst of grammatica.",
+    "handle_print_12": "Je hebt nog geen klasse-uitkomsten.",
+    "handle_print_13": "Onderbouw eerst je keuze bij deze klasseactie. Daarna kun je oefenen.",
+    "handle_print_14": "Hier is geen klasseactie voor een aangenomen opdracht.",
+    "handle": "oude voorbereiding gelezen",
+    "handle_2": "bronnen gelezen",
+    "handle_print_16": "Voorstel genoteerd. De uitkomst wordt toegepast wanneer je de opdracht afrondt.",
+    "handle_effect_2": "aanvullende notitie",
+    "handle_print_19": "\n",
+    "available": "beschikbaar",
+    "handle_print_17_message": "Lees eerst beide bronnen met klasse {key}.",
+    "handle_print_21_message": "{hint} Lees beide bronnen met klasse {key}.",
+    "handle_print_20_message": "Voorbeeld voor zelfcontrole: {model}"
+  },
+  "answers": {
+    "actions_1": [
+      "stadsplein",
+      "via het stadsplein"
+    ],
+    "actions_1_2": [
+      "alleen te voet",
+      "pad alleen voor voetgangers",
+      "geen karren op het pad"
+    ],
+    "actions_2_1": [
+      "langs de loods",
+      "het pad langs de loods"
+    ],
+    "actions_2": [
+      "geen volle karren op de steiger",
+      "alleen lege karren op de steiger"
+    ],
+    "actions_3_1": [
+      "gesprek",
+      "het gesprek",
+      "tijdstip van het gesprek"
+    ],
+    "actions_3_2": [
+      "tijdstip onbekend",
+      "onbekend",
+      "tijd van de waarneming onbekend"
+    ],
+    "actions_4_1": [
+      "afschrift",
+      "het afschrift",
+      "het afschrift op het magazijnbord"
+    ],
+    "actions_4_2": [
+      "de koerier wordt beschuldigd",
+      "beschuldiging op naam",
+      "de naam staat bij de beschuldiging"
+    ],
+    "actions_5_1": [
+      "toestemming voor extra opslag",
+      "toestemming voor opslag na sluitingstijd"
+    ],
+    "actions_5_2": [
+      "afhaling na sluitingstijd",
+      "afhaling om 18 30 na sluitingstijd",
+      "om 18 30 is het magazijn al dicht"
+    ],
+    "actions_6_1": [
+      "tien minuten wachten zonder toeslag",
+      "10 minuten wachten zonder toeslag",
+      "tien minuten zonder toeslag"
+    ],
+    "actions_6_2": [
+      "voor vertrek op de bon",
+      "vóór vertrek op de bon",
+      "voor vertrek op de verhuurbon"
+    ],
+    "actions_7_1": [
+      "de kleine oefenzaal",
+      "kleine oefenzaal",
+      "de kleine zaal"
+    ],
+    "actions_7_2": [
+      "16 uur",
+      "om 16 uur",
+      "vier uur",
+      "om vier uur"
+    ],
+    "actions_8_1": [
+      "portaal",
+      "het portaal",
+      "in het portaal"
+    ],
+    "actions_8_2": [
+      "overdekt en gang vrij",
+      "overdekt en buiten de gang",
+      "binnen en gang vrij"
+    ],
+    "actions_9_1": [
+      "rechterhandvat vastzetten",
+      "het rechterhandvat vastzetten",
+      "het handvat rechts vastzetten"
+    ],
+    "actions_9_2": [
+      "als beide handvatten vastzitten",
+      "zodra beide handvatten vastzitten",
+      "pas als beide handvatten vastzitten"
+    ],
+    "actions_10_1": [
+      "stemknop vervangen",
+      "de stemknop vervangen",
+      "een nieuwe stemknop plaatsen"
+    ],
+    "actions_10_2": [
+      "snaar heel en knop draait terug",
+      "de snaar is heel en de knop draait terug",
+      "snaar niet kapot en knop draait terug"
+    ]
+  },
+  "feedback": {
+    "finish_result": "keuze en onderbouwing uit twee bronnen gecontroleerd",
+    "finish_result_2": "antwoord op de eerdere versie van deze actie gecontroleerd"
+  }
+}

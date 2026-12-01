@@ -1,0 +1,42 @@
+{
+  "module": "delivery_correction",
+  "quest_id": "civic:delivery_correction",
+  "title": "Een naam in de kantlijn",
+  "level": "B2",
+  "texts": {
+    "perform_print": "Sela zet de melding recht. Je krijgt {REWARD} koperstukken en 1 beroepservaring als geleerde.",
+    "report": "Melding: “Kist H17 is verdwenen. Volgens Roel nam koerier Merel ze mee.”",
+    "account": "Roel: “Ik zag Merel met een lege handkar vertrekken. Pas daarna hoorde ik van iemand op de binnenplaats dat er een kist weg was. Ik heb Merel geen kist zien meenemen.”",
+    "register": "Ontvangstregister\nH71 — Werkplaats — Nog niet afgeleverd.\nH17 — Werkplaats — Ontvangen door Linde vóór de middag.\nH19 — Werkplaats — Geweigerd wegens een gebroken deksel.",
+    "ruling": "Volgens het ontvangstregister werd kist H17 afgeleverd. Roel zag Merel met een lege handkar vertrekken. Uit zijn verklaring blijkt niet wie de kist heeft afgeleverd. De vermelding dat Merel H17 heeft meegenomen, is geschrapt.",
+    "evidence_words_2": "lege handkar",
+    "evidence_words_3": "een lege handkar",
+    "conclusions_1": "afgeleverd onbekend",
+    "conclusions_2": "ontvangen onbekend",
+    "progress_return": "[waarneming van horen zeggen onderscheiden]",
+    "progress_return_2": "[rechtzetting klaar]",
+    "progress_return_3": "[register en vaststelling vergelijken]",
+    "perform_print_2": "De rechtzetting staat op het meldingsblad.",
+    "perform_print_3": "Onderzoek het meldingsblad. Zoek Roel in het ontvangstlokaal ten oosten van de wachtpost. Typ praat roel over de melding. Gebruik bij Sela quest vraag <wat Roel zelf zag>.",
+    "perform_print_4": "Vergelijk daarna de melding met het ontvangstregister. Geef bij Sela je besluit: quest besluit <afgeleverd/verdwenen> <bekend/onbekend>. Kun je vaststellen wie de kist heeft afgeleverd?",
+    "perform_print_5": "Bespreek het dossier bij Sela aan de wachtpost.",
+    "observe_text": "Rechtgezet dossier — ",
+    "observe_text_2": "Roel: “Bedankt. Nu staat er wat ik echt heb gezien.”",
+    "perform_print_spoken_line": "Sela: “De melding noemt de koerier bij naam. Klopt dat met wat Roel zag?”",
+    "perform_print_6": "Lees eerst het meldingsblad en vraag Roel wat hij heeft gezien.",
+    "perform_print_7": "Sela noteert wat Roel zelf zag. Vergelijk nu het kistnummer op het meldingsblad met het register.",
+    "perform_print_8": "Roel vertelt eerst wat hij zag en daarna wat hij hoorde. Welke wagen zag hij vertrekken?",
+    "perform_print_9": "Verduidelijk eerst Roels verklaring en bekijk het ontvangstregister.",
+    "perform_print_10": "Je kunt zelf twee zinnen schrijven met “volgens” en “uit … blijkt niet”. Vergelijk je zinnen met het voorstel. Gebruik quest inleveren om de melding recht te zetten.",
+    "perform_print_11": "Let op het verschil tussen H17 en H71. Kijk ook of het register de naam van de koerier vermeldt.",
+    "perform_print_12": "Gebruik quest lees, quest vraag, quest besluit of quest inleveren.",
+    "perform_print_14": "Geef eerst een besluit dat steunt op het register en de verklaring.",
+    "perform_assessment_limits": "Vaste antwoorden; de schrijfopdracht is een zelfcheck.",
+    "perform_print_13_message": "Voorstel: {RULING}"
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "waarneming, gerucht en geregistreerde aflevering onderscheiden"
+  },
+  "reward": "economy:quest.delivery_correction"
+}

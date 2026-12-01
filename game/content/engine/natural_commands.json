@@ -1,0 +1,25 @@
+{
+  "module": "natural_commands",
+  "texts": {
+    "talk_absent": "{name} is hier niet. Er is hier niemand om mee te praten.",
+    "talk_absent_company": "{name} is hier niet. Je kunt hier praten met {names}.",
+    "talk_who": "Met wie wil je praten? Je kunt hier praten met {names}. Typ praat met <naam>, of praat met <naam> over <onderwerp>.",
+    "talk_nothing_about": "{name} kan je niets vertellen over “{topic}”. Probeer een ander onderwerp.",
+    "ask_person": "Wie bedoel je: {names}? Typ het commando opnieuw met de volledige naam.",
+    "ask_object": "Welk voorwerp bedoel je: {names}? Typ het commando opnieuw met de volledige naam.",
+    "give_refused": "{name} bedankt je vriendelijk, maar neemt {item} niet aan. Je houdt het voorwerp zelf.",
+    "give_no_item": "Je hebt “{item}” niet bij je. Typ inventaris om te zien wat je bij je hebt.",
+    "names_or": "{first} of {last}",
+    "names_and": "{first} en {last}",
+    "give_who": "Aan wie wil je “{item}” geven? Typ geef <ding> aan <persoon>.",
+    "give_what": "Wat wil je aan {name} geven? Typ geef <ding> aan <persoon>.",
+    "give_not_receiver": "{name} verwacht geen pakket. Breng het pakket naar {receiver}.",
+    "ask_topic": "Wat wil je {name} vragen? Typ vraag <persoon> naar <onderwerp>.",
+    "ask_who": "Wie wil je iets vragen? Je kunt hier iets vragen aan {names}. Typ vraag <persoon> naar <onderwerp>.",
+    "read_what": "Wat wil je lezen? Typ lees <ding>.",
+    "talk_one_at_a_time": "Je kunt maar met één persoon tegelijk praten. Typ praat met <naam>.",
+    "talk_object": "Met “{thing}” kun je niet praten. Wil je het bekijken? Typ onderzoek <ding> of lees <ding>."
+  },
+  "answers": {},
+  "feedback": {}
+}

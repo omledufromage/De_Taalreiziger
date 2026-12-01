@@ -1,0 +1,602 @@
+{
+  "area": {
+    "id": 47,
+    "name": "Everlund",
+    "level": "A1–B1",
+    "theme": "Etappeplaats aan de Evermoor Way",
+    "grammar": "begrijpen en beslissen",
+    "districts": [
+      "fd_ev_centrum"
+    ],
+    "rooms": [
+      "fd_ev_r00",
+      "fd_ev_r01",
+      "fd_ev_r02",
+      "witness_ev_desk",
+      "witness_ev_consent",
+      "witness_ev_requests",
+      "medium_notice_arrival",
+      "medium_notice_arrival_source",
+      "routebook_ev_notice",
+      "routebook_ev_rack",
+      "music_meeting_ev_options",
+      "music_meeting_ev_room",
+      "music_meeting_ev_court",
+      "music_meeting_ev_update",
+      "music_meeting_ev_update_note"
+    ],
+    "hub": "fd_ev_r00"
+  },
+  "districts": [
+    {
+      "id": "fd_ev_centrum",
+      "area": 47,
+      "name": "De Poortzone",
+      "level": "A1–B1",
+      "grammar": "locaties en besluiten",
+      "rooms": [
+        "fd_ev_r00",
+        "fd_ev_r01",
+        "fd_ev_r02",
+        "witness_ev_desk",
+        "witness_ev_consent",
+        "witness_ev_requests",
+        "medium_notice_arrival",
+        "medium_notice_arrival_source",
+        "routebook_ev_notice",
+        "routebook_ev_rack",
+        "music_meeting_ev_options",
+        "music_meeting_ev_room",
+        "music_meeting_ev_court",
+        "music_meeting_ev_update",
+        "music_meeting_ev_update_note"
+      ],
+      "hub": "fd_ev_r00"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_ev_r00",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 0,
+      "name": "De oostelijke karavaanhalte",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ev_r00",
+      "npc": "Voerman Henk",
+      "intro": "Aan de oostkant van Everlund draaien wagens van de Evermoorweg af. De mensen met tassen wachten onder een afdak. Het vertrekbord toont welke karavaan naar Silverymoon rijdt. Te voet naar die stad? Volg het pad langs het water.",
+      "focus": [
+        {
+          "nl": "het vertrekbord",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "oost": "fd_ev_r01",
+        "evermoorweg naar yartar": "walk_moor_ev",
+        "rivierroute naar silverymoon": "walk_rauvin_flat",
+        "noord": "routebook_ev_notice",
+        "zuid": "music_meeting_ev_update"
+      },
+      "quests": [],
+      "dialogue": "De volgende etappe gaat naar Silverymoon.",
+      "feature": null,
+      "npc_description": "Henk draagt een eenvoudige reismantel en controleert de vertrektijden op een houten bord. Hij wijst de route naar Silverymoon aan.",
+      "walk_minutes": {
+        "evermoorweg naar yartar": 60,
+        "rivierroute naar silverymoon": 40
+      }
+    },
+    {
+      "id": "fd_ev_r01",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 1,
+      "name": "Het marktplein bij de poort",
+      "level": "A2",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ev_r01",
+      "npc": "Koopvrouw Ria",
+      "intro": "Onder het marktafdak telt Ria brood en flessen voor een reiziger. Aan de kant van de stadspoort staat een rij losse stoelen. Van hieruit zie je wie na een tocht over de Evermoorweg aankomt.",
+      "focus": [
+        {
+          "nl": "de pakketlijst",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ev_r00",
+        "oost": "fd_ev_r02",
+        "noord": "witness_ev_desk",
+        "zuid": "music_meeting_ev_options"
+      },
+      "quests": [],
+      "dialogue": "Welke voorraad heb je voor je reis nodig?",
+      "feature": null,
+      "npc_description": "Ria is een halfling. Onder haar gebonden sjaal piept een lok haar uit. Ze zet het brood en de flessen apart op de toonbank zodat reizigers kunnen zien wat ze meenemen.",
+      "npc_ancestry": "halfling"
+    },
+    {
+      "id": "fd_ev_r02",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 2,
+      "name": "Het bureau van de wegbeheerders",
+      "level": "B1",
+      "theme": "Natuurlijke Nederlandse interacties in een geografisch herkenbare stad",
+      "grammar": "informatie vergelijken en vervolgvragen stellen",
+      "words": [
+        {
+          "nl": "de informatie",
+          "en": "information"
+        },
+        {
+          "nl": "de route",
+          "en": "route"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "item_fd_ev_r02",
+      "npc": "Wegbeheerder Sander",
+      "intro": "Sander bewaart één lap droge stof naast zijn schrift, voor wie in de regen een melding moet schrijven. Het schrift vermeldt welke bruggen zijn gecontroleerd en wie je bij problemen kunt aanspreken. Op de muur loopt een getekende lijn naar Silverymoon langs de Rauvin.",
+      "focus": [
+        {
+          "nl": "het wegverslag",
+          "en": "environmental feature"
+        }
+      ],
+      "exits": {
+        "west": "fd_ev_r01",
+        "noord": "medium_notice_arrival"
+      },
+      "quests": [],
+      "dialogue": "Vraag gerust naar de toestand van de Evermoorweg.",
+      "feature": null,
+      "npc_description": "Sander is een mens uit Everlund. Regen kleurt de schouders van zijn wollen jas donker. Als je zegt waar je vandaan komt, zoekt hij de bijbehorende bladzijde in zijn map.",
+      "npc_ancestry": "mens"
+    },
+    {
+      "id": "witness_ev_desk",
+      "name": "Het aanspreekpunt bij de markt van Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 3,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het doorgeefbriefje",
+          "en": "routing note"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ev_desk",
+      "npc": "Maren",
+      "npc_description": "Maren schuift een gordijn langs de zijkant van de balie en legt het toestemmingsblad op een plank binnen handbereik.",
+      "dialogue": "Ik vertel je graag wat Linde heeft toegestaan. Het schriftelijke blad ligt in de ontvangstnis.",
+      "intro": "Een brede kaart hangt over het midden van het loket. De medewerker spreekt zacht genoeg dat wachtenden het gesprek niet kunnen volgen.",
+      "exits": {
+        "zuid": "fd_ev_r01",
+        "oost": "witness_ev_consent",
+        "noord": "witness_ev_requests"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ev_consent",
+      "name": "De ontvangstnis naast het aanspreekpunt",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 4,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "het toestemmingsblad",
+          "en": "consent form"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ev_consent",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Aan de binnenkant zit een map in een houder. Je kunt het toestemmingsblad lezen zonder het mee te nemen.",
+      "exits": {
+        "west": "witness_ev_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "witness_ev_requests",
+      "name": "De wachtbank bij de marktmuur",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 5,
+      "level": "B1",
+      "theme": "Een getuigenverklaring reconstrueren",
+      "grammar": "herkomst, toestemming en zekerheid",
+      "words": [
+        {
+          "nl": "de twee verzoeken",
+          "en": "two requests"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "verklaren",
+        "present": "verklaar",
+        "past": "verklaarde",
+        "participle": "verklaard"
+      },
+      "item": "item_witness_ev_requests",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Twee briefjes liggen naast elkaar op het smalle tafeltje bij de bank. Op elk staat voor wie de vraag bestemd is.",
+      "exits": {
+        "zuid": "witness_ev_desk"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_arrival",
+      "name": "Het aankomstloket bij de wegbeheerders",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 6,
+      "level": "B1",
+      "theme": "Een bezwaar van de bezoeker",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het vraagbriefje",
+          "en": "enquiry slip"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_arrival",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Het aankomstloket staat bij een brede deur zonder trap. Het vraagbriefje ligt aan de zijde die een bezoeker vanaf de weg kan bereiken.",
+      "exits": {
+        "zuid": "fd_ev_r02",
+        "oost": "medium_notice_arrival_source"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "medium_notice_arrival_source",
+      "name": "De doorgangstafel",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 7,
+      "level": "B1",
+      "theme": "Een bezwaar van de bezoeker",
+      "grammar": "informatie vergelijken, vragen en rapporteren",
+      "words": [
+        {
+          "nl": "het toegangsblad",
+          "en": "access sheet"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "melden",
+        "present": "meld",
+        "past": "meldde",
+        "participle": "gemeld"
+      },
+      "item": "item_medium_notice_arrival_source",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op de tafel staan twee houten modellen van de deuren. Het toegangsblad ligt naast de zijingang.",
+      "exits": {
+        "west": "medium_notice_arrival"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_ev_notice",
+      "name": "Het verdelersloket naast de oostelijke halte van Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 8,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het publieksverzoek",
+          "en": "public request"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_ev_notice",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Een stofvrije strook vormt een rechthoek op de toonbank. Daarboven liggen de vragen van reizigers en van het depot apart.",
+      "exits": {
+        "zuid": "fd_ev_r00",
+        "oost": "routebook_ev_rack"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "routebook_ev_rack",
+      "name": "Het formulierenrek bij het verdelersloket",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 9,
+      "level": "B1",
+      "theme": "Routebeschrijvingen op betrouwbaarheid controleren",
+      "grammar": "plaats, beperking en bron onderscheiden",
+      "words": [
+        {
+          "nl": "het verdeelblad",
+          "en": "distribution instructions"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "vergelijken",
+        "present": "vergelijk",
+        "past": "vergeleek",
+        "participle": "vergeleken"
+      },
+      "item": "item_routebook_ev_rack",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Op dit rek is elke plank met een andere groep lezers gemarkeerd. Het verdeelblad zit in het midden.",
+      "exits": {
+        "west": "routebook_ev_notice"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_ev_options",
+      "name": "De repetitiebalie bij de markt van Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 10,
+      "level": "B1",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het overzicht van de balie",
+          "en": "venue overview"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_ev_options",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Achter de balie zitten twee uitgangen op gelijke hoogte. Op de tafel ligt een overzicht van wat je achter elke deur aantreft.",
+      "exits": {
+        "noord": "fd_ev_r01",
+        "oost": "music_meeting_ev_room",
+        "west": "music_meeting_ev_court"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_ev_room",
+      "name": "De kleine zaal bij de markt",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 11,
+      "level": "B1",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het bord bij de kleine zaal",
+          "en": "small-hall sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_ev_room",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Bij de ingang ligt een strook vlakke vloer. Binnen staan stoelen zo dat iemand met een koffer kan draaien.",
+      "exits": {
+        "west": "music_meeting_ev_options"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_ev_court",
+      "name": "De overdekte binnenplaats in Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 12,
+      "level": "B1",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het bord bij de binnenplaats",
+          "en": "courtyard sign"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_ev_court",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "Onder het dak komt daglicht langs twee open kanten binnen. Bij de ingang is een vrije plek voor de bezorger.",
+      "exits": {
+        "oost": "music_meeting_ev_options"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_ev_update",
+      "name": "Het berichtenloket bij de oostelijke halte van Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 13,
+      "level": "B1",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "het bericht van de zaalwachter",
+          "en": "warden message"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_ev_update",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De bovenste plank van het berichtenloket is voor nieuwe tijden bestemd. Het aparte kaartje voor de uitvoering is blijven staan.",
+      "exits": {
+        "noord": "fd_ev_r00",
+        "oost": "music_meeting_ev_update_note"
+      },
+      "quests": [],
+      "feature": null
+    },
+    {
+      "id": "music_meeting_ev_update_note",
+      "name": "De uitgaande postplank in Everlund",
+      "area": 47,
+      "district": "fd_ev_centrum",
+      "pos": 14,
+      "level": "B1",
+      "theme": "Een repetitie afspreken",
+      "grammar": "plaats, tijd en ontvanger onderscheiden",
+      "words": [
+        {
+          "nl": "de afsprakenkaart",
+          "en": "appointment card"
+        }
+      ],
+      "focus": [],
+      "verb": {
+        "base": "beginnen",
+        "present": "begin",
+        "past": "begon",
+        "participle": "begonnen"
+      },
+      "item": "item_music_meeting_ev_update_note",
+      "npc": "",
+      "npc_description": "",
+      "dialogue": "",
+      "intro": "De afsprakenkaart ligt met de beschrijfbare kant naar boven. Een leeg vak is gereserveerd voor een nieuwe begintijd.",
+      "exits": {
+        "west": "music_meeting_ev_update"
+      },
+      "quests": [],
+      "feature": null
+    }
+  ]
+}

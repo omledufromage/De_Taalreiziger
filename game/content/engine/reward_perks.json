@@ -1,0 +1,20 @@
+{
+  "module": "reward_perks",
+  "texts": {
+    "perks_2": "Vraag met quest verleng eenmaal per lopende spoedbezorging {EXTENSION_HOURS} uur extra. Dit geldt voor het pakket van de koopvrouw en het bericht van Nele.",
+    "perks_2_2": "Je krijgt een rugzak met {PACK_CAPACITY} plaatsen. De spullen in je oude rugzak blijven erin.",
+    "perks_2_3": "Je krijgt blijvend {CARAVAN_DISCOUNT}% korting op gewone karavanen. Typ routes voor jouw tarief.",
+    "perks_2_4": "De gemarkeerde bergtrajecten rond Felbarr en Adbar kosten je {MOUNTAIN_DISCOUNT}% minder tijd, afgerond op minuten. Typ kaart of reisplan om je reistijd te zien.",
+    "show_delivery_due_print": "Bezorgtermijn: nog {hours} uur en {minutes} minuten.",
+    "show_delivery_due_print_2": "Je kunt eenmaal {EXTENSION_HOURS} uur uitstel vragen met quest verleng.",
+    "extend_delivery_print": "Je griffierszegel geeft je {EXTENSION_HOURS} uur extra. Je hebt nog {hours} uur en {minutes} minuten.",
+    "perks_marches_decision_2": "Vul je fles bij een onthaalpunt en reis soms kosteloos mee. Typ verzameling opvangkaart.",
+    "perks_2_5": "Je krijgt blijvend korting bij markten en eetloketten. Brood kost bijvoorbeeld 6 in plaats van 8 koperstukken. Typ prijzen voor jouw prijs.",
+    "show_delivery_due_print_3": "Je bezorgtermijn is verstreken.",
+    "extend_delivery_print_2": "Voor dit uitstel heb je het griffierszegel nodig.",
+    "extend_delivery_print_3": "Je kunt alleen uitstel vragen zolang de bevestigde bezorgtermijn nog loopt.",
+    "extend_delivery_print_4": "Je hebt voor deze bezorging al uitstel gekregen."
+  },
+  "answers": {},
+  "feedback": {}
+}

@@ -1,0 +1,65 @@
+{
+  "module": "adbar_echoes",
+  "title": "De stem naast de deur",
+  "texts": {
+    "city": "Citadel Adbar",
+    "found": "Elsa hoort Jaar naast de kleine deur. Ze haalt de lamp voor het bankje en wacht op jouw aanwijzing.",
+    "reunion": "Jaar volgt het licht naar de bank en pakt Elsa’s hand. Boven het bordes vraagt Gerte zacht of er vanavond nog iemand thuiskomt.",
+    "stages_1_title": "Een stem achter je of naast je",
+    "stages_1_goal": "Ga luisteren in de galerij. Zeg waar Elsa Jaar werkelijk kan horen.",
+    "stages_1_prompt": "Typ quest antwoord <achter/naast de deur> <kom beneden/ik sta op mijn kousen>.",
+    "stages_1_followup": "Ga zuidwaarts vanaf de galerij naar de bank bij de kleine deur. Bied aan om een licht klaar te zetten.",
+    "stages_1_location": "Het bord van de woonhal in Citadel Adbar",
+    "stages_2_title": "Een licht aan de goede kant",
+    "stages_2_goal": "Zet het licht waar Jaar het ziet en laat de doorgang vrij. Roep hem naar die plaats.",
+    "stages_2_prompt": "Typ quest antwoord <bij de bank/midden in de gang> <naar het licht/door de deur>.",
+    "stages_2_followup": "Loop terug naar het bord van de woonhal als je Elsa en Jaar wilt spreken.",
+    "stages_2_location": "De bank bij de kleine deur in Citadel Adbar",
+    "local_scene_return": "Een lamp verlicht het uiteinde van de bank. De kleine deur blijft dicht. De gang is vrij.",
+    "local_scene_return_2": "Eén stem klinkt van ver weg. Dicht bij de bank hoor je een tweede, zachtere stem.",
+    "observe_print": "Jaar is een dwergenkind. Hij trekt zijn dikke kousen recht en raakt met zijn elleboog Elsa’s mouw aan.",
+    "stages_sources_1_text": "Elsa: “Jaar was op weg naar de eetzaal toen de lamp uitging. Ik hoorde zijn stem bij de kleine deur. Hij zegt altijd ‘ik sta op mijn kousen’ als hij zijn laarzen uitdoet.”",
+    "1_sources_2_text": "Van achter de deur klinkt “kom beneden”. Naast de deur hoor je in de lage nis: “Ik sta op mijn kousen.” De stem naast de deur klinkt zachter, maar je hoort de woorden duidelijk.",
+    "1_sources_2_location": "De stille galerij van de woonhal in Adbar",
+    "2_sources_1_text": "Elsa: “In het midden moet plaats blijven voor wie naar de eetzaal loopt. Zet mijn lamp aan het uiteinde van de bank. Roep vanaf de bank zodat Jaar alleen naar het licht hoeft te kijken.”",
+    "stages_sources_2_text": "Mensen lopen van de eetzaal over het bordes en langs het midden van de gang. Aan de andere kant van de bank is een droge plek waar de lamp kan staan.",
+    "stages_sources_2_location": "Het bordes voor de eetzaal in Adbar",
+    "stages_2_required_action_location": "De bank bij de kleine deur in Citadel Adbar",
+    "stages_2_required_action_before": "Kijk eerst waar de doorgang vrij moet blijven. Gebruik quest lees.",
+    "stages_2_required_action_done": "Je zet de lamp aan het uiteinde van de bank. De doorgang blijft vrij. Typ quest inleveren om Jaar te roepen.",
+    "stages_2_required_action_repeated": "De lamp staat aan het uiteinde van de bank.",
+    "stages_2_writing_prompt": "Roep Jaar met één korte, geruststellende zin naar je toe.",
+    "stages_2_writing_checklist": "Noem waar je wacht. Gebruik een herkenbaar voorwerp als aanwijzing.",
+    "stages_2_writing_model": "Jaar, ik sta bij de bank. Loop gerust naar het licht toe.",
+    "observe_print_2": "Gerte luistert met haar hoofd schuin. Ze laat de doorgang vrij door met één voet naast de bank te staan.",
+    "observe_print_3": "Gerte is onderweg. Ze komt hier in de namiddag en de vroege avond.",
+    "observe_print_spoken_line": "Jaar: “Ik dacht eerst dat ik naar beneden moest. Toen ik het licht zag, wist ik welke kant ik op kon. Ik wil straks weer naast Elsa zitten.”",
+    "local_scene_return_3": "Jaar staat op zijn kousen naast Elsa. Typ ",
+    "stages_vocabulary_1": "de nis",
+    "stages_vocabulary_1_2": "alcove",
+    "stages_vocabulary_2_1": "naast",
+    "stages_1_vocabulary_2": "beside",
+    "stages_vocabulary_3_1": "achter",
+    "1_vocabulary_3_2": "behind",
+    "2_writing_vocabulary_1": "op kousen",
+    "writing_vocabulary_1_2": "in stocking feet",
+    "writing_vocabulary_2_1": "het uiteinde",
+    "stages_writing_vocabulary_2": "far end",
+    "writing_vocabulary_3_1": "naar je toe",
+    "writing_vocabulary_3_2": "towards you"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "naast de deur ik sta op mijn kousen",
+      "naast de deur op mijn kousen"
+    ],
+    "stages_2_answers": [
+      "bij de bank naar het licht",
+      "bank naar het licht"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Welke woorden herkent Elsa? Hoor je die naast de deur of erachter?",
+    "stages_2_feedback": "Waar kunnen de mensen passeren wanneer de lamp aan het uiteinde staat? Wat kan Jaar goed zien?"
+  }
+}

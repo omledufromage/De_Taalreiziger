@@ -1,0 +1,385 @@
+{
+  "area": {
+    "id": 36,
+    "name": "Daggerford",
+    "level": "A1–B1",
+    "theme": "Stedelijke handel en communicatie",
+    "grammar": "informatie begrijpen en vergelijken",
+    "districts": [
+      "fd_daggerford"
+    ],
+    "rooms": [
+      "fd_df_gate",
+      "fd_df_market",
+      "fd_df_guild",
+      "fd_df_notice",
+      "fd_df_stop",
+      "fd_df_inn",
+      "fd_case_df_wood",
+      "fd_case_df_garden",
+      "fd_case_df_start"
+    ],
+    "hub": "fd_df_gate"
+  },
+  "districts": [
+    {
+      "id": "fd_daggerford",
+      "area": 36,
+      "name": "Het stadscentrum",
+      "level": "A1–B1",
+      "grammar": "instructies en tijdsaanduidingen",
+      "rooms": [
+        "fd_df_gate",
+        "fd_df_market",
+        "fd_df_guild",
+        "fd_df_notice",
+        "fd_df_stop",
+        "fd_df_inn",
+        "fd_case_df_wood",
+        "fd_case_df_garden",
+        "fd_case_df_start"
+      ],
+      "hub": "fd_df_gate"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "fd_df_gate",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2196,
+      "name": "De zuidelijke stadspoort",
+      "level": "A1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_gate",
+      "npc": "Bewaker Hanne",
+      "intro": "Bij de stadspoort komt een karavaan vanaf de Handelsweg aan. Een bewaker controleert de bestemming van elke wagen.",
+      "focus": [],
+      "exits": {
+        "noord": "fd_df_market",
+        "oost": "fd_df_stop",
+        "west": "fd_df_inn"
+      },
+      "quests": [],
+      "dialogue": "Wie naar de markt wil, volgt de hoofdstraat. Vertel bij de halte waar je naartoe reist.",
+      "npc_description": "Hanne heeft kort zwart haar en draagt een donkerrode mantel over een eenvoudig uniform. Ze kijkt op een lijst en wijst reizigers naar de markt."
+    },
+    {
+      "id": "fd_df_market",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2197,
+      "name": "De graanmarkt",
+      "level": "A1",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_market",
+      "npc": "Bakker Timo",
+      "intro": "Op de kleine markt staan zakken meel naast manden met appels. De handelaren vergelijken gewichten en prijzen voordat ze iets verkopen.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_df_gate",
+        "oost": "fd_df_guild"
+      },
+      "quests": [],
+      "dialogue": "Je kunt hier brood en water kopen. Vraag naar de prijs als je wilt vergelijken.",
+      "npc_description": "Timo heeft grijs haar, draagt een wit schort en klopt het meel van zijn handen. Hij controleert de broden op de houten toonbank."
+    },
+    {
+      "id": "fd_df_guild",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2198,
+      "name": "Het koeriersloket",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_guild",
+      "npc": "Koerier Sef",
+      "intro": "Bij het loket hangen vertrekberichten en bezorginstructies. Een medewerker leest de adressen hardop na om fouten te voorkomen.",
+      "focus": [],
+      "exits": {
+        "west": "fd_df_market",
+        "noord": "fd_df_notice"
+      },
+      "quests": [],
+      "dialogue": "Controleer altijd de naam én de straat voordat je een pakket bezorgt.",
+      "npc_description": "Sef is een magere man met een blauwe pet en een stevige leren tas. Hij schuift bezorglijsten onder een zwaar koperen gewicht."
+    },
+    {
+      "id": "fd_df_notice",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2199,
+      "name": "Het afhaalbericht",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_notice",
+      "npc": "Loketmedewerker Roos",
+      "intro": "Een bericht vermeldt een gewijzigde afhaalplaats en twee tijdstippen. Wie alleen het eerste uur onthoudt, mist de nieuwe afspraak.",
+      "focus": [],
+      "exits": {
+        "zuid": "fd_df_guild"
+      },
+      "quests": [],
+      "dialogue": "Lees het afhaalbericht en geef de nieuwe afspraak door bij het koeriersloket.",
+      "npc_description": "Roos heeft roodbruin haar en draagt een donker vest met een zilveren sluiting. Ze maakt aantekeningen naast een houten bord."
+    },
+    {
+      "id": "fd_df_stop",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2200,
+      "name": "De halte aan de Handelsweg",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_stop",
+      "npc": "Voerman Pieter",
+      "intro": "Buiten de poort wachten huifkarren op de reis naar Waterdeep. Een voerman controleert de lading en de passagierslijst.",
+      "focus": [],
+      "exits": {
+        "west": "fd_df_gate",
+        "handelsweg naar waterdeep": "walk_trade_land",
+        "zuidelijke route naar baldur's gate": "walk_south_dike"
+      },
+      "quests": [],
+      "dialogue": "Je kunt met een karavaan naar Waterdeep reizen. Bekijk de routes voordat je betaalt.",
+      "npc_description": "Pieter draagt een beige jas met moddersporen en stevige laarzen. Hij staat naast een paard en schrijft vertrektijden op een lei.",
+      "walk_minutes": {
+        "handelsweg naar waterdeep": 60,
+        "zuidelijke route naar baldur's gate": 40
+      }
+    },
+    {
+      "id": "fd_df_inn",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2201,
+      "name": "De herberg bij de poort",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "het bericht",
+          "en": "notice"
+        },
+        {
+          "nl": "de afspraak",
+          "en": "appointment"
+        }
+      ],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "object_fd_df_inn",
+      "npc": "Herbergier Mette",
+      "intro": "In de herberg krijgen reizigers warm eten en informatie over de weg. Aan de muur hangt een rooster met de openingstijden van de keuken.",
+      "focus": [],
+      "exits": {
+        "oost": "fd_df_gate",
+        "onderzoek kruid": "fd_case_df_start"
+      },
+      "quests": [],
+      "dialogue": "De keuken sluit vroeger dan de herberg. Vraag gerust naar de uren.",
+      "npc_description": "Mette is een halfling uit Daggerford. Ze heeft de mouwen van haar groene jurk opgerold. Telkens als iemand de deur opent, schuift ze de schone kommen weg van de tocht.",
+      "npc_ancestry": "halfling"
+    },
+    {
+      "id": "fd_case_df_wood",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2212,
+      "name": "Het beschermde bosrandpad",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_df_wood",
+      "npc": "Boswachter Noor",
+      "intro": "Aan de bosrand groeien varens en kleine witte bloemen. Een bord vraagt bezoekers op het pad te blijven.",
+      "focus": [],
+      "exits": {
+        "terug naar de spreekkamer van de genezer": "fd_case_df_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "npc_description": "Noor heeft stevige wandelschoenen en een groene mantel. Ze wijst bezoekers op de beschermde planten.",
+      "feature": null
+    },
+    {
+      "id": "fd_case_df_garden",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2213,
+      "name": "De kruidentuin",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_df_garden",
+      "npc": "Tuinier Bram",
+      "intro": "In een beschutte tuin staan plantenbakken op lage tafels. Een teeltregister vertelt welke stekken beschikbaar zijn.",
+      "focus": [],
+      "exits": {
+        "terug naar de spreekkamer van de genezer": "fd_case_df_start"
+      },
+      "quests": [],
+      "dialogue": "Lees het document zorgvuldig. Je kunt het bewijs met de opdracht onderzoeken.",
+      "npc_description": "Bram draagt een strohoed en heeft tuinaarde aan zijn handen. Hij labelt de plantbakken zorgvuldig.",
+      "feature": null
+    },
+    {
+      "id": "fd_case_df_start",
+      "area": 36,
+      "district": "fd_daggerford",
+      "pos": 2218,
+      "name": "De spreekkamer van de genezer",
+      "level": "A2",
+      "theme": "handel en reizen",
+      "grammar": "instructies en voorwaarden begrijpen",
+      "words": [],
+      "verb": {
+        "base": "vragen",
+        "present": "vraag",
+        "past": "vroeg",
+        "participle": "gevraagd"
+      },
+      "item": "fixture_fd_case_df_start",
+      "npc": "Genezer Lotte",
+      "intro": "In een eenvoudige spreekkamer staan een tafel en enkele plantenpotten. Lotte zoekt een gekweekte stek voor haar kruidenbed.",
+      "focus": [],
+      "exits": {
+        "spoor kruid 1": "fd_case_df_wood",
+        "spoor kruid 2": "fd_case_df_garden",
+        "terug naar de herberg bij de poort": "fd_df_inn"
+      },
+      "quests": [],
+      "dialogue": "Vertel wat je uit de bronnen kunt afleiden. Controleer alle gegevens vóór je een conclusie trekt.",
+      "npc_description": "Lotte draagt een schone linnen schort en heeft zorgvuldig geordende plantenetiketten. Ze gebruikt alleen materiaal van bekende herkomst.",
+      "feature": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": [
+    "GILDEN",
+    "GUILDS"
+  ],
+  "intro": [
+    "Bij 8 XP in een beroep krijg je het insigne van dat beroep. Draag het bij een van de vermelde werkposten.",
+    "At 8 XP in a profession you earn its insignia. Wear it at one of the listed workposts."
+  ],
+  "entries": [
+    [
+      "gilde",
+      "Bekijk de gilden en hun werkposten.",
+      "List the guilds and their workposts."
+    ],
+    [
+      "gilde gesprek",
+      "Lees een korte vraag van je gildecontact.",
+      "Read a short question from your guild contact."
+    ],
+    [
+      "gilde antwoord 1 / 2",
+      "Kies een antwoord en lees de uitleg.",
+      "Choose an answer and read the feedback."
+    ]
+  ],
+  "related": [
+    "beroep",
+    "werk",
+    "loopbaan",
+    "draag"
+  ]
+}

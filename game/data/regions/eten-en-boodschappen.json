@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 10,
+    "name": "Eten en Boodschappen",
+    "level": "A1",
+    "theme": "Voeding, supermarkt, koken",
+    "grammar": "tegenwoordige tijd; hoeveelheden",
+    "districts": [
+      "d10_0",
+      "d10_1",
+      "d10_2",
+      "d10_3"
+    ],
+    "rooms": [
+      "r10_0_0",
+      "r10_0_1",
+      "r10_0_2",
+      "r10_0_3",
+      "r10_0_4",
+      "r10_0_5",
+      "r10_0_6",
+      "r10_0_7",
+      "r10_0_8",
+      "r10_0_9",
+      "r10_0_10",
+      "r10_0_11",
+      "r10_0_12",
+      "r10_0_13",
+      "r10_0_14",
+      "r10_0_15",
+      "r10_1_0",
+      "r10_1_1",
+      "r10_1_2",
+      "r10_1_3",
+      "r10_1_4",
+      "r10_1_5",
+      "r10_1_6",
+      "r10_1_7",
+      "r10_1_8",
+      "r10_1_9",
+      "r10_1_10",
+      "r10_1_11",
+      "r10_1_12",
+      "r10_1_13",
+      "r10_1_14",
+      "r10_1_15",
+      "r10_2_0",
+      "r10_2_1",
+      "r10_2_2",
+      "r10_2_3",
+      "r10_2_4",
+      "r10_2_5",
+      "r10_2_6",
+      "r10_2_7",
+      "r10_2_8",
+      "r10_2_9",
+      "r10_2_10",
+      "r10_2_11",
+      "r10_2_12",
+      "r10_2_13",
+      "r10_2_14",
+      "r10_2_15",
+      "r10_3_0",
+      "r10_3_1",
+      "r10_3_2",
+      "r10_3_3",
+      "r10_3_4",
+      "r10_3_5",
+      "r10_3_6",
+      "r10_3_7",
+      "r10_3_8",
+      "r10_3_9",
+      "r10_3_10",
+      "r10_3_11",
+      "r10_3_12",
+      "r10_3_13",
+      "r10_3_14",
+      "r10_3_15"
+    ],
+    "hub": "r10_0_0"
+  },
+  "districts": [
+    {
+      "id": "d10_0",
+      "area": 10,
+      "name": "Groenten en fruit",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "rooms": [
+        "r10_0_0",
+        "r10_0_1",
+        "r10_0_2",
+        "r10_0_3",
+        "r10_0_4",
+        "r10_0_5",
+        "r10_0_6",
+        "r10_0_7",
+        "r10_0_8",
+        "r10_0_9",
+        "r10_0_10",
+        "r10_0_11",
+        "r10_0_12",
+        "r10_0_13",
+        "r10_0_14",
+        "r10_0_15"
+      ],
+      "hub": "r10_0_0"
+    },
+    {
+      "id": "d10_1",
+      "area": 10,
+      "name": "Brood en zuivel",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "rooms": [
+        "r10_1_0",
+        "r10_1_1",
+        "r10_1_2",
+        "r10_1_3",
+        "r10_1_4",
+        "r10_1_5",
+        "r10_1_6",
+        "r10_1_7",
+        "r10_1_8",
+        "r10_1_9",
+        "r10_1_10",
+        "r10_1_11",
+        "r10_1_12",
+        "r10_1_13",
+        "r10_1_14",
+        "r10_1_15"
+      ],
+      "hub": "r10_1_0"
+    },
+    {
+      "id": "d10_2",
+      "area": 10,
+      "name": "De supermarkt",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "rooms": [
+        "r10_2_0",
+        "r10_2_1",
+        "r10_2_2",
+        "r10_2_3",
+        "r10_2_4",
+        "r10_2_5",
+        "r10_2_6",
+        "r10_2_7",
+        "r10_2_8",
+        "r10_2_9",
+        "r10_2_10",
+        "r10_2_11",
+        "r10_2_12",
+        "r10_2_13",
+        "r10_2_14",
+        "r10_2_15"
+      ],
+      "hub": "r10_2_0"
+    },
+    {
+      "id": "d10_3",
+      "area": 10,
+      "name": "Aan tafel",
+      "level": "A1",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "rooms": [
+        "r10_3_0",
+        "r10_3_1",
+        "r10_3_2",
+        "r10_3_3",
+        "r10_3_4",
+        "r10_3_5",
+        "r10_3_6",
+        "r10_3_7",
+        "r10_3_8",
+        "r10_3_9",
+        "r10_3_10",
+        "r10_3_11",
+        "r10_3_12",
+        "r10_3_13",
+        "r10_3_14",
+        "r10_3_15"
+      ],
+      "hub": "r10_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r10_0_0",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 0,
+      "name": "De winkeldeur — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_0",
+      "npc": "Bakker Tom",
+      "intro": "Bij de groentekraam liggen appels, wortelen en peren in houten kisten. Bij de ingang staan mandjes voor klanten.",
+      "focus": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_0_4",
+        "oost": "r10_0_1",
+        "volgende wijk": "r10_1_0",
+        "vorige regio": "r9_0_0",
+        "volgende regio": "r11_0_0",
+        "terug naar de instelling": "fd_wd_modern_studio"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wat zie je hier?",
+      "npc_description": "Tom heeft brede onderarmen en lichtbruine krullen. Er zit wat meel op zijn rechterwang."
+    },
+    {
+      "id": "r10_0_1",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 1,
+      "name": "De etalage — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_1",
+      "npc": "",
+      "intro": "In de etalage liggen enkele nieuwe producten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_0_5",
+        "west": "r10_0_0",
+        "oost": "r10_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de etalage. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_2",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 2,
+      "name": "De paskamer — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_2",
+      "npc": "",
+      "intro": "Achter het gordijn kan een klant iets passen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_0_6",
+        "west": "r10_0_1",
+        "oost": "r10_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de paskamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_3",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 3,
+      "name": "Het zijgangpad — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_3",
+      "npc": "",
+      "intro": "Tussen de rekken loopt een smalle doorgang. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        },
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_0_7",
+        "west": "r10_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_4",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 4,
+      "name": "Het uitstalrek — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_4",
+      "npc": "",
+      "intro": "Aan het rek hangen producten in verschillende maten. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_0",
+        "zuid": "r10_0_8",
+        "oost": "r10_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_5",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 5,
+      "name": "De toonbank — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_5",
+      "npc": "",
+      "intro": "Op de toonbank ligt een bestelling klaar. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_1",
+        "zuid": "r10_0_9",
+        "west": "r10_0_4",
+        "oost": "r10_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toonbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_6",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 6,
+      "name": "De kassa — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_6",
+      "npc": "",
+      "intro": "Bij de kassa rekent een klant af. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        },
+        {
+          "nl": "de appel",
+          "en": "apple"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_2",
+        "zuid": "r10_0_10",
+        "west": "r10_0_5",
+        "oost": "r10_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kassa. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_7",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 7,
+      "name": "Het binnenhof — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_7",
+      "npc": "",
+      "intro": "Achter de winkel ligt een rustig binnenhof. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_3",
+        "zuid": "r10_0_11",
+        "west": "r10_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_8",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 8,
+      "name": "De catalogustafel — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_8",
+      "npc": "Yassin Maes",
+      "intro": "Een klant bladert door een catalogus. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_4",
+        "zuid": "r10_0_12",
+        "oost": "r10_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wat zie je hier?",
+      "npc_description": "Yassin heeft kort krullend haar en een smalle neus. Bij het lachen verschijnt een kuiltje links."
+    },
+    {
+      "id": "r10_0_9",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 9,
+      "name": "Het magazijn — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_9",
+      "npc": "",
+      "intro": "In het magazijn worden extra voorraden bewaard. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_5",
+        "zuid": "r10_0_13",
+        "west": "r10_0_8",
+        "oost": "r10_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het magazijn. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_10",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 10,
+      "name": "De adviesplek — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_10",
+      "npc": "",
+      "intro": "Een verkoper geeft uitleg over een product. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_6",
+        "zuid": "r10_0_14",
+        "west": "r10_0_9",
+        "oost": "r10_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_11",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 11,
+      "name": "De doorgang — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_11",
+      "npc": "",
+      "intro": "Via de doorgang kom je bij het volgende rek. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_7",
+        "zuid": "r10_0_15",
+        "west": "r10_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_12",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 12,
+      "name": "De demonstratiehoek — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_12",
+      "npc": "",
+      "intro": "Hier kun je een product van dichterbij bekijken. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_8",
+        "oost": "r10_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_13",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 13,
+      "name": "De herstelplek — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_13",
+      "npc": "",
+      "intro": "Een medewerker controleert een beschadigd artikel. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        },
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_9",
+        "west": "r10_0_12",
+        "oost": "r10_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herstelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_14",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 14,
+      "name": "De klantenbalie — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_14",
+      "npc": "",
+      "intro": "Bij de balie kun je iets vragen of terugbrengen. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_10",
+        "west": "r10_0_13",
+        "oost": "r10_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de klantenbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_0_15",
+      "area": 10,
+      "district": "d10_0",
+      "pos": 15,
+      "name": "Het raam aan de straat — Groenten en fruit",
+      "level": "A1",
+      "theme": "Groenten en fruit",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "de appel",
+          "en": "apple"
+        },
+        {
+          "nl": "de peer",
+          "en": "pear"
+        },
+        {
+          "nl": "de wortel",
+          "en": "carrot"
+        },
+        {
+          "nl": "de ui",
+          "en": "onion"
+        },
+        {
+          "nl": "de tomaat",
+          "en": "tomato"
+        },
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        },
+        {
+          "nl": "de druif",
+          "en": "grape"
+        },
+        {
+          "nl": "de aardbei",
+          "en": "strawberry"
+        }
+      ],
+      "verb": {
+        "base": "kopen",
+        "present": "koop",
+        "past": "kocht",
+        "participle": "gekocht"
+      },
+      "item": "item_r10_0_15",
+      "npc": "",
+      "intro": "Door het raam zie je mensen voorbijwandelen. Bij de groentekraam liggen appels, wortelen en peren in houten kisten.",
+      "focus": [
+        {
+          "nl": "de komkommer",
+          "en": "cucumber"
+        },
+        {
+          "nl": "de paprika",
+          "en": "pepper"
+        },
+        {
+          "nl": "de aardappel",
+          "en": "potato"
+        }
+      ],
+      "exits": {
+        "noord": "r10_0_11",
+        "west": "r10_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de straat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_0",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 0,
+      "name": "De winkeldeur — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_0",
+      "npc": "Bakker Tom",
+      "intro": "Bij de bakker ruikt het naar warm brood en verse koffiekoeken. Bij de ingang staan mandjes voor klanten.",
+      "focus": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_1_4",
+        "oost": "r10_1_1",
+        "vorige wijk": "r10_0_0",
+        "volgende wijk": "r10_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Heb je een vraag?",
+      "npc_description": "Tom heeft brede onderarmen en lichtbruine krullen. Er zit wat meel op zijn rechterwang."
+    },
+    {
+      "id": "r10_1_1",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 1,
+      "name": "De etalage — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_1",
+      "npc": "",
+      "intro": "In de etalage liggen enkele nieuwe producten. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_1_5",
+        "west": "r10_1_0",
+        "oost": "r10_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de etalage. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_2",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 2,
+      "name": "De paskamer — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_2",
+      "npc": "",
+      "intro": "Achter het gordijn kan een klant iets passen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_1_6",
+        "west": "r10_1_1",
+        "oost": "r10_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de paskamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_3",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 3,
+      "name": "Het zijgangpad — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_3",
+      "npc": "",
+      "intro": "Tussen de rekken loopt een smalle doorgang. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        },
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_1_7",
+        "west": "r10_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijgangpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_4",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 4,
+      "name": "Het uitstalrek — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_4",
+      "npc": "",
+      "intro": "Aan het rek hangen producten in verschillende maten. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_0",
+        "zuid": "r10_1_8",
+        "oost": "r10_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_5",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 5,
+      "name": "De toonbank — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_5",
+      "npc": "",
+      "intro": "Op de toonbank ligt een bestelling klaar. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_1",
+        "zuid": "r10_1_9",
+        "west": "r10_1_4",
+        "oost": "r10_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toonbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_6",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 6,
+      "name": "De kassa — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_6",
+      "npc": "",
+      "intro": "Bij de kassa rekent een klant af. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        },
+        {
+          "nl": "het brood",
+          "en": "bread"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_2",
+        "zuid": "r10_1_10",
+        "west": "r10_1_5",
+        "oost": "r10_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_6",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_7",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 7,
+      "name": "Het binnenhof — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_7",
+      "npc": "",
+      "intro": "Achter de winkel ligt een rustig binnenhof. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_3",
+        "zuid": "r10_1_11",
+        "west": "r10_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_8",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 8,
+      "name": "De catalogustafel — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_8",
+      "npc": "Thomas Jacobs",
+      "intro": "Een klant bladert door een catalogus. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_4",
+        "zuid": "r10_1_12",
+        "oost": "r10_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Heb je een vraag?",
+      "npc_description": "Thomas heeft een brede kaak en een korte bruine baard. Zijn blauwe ogen staan ver uit elkaar."
+    },
+    {
+      "id": "r10_1_9",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 9,
+      "name": "Het magazijn — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_9",
+      "npc": "",
+      "intro": "In het magazijn worden extra voorraden bewaard. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_5",
+        "zuid": "r10_1_13",
+        "west": "r10_1_8",
+        "oost": "r10_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het magazijn. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_10",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 10,
+      "name": "De adviesplek — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_10",
+      "npc": "",
+      "intro": "Een verkoper geeft uitleg over een product. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_6",
+        "zuid": "r10_1_14",
+        "west": "r10_1_9",
+        "oost": "r10_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_11",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 11,
+      "name": "De doorgang — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_11",
+      "npc": "",
+      "intro": "Via de doorgang kom je bij het volgende rek. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_7",
+        "zuid": "r10_1_15",
+        "west": "r10_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_12",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 12,
+      "name": "De demonstratiehoek — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_12",
+      "npc": "",
+      "intro": "Hier kun je een product van dichterbij bekijken. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_8",
+        "oost": "r10_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_13",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 13,
+      "name": "De herstelplek — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_13",
+      "npc": "",
+      "intro": "Een medewerker controleert een beschadigd artikel. Je kunt hier even rondkijken.",
+      "focus": [
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        },
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_9",
+        "west": "r10_1_12",
+        "oost": "r10_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herstelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_14",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 14,
+      "name": "De klantenbalie — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_14",
+      "npc": "",
+      "intro": "Bij de balie kun je iets vragen of terugbrengen. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_10",
+        "west": "r10_1_13",
+        "oost": "r10_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de klantenbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_1_15",
+      "area": 10,
+      "district": "d10_1",
+      "pos": 15,
+      "name": "Het raam aan de straat — Brood en zuivel",
+      "level": "A1",
+      "theme": "Brood en zuivel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het brood",
+          "en": "bread"
+        },
+        {
+          "nl": "de boter",
+          "en": "butter"
+        },
+        {
+          "nl": "de melk",
+          "en": "milk"
+        },
+        {
+          "nl": "de kaas",
+          "en": "cheese"
+        },
+        {
+          "nl": "het ei",
+          "en": "egg"
+        },
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        },
+        {
+          "nl": "de boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "het beleg",
+          "en": "sandwich topping"
+        }
+      ],
+      "verb": {
+        "base": "eten",
+        "present": "eet",
+        "past": "at",
+        "participle": "gegeten"
+      },
+      "item": "item_r10_1_15",
+      "npc": "",
+      "intro": "Door het raam zie je mensen voorbijwandelen. Bij de bakker ruikt het naar warm brood en verse koffiekoeken.",
+      "focus": [
+        {
+          "nl": "de yoghurt",
+          "en": "yoghurt"
+        },
+        {
+          "nl": "de bakker",
+          "en": "baker"
+        },
+        {
+          "nl": "de korst",
+          "en": "crust"
+        }
+      ],
+      "exits": {
+        "noord": "r10_1_11",
+        "west": "r10_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de straat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_0",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 0,
+      "name": "De winkeldeur — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_0",
+      "npc": "Bakker Tom",
+      "intro": "In de supermarkt vullen medewerkers de rekken bij. Bij de ingang staan mandjes voor klanten.",
+      "focus": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_2_4",
+        "oost": "r10_2_1",
+        "vorige wijk": "r10_1_0",
+        "volgende wijk": "r10_3_0"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het boodschappenlijstje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wil je even kijken?",
+      "npc_description": "Tom heeft brede onderarmen en lichtbruine krullen. Er zit wat meel op zijn rechterwang."
+    },
+    {
+      "id": "r10_2_1",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 1,
+      "name": "De etalage — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_1",
+      "npc": "",
+      "intro": "In de etalage liggen enkele nieuwe producten. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_2_5",
+        "west": "r10_2_0",
+        "oost": "r10_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de etalage. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_2",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 2,
+      "name": "De paskamer — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_2",
+      "npc": "",
+      "intro": "Achter het gordijn kan een klant iets passen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_2_6",
+        "west": "r10_2_1",
+        "oost": "r10_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de paskamer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_3",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 3,
+      "name": "Het zijgangpad — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_3",
+      "npc": "",
+      "intro": "Tussen de rekken loopt een smalle doorgang. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        },
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_2_7",
+        "west": "r10_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het zijgangpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_4",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 4,
+      "name": "Het uitstalrek — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_4",
+      "npc": "",
+      "intro": "Aan het rek hangen producten in verschillende maten. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_0",
+        "zuid": "r10_2_8",
+        "oost": "r10_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_5",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 5,
+      "name": "De toonbank — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_5",
+      "npc": "",
+      "intro": "Op de toonbank ligt een bestelling klaar. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_1",
+        "zuid": "r10_2_9",
+        "west": "r10_2_4",
+        "oost": "r10_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toonbank. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_6",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 6,
+      "name": "De kassa — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_6",
+      "npc": "",
+      "intro": "Bij de kassa rekent een klant af. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        },
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_2",
+        "zuid": "r10_2_10",
+        "west": "r10_2_5",
+        "oost": "r10_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kassa. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_7",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 7,
+      "name": "Het binnenhof — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_7",
+      "npc": "",
+      "intro": "Achter de winkel ligt een rustig binnenhof. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_3",
+        "zuid": "r10_2_11",
+        "west": "r10_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenhof. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_8",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 8,
+      "name": "De catalogustafel — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_8",
+      "npc": "Kobe Wouters",
+      "intro": "Een klant bladert door een catalogus. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_4",
+        "zuid": "r10_2_12",
+        "oost": "r10_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wil je even kijken?",
+      "npc_description": "Kobe is stevig gebouwd en heeft een donkere pony. Zijn ogen zijn grijsblauw."
+    },
+    {
+      "id": "r10_2_9",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 9,
+      "name": "Het magazijn — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_9",
+      "npc": "",
+      "intro": "In het magazijn worden extra voorraden bewaard. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_5",
+        "zuid": "r10_2_13",
+        "west": "r10_2_8",
+        "oost": "r10_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_9",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_10",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 10,
+      "name": "De adviesplek — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_10",
+      "npc": "",
+      "intro": "Een verkoper geeft uitleg over een product. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_6",
+        "zuid": "r10_2_14",
+        "west": "r10_2_9",
+        "oost": "r10_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de adviesplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_11",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 11,
+      "name": "De doorgang — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_11",
+      "npc": "",
+      "intro": "Via de doorgang kom je bij het volgende rek. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_7",
+        "zuid": "r10_2_15",
+        "west": "r10_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_12",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 12,
+      "name": "De demonstratiehoek — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_12",
+      "npc": "",
+      "intro": "Hier kun je een product van dichterbij bekijken. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_8",
+        "oost": "r10_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_13",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 13,
+      "name": "De herstelplek — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_13",
+      "npc": "",
+      "intro": "Een medewerker controleert een beschadigd artikel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        },
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_9",
+        "west": "r10_2_12",
+        "oost": "r10_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herstelplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_14",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 14,
+      "name": "De klantenbalie — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_14",
+      "npc": "",
+      "intro": "Bij de balie kun je iets vragen of terugbrengen. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_10",
+        "west": "r10_2_13",
+        "oost": "r10_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de klantenbalie. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_2_15",
+      "area": 10,
+      "district": "d10_2",
+      "pos": 15,
+      "name": "Het raam aan de straat — De supermarkt",
+      "level": "A1",
+      "theme": "De supermarkt",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het winkelmandje",
+          "en": "shopping basket"
+        },
+        {
+          "nl": "de winkelkar",
+          "en": "shopping trolley"
+        },
+        {
+          "nl": "de kassa",
+          "en": "checkout"
+        },
+        {
+          "nl": "de korting",
+          "en": "discount"
+        },
+        {
+          "nl": "het etiket",
+          "en": "label"
+        },
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        },
+        {
+          "nl": "de kassabon",
+          "en": "receipt"
+        },
+        {
+          "nl": "de voorraad",
+          "en": "stock"
+        }
+      ],
+      "verb": {
+        "base": "betalen",
+        "present": "betaal",
+        "past": "betaalde",
+        "participle": "betaald"
+      },
+      "item": "item_r10_2_15",
+      "npc": "",
+      "intro": "Door het raam zie je mensen voorbijwandelen. In de supermarkt vullen medewerkers de rekken bij.",
+      "focus": [
+        {
+          "nl": "de prijs",
+          "en": "price"
+        },
+        {
+          "nl": "het rek",
+          "en": "shelf"
+        },
+        {
+          "nl": "de verpakking",
+          "en": "packaging"
+        }
+      ],
+      "exits": {
+        "noord": "r10_2_11",
+        "west": "r10_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam aan de straat. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_0",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 0,
+      "name": "De cafédeur — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_0",
+      "npc": "Bakker Tom",
+      "intro": "Aan de eettafel worden de borden doorgegeven en verhalen verteld. Bij de deur ligt een mat voor natte schoenen.",
+      "focus": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_3_4",
+        "oost": "r10_3_1",
+        "vorige wijk": "r10_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wat wil je doen?",
+      "npc_description": "Tom heeft brede onderarmen en lichtbruine krullen. Er zit wat meel op zijn rechterwang."
+    },
+    {
+      "id": "r10_3_1",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 1,
+      "name": "De menukaart — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_1",
+      "npc": "",
+      "intro": "Op het bord staan drankjes en kleine gerechten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_3_5",
+        "west": "r10_3_0",
+        "oost": "r10_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de menukaart. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_2",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 2,
+      "name": "De tafel bij het raam — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_2",
+      "npc": "",
+      "intro": "Bij het raam zitten gasten te praten. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_3_6",
+        "west": "r10_3_1",
+        "oost": "r10_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de tafel bij het raam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_3",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 3,
+      "name": "Het gangpad — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_3",
+      "npc": "",
+      "intro": "De kelner loopt tussen de tafels door. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        }
+      ],
+      "exits": {
+        "zuid": "r10_3_7",
+        "west": "r10_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_3",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het gangpad. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_4",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 4,
+      "name": "De vensterbank — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_4",
+      "npc": "",
+      "intro": "Op de vensterbank staat een kleine plant. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_0",
+        "zuid": "r10_3_8",
+        "oost": "r10_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het kaartje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_5",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 5,
+      "name": "De serveertafel — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_5",
+      "npc": "",
+      "intro": "Op de serveertafel staan schone kopjes. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_1",
+        "zuid": "r10_3_9",
+        "west": "r10_3_4",
+        "oost": "r10_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de serveertafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_6",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 6,
+      "name": "De toog — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_6",
+      "npc": "",
+      "intro": "Aan de toog wordt een bestelling opgenomen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_2",
+        "zuid": "r10_3_10",
+        "west": "r10_3_5",
+        "oost": "r10_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de toog. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_7",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 7,
+      "name": "Het terras — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_7",
+      "npc": "",
+      "intro": "Op het terras staan stoelen naast elkaar. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_3",
+        "zuid": "r10_3_11",
+        "west": "r10_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het terras. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_8",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 8,
+      "name": "De krantenhoek — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_8",
+      "npc": "Robin Goossens",
+      "intro": "Een gast leest rustig de krant. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_4",
+        "zuid": "r10_3_12",
+        "oost": "r10_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "De appels zijn vandaag vers. Wil je er een paar meenemen? Wat wil je doen?",
+      "npc_description": "Robin heeft een breed gezicht en bruine ogen. Een korte donkere lok valt steeds naar voren."
+    },
+    {
+      "id": "r10_3_9",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 9,
+      "name": "De voorraadkast — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_9",
+      "npc": "",
+      "intro": "Achter de toog staan glazen in een kast. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_5",
+        "zuid": "r10_3_13",
+        "west": "r10_3_8",
+        "oost": "r10_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de voorraadkast. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_10",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 10,
+      "name": "De stamtafel — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_10",
+      "npc": "",
+      "intro": "Een groepje vaste gasten wisselt verhalen uit. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_6",
+        "zuid": "r10_3_14",
+        "west": "r10_3_9",
+        "oost": "r10_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_11",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 11,
+      "name": "De doorgang naar achteren — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_11",
+      "npc": "",
+      "intro": "Achter de toog leidt een deur naar de keuken. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_7",
+        "zuid": "r10_3_15",
+        "west": "r10_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang naar achteren. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_12",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 12,
+      "name": "De kleine eetruimte — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_12",
+      "npc": "",
+      "intro": "In de rustige ruimte staat een tafel voor vier. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_8",
+        "oost": "r10_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r10_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_13",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 13,
+      "name": "De spelletjestafel — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_13",
+      "npc": "",
+      "intro": "Op tafel ligt een kaartspel klaar. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_9",
+        "west": "r10_3_12",
+        "oost": "r10_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de spelletjestafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_14",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 14,
+      "name": "De rekening — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_14",
+      "npc": "",
+      "intro": "Een gast vraagt om af te rekenen. De weg loopt verder.",
+      "focus": [
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_10",
+        "west": "r10_3_13",
+        "oost": "r10_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de rekening. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r10_3_15",
+      "area": 10,
+      "district": "d10_3",
+      "pos": 15,
+      "name": "Het raam op het plein — Aan tafel",
+      "level": "A1",
+      "theme": "Aan tafel",
+      "grammar": "tegenwoordige tijd; hoeveelheden",
+      "words": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de lunch",
+          "en": "lunch"
+        },
+        {
+          "nl": "het avondeten",
+          "en": "dinner"
+        },
+        {
+          "nl": "de kom",
+          "en": "bowl"
+        },
+        {
+          "nl": "de vork",
+          "en": "fork"
+        },
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        },
+        {
+          "nl": "de honger",
+          "en": "hunger"
+        },
+        {
+          "nl": "de dorst",
+          "en": "thirst"
+        }
+      ],
+      "verb": {
+        "base": "drinken",
+        "present": "drink",
+        "past": "dronk",
+        "participle": "gedronken"
+      },
+      "item": "item_r10_3_15",
+      "npc": "",
+      "intro": "Van hieruit kijk je uit over het plein. Aan de eettafel worden de borden doorgegeven en verhalen verteld.",
+      "focus": [
+        {
+          "nl": "de lepel",
+          "en": "spoon"
+        },
+        {
+          "nl": "het servet",
+          "en": "napkin"
+        },
+        {
+          "nl": "de smaak",
+          "en": "taste"
+        }
+      ],
+      "exits": {
+        "noord": "r10_3_11",
+        "west": "r10_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r10_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het raam op het plein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r10_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

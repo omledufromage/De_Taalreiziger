@@ -1,0 +1,33 @@
+{
+  "module": "harbor_order",
+  "quest_id": "trade:baldurs_gate",
+  "title": "Een bestelling voor de kade",
+  "level": "A2–B1",
+  "texts": {
+    "perform_print": "Liv betaalt de inkoopprijs terug en geeft {FEE} koperstukken voor de bestelling. Bij geldgebrek kun je bij het gildekantoor werken.",
+    "perform_print_2": "Je ontvangt {value} koperstukken en 1 beroepservaring als handelaar.",
+    "notice": "Bestelling van Liv: “Voor de overdekte balie heb ik twee lichte katoenen doeken nodig. Aan de buitenkade volstaat één waterdicht zeildoek. Je mag één van beide bestellingen aannemen. Geef vooraf het aantal en de totale prijs door.”",
+    "orders_balie_1": "katoenen doek",
+    "orders_balie_3": "Liv geeft de twee doeken aan haar collega bij de overdekte balie.",
+    "orders_buitenkade_3": "Liv legt het waterdichte zeildoek klaar aan de buitenkade.",
+    "progress_return": "[bestelling bevestigd]",
+    "progress_return_2": "[klantvraag en prijslijst vergelijken]",
+    "perform_print_3": "Gebruik quest lees, quest bestel of quest inleveren.",
+    "perform_print_4": "Dit bestelbriefje is al afgehandeld.",
+    "perform_print_5": "Bespreek de raming hier: quest bestel <balie/buitenkade> <aantal> <artikel> <totaal>.",
+    "perform_print_6": "Koop daarna de doeken bij Zara. Lever ze persoonlijk bij Liv af met quest inleveren.",
+    "perform_match": "bestel (balie|buitenkade) (1|2|een|één|twee) (?:(?:de|het) )?(katoenen doeken?|zeildoek) ([0-9]{1,3})(?: koperstukken?)?",
+    "perform_print_7": "Controleer het soort doek en het gevraagde aantal. Vermenigvuldig de prijs per stuk met dat aantal.",
+    "perform_print_spoken_line": "Zeilmaker Remy: “Liv zoekt doeken. Lees haar bestelbriefje aan de kade en bekijk Zara’s prijslijst op de markt.”",
+    "perform_print_8": "Bespreek de bestelling bij Remy in de werkplaats.",
+    "perform_print_9": "Lees eerst de bestelling aan de kade en de prijslijst op de markt.",
+    "perform_print_10": "Bevestig eerst een raming bij Remy en lever daarna bij Liv aan de kade.",
+    "perform_print_11": "Je hebt nog niet genoeg van het gekozen artikel los bij je. Kijk op de markt of in je rugzak.",
+    "perform_assessment_limits": "Vaste bestelgegevens gecontroleerd, geen vrije grammatica.",
+    "perform_print_12": "Remy neemt je raming over. Koop de gekozen artikelen of gebruik voorraad die je al hebt."
+  },
+  "answers": {},
+  "feedback": {
+    "perform_result": "artikel, aantal en totaalprijs gecontroleerd"
+  }
+}

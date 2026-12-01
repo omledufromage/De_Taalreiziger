@@ -1,0 +1,33 @@
+{
+  "title": [
+    "EEN REIS BOEKEN",
+    "BOOK A JOURNEY"
+  ],
+  "entries": [
+    [
+      "routes",
+      "Bekijk de diensten, prijzen en reistijden aan de halte.",
+      "Check available services, fares and journey times at the stop."
+    ],
+    [
+      "reis <stad> <gewone/snelle/boot/paard>",
+      "Boek een beschikbare dienst. Voorbeeld: reis Neverwinter gewone.",
+      "Book an available service. Example: reis Neverwinter gewone."
+    ],
+    [
+      "reis gewone/snelle",
+      "Neem de karavaan naar de standaardbestemming vanaf een halte.",
+      "Default caravan (at a hub only)"
+    ],
+    [
+      "reis <stad> <wijze> verken",
+      "Verken een tussenstop of ga aan boord.",
+      "Visit the waystop or go aboard"
+    ],
+    [
+      "reis regio <nummer>",
+      "Deze snelreis is vervallen. Gebruik leerdoorgangen in de instellingen.",
+      "Retired shortcut; use institutional learning doors"
+    ]
+  ]
+}

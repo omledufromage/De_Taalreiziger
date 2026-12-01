@@ -1,0 +1,45 @@
+{
+  "module": "lower_city_stall",
+  "title": "Een kraam aan de kade",
+  "texts": {
+    "city": "Baldur's Gate",
+    "stages_1_title": "Een plek voor de kraam",
+    "stages_1_goal": "Lina vraagt een tijdelijke plek aan voor haar broodkraam.",
+    "stages_1_prompt": "Noem de plek en het einduur. Typ quest antwoord <a/b/c> <einduur>.",
+    "stages_1_followup": "Loop tweemaal oost naar het bord voor bewoners om de doorgang af te spreken.",
+    "stages_1_location": "Het loket voor tijdelijke kramen",
+    "stages_2_title": "Wat verandert aan de kade?",
+    "stages_2_goal": "De buren krijgen een gewijzigde route voor de broodkar. Tafel B heeft al een vergunning.",
+    "stages_2_prompt": "Noem de nieuwe route voor de kar en geef aan of tafel B blijft. Typ quest antwoord <zijstraat/tempelsteiger> <blijft/verhuist>.",
+    "stages_2_followup": "Loop noord naar de ingang van de steiger. West ligt het binnenhof.",
+    "stages_2_location": "Het bewonersbord bij de tempelsteiger",
+    "stages_2_self_check": "Schrijf twee korte zinnen voor Lina. Zelfcheck: “Neem de zijstraat met je kar. Je tafel mag tot 12 uur op plek B blijven staan.”",
+    "stages_sources_1_text": "Lina: “Mijn tafel is twee meter breed. Ik verkoop brood van 10 tot 12 uur.”",
+    "1_sources_2_text": "Plek A: maximaal twee meter, vrij van 10 tot 11 uur. Plek B: maximaal drie meter, vrij van 10 tot 12 uur. Plek C: maximaal één meter, vrij van 10 tot 13 uur.",
+    "1_sources_2_location": "het kraamplein ten zuiden van het loket",
+    "2_sources_1_text": "Vergunning: tafel B mag van 10 tot 12 uur blijven staan. Volgens de oorspronkelijke afspraak komt de broodkar langs de tempelsteiger.",
+    "stages_sources_2_text": "Bericht van Allandra Grey, 9 uur: “De tempelsteiger blijft vanochtend vrij voor bezoekers te voet. Leveranciers komen met hun karren langs de zijstraat. De kraam mag op haar plek blijven.”",
+    "stages_sources_2_location": "de openbare ingang naar de tempelsteiger, ten noorden van het bord"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "b 12",
+      "b 12 uur",
+      "plek b 12 uur",
+      "b 12.00",
+      "b twaalf uur"
+    ],
+    "stages_2_answers": [
+      "zijstraat blijft",
+      "de zijstraat blijft",
+      "zijstraat tafel blijft",
+      "zijstraat tafel b blijft"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Controleer tegelijk de breedte en de uren. Welke plek is tot 12 uur vrij en breed genoeg?",
+    "stages_1_result": "De aanvraag vermeldt plek B tot 12 uur. Het loket schrijft de tafel in bij plek B.",
+    "stages_2_feedback": "Vergelijk het bericht met de vergunning. Gaat de wijziging over de kar, de tafel of allebei?",
+    "stages_2_result": "Het nieuwe buurtbericht stuurt de broodkar via de zijstraat. Tafel B blijft op haar vergunde plek tot 12 uur."
+  }
+}

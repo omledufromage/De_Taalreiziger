@@ -1,0 +1,6159 @@
+{
+  "area": {
+    "id": 32,
+    "name": "Midden-aarde — De Hobbit en In de Ban van de Ring",
+    "level": "A2",
+    "theme": "Tolkien: reizen, vriendschap, geschiedenis, moed en morele keuzes",
+    "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+    "districts": [
+      "d32_0",
+      "d32_1",
+      "d32_2",
+      "d32_3"
+    ],
+    "rooms": [
+      "r32_0_0",
+      "r32_0_1",
+      "r32_0_2",
+      "r32_0_3",
+      "r32_0_4",
+      "r32_0_5",
+      "r32_0_6",
+      "r32_0_7",
+      "r32_0_8",
+      "r32_0_9",
+      "r32_0_10",
+      "r32_0_11",
+      "r32_0_12",
+      "r32_0_13",
+      "r32_0_14",
+      "r32_0_15",
+      "r32_1_0",
+      "r32_1_1",
+      "r32_1_2",
+      "r32_1_3",
+      "r32_1_4",
+      "r32_1_5",
+      "r32_1_6",
+      "r32_1_7",
+      "r32_1_8",
+      "r32_1_9",
+      "r32_1_10",
+      "r32_1_11",
+      "r32_1_12",
+      "r32_1_13",
+      "r32_1_14",
+      "r32_1_15",
+      "r32_2_0",
+      "r32_2_1",
+      "r32_2_2",
+      "r32_2_3",
+      "r32_2_4",
+      "r32_2_5",
+      "r32_2_6",
+      "r32_2_7",
+      "r32_2_8",
+      "r32_2_9",
+      "r32_2_10",
+      "r32_2_11",
+      "r32_2_12",
+      "r32_2_13",
+      "r32_2_14",
+      "r32_2_15",
+      "r32_3_0",
+      "r32_3_1",
+      "r32_3_2",
+      "r32_3_3",
+      "r32_3_4",
+      "r32_3_5",
+      "r32_3_6",
+      "r32_3_7",
+      "r32_3_8",
+      "r32_3_9",
+      "r32_3_10",
+      "r32_3_11",
+      "r32_3_12",
+      "r32_3_13",
+      "r32_3_14",
+      "r32_3_15"
+    ],
+    "hub": "r32_0_0"
+  },
+  "districts": [
+    {
+      "id": "d32_0",
+      "area": 32,
+      "name": "De Gouw en Hobbitstee",
+      "level": "A2",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "rooms": [
+        "r32_0_0",
+        "r32_0_1",
+        "r32_0_2",
+        "r32_0_3",
+        "r32_0_4",
+        "r32_0_5",
+        "r32_0_6",
+        "r32_0_7",
+        "r32_0_8",
+        "r32_0_9",
+        "r32_0_10",
+        "r32_0_11",
+        "r32_0_12",
+        "r32_0_13",
+        "r32_0_14",
+        "r32_0_15"
+      ],
+      "hub": "r32_0_0"
+    },
+    {
+      "id": "d32_1",
+      "area": 32,
+      "name": "Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "rooms": [
+        "r32_1_0",
+        "r32_1_1",
+        "r32_1_2",
+        "r32_1_3",
+        "r32_1_4",
+        "r32_1_5",
+        "r32_1_6",
+        "r32_1_7",
+        "r32_1_8",
+        "r32_1_9",
+        "r32_1_10",
+        "r32_1_11",
+        "r32_1_12",
+        "r32_1_13",
+        "r32_1_14",
+        "r32_1_15"
+      ],
+      "hub": "r32_1_0"
+    },
+    {
+      "id": "d32_2",
+      "area": 32,
+      "name": "Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "rooms": [
+        "r32_2_0",
+        "r32_2_1",
+        "r32_2_2",
+        "r32_2_3",
+        "r32_2_4",
+        "r32_2_5",
+        "r32_2_6",
+        "r32_2_7",
+        "r32_2_8",
+        "r32_2_9",
+        "r32_2_10",
+        "r32_2_11",
+        "r32_2_12",
+        "r32_2_13",
+        "r32_2_14",
+        "r32_2_15"
+      ],
+      "hub": "r32_2_0"
+    },
+    {
+      "id": "d32_3",
+      "area": 32,
+      "name": "Rohan, Gondor en de afloop",
+      "level": "C1",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "rooms": [
+        "r32_3_0",
+        "r32_3_1",
+        "r32_3_2",
+        "r32_3_3",
+        "r32_3_4",
+        "r32_3_5",
+        "r32_3_6",
+        "r32_3_7",
+        "r32_3_8",
+        "r32_3_9",
+        "r32_3_10",
+        "r32_3_11",
+        "r32_3_12",
+        "r32_3_13",
+        "r32_3_14",
+        "r32_3_15"
+      ],
+      "hub": "r32_3_0"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "r32_0_0",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 0,
+      "name": "De toegang — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_0",
+      "npc": "Archivaris Merijn",
+      "intro": "Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten. Een wegwijzer bij de toegang wijst naar de belangrijkste straten.",
+      "focus": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_0_4",
+        "oost": "r32_0_1",
+        "volgende wijk": "r32_1_0",
+        "vorige regio": "r31_0_0",
+        "terug naar het dorpsplein": "r0_0_1",
+        "terug naar de instelling": "fd_wd_fiction_gallery"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het notitieboekje en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_0_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Heb je dat al eens meegemaakt?",
+      "npc_description": "Merijn heeft rossig haar en een brede neus. Zijn bril zakt telkens een beetje omlaag."
+    },
+    {
+      "id": "r32_0_1",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 1,
+      "name": "Het straatbord — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_1",
+      "npc": "",
+      "intro": "Op de hoek staat een bord met de naam van de straat. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_0_5",
+        "west": "r32_0_0",
+        "oost": "r32_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het straatbord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_2",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 2,
+      "name": "Het bankje — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_2",
+      "npc": "",
+      "intro": "Op het bankje rust iemand met een boodschappentas. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_0_6",
+        "west": "r32_0_1",
+        "oost": "r32_0_3"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het bankje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_3",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 3,
+      "name": "Het zijstraatje — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_3",
+      "npc": "",
+      "intro": "In de zijstraat is het rustiger dan op de hoofdweg. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_0_7",
+        "west": "r32_0_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek het informatieblad en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_0_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_4",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 4,
+      "name": "De winkelruit — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_4",
+      "npc": "",
+      "intro": "Achter het glas liggen voorwerpen uitgestald. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_0",
+        "zuid": "r32_0_8",
+        "oost": "r32_0_5"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_0_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_5",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 5,
+      "name": "De kraamtafel — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_5",
+      "npc": "",
+      "intro": "Een verkoper legt de laatste spullen op tafel. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_1",
+        "zuid": "r32_0_9",
+        "west": "r32_0_4",
+        "oost": "r32_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kraamtafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_6",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 6,
+      "name": "De halte — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_6",
+      "npc": "",
+      "intro": "Bij de halte kijken mensen op hun horloge. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_2",
+        "zuid": "r32_0_10",
+        "west": "r32_0_5",
+        "oost": "r32_0_7"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de halte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_7",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 7,
+      "name": "Het binnenplein — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_7",
+      "npc": "",
+      "intro": "Op het kleine binnenplein hoor je voetstappen op de stenen. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_3",
+        "zuid": "r32_0_11",
+        "west": "r32_0_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het binnenplein. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_8",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 8,
+      "name": "De boekenstand — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_8",
+      "npc": "Kobe Dubois",
+      "intro": "Bij de stand bladert een bezoeker door een boek. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_4",
+        "zuid": "r32_0_12",
+        "oost": "r32_0_9"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_0_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Heb je dat al eens meegemaakt?",
+      "npc_description": "Kobe heeft lichtbruine ogen en steil haar dat pas kort is geknipt. Bij het lachen is één voortand goed zichtbaar."
+    },
+    {
+      "id": "r32_0_9",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 9,
+      "name": "Het achterpoortje — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_9",
+      "npc": "",
+      "intro": "Een smal poortje leidt naar het volgende deel van de wijk. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "de reis",
+          "en": "journey"
+        },
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_5",
+        "zuid": "r32_0_13",
+        "west": "r32_0_8",
+        "oost": "r32_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het achterpoortje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_10",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 10,
+      "name": "De ontmoetingsplek — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_10",
+      "npc": "",
+      "intro": "Een paar buurtbewoners blijven staan voor een gesprek. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_6",
+        "zuid": "r32_0_14",
+        "west": "r32_0_9",
+        "oost": "r32_0_11"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de ontmoetingsplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_11",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 11,
+      "name": "De doorgang — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_11",
+      "npc": "",
+      "intro": "Tussen de huizen loopt een doorgang naar een andere straat. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_7",
+        "zuid": "r32_0_15",
+        "west": "r32_0_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de doorgang. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_12",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 12,
+      "name": "Het rustige hoekje — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_12",
+      "npc": "",
+      "intro": "Een lage muur biedt plaats om even te zitten. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_8",
+        "oost": "r32_0_13"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_0_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_13",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 13,
+      "name": "De activiteitenplek — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_13",
+      "npc": "",
+      "intro": "Een groep maakt ruimte voor een gezamenlijke activiteit. Er is hier plaats om te staan.",
+      "focus": [
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_9",
+        "west": "r32_0_12",
+        "oost": "r32_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de activiteitenplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_14",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 14,
+      "name": "Het infobord — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_14",
+      "npc": "",
+      "intro": "Op het bord staan openingsuren en recente berichten. Je hoort geluiden uit de buurt.",
+      "focus": [
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_10",
+        "west": "r32_0_13",
+        "oost": "r32_0_15"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het infobord. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_0_15",
+      "area": 32,
+      "district": "d32_0",
+      "pos": 15,
+      "name": "Het uitkijkpunt — De Gouw en Hobbitstee",
+      "level": "A2",
+      "theme": "De Gouw en Hobbitstee",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de hobbit",
+          "en": "hobbit"
+        },
+        {
+          "nl": "de Gouw",
+          "en": "Shire"
+        },
+        {
+          "nl": "de heuvel",
+          "en": "hill"
+        },
+        {
+          "nl": "het hol",
+          "en": "burrow"
+        },
+        {
+          "nl": "de voordeur",
+          "en": "front door"
+        },
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        },
+        {
+          "nl": "de verjaardag",
+          "en": "birthday"
+        },
+        {
+          "nl": "de reis",
+          "en": "journey"
+        }
+      ],
+      "verb": {
+        "base": "dragen",
+        "present": "draag",
+        "past": "droeg",
+        "participle": "gedragen"
+      },
+      "item": "item_r32_0_15",
+      "npc": "",
+      "intro": "Vanaf hier zie je hoe de straten samenkomen. Tussen de ronde deuren van Hobbitstee groeien bloemen en groenten.",
+      "focus": [
+        {
+          "nl": "de tuin",
+          "en": "garden"
+        },
+        {
+          "nl": "het ontbijt",
+          "en": "breakfast"
+        },
+        {
+          "nl": "de pijp",
+          "en": "pipe"
+        }
+      ],
+      "exits": {
+        "noord": "r32_0_11",
+        "west": "r32_0_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_0_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitkijkpunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_0_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_0",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 0,
+      "name": "Het begin van het pad — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_0",
+      "npc": "Archivaris Merijn",
+      "intro": "Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_1_4",
+        "oost": "r32_1_1",
+        "volgende wijk": "r32_2_0",
+        "vorige wijk": "r32_0_0"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de papieren plattegrond en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_1_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Welke oplossing zou je voorstellen?",
+      "npc_description": "Merijn heeft rossig haar en een brede neus. Zijn bril zakt telkens een beetje omlaag."
+    },
+    {
+      "id": "r32_1_1",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 1,
+      "name": "De wegwijzer — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_1_5",
+        "west": "r32_1_0",
+        "oost": "r32_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_2",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 2,
+      "name": "De open plek — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_1_6",
+        "west": "r32_1_1",
+        "oost": "r32_1_3"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_3",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 3,
+      "name": "Het zijpad — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_1_7",
+        "west": "r32_1_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de brief en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_1_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_4",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 4,
+      "name": "De oude boom — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_0",
+        "zuid": "r32_1_8",
+        "oost": "r32_1_5"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_1_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_5",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 5,
+      "name": "De gevallen stam — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_1",
+        "zuid": "r32_1_9",
+        "west": "r32_1_4",
+        "oost": "r32_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_6",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 6,
+      "name": "De waterkant — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_2",
+        "zuid": "r32_1_10",
+        "west": "r32_1_5",
+        "oost": "r32_1_7"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_7",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 7,
+      "name": "De beschutte plek — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_3",
+        "zuid": "r32_1_11",
+        "west": "r32_1_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_8",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 8,
+      "name": "Het vogelpad — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_8",
+      "npc": "Robin Van den Broeck",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_4",
+        "zuid": "r32_1_12",
+        "oost": "r32_1_9"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_1_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Welke oplossing zou je voorstellen?",
+      "npc_description": "Robin heeft lange zwarte krullen en grijsblauwe ogen. De wenkbrauwen buigen sterk omhoog."
+    },
+    {
+      "id": "r32_1_9",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 9,
+      "name": "De bosrand — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. Een aanwijzing helpt je om de weg naar de volgende plek te vinden.",
+      "focus": [
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_5",
+        "zuid": "r32_1_13",
+        "west": "r32_1_8",
+        "oost": "r32_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bosrand. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_10",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 10,
+      "name": "Het dierenpaadje — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Er is genoeg ruimte om even stil te staan bij wat je ziet.",
+      "focus": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_6",
+        "zuid": "r32_1_14",
+        "west": "r32_1_9",
+        "oost": "r32_1_11"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_11",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 11,
+      "name": "De splitsing — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_7",
+        "zuid": "r32_1_15",
+        "west": "r32_1_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_12",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 12,
+      "name": "De lichte helling — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_8",
+        "oost": "r32_1_13"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_1_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_13",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 13,
+      "name": "De bloemenstrook — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. Wie aandachtig kijkt, ontdekt hoe deze plek gebruikt wordt.",
+      "focus": [
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_9",
+        "west": "r32_1_12",
+        "oost": "r32_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_14",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 14,
+      "name": "De informatiepaal — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Het is hier rustiger dan in het drukke deel van de wijk.",
+      "focus": [
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_10",
+        "west": "r32_1_13",
+        "oost": "r32_1_15"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_1_15",
+      "area": 32,
+      "district": "d32_1",
+      "pos": 15,
+      "name": "Het uitzicht — Bilbo en de tocht naar Erebor",
+      "level": "B1",
+      "theme": "Bilbo en de tocht naar Erebor",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de tovenaar",
+          "en": "wizard"
+        },
+        {
+          "nl": "de draak",
+          "en": "dragon"
+        },
+        {
+          "nl": "de schat",
+          "en": "treasure"
+        },
+        {
+          "nl": "de berg",
+          "en": "mountain"
+        },
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        },
+        {
+          "nl": "de grot",
+          "en": "cave"
+        },
+        {
+          "nl": "de metgezel",
+          "en": "companion"
+        }
+      ],
+      "verb": {
+        "base": "vinden",
+        "present": "vind",
+        "past": "vond",
+        "participle": "gevonden"
+      },
+      "item": "item_r32_1_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Langs de route naar Erebor worden de gevaren van Bilbo's reis besproken.",
+      "focus": [
+        {
+          "nl": "het raadsel",
+          "en": "riddle"
+        },
+        {
+          "nl": "het woud",
+          "en": "forest"
+        },
+        {
+          "nl": "de rivier",
+          "en": "river"
+        }
+      ],
+      "exits": {
+        "noord": "r32_1_11",
+        "west": "r32_1_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_1_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_1_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_0",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 0,
+      "name": "Het begin van het pad — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_0",
+      "npc": "Archivaris Merijn",
+      "intro": "Op een grote kaart is de tocht van het Reisgenootschap aangegeven. Een smal pad verdwijnt tussen het groen.",
+      "focus": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_2_4",
+        "oost": "r32_2_1",
+        "volgende wijk": "r32_3_0",
+        "vorige wijk": "r32_1_0"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de folder en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_2_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Merijn heeft rossig haar en een brede neus. Zijn bril zakt telkens een beetje omlaag."
+    },
+    {
+      "id": "r32_2_1",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 1,
+      "name": "De wegwijzer — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_1",
+      "npc": "",
+      "intro": "Een houten paal wijst naar twee wandelroutes. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_2_5",
+        "west": "r32_2_0",
+        "oost": "r32_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de wegwijzer. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_2",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 2,
+      "name": "De open plek — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_2",
+      "npc": "",
+      "intro": "Tussen de planten valt het zonlicht op de grond. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_2_6",
+        "west": "r32_2_1",
+        "oost": "r32_2_3"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de open plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_3",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 3,
+      "name": "Het zijpad — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_3",
+      "npc": "",
+      "intro": "Een smaller pad buigt af langs de struiken. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_2_7",
+        "west": "r32_2_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_2_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_4",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 4,
+      "name": "De oude boom — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_4",
+      "npc": "",
+      "intro": "Aan de voet van de boom ligt een laag bladeren. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_0",
+        "zuid": "r32_2_8",
+        "oost": "r32_2_5"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_2_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_5",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 5,
+      "name": "De gevallen stam — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_5",
+      "npc": "",
+      "intro": "Een omgevallen stam ligt naast het wandelpad. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_1",
+        "zuid": "r32_2_9",
+        "west": "r32_2_4",
+        "oost": "r32_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de gevallen stam. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_6",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 6,
+      "name": "De waterkant — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_6",
+      "npc": "",
+      "intro": "Bij het water hoor je zacht geklots. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_2",
+        "zuid": "r32_2_10",
+        "west": "r32_2_5",
+        "oost": "r32_2_7"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de waterkant. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_7",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 7,
+      "name": "De beschutte plek — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_7",
+      "npc": "",
+      "intro": "Tussen de bomen ben je uit de wind. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_3",
+        "zuid": "r32_2_11",
+        "west": "r32_2_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de beschutte plek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_8",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 8,
+      "name": "Het vogelpad — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_8",
+      "npc": "Lotte Claes",
+      "intro": "Vanuit de struiken klinkt het geroep van vogels. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        },
+        {
+          "nl": "de ring",
+          "en": "ring"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_4",
+        "zuid": "r32_2_12",
+        "oost": "r32_2_9"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_2_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Zijn er ook andere verklaringen mogelijk?",
+      "npc_description": "Lotte heeft een rechte blonde bob en grijze ogen. Ze houdt haar hoofd een beetje schuin."
+    },
+    {
+      "id": "r32_2_9",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 9,
+      "name": "De bosrand — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_9",
+      "npc": "",
+      "intro": "Hier worden de bomen dunner en zie je verder. De inrichting weerspiegelt de behoeften van de mensen die deze plek gebruiken.",
+      "focus": [
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        },
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_5",
+        "zuid": "r32_2_13",
+        "west": "r32_2_8",
+        "oost": "r32_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bosrand. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_10",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 10,
+      "name": "Het dierenpaadje — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_10",
+      "npc": "",
+      "intro": "In de zachte aarde zijn kleine pootafdrukken zichtbaar. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_6",
+        "zuid": "r32_2_14",
+        "west": "r32_2_9",
+        "oost": "r32_2_11"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het dierenpaadje. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_11",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 11,
+      "name": "De splitsing — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_11",
+      "npc": "",
+      "intro": "Bij de splitsing lopen de paden uiteen. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_7",
+        "zuid": "r32_2_15",
+        "west": "r32_2_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de splitsing. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_12",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 12,
+      "name": "De lichte helling — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_12",
+      "npc": "",
+      "intro": "De grond loopt hier langzaam omhoog. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_8",
+        "oost": "r32_2_13"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_2_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_13",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 13,
+      "name": "De bloemenstrook — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_13",
+      "npc": "",
+      "intro": "Langs het pad groeien verschillende wilde bloemen. De manier waarop deze plek is ingericht, nodigt uit om verschillende interpretaties te overwegen.",
+      "focus": [
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_9",
+        "west": "r32_2_12",
+        "oost": "r32_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de bloemenstrook. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_14",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 14,
+      "name": "De informatiepaal — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_14",
+      "npc": "",
+      "intro": "Een bord vertelt iets over de planten in de omgeving. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_10",
+        "west": "r32_2_13",
+        "oost": "r32_2_15"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de informatiepaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_2_15",
+      "area": 32,
+      "district": "d32_2",
+      "pos": 15,
+      "name": "Het uitzicht — Het Reisgenootschap van de Ring",
+      "level": "B2",
+      "theme": "Het Reisgenootschap van de Ring",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ring",
+          "en": "ring"
+        },
+        {
+          "nl": "het reisgenootschap",
+          "en": "fellowship"
+        },
+        {
+          "nl": "de elf",
+          "en": "elf"
+        },
+        {
+          "nl": "de dwerg",
+          "en": "dwarf"
+        },
+        {
+          "nl": "de wachter",
+          "en": "watcher"
+        },
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        },
+        {
+          "nl": "de keuze",
+          "en": "choice"
+        },
+        {
+          "nl": "het vertrouwen",
+          "en": "trust"
+        }
+      ],
+      "verb": {
+        "base": "vertrekken",
+        "present": "vertrek",
+        "past": "vertrok",
+        "participle": "vertrokken"
+      },
+      "item": "item_r32_2_15",
+      "npc": "",
+      "intro": "Achter de laatste bomen opent het landschap zich. Op een grote kaart is de tocht van het Reisgenootschap aangegeven.",
+      "focus": [
+        {
+          "nl": "de mijn",
+          "en": "mine"
+        },
+        {
+          "nl": "de brug",
+          "en": "bridge"
+        },
+        {
+          "nl": "de vriendschap",
+          "en": "friendship"
+        }
+      ],
+      "exits": {
+        "noord": "r32_2_11",
+        "west": "r32_2_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_2_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het uitzicht. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_2_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_0",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 0,
+      "name": "Het begin van de tentoonstelling — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_0",
+      "npc": "Archivaris Merijn",
+      "intro": "In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht. Aan het begin van de route staat een inleidend paneel.",
+      "focus": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_3_4",
+        "oost": "r32_3_1",
+        "vorige wijk": "r32_2_0"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_0",
+          "title": "Vind een voorwerp",
+          "description": "Zoek het potlood en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_3_0",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Merijn heeft rossig haar en een brede neus. Zijn bril zakt telkens een beetje omlaag."
+    },
+    {
+      "id": "r32_3_1",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 1,
+      "name": "De kaartentafel — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_1",
+      "npc": "",
+      "intro": "Op tafel ligt een kaart met belangrijke plaatsen en data. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_3_5",
+        "west": "r32_3_0",
+        "oost": "r32_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_1",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de kaartentafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_1",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_2",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 2,
+      "name": "De getuigenissenhoek — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_2",
+      "npc": "",
+      "intro": "Een korte getuigenis laat een persoonlijke ervaring horen. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_3_6",
+        "west": "r32_3_1",
+        "oost": "r32_3_3"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_2",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de getuigenissenhoek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_2",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_3",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 3,
+      "name": "De verbindingszaal — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_3",
+      "npc": "",
+      "intro": "Een tijdlijn leidt je van de ene periode naar de volgende. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        }
+      ],
+      "exits": {
+        "zuid": "r32_3_7",
+        "west": "r32_3_2"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_3",
+          "title": "Vind een aanwijzing",
+          "description": "Zoek de lege drinkfles en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_3_3",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_4",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 4,
+      "name": "De fotowand — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_4",
+      "npc": "",
+      "intro": "Langs de wand hangen afbeeldingen met een korte toelichting. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_0",
+        "zuid": "r32_3_8",
+        "oost": "r32_3_5"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_4",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de ansichtkaart en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_3_4",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_5",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 5,
+      "name": "De documententafel — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_5",
+      "npc": "",
+      "intro": "Onder glas ligt een kopie van een historisch document. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_1",
+        "zuid": "r32_3_9",
+        "west": "r32_3_4",
+        "oost": "r32_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_5",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de documententafel. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_5",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_6",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 6,
+      "name": "Het informatiepunt — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_6",
+      "npc": "",
+      "intro": "Een overzicht helpt om de gebeurtenissen te plaatsen. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_2",
+        "zuid": "r32_3_10",
+        "west": "r32_3_5",
+        "oost": "r32_3_7"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_6",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het informatiepunt. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_6",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_7",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 7,
+      "name": "De stille binnenplaats — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_7",
+      "npc": "",
+      "intro": "Op de binnenplaats heerst een ingetogen sfeer. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_3",
+        "zuid": "r32_3_11",
+        "west": "r32_3_6"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_7",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de stille binnenplaats. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_7",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_8",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 8,
+      "name": "De leesruimte — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_8",
+      "npc": "Milan Willems",
+      "intro": "Een bezoeker leest aandachtig een bronfragment. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        },
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_4",
+        "zuid": "r32_3_12",
+        "oost": "r32_3_9"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_8",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de verzegelde envelop en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_3_8",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": "Bij Bilbo begint het avontuur met een onverwacht bezoek. Wat weet je van zijn reis? Kun je de conclusie nauwkeuriger formuleren?",
+      "npc_description": "Milan is lang en smal gebouwd. Hij heeft zandkleurig haar en grijze ogen."
+    },
+    {
+      "id": "r32_3_9",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 9,
+      "name": "Het archiefdepot — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_9",
+      "npc": "",
+      "intro": "Archiefdozen staan op genummerde rekken. Een aandachtige bezoeker zal merken dat sommige details op een verandering wijzen.",
+      "focus": [
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        },
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_5",
+        "zuid": "r32_3_13",
+        "west": "r32_3_8",
+        "oost": "r32_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_9",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek het archiefdepot. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_9",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_10",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 10,
+      "name": "De discussieplek — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_10",
+      "npc": "",
+      "intro": "Op een paneel worden verschillende verklaringen naast elkaar gezet. Als je de informatie met andere bronnen vergelijkt, wordt de context duidelijker.",
+      "focus": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_6",
+        "zuid": "r32_3_14",
+        "west": "r32_3_9",
+        "oost": "r32_3_11"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_10",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de discussieplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_10",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_11",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 11,
+      "name": "De overgangszaal — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_11",
+      "npc": "",
+      "intro": "De route laat zien hoe de omstandigheden veranderden. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_7",
+        "zuid": "r32_3_15",
+        "west": "r32_3_10"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_11",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de overgangszaal. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_11",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_12",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 12,
+      "name": "De projectiezaal — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_12",
+      "npc": "",
+      "intro": "Een historische kaart verschijnt op de wand. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_8",
+        "oost": "r32_3_13"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_12",
+          "title": "Vind een voorwerp",
+          "description": "Zoek de kleine tekening en neem dit voorwerp mee."
+        },
+        {
+          "id": "study_r32_3_12",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_13",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 13,
+      "name": "De onderzoeksplek — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_13",
+      "npc": "",
+      "intro": "Je kunt hier bronnen vergelijken zonder meteen conclusies te trekken. Wie de omgeving goed observeert, ontdekt hoe dit deel van de wijk met de rest samenhangt.",
+      "focus": [
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_9",
+        "west": "r32_3_12",
+        "oost": "r32_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_13",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de onderzoeksplek. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_13",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_14",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 14,
+      "name": "De herdenkingsruimte — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_14",
+      "npc": "",
+      "intro": "Een korte tekst nodigt uit om stil te staan bij het verleden. Hoewel de ruimte eenvoudig lijkt, vertellen de voorwerpen iets over het dagelijks gebruik ervan.",
+      "focus": [
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_10",
+        "west": "r32_3_13",
+        "oost": "r32_3_15"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_14",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de herdenkingsruimte. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_14",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    },
+    {
+      "id": "r32_3_15",
+      "area": 32,
+      "district": "d32_3",
+      "pos": 15,
+      "name": "De uitgang naar het vervolg — Rohan, Gondor en de afloop",
+      "level": "C1",
+      "theme": "Rohan, Gondor en de afloop",
+      "grammar": "beschrijvingen; verleden tijd; bijzinnen; gevolgtrekkingen",
+      "words": [
+        {
+          "nl": "de ruiter",
+          "en": "rider"
+        },
+        {
+          "nl": "het koninkrijk",
+          "en": "kingdom"
+        },
+        {
+          "nl": "de belegering",
+          "en": "siege"
+        },
+        {
+          "nl": "de vesting",
+          "en": "fortress"
+        },
+        {
+          "nl": "de hoop",
+          "en": "hope"
+        },
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        },
+        {
+          "nl": "de vulkaan",
+          "en": "volcano"
+        },
+        {
+          "nl": "de overwinning",
+          "en": "victory"
+        }
+      ],
+      "verb": {
+        "base": "beschrijven",
+        "present": "beschrijf",
+        "past": "beschreef",
+        "participle": "beschreven"
+      },
+      "item": "item_r32_3_15",
+      "npc": "",
+      "intro": "De laatste vitrine verwijst naar wat later gebeurde. In de kroniekenzaal worden de keuzes van Rohan en Gondor tijdens de oorlog onderzocht.",
+      "focus": [
+        {
+          "nl": "de trouw",
+          "en": "loyalty"
+        },
+        {
+          "nl": "de heerser",
+          "en": "ruler"
+        },
+        {
+          "nl": "de verantwoordelijkheid",
+          "en": "responsibility"
+        }
+      ],
+      "exits": {
+        "noord": "r32_3_11",
+        "west": "r32_3_14"
+      },
+      "quests": [
+        {
+          "id": "find_r32_3_15",
+          "title": "Onderzoek de omgeving",
+          "description": "Onderzoek de uitgang naar het vervolg. Je hoeft niets op te pakken."
+        },
+        {
+          "id": "study_r32_3_15",
+          "title": "Taaluitdaging",
+          "description": "Beantwoord drie woordenschat- of vervoegingsvragen correct."
+        }
+      ],
+      "dialogue": ""
+    }
+  ]
+}

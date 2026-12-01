@@ -1,0 +1,306 @@
+{
+  "trade": {
+    "endpoints": [
+      "fd_wd_stop",
+      "fd_df_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Welke instructie stuur je naar de voerman?",
+    "options": [
+      "Rijd door zonder te wegen.",
+      "Laat de kar wegen.",
+      "Laad eerst de twee lege zakken bij."
+    ],
+    "correct": 2,
+    "hint": "Vergelijk het aantal geladen zakken met het maximum op het bord.",
+    "outcome": "De voerman zet de kar bij de weegschaal; de laadlijst blijft bij de vracht.",
+    "model": "Laat de kar eerst wegen. Er liggen zes zakken graan op.",
+    "skill": "een gewichtsvoorwaarde toepassen"
+  },
+  "south": {
+    "endpoints": [
+      "fd_df_stop",
+      "fd_bg_r00"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Welke verdeling geef je door?",
+    "options": [
+      "Geef elke wagen één kan en bewaar één kan.",
+      "Verdeel alle zeven kannen over de zes wagens.",
+      "Geef alleen de eerste wagen water."
+    ],
+    "correct": 1,
+    "hint": "Kijk welke regel geldt bij zeven kannen en lees wat apart moet blijven.",
+    "outcome": "De waterdrager zet de reservekan apart en de zes wagens krijgen hun deel.",
+    "model": "Zet één kan op elke wagen en houd de zevende kan apart.",
+    "skill": "een voorraad verdelen volgens een voorwaarde"
+  },
+  "high": {
+    "endpoints": [
+      "fd_wd_stop",
+      "fd_nw_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Wat doe je met de tas aan paal 4?",
+    "options": [
+      "Geef ze mee op basis van het lint.",
+      "Verplaats ze naar paal 7.",
+      "Laat ze aan paal 4 staan tot het nummer klopt."
+    ],
+    "correct": 3,
+    "hint": "Het lint is een aanwijzing; het bagagebord noemt een andere voorwaarde voor afgifte.",
+    "outcome": "De voerman laat de tas aan paal 4 en kijkt met de reiziger bij paal 7.",
+    "model": "Wacht even met afgeven. Op het kaartje staat 7 en deze tas staat aan paal 4.",
+    "skill": "een afgiftevoorwaarde controleren"
+  },
+  "salt": {
+    "endpoints": [
+      "fd_wd_stop",
+      "fd_ll_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Wat wijs je de voerman aan?",
+    "options": [
+      "Het pad langs het riet.",
+      "Het spoor langs de witte stenen.",
+      "Geen van beide sporen."
+    ],
+    "correct": 2,
+    "hint": "Lees voor welk verkeer het rietpad open is.",
+    "outcome": "De voerman kiest het spoor voor wagens en houdt het rietpad vrij.",
+    "model": "Volg met de kar de witte stenen. Het pad bij het riet is voor voetgangers.",
+    "skill": "een tijdelijke omleiding uitleggen"
+  },
+  "bridge": {
+    "endpoints": [
+      "fd_ll_stop",
+      "fd_nw_stop"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Wat meld je aan de voerman van een lichte wagen?",
+    "options": [
+      "Wacht aan het koord.",
+      "Rijd door omdat de wagen licht is.",
+      "Rijd achter de eerstvolgende voetganger aan."
+    ],
+    "correct": 1,
+    "hint": "Het bericht na de middagcontrole vervangt de regel van de ochtend.",
+    "outcome": "De lichte wagen blijft voor het koord. De opzichter houdt de oversteek vrij.",
+    "model": "Ook lichte wagens moeten hier wachten. Het nieuwste bericht sluit de brug voor alle wagens.",
+    "skill": "een geactualiseerde verkeersmelding toepassen"
+  },
+  "north": {
+    "endpoints": [
+      "fd_nw_stop",
+      "fd_ls_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Wat zeg je tegen de reiziger?",
+    "options": [
+      "Je mag meteen instappen.",
+      "Er komt vandaag geen wagen meer.",
+      "Maak je klaar en wacht nog op het dubbele signaal."
+    ],
+    "correct": 3,
+    "hint": "De twee signalen hebben verschillende functies. Lees wat het eerste betekent.",
+    "outcome": "De reiziger zet haar tas klaar en wacht bij de bank.",
+    "model": "Zet je tas alvast klaar. Je mag instappen als je twee signalen hoort.",
+    "skill": "een vertreksein uitleggen"
+  },
+  "longsouth": {
+    "endpoints": [
+      "fd_wd_stop",
+      "fd_am_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Waar stuur je de passagier heen?",
+    "options": [
+      "Naar de tafel met de kan.",
+      "Naar de bak achter het hek.",
+      "Naar de volgende halte."
+    ],
+    "correct": 1,
+    "hint": "Het bord onderscheidt drinkwater voor reizigers en water voor de paarden.",
+    "outcome": "De passagier haalt water bij de tafel en brengt de beker terug.",
+    "model": "Je kunt je fles bij de tafel met de kan bijvullen.",
+    "skill": "een voorziening aanwijzen"
+  },
+  "longcross": {
+    "endpoints": [
+      "fd_am_stop",
+      "fd_tr_stop"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Waar zet je de kisten tijdens de pauze?",
+    "options": [
+      "In loods A volgens de bestemming.",
+      "In loods B zolang er geen hoes is.",
+      "Buiten naast de werkbank."
+    ],
+    "correct": 2,
+    "hint": "Kijk welke uitzondering geldt voor gevoelige lading zonder hoes.",
+    "outcome": "De laadploeg zet het papier tijdelijk in loods B droog.",
+    "model": "Zet de kisten met papier even in loods B. De hoes is kapot, dus ze kunnen nog niet naar A.",
+    "skill": "een opslaguitzondering oplossen"
+  },
+  "fields": {
+    "endpoints": [
+      "fd_tr_stop",
+      "fd_lo_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Wanneer moet de grendel dicht?",
+    "options": [
+      "Zodra wagen 2 voorbij is.",
+      "Voor wagen 3 doorrijdt.",
+      "Nadat wagen 3 voorbij is."
+    ],
+    "correct": 3,
+    "hint": "Gebruik de volgordelijst om te bepalen welke wagen de laatste is.",
+    "outcome": "Het hek blijft open tot wagen 3 erdoor is en gaat daarna dicht.",
+    "model": "Wacht tot wagen 3 voorbij is. Doe daarna het hek dicht.",
+    "skill": "een handeling in de juiste volgorde zetten"
+  },
+  "ore": {
+    "endpoints": [
+      "fd_lo_stop",
+      "fd_mi_stop"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Wat vraagt de regel nog?",
+    "options": [
+      "Niets, want de rem staat vast.",
+      "Blokkeer beide achterwielen.",
+      "Blokkeer alleen één voorwiel."
+    ],
+    "correct": 2,
+    "hint": "De wagen staat op de helling. Lees de regel voor die plaats.",
+    "outcome": "De laadploeg legt achter beide achterwielen een blok voordat ze verder werkt.",
+    "model": "De rem staat vast. Zet ook achter elk achterwiel een blok, want we staan op de helling.",
+    "skill": "een veiligheidsinstructie toepassen"
+  },
+  "ferryroad": {
+    "endpoints": [
+      "fd_tr_stop",
+      "fd_yt_stop"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Welke weg wijs je aan voor de wagen?",
+    "options": [
+      "De bovenweg.",
+      "De lage weg.",
+      "De oever als voetpad."
+    ],
+    "correct": 1,
+    "hint": "Het bord vermeldt een alternatief voor hoog water.",
+    "outcome": "De voerman volgt de bovenweg en houdt afstand van het water.",
+    "model": "Neem de bovenweg. De lage weg staat nog onder water.",
+    "skill": "een route aan een voorwaarde koppelen"
+  },
+  "moor": {
+    "endpoints": [
+      "fd_yt_stop",
+      "fd_ev_r00"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Welke route mag de wagen gebruiken?",
+    "options": [
+      "Het korte pad, want de tonnen zijn weg.",
+      "Zowel het korte pad als de brede baan.",
+      "De brede baan, want er is nog vracht."
+    ],
+    "correct": 3,
+    "hint": "De aangepaste vrachtbrief vermeldt wat er nog op de wagen ligt.",
+    "outcome": "De voerman houdt de drie kratten aan boord en volgt de brede baan.",
+    "model": "Volg de brede baan. De tonnen zijn weg, maar er staan nog drie kratten op.",
+    "skill": "een wijziging op een vrachtbrief interpreteren"
+  },
+  "rauvin": {
+    "endpoints": [
+      "fd_ev_r00",
+      "fd_sm_r00"
+    ],
+    "medium": "road",
+    "level": "A2",
+    "question": "Welk advies geef je?",
+    "options": [
+      "Wacht tot 14 uur.",
+      "Breng de kist vóór of om 13.45 uur naar de wagen.",
+      "Breng de kist pas om 14.15 uur."
+    ],
+    "correct": 2,
+    "hint": "Tel een kwartier terug vanaf 14 uur.",
+    "outcome": "De reiziger brengt zijn kist meteen en de laadploeg kan op tijd vertrekken.",
+    "model": "Breng de kist uiterlijk om kwart voor twee naar de wagen.",
+    "skill": "een deadline uit een vertrektijd afleiden"
+  },
+  "pass": {
+    "endpoints": [
+      "fd_sm_r00",
+      "fd_ca_r00"
+    ],
+    "medium": "road",
+    "level": "B1",
+    "question": "Wat stuur je naar de voerman?",
+    "options": [
+      "Wacht op de opzichter en rijd daarna onder begeleiding.",
+      "Rijd nu omdat de wagen laag is.",
+      "Draai om omdat lage wagens vandaag verboden zijn."
+    ],
+    "correct": 1,
+    "hint": "De hoogte is maar één voorwaarde. Controleer ook wie bij de oversteek aanwezig moet zijn.",
+    "outcome": "De voerman blijft beschut wachten en meldt zich zodra de opzichter terugkeert.",
+    "model": "Blijf in de nis wachten. Met deze lage wagen mag je pas door als de opzichter je begeleidt.",
+    "skill": "twee reisvoorwaarden combineren"
+  },
+  "boat": {
+    "endpoints": [
+      "fd_wd_ext00",
+      "fd_nw_ext01"
+    ],
+    "medium": "coastal",
+    "level": "B1",
+    "question": "Welk advies geef je aan deze reiziger?",
+    "options": [
+      "Haal eerst zelf de koffer op.",
+      "Wacht tot het tweede sein om hulp te vragen.",
+      "Vraag nu hulp bij de trap en wacht met de koffer tot het tweede sein."
+    ],
+    "correct": 3,
+    "hint": "Lees de aparte termijnen voor hulp en grote bagage.",
+    "outcome": "Een bemanningslid noteert de hulpvraag. De koffer blijft opgeborgen tot het tweede sein.",
+    "model": "Vraag nu al hulp bij de trap. Je koffer kun je pas na het tweede sein ophalen.",
+    "skill": "een verzoek om assistentie op tijd melden"
+  },
+  "ride_high": {
+    "endpoints": [
+      "fd_wd_hire_stable",
+      "fd_ll_hire_stable"
+    ],
+    "medium": "riding",
+    "level": "A2",
+    "question": "Wat doet de ruiter bij aankomst?",
+    "options": [
+      "Hij brengt het paard alleen naar de stal.",
+      "Hij geeft het aankomstbriefje af bij de balie.",
+      "Hij houdt het paard tot de terugrit."
+    ],
+    "correct": 2,
+    "hint": "Lees wie het paard brengt en welke handeling aan de ruiter is toegewezen.",
+    "outcome": "De ruiter geeft het briefje af bij de balie. De begeleider zorgt voor het paard.",
+    "model": "Ik geef het aankomstbriefje af aan de balie. De begeleider brengt het paard naar de stalhouder.",
+    "skill": "handelingen bij aankomst aan de juiste persoon koppelen"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "module": "marches_south",
+  "title": "Er kan nog iemand bij",
+  "texts": {
+    "city": "Baldur's Gate en Daggerford",
+    "overnight": "Tess houdt vanavond de logeerkamer vrij voor één gezin. Haar werktafel blijft overdag in gebruik.",
+    "daytable": "Tess zet overdag een tafel klaar voor één gezin. Tegen de avond moet de kamer weer vrij zijn.",
+    "linen": "Mette laat een deken meegaan naar de logeerkamer. Timo houdt het ochtendbrood vrij voor de gasten van zijn eigen herberg.",
+    "soup": "Mette stuurt twee kommen mee voor aan de tafel overdag. Timo houdt het ochtendbrood vrij voor de gasten van zijn eigen herberg.",
+    "stages_1_title": "Een kamer met twee functies",
+    "stages_1_goal": "Tess wil ruimte maken voor Juna en haar dochter. Spreek één haalbare vorm van hulp af.",
+    "stages_1_prompt": "Typ quest antwoord <slapen na het werk/eten overdag> <samen/apart>.",
+    "stages_1_followup": "Vraag in Daggerford of herbergier Mette iets kan meegeven voor die afspraak.",
+    "stages_1_location": "Het rustige binnenhof in Baldur’s Gate",
+    "stages_2_title": "Wat Mette kan meegeven",
+    "stages_2_goal": "Vraag om wat bij het eerder gemaakte aanbod past. Laat het brood bij wie erop rekent.",
+    "stages_2_prompt": "Typ quest antwoord <deken/kommen> <brood hier/brood mee>.",
+    "stages_2_followup": "In Baldur’s Gate kun je in de werkkamer zien hoe het gezin is ontvangen.",
+    "stages_2_location": "De herberg bij de poort in Daggerford",
+    "local_scene_return": "Op het bed ligt Mettes deken. Juna zet de schoenen van haar dochter naast de deur.",
+    "local_scene_return_2": "Op tafel staan twee kommen uit Daggerford. Juna en haar dochter schuiven samen aan.",
+    "stages_sources_1_text": "Tess: “Overdag herstel ik jassen in die kamer. Dat werk betaalt de huur. Eén gezin kan er vanavond slapen zodra ik klaar ben. Of ze kunnen overdag aan tafel eten. Dan schuif ik mijn werktafel opzij en blijft de kamer ’s nachts vrij.”",
+    "1_sources_2_text": "Juna: “Wij blijven graag bij elkaar. Als we ergens kunnen slapen, is dat het fijnst. Maar als iemand ons overdag laat eten en mijn dochter kan zitten, nemen we dat ook graag aan.”",
+    "1_sources_2_location": "De kleine werkkamer naast het binnenhof",
+    "stages_1_writing_prompt": "Geef Juna het aanbod door in twee korte zinnen.",
+    "stages_1_writing_checklist": "Zeg wanneer ze er terechtkan en maak duidelijk dat haar dochter bij haar blijft.",
+    "2_sources_1_text": "Mette: “Voor een nacht heb ik één goede deken over. Voor wie aan tafel komt eten, kan ik twee kommen meegeven. Meer kan ik vandaag niet missen. Het brood voor morgen laat ik bij Timo.”",
+    "stages_sources_2_text": "Timo: “Ik heb het brood voor morgenvroeg al toegezegd aan de gasten hier. Voor een andere groep is er nu niets over.”",
+    "stages_sources_2_location": "De graanmarkt in Daggerford",
+    "stages_2_writing_prompt": "Leg aan de voerman uit wat mee mag en wat blijft.",
+    "stages_2_writing_checklist": "Noem de juiste spullen en geef het brood een afzonderlijke zin.",
+    "stages_writing_model_1": "Jullie kunnen vanavond samen in de logeerkamer slapen. Overdag werkt Tess er nog.",
+    "1_writing_model_2": "Jullie kunnen overdag samen aan tafel eten. Tegen de avond wordt de kamer weer vrijgemaakt.",
+    "2_writing_model_1": "Neem één deken mee voor Tess. Het brood blijft bij Timo.",
+    "stages_writing_model_2": "Neem twee kommen mee voor Tess. Het brood blijft bij Timo.",
+    "stages_writing_vocabulary_1": "zodra",
+    "writing_vocabulary_1_2": "as soon as",
+    "writing_vocabulary_2_1": "ruimte maken",
+    "1_writing_vocabulary_2": "make room",
+    "2_writing_vocabulary_1": "toezeggen",
+    "writing_vocabulary_1_2_2": "promise",
+    "writing_vocabulary_2_1_2": "iets overhebben",
+    "stages_writing_vocabulary_2": "have something to spare"
+  },
+  "answers": {
+    "stages_1_answers": [
+      "slapen na het werk samen",
+      "slapen na het werk bij elkaar"
+    ],
+    "stages_2_answers": [
+      "deken brood hier",
+      "de deken brood hier"
+    ],
+    "stages_alternatives_1_answers": [
+      "eten overdag samen",
+      "eten overdag bij elkaar"
+    ],
+    "stages_2_alternatives_1_answers": [
+      "kommen brood hier",
+      "twee kommen brood hier"
+    ]
+  },
+  "feedback": {
+    "stages_1_feedback": "Tess gebruikt de kamer voor haar werk en kan één gezin helpen. Wanneer kan het gezin samen slapen of eten?",
+    "stages_2_feedback": "Wat had Tess toegezegd? Timo heeft het brood al beloofd. Wat kan Mette wel missen?"
+  }
+}
