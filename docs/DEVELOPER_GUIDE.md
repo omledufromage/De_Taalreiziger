@@ -4,33 +4,33 @@ File-level recipes for changing the world. Read the [world-building and modules 
 
 ## Objects
 
-Portable objects are defined in `game/data/items/`, fixed objects in `game/data/fixtures/`. Each JSON file maps stable IDs to definitions. A definition on its own places nothing: no room pickup, shop listing, quest reward or entrance appears until something references it.
+Portable objects are defined in `resources/data/items/`, fixed objects in `resources/data/fixtures/`. Each JSON file maps stable IDs to definitions. A definition on its own places nothing: no room pickup, shop listing, quest reward or entrance appears until something references it.
 
 - In a room record, `"item": "object_id"` is the room's primary object. `"items": ["object_id"]` adds portable pickups, `"fixtures": ["fixture_id"]` adds fixed objects. Fixed objects go in `fixtures`, never in `items` (the builder refuses it).
 - To place one definition in two rooms, give each placement its own ID: `{"ref": "notebook", "id": "market_notebook"}`. A placement ID may not be the ID of another definition, and may not be used twice.
-- Placements outside rooms are in `game/data/placements/`: `doors.json` (a fixture linking two rooms with reciprocal exits; one placement ID per door, plus a key ID for a lock), `shops.json` (stock and searchable finds), `quest_items.json` (items granted when a linked quest stage is completed), `magic_awards.json` and `loans.json`.
+- Placements outside rooms are in `resources/data/placements/`: `doors.json` (a fixture linking two rooms with reciprocal exits; one placement ID per door, plus a key ID for a lock), `shops.json` (stock and searchable finds), `quest_items.json` (items granted when a linked quest stage is completed), `magic_awards.json` and `loans.json`.
 - The catalog gives an object its identity and reusable properties. Quest documents and dialogue stay with the quest that uses them; actions such as wearing an enchanted ring or returning a loan keep their own rules in the engine.
 
 ## Regions
 
-1. Edit the region file, for example `game/data/regions/waterdeep.json`. Most files hold a whole area with its districts and rooms. Onderweg (the roads between towns) is split by district under `game/data/regions/onderweg/`: walking corridors in `walk_*.json` (the High Road on foot is in `highroad_walk.json`), ticketed transit scenes in `transit_*.json`. The area record stays in `onderweg.json`; the exits out of a town stay in that town's file.
-2. A new room: list its ID in the `rooms` arrays of its area and district, and classify it in `game/data/room_settings.json`. Shared language data and the stable export order are in `game/data/world_shared.json`. Add new records after the existing ones.
-3. Run `python3 tools/build_world.py`. It checks room, district and area IDs, membership, exits, object references and placements, prices, doors, transport and NPC routes, then rewrites `game/data/world_export.json`. Errors name the source file and record. If validation fails, the last playable export stays in place. `python3 tools/build_world.py --check` validates without writing.
+1. Edit the region file, for example `resources/data/regions/waterdeep.json`. Most files hold a whole area with its districts and rooms. Onderweg (the roads between towns) is split by district under `resources/data/regions/onderweg/`: walking corridors in `walk_*.json` (the High Road on foot is in `highroad_walk.json`), ticketed transit scenes in `transit_*.json`. The area record stays in `onderweg.json`; the exits out of a town stay in that town's file.
+2. A new room: list its ID in the `rooms` arrays of its area and district, and classify it in `resources/data/room_settings.json`. Shared language data and the stable export order are in `resources/data/world_shared.json`. Add new records after the existing ones.
+3. Run `python3 tools/build_world.py`. It checks room, district and area IDs, membership, exits, object references and placements, prices, doors, transport and NPC routes, then rewrites `resources/data/world_export.json`. Errors name the source file and record. If validation fails, the last playable export stays in place. `python3 tools/build_world.py --check` validates without writing.
 4. Run the fast tests (`python3 tools/run_tests.py`). Before a release, also run the project's quality audit (kept in the private repository; not part of the public copy) for the wider checks (travel, quests, saves) and read its report.
 
 ## Transport
 
-Caravans, hired horses, coastal boats and the optional transit scenes each have a file in `game/data/transport/` (`caravans.json`, `horses.json`, `coastal_services.json`, `transit_scenes.json`). An ordinary route is defined once, for both directions. Fares and rewards are amounts in `game/data/economy.json` (see `docs/design/ECONOMY.md`). After a change, run `python3 tools/build_world.py --check`, which validates stops, fares, journey times and the links between services and transit scenes. Run the full audit as well when a quest depends on the service.
+Caravans, hired horses, coastal boats and the optional transit scenes each have a file in `resources/data/transport/` (`caravans.json`, `horses.json`, `coastal_services.json`, `transit_scenes.json`). An ordinary route is defined once, for both directions. Fares and rewards are amounts in `resources/data/economy.json` (see `docs/design/ECONOMY.md`). After a change, run `python3 tools/build_world.py --check`, which validates stops, fares, journey times and the links between services and transit scenes. Run the full audit as well when a quest depends on the service.
 
 ## Maps
 
-- Local compass diagrams (`kaart`) are drawn from the room records in `game/data/regions/`.
-- The regional sheets (`atlas kust`, `atlas binnenland`, `atlas zilvermarsen`) take their drawing positions from `game/engine/world_maps.py`. Their connections are not drawn by hand: the game reads them from the walking and transport graphs.
-- The village signpost's named landmarks are in `game/data/fixtures/interactive.json`.
+- Local compass diagrams (`kaart`) are drawn from the room records in `resources/data/regions/`.
+- The regional sheets (`atlas kust`, `atlas binnenland`, `atlas zilvermarsen`) take their drawing positions from `src/taalreiziger/engine/world_maps.py`. Their connections are not drawn by hand: the game reads them from the walking and transport graphs.
+- The village signpost's named landmarks are in `resources/data/fixtures/interactive.json`.
 
 ## Help pages
 
-Each help topic is a JSON file in `game/help/commands/`; character-creation guides (races, specialisations) use the same format in `game/help/creation/`. The index of categories is `game/help/commands/_index.json`.
+Each help topic is a JSON file in `resources/help/commands/`; character-creation guides (races, specialisations) use the same format in `resources/help/creation/`. The index of categories is `resources/help/commands/_index.json`.
 
 - `title`, `intro` and `notes` hold Dutch–English pairs.
 - Each row under `entries` is the playable command, then the Dutch and the English description.
@@ -39,11 +39,11 @@ Each help topic is a JSON file in `game/help/commands/`; character-creation guid
 
 ## Content keys the code waits for
 
-A module's Dutch is in its content file (`game/content/<kind>/<module>.json`), read through `CONTENT = load_content(__name__)` with a literal key: `CONTENT.text('key', field=value)`, `CONTENT.feedback(...)`, `CONTENT.answers(...)`. `python3 tools/validate_content.py` reads the code and asks that every key the code uses exists, that every key in the file is used, and that each text has exactly the template fields the code passes.
+A module's Dutch is in its content file (`resources/content/<kind>/<module>.json`), read through `CONTENT = load_content(__name__)` (the loader is `src/taalreiziger/content_loader.py`; `src/taalreiziger/paths.py` says where the `resources/` folders are) with a literal key: `CONTENT.text('key', field=value)`, `CONTENT.feedback(...)`, `CONTENT.answers(...)`. `python3 tools/validate_content.py` reads the code and asks that every key the code uses exists, that every key in the file is used, and that each text has exactly the template fields the code passes.
 
 Sometimes the code is ready before the text: a new message, or an old message that should now show an amount. Two lists at the top of `tools/validate_content.py` let the code land first. Both are empty now; an entry is temporary and is removed as soon as the text exists.
 
-- **A new key.** The code reads it with `optional_text(CONTENT, 'key', fallback, **fields)` from `game/engine/pending_content.py`, and the key goes in `PENDING_KEYS` as `(module, 'texts', 'key')`. Until the key exists, `optional_text` returns the fallback, filled with the same fields: the text the game printed before, an existing `CONTENT.text(...)`, or `None` when the caller then prints nothing extra. The key must be a literal; `optional_text` is accepted only for a key in `PENDING_KEYS`, and a plain `CONTENT.text` of a key that does not exist yet is an error even when the key is listed (it would fail when the game runs).
+- **A new key.** The code reads it with `optional_text(CONTENT, 'key', fallback, **fields)` from `src/taalreiziger/engine/pending_content.py`, and the key goes in `PENDING_KEYS` as `(module, 'texts', 'key')`. Until the key exists, `optional_text` returns the fallback, filled with the same fields: the text the game printed before, an existing `CONTENT.text(...)`, or `None` when the caller then prints nothing extra. The key must be a literal; `optional_text` is accepted only for a key in `PENDING_KEYS`, and a plain `CONTENT.text` of a key that does not exist yet is an error even when the key is listed (it would fail when the game runs).
 - **A new field in an existing text.** The code already passes the field (`CONTENT.text('key', reward=amount)`) while the text still has the old literal; Python ignores a field the text does not use, so the old text prints unchanged. The key goes in `PENDING_FIELDS`. The text may use fewer fields than the code passes, never other ones.
 - **When the text lands**, the validator fails with "now exist: remove from PENDING_KEYS" or "the text now uses every field the code passes: remove it from PENDING_FIELDS". The entry is then removed and the `optional_text` call replaced by a plain `CONTENT.text`. An entry for a key the code no longer uses is an error too ("stale entry"), so neither list can keep old entries.
 - `tests/test_content_extraction.py` compares many content files with stored copies in `tests/fixtures/` (`content_snapshot.json`, `exported_content_hashes.json`). A change to one of those files, the landed text included, updates the stored copy in the same change.
@@ -59,7 +59,7 @@ The rules are in [Protect state and verify the whole journey](WORLD_BUILDING_AND
 
 ## Terminal display
 
-What the styling means, for anyone writing text that the terminal prints (the styles are in `game/terminal_colors.py`):
+What the styling means, for anyone writing text that the terminal prints (the styles are in `src/taalreiziger/terminal_colors.py`):
 
 - Spoken lines are in italics; the speaker's name, exit labels and new-quest markers are bold. Written notices and descriptions stay in plain text, so the player can tell speech from writing. The future marking of informal Flemish speech must fit this styling.
 - Room headings, de/het noun marking (`lidwoorden aan` / `lidwoorden uit`) and named entrances keep their own colours.
@@ -68,11 +68,11 @@ What the styling means, for anyone writing text that the terminal prints (the st
 
 ## Narrated echo
 
-After a short command (`koop brood`, `neem folder`, `geef pakket aan Fien`) the game tells the player's own action in one natural Dutch sentence, optionally followed by one reaction from the person involved, then the existing status line (*Je betaalt 3 koperstukken.*). The echo is reading input: never graded, never evidence. The engine is `game/engine/echo.py`; every Dutch word is in `game/content/engine/echo.json`. When a variant cannot be filled from known data, or the content is missing, nothing is printed and the command prints its old terse line: the echo never prints wrong or half-filled Dutch.
+After a short command (`koop brood`, `neem folder`, `geef pakket aan Fien`) the game tells the player's own action in one natural Dutch sentence, optionally followed by one reaction from the person involved, then the existing status line (*Je betaalt 3 koperstukken.*). The echo is reading input: never graded, never evidence. The engine is `src/taalreiziger/engine/echo.py`; every Dutch word is in `resources/content/engine/echo.json`. When a variant cannot be filled from known data, or the content is missing, nothing is printed and the command prints its old terse line: the echo never prints wrong or half-filled Dutch.
 
 ### Setting
 
-`vertelling` shows the mode; `vertelling volledig|kort|uit` changes it (help page `game/help/commands/vertelling.json`). It is saved as `magicSettings.echo`; a save without it gets `volledig`.
+`vertelling` shows the mode; `vertelling volledig|kort|uit` changes it (help page `resources/help/commands/vertelling.json`). It is saved as `magicSettings.echo`; a save without it gets `volledig`.
 
 - `volledig` (default): echo, reaction, status line.
 - `kort`: echo and status line, no reaction. A refused offer prints the plain refusal line instead of a reaction.
@@ -114,18 +114,18 @@ The capitalised forms exist only to start a sentence. **Safe** fields are presen
 
 ### Item data
 
-On item records in `game/data/items/` (`trade.json`, `clothing.json`, `room_items.json`, `equipment.json`):
+On item records in `resources/data/items/` (`trade.json`, `clothing.json`, `room_items.json`, `equipment.json`):
 
 - `nl`: the name with its article in lower case (`de reizigersrugzak`). A title keeps the capitals of its own words: `"nl": "de Speld van Twee Vakken"` with `"proper": true`. A name without an article (`Prisma`) is allowed only with `proper` and must start with a capital.
 - `number`: `sg` | `pl`. A `het` name is singular; a head noun marked `pluralOf` in the lexicon is plural; otherwise unknown, never assumed singular.
 - `countable`: `true` | `false` (mass nouns: *water*, *meel*). Unknown means no `{item_een}`.
-- `pronoun`: `hem` | `ze` | `het`. `het` only for a singular het-name; a plural takes `ze`. A de-noun may inherit `hem`/`ze` from `game/data/noun_lexicon.json`.
+- `pronoun`: `hem` | `ze` | `het`. `het` only for a singular het-name; a plural takes `ze`. A de-noun may inherit `hem`/`ze` from `resources/data/noun_lexicon.json`.
 - `indef`: the indefinite phrase when the rule is wrong (*een portie drinkwater*, *een paar leren laarzen*). Required for a singular het-name with an inflected adjective: `het groene handelaarsvest` takes `"indef": "een groen handelaarsvest"`.
 - `indef_number`: `sg` | `pl`, only with `indef`, when the phrase's number differs from the item's (*een paar leren laarzen*: `number: pl`, `indef_number: sg`, so *Er ligt een paar leren laarzen*).
 
 ### People
 
-On a resident's room record, or a roaming NPC's record in `game/data/npcs/`:
+On a resident's room record, or a roaming NPC's record in `resources/data/npcs/`:
 
 - `npc_pronoun`: `zij` | `hij`. `npc_register`: `je` | `u`. `npc_manner`: `vriendelijk` (default) | `formeel` | `druk` | `nors`; it picks the reaction pool and says nothing about *je* or *u*.
 - `npc_short_name`: the name used mid-sentence (`Marrit` for *Mandendrager Marrit*); it must not start with a capitalised title.
@@ -134,7 +134,7 @@ On a resident's room record, or a roaming NPC's record in `game/data/npcs/`:
 
 ### Writing rules
 
-- Item names: lower-case article in the data; a capital only at the start of a sentence, through `{Item}` or, in code, `capitalize_first` in `game/engine/echo.py` (which changes the first letter only). Code that compares names uses `name_key`, never the raw `nl`.
+- Item names: lower-case article in the data; a capital only at the start of a sentence, through `{Item}` or, in code, `capitalize_first` in `src/taalreiziger/engine/echo.py` (which changes the first letter only). Code that compares names uses `name_key`, never the raw `nl`.
 - Never a title and a name mid-sentence as the raw `npc` (*Je geeft het aan Koopvrouw Linde*): use `{person}` mid-sentence, `{Person}` at the start.
 - In reactions, address the player only through `{p:je|u}`: no bare *je, jij, jou, jouw, u, uw, alsjeblieft, alstublieft*, *dank je*, *dank u* inside the quotes. The narrator's *je* outside the quotes is the player and is fine. An NPC's own `npc_reactions` may use bare forms that match its `npc_register`.
 - No money in the text (*koperstuk*, *goud*, *3 kp* ...): only `{price}`.
@@ -172,35 +172,35 @@ After a `koop` or `verkoop` that printed an echo, the game prints one more line 
 - `status.leeg` replaces it when the balance is exactly zero (*Je hebt geen geld meer.*). It needs no field. Without `status.leeg`, `status.over` is printed for a zero balance too.
 - Both are optional: without `status.over` no balance line is printed. Any other key under `status` is an error.
 - The balance line belongs to the echo. It is printed in `volledig` and `kort`, and also when the repeat guard shortens the echo; it is not printed in `uit`, or when the echo drops out and the command prints its old terse line.
-- Only `koop` and `verkoop` pass the balance (`left=` and `left_empty=` in `echo.act`, called from `game/engine/foundation.py`). Another action gets a balance line only when its call passes `left`.
+- Only `koop` and `verkoop` pass the balance (`left=` and `left_empty=` in `echo.act`, called from `src/taalreiziger/engine/foundation.py`). Another action gets a balance line only when its call passes `left`.
 
 ### Adding an echo
 
-1. Engineer: add the action to `ACTIONS` in `game/engine/echo.py` (minimum variants, whether a person takes part) and call `echo.act(game, action, item=..., person=..., event=..., status=..., price=...)` after the action has succeeded; when it returns False, print the old terse line.
+1. Engineer: add the action to `ACTIONS` in `src/taalreiziger/engine/echo.py` (minimum variants, whether a person takes part) and call `echo.act(game, action, item=..., person=..., event=..., status=..., price=...)` after the action has succeeded; when it returns False, print the old terse line.
 2. Writer: add `echo.<action>` (and the reaction pools for a new event) to `echo.json`, and the data fields of the items and NPCs the command touches.
 3. Check: `python3 tools/validate_content.py` (errors; `--reports` lists all items and NPCs with missing data; the name-article rule is an error (`ECHO_NAMES_ARE_ERRORS = True`); `--strict-names` is kept for the reports-only setting). `python3 tools/echo_samples.py [--key <action>]` prints every variant filled with the fixed sample items and people, with `-` where a variant drops out; the taalcoach reviews that output.
 
 ## Numbers and coins
 
-The player pays in copper, silver and gold coins (1 zilverstuk = 10 koperstukken, 1 goudstuk = 100: the rates are `coins.zilverstuk` and `coins.goudstuk` in `economy.json`). Numbers up to 999 999 are written as digits or Dutch words. The engine keeps amounts typed, so one amount is printed the same way in every text and answers accept the same amount in every natural spelling. Word and number rules are in `game/language/numbers.py`; the printing forms in `game/engine/money.py`; every Dutch word (coin nouns, symbols, *en*) is in `game/content/engine/money.json`.
+The player pays in copper, silver and gold coins (1 zilverstuk = 10 koperstukken, 1 goudstuk = 100: the rates are `coins.zilverstuk` and `coins.goudstuk` in `economy.json`). Numbers up to 999 999 are written as digits or Dutch words. The engine keeps amounts typed, so one amount is printed the same way in every text and answers accept the same amount in every natural spelling. Word and number rules are in `src/taalreiziger/language/numbers.py`; the printing forms in `src/taalreiziger/engine/money.py`; every Dutch word (coin nouns, symbols, *en*) is in `resources/content/engine/money.json`.
 
 ### Amounts in `economy.json`
 
-An entry in `game/data/economy.json` holds a count in its field (`amount`, `price`, `buyback`, `reward` ...). Add `"coin": "zilver"` or `"goud"` when the count is not copper; without `coin` it is copper. The validator refuses an unknown coin, a `coin` on a percent entry, and a zilverstuk rate not below the goudstuk rate. Code reads an entry with `game.data.economy`:
+An entry in `resources/data/economy.json` holds a count in its field (`amount`, `price`, `buyback`, `reward` ...). Add `"coin": "zilver"` or `"goud"` when the count is not copper; without `coin` it is copper. The validator refuses an unknown coin, a `coin` on a percent entry, and a zilverstuk rate not below the goudstuk rate. Code reads an entry with `taalreiziger.records.economy`:
 
 - `amount(section, key, field)`: the value in copper (count times rate), what the code compares and pays with.
 - `money(section, key, field)` (imported as `economy_money`): a `Money(amount, coin)`: the count in its own coin, what a text prints. `reward_money(key, copper)` and `quest_reward_money(ref)` do the same for quest rewards.
 - A quest that prints an amount passes `economy_money(...)` (the import alias of `money`), never the copper value, to its text.
 
-### Numbers: `game/language/numbers.py`
+### Numbers: `src/taalreiziger/language/numbers.py`
 
 - `number_word(n)`: the produced word (*twaalf*, *honderdtwintig*; 1 alone is *één*). `parse_number(text)`: digits (`12`, `12.000`, `12 000`) or words, with or without accents; `None` when it is not a number. `diagnose_number(text)` says why: `ok` (a valid number), `hyphen`, `spacing`, `comma`, `range`, `none`. `spellings(n)` is every spelling that reads back to `n` (the one list answers use). The range is 0 to 999 999.
 - The word tables are language data in `numbers_words.json`. Change a rule there and in `numbers.py` only; the taalcoach's rules R1-R11 are the reference.
-- `getallen` (or `help getallen`) prints a generated page and `getal <n>` converts one number, in `game/engine/numbers_help.py`. Its headings and glosses are in `game/content/engine/numbers_help.json`.
+- `getallen` (or `help getallen`) prints a generated page and `getal <n>` converts one number, in `src/taalreiziger/engine/numbers_help.py`. Its headings and glosses are in `resources/content/engine/numbers_help.json`.
 
 ### Printing an amount in a text
 
-A module passes a typed value to its text: `money(n, coin)` for an amount, `purse(g, s, c)` for a set of coins, `number(n)` for a count that is not money (all in `game/engine/money.py`). The text names the form after a colon:
+A module passes a typed value to its text: `money(n, coin)` for an amount, `purse(g, s, c)` for a set of coins, `number(n)` for a count that is not money (all in `src/taalreiziger/engine/money.py`). The text names the form after a colon:
 
 | Form | Prints | Use for |
 |---|---|---|
@@ -221,7 +221,7 @@ Rules:
 
 ### The purse
 
-The purse is `foundation['purse']`, three counts (`goud`, `zilver`, `koper`). `game/engine/purse.py` is the way to read, receive and pay: `purse_value(f)` (value in copper, what a price is compared with), `can_pay`, `receive(f, money)` (adds coins of the money's own type, up to `wallet.maximum`) and `pay(f, price)`. The exchange in `bank.py` moves coins between kinds in place; it never changes the total value. An old save's integer `coins` loads as copper. A price is copper (an int) or a `Money`.
+The purse is `foundation['purse']`, three counts (`goud`, `zilver`, `koper`). `src/taalreiziger/engine/purse.py` is the way to read, receive and pay: `purse_value(f)` (value in copper, what a price is compared with), `can_pay`, `receive(f, money)` (adds coins of the money's own type, up to `wallet.maximum`) and `pay(f, price)`. The exchange in `bank.py` moves coins between kinds in place; it never changes the total value. An old save's integer `coins` loads as copper. A price is copper (an int) or a `Money`.
 
 ### Answers with an amount
 
@@ -236,7 +236,7 @@ Hours and other numbers that are not amounts stay typed in the answers.
 
 ### A bank room
 
-Set `"bank": true` on a room record in `game/data/regions/` (the Waterdeep *wisselkantoor* is the example; the exchanger there is Govert). In that room `wissel 1 goudstuk in zilverstukken` and the polite frames (*Kunt u een goudstuk in zilverstukken wisselen?*, *Ik wil graag twintig koperstukken in zilverstukken wisselen*) work; elsewhere a line that names a coin, or the bare command, prints the `outside` pointer (it names the Waterdeep office: change that text when a second bank room is added); any other line (*wissel van beroep*) is not the bank's. Rules in `game/engine/bank.py`: any two coins, a whole number of target coins, no fee, so the purse keeps its value. A polite frame must end with the full infinitive; only the `in|voor|tegen` phrase and polite words may follow it. All its Dutch words are the `answers` lists of `game/content/engine/bank.json` (`commands`, `frame_starts`, `fillers`, `paired_fillers`, `prepositions`, `infinitives`, `polite_tail`, `separable_particles`, `voor_pronouns`, `modal_verbs`, `coin_aliases`). Every printed line is one of its `texts` (after an exchange Govert's `reaction` line prints too), except the wrong-noun-number refusal, which is the `wrong_noun_number` feedback of `money.json`. Give the exchanger a dialogue that teaches the frame, and write the room's own text without prices.
+Set `"bank": true` on a room record in `resources/data/regions/` (the Waterdeep *wisselkantoor* is the example; the exchanger there is Govert). In that room `wissel 1 goudstuk in zilverstukken` and the polite frames (*Kunt u een goudstuk in zilverstukken wisselen?*, *Ik wil graag twintig koperstukken in zilverstukken wisselen*) work; elsewhere a line that names a coin, or the bare command, prints the `outside` pointer (it names the Waterdeep office: change that text when a second bank room is added); any other line (*wissel van beroep*) is not the bank's. Rules in `src/taalreiziger/engine/bank.py`: any two coins, a whole number of target coins, no fee, so the purse keeps its value. A polite frame must end with the full infinitive; only the `in|voor|tegen` phrase and polite words may follow it. All its Dutch words are the `answers` lists of `resources/content/engine/bank.json` (`commands`, `frame_starts`, `fillers`, `paired_fillers`, `prepositions`, `infinitives`, `polite_tail`, `separable_particles`, `voor_pronouns`, `modal_verbs`, `coin_aliases`). Every printed line is one of its `texts` (after an exchange Govert's `reaction` line prints too), except the wrong-noun-number refusal, which is the `wrong_noun_number` feedback of `money.json`. Give the exchanger a dialogue that teaches the frame, and write the room's own text without prices.
 
 ### What the validator checks
 
@@ -272,7 +272,7 @@ Reports now (they become errors when `TYPED_AMOUNTS_ARE_ERRORS` in the validator
 
 ## Player reports (`meld fout`)
 
-A player who sees a mistake types `meld fout <tekst>` (short form `fout <tekst>`, English form `report <tekst>`). The game appends one report to a file on the player's own computer and changes nothing else: no game state, no save, no autosave, no network call. The player decides whether to send the file. The engine is `game/engine/player_reports.py`; its Dutch is in `game/content/engine/player_reports.json`; the help page is `game/help/commands/fout.json` (`help meld`, `help report` and `help meldingen` reach it too).
+A player who sees a mistake types `meld fout <tekst>` (short form `fout <tekst>`, English form `report <tekst>`). The game appends one report to a file on the player's own computer and changes nothing else: no game state, no save, no autosave, no network call. The player decides whether to send the file. The engine is `src/taalreiziger/engine/player_reports.py`; its Dutch is in `resources/content/engine/player_reports.json`; the help page is `resources/help/commands/fout.json` (`help meld`, `help report` and `help meldingen` reach it too).
 
 ### Commands
 
@@ -291,7 +291,7 @@ A player who sees a mistake types `meld fout <tekst>` (short form `fout <tekst>`
 
 ### Content keys
 
-`player_reports.json`, section `texts`: `ask_text`, `saved` (`{count}`), `saved_privacy`, `nickname_tip` (after the first report only), `cancelled`, `truncated`, `write_failed` (`{error}`), `meld_hint`, `list_empty`, `list_header` (`{count}`, `{path}`), `list_header_one` (`{path}`), `list_line` (`{date}`, `{room}`, `{text}`), `list_nickname` (`{nickname}`), `list_nickname_none`, `nickname_set` (`{nickname}`), `nickname_removed`, `nickname_invalid`, `identity_damaged` (`{path}`). The opening screen prints `main_ai_notice` from `game/content/terminal.json` once per session.
+`player_reports.json`, section `texts`: `ask_text`, `saved` (`{count}`), `saved_privacy`, `nickname_tip` (after the first report only), `cancelled`, `truncated`, `write_failed` (`{error}`), `meld_hint`, `list_empty`, `list_header` (`{count}`, `{path}`), `list_header_one` (`{path}`), `list_line` (`{date}`, `{room}`, `{text}`), `list_nickname` (`{nickname}`), `list_nickname_none`, `nickname_set` (`{nickname}`), `nickname_removed`, `nickname_invalid`, `identity_damaged` (`{path}`). The opening screen prints `main_ai_notice` from `resources/content/terminal.json` once per session.
 
 ### Handling a report
 

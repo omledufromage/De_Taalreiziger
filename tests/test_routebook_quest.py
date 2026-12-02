@@ -9,11 +9,11 @@ from tempfile import TemporaryDirectory
 from time import perf_counter
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import journey_planner
-from game.quests import routebook_quest as q
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import routebook_quest as q
+from taalreiziger import terminal
 
 
 def run(game, action, contains=''):

@@ -9,13 +9,14 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game import terminal
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import DATA_DIR
+from taalreiziger import terminal
 
 registry = terminal.LEGACY_REGISTRY
 wilderness = registry['wilderness']
 groups = {group['legacy_area_id']: group for group in [*registry['entries'], wilderness]}
-records = json.loads((ROOT / 'game/data/legacy_room_dispositions.json').read_text())['rooms']
+records = json.loads((DATA_DIR / 'legacy_room_dispositions.json').read_text())['rooms']
 by_id = {record['room_id']: record for record in records}
 expected = {room['id'] for room in terminal.ROOMS.values() if room['area'] in groups}
 assert len(records) == len(by_id)

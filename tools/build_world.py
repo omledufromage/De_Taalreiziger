@@ -10,14 +10,14 @@ from tempfile import NamedTemporaryFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.data import objects
-from game.data.transport import read_definition
-from game.engine import roaming_npcs
-from game.quests.quest_system import ENTRY_REQUIREMENTS
-from game.engine.lighting import ROOM_LIGHT
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.records import objects
+from taalreiziger.paths import DATA_DIR
+from taalreiziger.records.transport import read_definition
+from taalreiziger.engine import roaming_npcs
+from taalreiziger.quests.quest_system import ENTRY_REQUIREMENTS
+from taalreiziger.engine.lighting import ROOM_LIGHT
 
-DATA_DIR = ROOT / 'game' / 'data'
 GROUPS = ('areas', 'districts', 'rooms')
 COMMON_FIELDS = {'name': str, 'level': str, 'grammar': str}
 AREA_FIELDS = {**COMMON_FIELDS, 'id': int, 'theme': str, 'hub': str}

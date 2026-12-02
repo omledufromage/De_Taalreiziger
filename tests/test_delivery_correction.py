@@ -6,14 +6,14 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.quests import delivery_correction as case
-from game.quests import dock_permit
-from game.engine import journey_planner
-from game.engine import magic_items
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.quests import delivery_correction as case
+from taalreiziger.quests import dock_permit
+from taalreiziger.engine import journey_planner
+from taalreiziger.engine import magic_items
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def command(game, *commands):

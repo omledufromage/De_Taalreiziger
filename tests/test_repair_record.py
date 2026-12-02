@@ -7,10 +7,10 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.quests import repair_record as quest
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.quests import repair_record as quest
+from taalreiziger import terminal
 
 
 def command(game, action, expected):

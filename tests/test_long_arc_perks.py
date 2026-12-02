@@ -7,18 +7,18 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game.engine import campaign_rewards
-from game.quests import coastal_dispatch
-from game.engine import foundation
-from game.engine import journey_planner
-from game.quests import quest_system
-from game.engine import reward_perks as perks
-from game import terminal
-from game.engine.world_clock import advance_clock, clock_minutes
+from taalreiziger.engine import campaign_rewards
+from taalreiziger.quests import coastal_dispatch
+from taalreiziger.engine import foundation
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger.engine import reward_perks as perks
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import advance_clock, clock_minutes
 
 
 def command(game, text, *fragments):

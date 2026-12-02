@@ -35,7 +35,9 @@ PUBLIC_GITIGNORE = 'saves/\nmeldingen/\n__pycache__/\n*.pyc\nscratch/\n.DS_Store
 # saves/, scratch/, public/ ...) stays private. EXCLUDE_ALWAYS wins over ALLOW_LIST.
 ALLOW_LIST = [
     'terminal.py',
-    'game/',
+    'pyproject.toml',
+    'src/',
+    'resources/',
     'tests/',
     'tools/',
     'README.md',
@@ -130,7 +132,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 What this licence does not cover
 --------------------------------
-The game's text, its Dutch content (including the JSON files under game/content/ and game/data/), the
+The game's text, its Dutch content (including the JSON files under resources/content/ and resources/data/), the
 world material, the quests and the story are NOT covered by this licence; all rights in them are
 reserved by their author unless stated otherwise.
 
@@ -214,7 +216,7 @@ CODE_SPAN = re.compile(r'`([^`]+)`')
 URL = re.compile(r'\b[a-z][a-z0-9+.-]*://\S+')
 FILE_SPAN = re.compile(r'^[\w./-]+\.(?:md|txt|py|json)$')   # `docs/X.md`, `AGENTS.md`, `quality/audit.py`
 CODE_WORD = re.compile(r'^[\w./-]+\.(?:md|py|json)$')           # in code blocks (`create.txt` is an example name)
-DIR_SPAN = re.compile(r'^[\w.-]+(?:/[\w.-]+)*/$')              # `quality/`, `game/data/regions/`
+DIR_SPAN = re.compile(r'^[\w.-]+(?:/[\w.-]+)*/$')              # `quality/`, `resources/data/regions/`
 BARE_PATH = re.compile(r'^[\w.-]+(?:/[\w.-]+)+/?$')            # a/b, a/b.md, a/b/ (needs a "/")
 PRIVATE_TOP = ('quality', 'reviews', 'scratch', 'saves', 'public', '.claude')
 FENCE = re.compile(r'^\s*(```|~~~)')

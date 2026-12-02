@@ -6,11 +6,11 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.quests import gray_harbor_chain as harbor
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.quests import gray_harbor_chain as harbor
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 GATE = 'fd_bg_r00'
 BENCH = harbor.BENCH

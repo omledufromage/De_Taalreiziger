@@ -1,9 +1,9 @@
 """Language-first museum task: evidence, wrong answers, true route and one-time payment."""
 from pathlib import Path
 import sys,tempfile,contextlib,io
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game.engine import purse
-from game import terminal
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
 with tempfile.TemporaryDirectory() as tmp:
  old=(terminal.SAVES,terminal.BACKUPS);terminal.SAVES=Path(tmp)/'save';terminal.BACKUPS=terminal.SAVES/'backups'
  s=terminal.fresh();s['room']='fd_wd_memorial_gallery';terminal.persist('museumqa',s);g=terminal.Game('museumqa')

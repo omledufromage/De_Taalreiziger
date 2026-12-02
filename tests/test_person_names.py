@@ -1,4 +1,4 @@
-"""Person titles in running text (TODO 19, step 1; game/language/person_names.py).
+"""Person titles in running text (TODO 19, step 1; src/taalreiziger/language/person_names.py).
 
 The helper: a known title lower-cased mid-sentence, a single word, npc_short_name first, surname particles and
 unknown leading words untouched. Call sites: natural_commands (`vraag`, `geef`, name lists, the receiver) and
@@ -12,12 +12,12 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from game import terminal  # noqa: E402
-from game.engine import echo, natural_commands as natural  # noqa: E402
-from game.language import person_names as pn  # noqa: E402
-from game.quests import narrative_cases  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.engine import echo, natural_commands as natural  # noqa: E402
+from taalreiziger.language import person_names as pn  # noqa: E402
+from taalreiziger.quests import narrative_cases  # noqa: E402
 import validate_content as vc  # noqa: E402
 
 TITLES = frozenset({'mevrouw', 'archivaris', 'bewaker'})

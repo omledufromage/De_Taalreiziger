@@ -1,9 +1,9 @@
 """Regression: four pre-existing cases survive migration out of the zaak namespace."""
 import sys,io,tempfile,contextlib
 from pathlib import Path
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game import terminal
-from game.quests import narrative_cases
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger import terminal
+from taalreiziger.quests import narrative_cases
 assert set(['verdwijning','vrijspraak','kruid','overstroming']).issubset(narrative_cases.CASES)
 with tempfile.TemporaryDirectory() as tmp:
  old=(terminal.SAVES,terminal.BACKUPS);terminal.SAVES=Path(tmp)/'s';terminal.BACKUPS=terminal.SAVES/'b'

@@ -7,10 +7,10 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import advancement
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import advancement
+from taalreiziger import terminal
 
 
 def command(game, *commands):
@@ -43,7 +43,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     command(game, 'specialisatie wissel bemiddelaar')
     assert purse.purse_value(game.s['foundation']) == 225
     game = terminal.Game('career')
-    from game.quests.quest_system import LOCAL_QUESTS
+    from taalreiziger.quests.quest_system import LOCAL_QUESTS
     # Stage completion itself is exercised through hand-in in test_gray_harbor_chain.
     LOCAL_QUESTS[advancement.BROOCH].state(game.s)['complete'] = True
     assert 'onderzoeker' in command(game, 'speld geleerde')

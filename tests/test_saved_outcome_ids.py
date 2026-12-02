@@ -19,16 +19,19 @@ from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.paths import CONTENT_DIR, PROJECT_ROOT
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
 
-from game import terminal  # noqa: E402
-from game.engine import class_actions  # noqa: E402
-from game.quests import dock_cart, dock_neighbourhood, dock_permit, quest_system, rebuilding_yard  # noqa: E402
-from game.quests import linked_quest  # noqa: E402
-from game.quests.linked_quest import (  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.engine import class_actions  # noqa: E402
+from taalreiziger.quests import dock_cart, dock_neighbourhood, dock_permit, quest_system, rebuilding_yard  # noqa: E402
+from taalreiziger.quests import linked_quest  # noqa: E402
+from taalreiziger.quests.linked_quest import (  # noqa: E402
     STAGES_BY_KEY, chosen, legacy_outcomes, outcome_fingerprint, resolve_outcome,
 )
-from game.story import marches_council  # noqa: E402
+from taalreiziger.story import marches_council  # noqa: E402
 
 LEGACY = json.loads((ROOT / 'tests/fixtures/legacy_outcome_texts.json').read_text(encoding='utf-8'))
 MARK = ' (herschreven)'
@@ -92,7 +95,7 @@ current = check_probe(probe(ROOT))
 # 4. The same after every outcome text is reworded in a copy of the content files.
 with TemporaryDirectory() as folder:
     copy = Path(folder)
-    shutil.copytree(ROOT / 'game', copy / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(copy)
     old_texts = {text for codes in LEGACY.values() for text in codes.values()}
     changed = set()
 
@@ -106,7 +109,7 @@ with TemporaryDirectory() as folder:
             return [reword(item) for item in value]
         return value
 
-    for path in (copy / 'game/content').rglob('*.json'):
+    for path in (copy / CONTENT_REL).rglob('*.json'):
         data = json.loads(path.read_text(encoding='utf-8'))
         path.write_text(json.dumps(reword(data), ensure_ascii=False, indent=2), encoding='utf-8')
     assert changed == old_texts, sorted(old_texts - changed)[:3]

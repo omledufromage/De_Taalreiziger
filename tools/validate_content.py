@@ -8,12 +8,17 @@ from string import Formatter
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
 
-from game.data.objects import read_records
-from game.engine import echo
-from game.engine.money import money, number, purse
-from game.language.numbers import parse_number
+from taalreiziger.paths import CONTENT_DIR, DATA_DIR, PACKAGE_DIR, PROJECT_ROOT
+# Folders relative to a project root (the root may be a temporary copy): one place, taken from paths.py.
+CODE_REL = PACKAGE_DIR.relative_to(PROJECT_ROOT)
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
+from taalreiziger.records.objects import read_records
+from taalreiziger.engine import echo
+from taalreiziger.engine.money import money, number, purse
+from taalreiziger.language.numbers import parse_number
 
 
 ALLOW_LITERALS = {
@@ -68,7 +73,7 @@ AMOUNT_FIELDS = {'items': ('price', 'buyback'), 'transport': ('fare',), 'quests'
 
 # Keys the code already uses and falls back without, until the writer adds the text. The allowance ends by itself:
 # once the key exists in the content file the validator asks for the entry to be removed here.
-# Code reads such a key with `optional_text(CONTENT, key, fallback, **fields)` (game/engine/pending_content.py) and keeps
+# Code reads such a key with `optional_text(CONTENT, key, fallback, **fields)` (src/taalreiziger/engine/pending_content.py) and keeps
 # printing the old text meanwhile. One entry per key, removed (and the call replaced by CONTENT.text) when the key lands.
 PENDING_KEYS = set()  # (module, group, key); empty now: every key the writer was to add has landed
 # An existing text that the code already fills with a money amount (a template field) the text still has as a literal.
@@ -263,8 +268,7 @@ def validate_module(file, source, allowed, economy, used, retired=None):
         used.add(('quests', id_, 'reward'))
 
 
-def validate_data_amounts(game, economy, used):
-    data = game / 'data'
+def validate_data_amounts(data, economy, used):
 
     def check(value, group, field, location):
         require(isinstance(value, str) and value.startswith('economy:'),
@@ -300,7 +304,7 @@ def validate_data_amounts(game, economy, used):
 # --- narrated echo (docs/design/02-narrated-echo.md, 9.3) -------------------------------------------------------
 
 # [R3] An item name that breaks the article rule (a capital `De`/`Het`, no article) is a report while
-# game/data/items/equipment.json still held the old names. The writer has lowered them: it is True now (set it back
+# resources/data/items/equipment.json still held the old names. The writer has lowered them: it is True now (set it back
 # to False to see them as reports only; `--strict-names` forces it on).
 ECHO_NAMES_ARE_ERRORS = True
 ECHO_ITEM_FILES = ('trade.json', 'clothing.json', 'room_items.json', 'equipment.json')
@@ -544,7 +548,7 @@ def validate_echo_content(data, catalog, errors, reports):
 
 def validate_echo_data(root, titles, errors, reports, strict_names):
     """Item and NPC data read by the echo (9.3): values, article and lexicon agreement, [R2]-[R6]."""
-    data = root / 'game/data'
+    data = root / DATA_REL
     lexicon = read_records(data / 'noun_lexicon.json') if (data / 'noun_lexicon.json').is_file() else {}
     names = errors if strict_names else reports
     missing = {}
@@ -674,10 +678,10 @@ def validate_echo(root=ROOT, *, strict_names=None):
     errors, reports = [], []
     catalog = {}
     for filename in ECHO_ITEM_FILES:
-        path = root / 'game/data/items' / filename
+        path = root / DATA_REL / 'items' / filename
         if path.is_file():
             catalog.update(read_records(path))
-    file = root / 'game/content/engine/echo.json'
+    file = root / CONTENT_REL / 'engine/echo.json'
     data = {}
     if file.is_file():
         try:
@@ -688,7 +692,7 @@ def validate_echo(root=ROOT, *, strict_names=None):
             errors.append('echo.json: expected an object')
             data = {}
     else:
-        reports.append('game/content/engine/echo.json does not exist yet: the echo is off')
+        reports.append(f'{CONTENT_REL.as_posix()}/engine/echo.json does not exist yet: the echo is off')
     echo.use_content(data)
     try:
         if data:
@@ -705,9 +709,9 @@ def validate_echo(root=ROOT, *, strict_names=None):
 def quest_content_problems():
     """Content the code reads by pattern or by plan, which the key and template checks cannot see."""
     import re
-    from game.language.answer_quality import normalize
-    from game.engine import answer_fields
-    from game.quests import dock_cart, harbor_order
+    from taalreiziger.language.answer_quality import normalize
+    from taalreiziger.engine import answer_fields
+    from taalreiziger.quests import dock_cart, harbor_order
 
     problems = []
     try:
@@ -776,7 +780,7 @@ def money_literals(text):
 
 def money_literal_reports(content_dir):
     """Reports (not errors): a number written out next to a coin word in a text, feedback line or accepted answer.
-    An amount that is in game/data/economy.json must be a template field (COORDINATION.md, hand-offs)."""
+    An amount that is in resources/data/economy.json must be a template field (COORDINATION.md, hand-offs)."""
     reports = []
     for file in sorted(content_dir.rglob('*.json')):
         record = read_records(file)
@@ -1026,9 +1030,9 @@ def amount_tokens(answer):
 def money_form_checks(root, modules, economy):
     """(errors, reports) of the money and number rules of spec 03, 9.1, over every module with a content file."""
     errors, reports = [], []
-    content = root / 'game/content'
+    content = root / CONTENT_REL
     for name in sorted(modules):
-        file, source = content / (name + '.json'), root / 'game' / (name + '.py')
+        file, source = content / (name + '.json'), root / CODE_REL / (name + '.py')
         if not file.is_file():
             continue
         record = read_records(file)
@@ -1127,8 +1131,8 @@ def title_reports(root=ROOT):
     """(leading, typed): report lines. `leading`: multi-word NPC names whose first word is not in person_titles, with
     counts (the writer decides: a title to add, or a first name). `typed`: content and room/NPC text in which a
     capitalised known title + name stands mid-sentence (the worklist for the lower-casing by hand)."""
-    data = root / 'game/data'
-    echo_file = root / 'game/content/engine/echo.json'
+    data = root / DATA_REL
+    echo_file = root / CONTENT_REL / 'engine/echo.json'
     titles = set()
     if echo_file.is_file():
         titles = {str(t).casefold() for t in json.loads(echo_file.read_text(encoding='utf-8')).get('person_titles', ())
@@ -1156,13 +1160,13 @@ def title_reports(root=ROOT):
         leading.append(f'  {word}: {len(names)} (e.g. {names[0]})')
     typed, per_file = [], {}
     sources = []
-    for path in sorted((root / 'game/content').rglob('*.json')):
+    for path in sorted((root / CONTENT_REL).rglob('*.json')):
         try:
             sources.append((str(path.relative_to(root)), json.loads(path.read_text(encoding='utf-8'))))
         except (OSError, ValueError):
             continue
     if (data / 'world_export.json').is_file():
-        sources.append(('game/data/world_export.json', read_records(data / 'world_export.json')))
+        sources.append(((DATA_REL / 'world_export.json').as_posix(), read_records(data / 'world_export.json')))
     for path in sorted((data / 'npcs').glob('*.json')) if (data / 'npcs').is_dir() else ():  # NPC and roaming-person texts
         sources.append((str(path.relative_to(root)), read_records(path)))
     for name, node in sources:
@@ -1170,15 +1174,15 @@ def title_reports(root=ROOT):
             for found in capitalised_titles_mid_sentence(text, titles):
                 typed.append(f'{name}: {where}: "{found}" -> lower-case the title')
                 per_file[name] = per_file.get(name, 0) + 1
-    summary = [f'capitalised title + full name mid-sentence in game/content/**/*.json, world_export.json (room texts) and '
-               f'game/data/npcs/*.json (NPC and roaming-person texts); not Python string literals: {len(typed)} in {len(per_file)} file(s)']
+    summary = [f'capitalised title + full name mid-sentence in resources/content/**/*.json, world_export.json (room texts) and '
+               f'resources/data/npcs/*.json (NPC and roaming-person texts); not Python string literals: {len(typed)} in {len(per_file)} file(s)']
     summary += [f'  {name}: {count}' for name, count in sorted(per_file.items(), key=lambda pair: -pair[1])[:15]]
     return leading, summary + typed
 
 
 def validate(root=ROOT):
-    game = root / 'game'
-    content = game / 'content'
+    game = root / CODE_REL
+    content = root / CONTENT_REL
     exceptions = root / 'tools/content_exceptions.json'
     modules = {**ALLOW_LITERALS, **(read_records(exceptions) if exceptions.is_file() else {})}
     required_modules = {f'{folder}/{source.stem}' for folder in ('quests', 'story', 'language')
@@ -1190,7 +1194,7 @@ def validate(root=ROOT):
     actual = set(content.rglob('*.json')) - {content / 'engine/echo.json'}   # the echo file has its own checks below
     require(actual == expected, 'missing or unknown content files: ' +
             ', '.join(str(path.relative_to(root)) for path in sorted(actual ^ expected)))
-    economy = read_records(game / 'data/economy.json')
+    economy = read_records(root / DATA_REL / 'economy.json')
     validate_economy(economy)
     used = set()
     for name, reasons in modules.items():
@@ -1200,7 +1204,7 @@ def validate(root=ROOT):
                             RETIRED_KEYS.get(name))
         except (OSError, ValueError, SyntaxError) as error:
             raise ValueError(f'{name}: {error}') from error
-    validate_data_amounts(game, economy, used)
+    validate_data_amounts(root / DATA_REL, economy, used)
     declared = {(section, key, field) for section, entries in economy.items()
                 for key, entry in entries.items() for field in AMOUNT_FIELDS[section] if field in entry}
     require(used == declared, f'economy.json: unused amounts {sorted(declared - used)}')

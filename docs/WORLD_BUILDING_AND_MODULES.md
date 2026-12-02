@@ -32,21 +32,21 @@ educational institution.
 
 | To change… | Start here |
 | --- | --- |
-| A room, district, resident, local exit or on-foot corridor | [Regional sources](../game/data/regions/) and [room settings](../game/data/room_settings.json). Resident appearance uses `npc_description`. Walking and ticketed scene rooms live in district files under `regions/onderweg/`. |
-| A moving person | [NPC route definitions](../game/data/npcs/) and [roaming NPC rules](../game/engine/roaming_npcs.py). Store a recurring route once, with a description, dialogue, and dwell times for its stops. |
-| A local, regional or world map | [Local maps](../game/engine/local_maps.py) and [world maps](../game/engine/world_maps.py) read the live room graph. [Interactive fixtures](../game/data/fixtures/interactive.json) place labels for local signs. Draw representative landmarks and connecting routes. |
-| A fare, transport stop or journey | [Transport definitions](../game/data/transport/) own ordinary caravan, coastal and hired-horse services and transit-scene selection. [Geography](../game/engine/geography.py), the [route planner](../game/engine/journey_planner.py), [foundation](../game/engine/foundation.py) and [transit](../game/engine/transit.py) apply those rules. The [Rauvin ferry](../game/quests/river_ferry.py) has its own local implementation. |
-| An item, door, shop or loan | Define reusable properties in [items](../game/data/items/) or [fixtures](../game/data/fixtures/). Reference them from rooms or [placements](../game/data/placements/) for doors, shop stock, quest awards, magic awards, and loans. [Object catalogs](../game/data/objects.py) load definitions. |
-| Inventory, prices, locks or clothing | [Foundation](../game/engine/foundation.py) owns much of commerce and container transfer. [Capacity](../game/engine/capacity.py) counts loose inventory, [carried items](../game/engine/carried_items.py) lists and examines it, [doors](../game/engine/doors.py) separates unlocking from opening, and [appearance](../game/engine/appearance.py) handles clothing and self-description. |
-| Jobs, a guild or character progression | Use [professions](../game/engine/professions.py), [careers](../game/engine/careers.py), [guild rules](../game/engine/guilds.py), [guild definitions](../game/data/guilds.json) and [guild work](../game/quests/guild_work.py). Character progression and earned benefits also use [advancement](../game/engine/advancement.py) and [reward perks](../game/engine/reward_perks.py). XP measures game progress. |
-| Dutch quest text, accepted answers and feedback | Use the same-stem JSON file in [game/content](../game/content/) for quests, story, language, and engine modules. Shared terminal text uses [terminal.json](../game/content/terminal.json). Preserve template field names, punctuation, and answer order when moving content. |
-| Prices, fares, wages and rewards | Set amounts in [economy.json](../game/data/economy.json) with a stable ID and usage metadata. Item, transport, loan, and case records resolve their economy references when loaded. World sources still own locations, endpoints, and route durations. |
-| A quest, its evidence or how it begins | [Quest modules](../game/quests/) own their content and effects. [Linked quests](../game/quests/linked_quest.py) provide the stage lifecycle, [quest system](../game/quests/quest_system.py) owns acceptance and the journal, and [quest openings](../game/data/quest_openings.json) supplies additional context when the existing brief and sources do not suffice. |
-| A campaign chapter or public consequence | [Story modules](../game/story/) own campaign choices, later dialogue and changes in the world. The [campaign journal](../game/story/campaign_journal.py) resumes the main or private narrative thread. |
-| The calendar, darkness or light | [Harptos](../game/engine/harptos.py) defines the calendar and seasonal daylight. [World clock](../game/engine/world_clock.py) handles elapsed game time and weather. [Lighting](../game/engine/lighting.py) combines room conditions with the character's active light source. |
-| Dutch exercises, commands, help or saves | [Language tools](../game/language/) own practice and answer checks, with vocabulary and exercise data in [game data](../game/data/). [Help topics](../game/help/) pair Dutch with English. [The terminal](../game/terminal.py) dispatches commands, displays rooms and prompts, and reads or writes save files. [The root launcher](../terminal.py) is the player entry point. |
+| A room, district, resident, local exit or on-foot corridor | [Regional sources](../resources/data/regions/) and [room settings](../resources/data/room_settings.json). Resident appearance uses `npc_description`. Walking and ticketed scene rooms live in district files under `regions/onderweg/`. |
+| A moving person | [NPC route definitions](../resources/data/npcs/) and [roaming NPC rules](../src/taalreiziger/engine/roaming_npcs.py). Store a recurring route once, with a description, dialogue, and dwell times for its stops. |
+| A local, regional or world map | [Local maps](../src/taalreiziger/engine/local_maps.py) and [world maps](../src/taalreiziger/engine/world_maps.py) read the live room graph. [Interactive fixtures](../resources/data/fixtures/interactive.json) place labels for local signs. Draw representative landmarks and connecting routes. |
+| A fare, transport stop or journey | [Transport definitions](../resources/data/transport/) own ordinary caravan, coastal and hired-horse services and transit-scene selection. [Geography](../src/taalreiziger/engine/geography.py), the [route planner](../src/taalreiziger/engine/journey_planner.py), [foundation](../src/taalreiziger/engine/foundation.py) and [transit](../src/taalreiziger/engine/transit.py) apply those rules. The [Rauvin ferry](../src/taalreiziger/quests/river_ferry.py) has its own local implementation. |
+| An item, door, shop or loan | Define reusable properties in [items](../resources/data/items/) or [fixtures](../resources/data/fixtures/). Reference them from rooms or [placements](../resources/data/placements/) for doors, shop stock, quest awards, magic awards, and loans. [Object catalogs](../src/taalreiziger/records/objects.py) load definitions. |
+| Inventory, prices, locks or clothing | [Foundation](../src/taalreiziger/engine/foundation.py) owns much of commerce and container transfer. [Capacity](../src/taalreiziger/engine/capacity.py) counts loose inventory, [carried items](../src/taalreiziger/engine/carried_items.py) lists and examines it, [doors](../src/taalreiziger/engine/doors.py) separates unlocking from opening, and [appearance](../src/taalreiziger/engine/appearance.py) handles clothing and self-description. |
+| Jobs, a guild or character progression | Use [professions](../src/taalreiziger/engine/professions.py), [careers](../src/taalreiziger/engine/careers.py), [guild rules](../src/taalreiziger/engine/guilds.py), [guild definitions](../resources/data/guilds.json) and [guild work](../src/taalreiziger/quests/guild_work.py). Character progression and earned benefits also use [advancement](../src/taalreiziger/engine/advancement.py) and [reward perks](../src/taalreiziger/engine/reward_perks.py). XP measures game progress. |
+| Dutch quest text, accepted answers and feedback | Use the same-stem JSON file in [resources/content](../resources/content/) for quests, story, language, and engine modules. Shared terminal text uses [terminal.json](../resources/content/terminal.json). Preserve template field names, punctuation, and answer order when moving content. |
+| Prices, fares, wages and rewards | Set amounts in [economy.json](../resources/data/economy.json) with a stable ID and usage metadata. Item, transport, loan, and case records resolve their economy references when loaded. World sources still own locations, endpoints, and route durations. |
+| A quest, its evidence or how it begins | [Quest modules](../src/taalreiziger/quests/) own their content and effects. [Linked quests](../src/taalreiziger/quests/linked_quest.py) provide the stage lifecycle, [quest system](../src/taalreiziger/quests/quest_system.py) owns acceptance and the journal, and [quest openings](../resources/data/quest_openings.json) supplies additional context when the existing brief and sources do not suffice. |
+| A campaign chapter or public consequence | [Story modules](../src/taalreiziger/story/) own campaign choices, later dialogue and changes in the world. The [campaign journal](../src/taalreiziger/story/campaign_journal.py) resumes the main or private narrative thread. |
+| The calendar, darkness or light | [Harptos](../src/taalreiziger/engine/harptos.py) defines the calendar and seasonal daylight. [World clock](../src/taalreiziger/engine/world_clock.py) handles elapsed game time and weather. [Lighting](../src/taalreiziger/engine/lighting.py) combines room conditions with the character's active light source. |
+| Dutch exercises, commands, help or saves | [Language tools](../src/taalreiziger/language/) own practice and answer checks, with vocabulary and exercise data in [game data](../resources/data/). [Help topics](../resources/help/) pair Dutch with English. [The terminal](../src/taalreiziger/terminal.py) dispatches commands, displays rooms and prompts, and reads or writes save files. [The root launcher](../terminal.py) is the player entry point. [paths.py](../src/taalreiziger/paths.py) says where the code finds the data, content and help folders. |
 
-The [museum quest](../game/content/quests/museum_visit.json) shows the
+The [museum quest](../resources/content/quests/museum_visit.json) shows the
 content format and its economy reference. The Python module handles commands,
 decisions, and state. World records and bilingual help retain their existing
 locations. Run `python3 tools/validate_content.py` to check content keys,
@@ -57,7 +57,7 @@ For a local content change, start with the record or quest that owns it.
 Use the engine when the rule should apply to every occurrence. Keep one
 definition for each reusable object or rule, with separate placements and
 stable references. Current responsibilities overlap in places, particularly
-in `foundation.py` and `game/terminal.py`. Trace the existing command and
+in `foundation.py` and `src/taalreiziger/terminal.py`. Trace the existing command and
 save path before moving shared code.
 
 ## Build a connected place
@@ -66,7 +66,7 @@ save path before moving shared code.
    or transport that uses them. Prefer a compass exit for adjacent rooms.
    Reserve named entrances for cases where the name describes how to enter.
    For a long journey, use successive walking rooms or a transport service.
-2. Edit the region source under `game/data/regions/`. Most files contain
+2. Edit the region source under `resources/data/regions/`. Most files contain
    an area, its districts, and their rooms. A split region such as Onderweg
    has the area metadata in its top-level file and one district with its
    rooms in each child file. Add new IDs to the relevant membership lists
@@ -79,7 +79,7 @@ save path before moving shared code.
 4. Use public, reciprocal compass exits for roaming NPCs. Their location
    is derived from elapsed game time. The clock advances through elapsed-time actions such as walking or waiting. Put essential quest contacts and sellers where a
    player can reach them reliably.
-5. Regenerate the compiled `game/data/world_export.json` with
+5. Regenerate the compiled `resources/data/world_export.json` with
    `python3 tools/build_world.py`. The builder checks identifiers, district
    membership, exits, object references, transport definitions and NPC
    routes. Keep generated output in step with the source. Keep the archived

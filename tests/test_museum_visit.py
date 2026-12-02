@@ -25,10 +25,10 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game import terminal  # noqa: E402
-from game.quests import museum_counts, museum_visit as museum, quest_system  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.quests import museum_counts, museum_visit as museum, quest_system  # noqa: E402
 
 feedback = museum.CONTENT.feedback
 text = museum.CONTENT.text

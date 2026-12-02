@@ -6,11 +6,11 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game import terminal
-from game.quests import workshop_chain as chain
-from game.quests import quest_system
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.quests import workshop_chain as chain
+from taalreiziger.quests import quest_system
 
 first, second, third = chain.STAGES
 assert all(stage.KEY in quest_system.all_ids(terminal.ROOMS) for stage in chain.STAGES)

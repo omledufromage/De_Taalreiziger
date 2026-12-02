@@ -10,9 +10,9 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal
-from game.engine import bank, purse
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal
+from taalreiziger.engine import bank, purse
 
 T = bank.CONTENT.text
 MARKET = 'fd_wd_market'
@@ -254,7 +254,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     assert 'in zilverstukken.' in run(game, 'wissel 10 koperstukken in zilverstuk')
 
 # Symbols (ks/zs/gs) are accepted on both sides; they carry no number, the target side counts as plural
-from game.engine import money as _money
+from taalreiziger.engine import money as _money
 _ks, _zs, _gs = (_money.symbol(c) for c in ('koper', 'zilver', 'goud'))
 assert bank.parse(f'wissel 1 {_gs} in zilverstukken') == ('ok', 1, 'goud', 'zilver')
 assert bank.parse(f'wissel 10 {_ks} in {_zs}') == ('ok', 10, 'koper', 'zilver')

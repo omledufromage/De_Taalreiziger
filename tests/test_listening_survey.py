@@ -7,10 +7,10 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.quests import listening_survey as quest
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.quests import listening_survey as quest
+from taalreiziger import terminal
 
 assert all(room["district"] == "fd_sm_tweede_oever" for room in terminal.ROOMS.values()
            if room["id"].startswith("sm_survey_"))

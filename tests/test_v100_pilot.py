@@ -1,12 +1,12 @@
 import sys,tempfile,io,contextlib
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0,str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game import terminal
-from game.engine import foundation
-from game.engine.professions import JOBS
+from taalreiziger import terminal
+from taalreiziger.engine import foundation
+from taalreiziger.engine.professions import JOBS
 original=(terminal.SAVES, terminal.BACKUPS)
 with tempfile.TemporaryDirectory() as tmp:
  terminal.SAVES=Path(tmp)/'saves';terminal.BACKUPS=terminal.SAVES/'backups'

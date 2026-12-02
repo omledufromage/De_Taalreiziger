@@ -7,10 +7,14 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, DATA_DIR, PROJECT_ROOT
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
+CODE_REL = PACKAGE_DIR.relative_to(PROJECT_ROOT)
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
 
-import game.content  # noqa: E402
-from game.content import ContentError, load_content, read_content  # noqa: E402
+import taalreiziger.content_loader  # noqa: E402
+from taalreiziger.content_loader import ContentError, load_content, read_content  # noqa: E402
 from tools.validate_content import RETIRED_KEYS, validate, validate_economy  # noqa: E402
 
 
@@ -27,12 +31,12 @@ def rejects(root, message):
 # its AST holds the empty constant and '<' inside the format spec. Real Dutch is still caught.
 with TemporaryDirectory() as folder:
     root = Path(folder)
-    files = ('game/quests/museum_visit.py', 'game/content/quests/museum_visit.json',
-             'game/engine/shop_display.py', 'game/content/engine/shop_display.json', 'game/data/economy.json')
+    files = (CODE_REL / 'quests/museum_visit.py', CONTENT_REL / 'quests/museum_visit.json',
+             CODE_REL / 'engine/shop_display.py', CONTENT_REL / 'engine/shop_display.json', DATA_REL / 'economy.json')
     for name in files:
         (root / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, root / name)
-    money = root / 'game/data/economy.json'
+    money = root / DATA_REL / 'economy.json'
     data = json.loads(money.read_text(encoding='utf-8'))
     money.write_text(json.dumps({key: {} for key in data} | {
         'quests': {'quest.museum_visit': data['quests']['quest.museum_visit']}}), encoding='utf-8')
@@ -40,7 +44,7 @@ with TemporaryDirectory() as folder:
     (root / 'tools').mkdir()
     (root / 'tools/content_exceptions.json').write_text(
         json.dumps({'engine/shop_display': exceptions['engine/shop_display']}), encoding='utf-8')
-    module = root / 'game/engine/shop_display.py'
+    module = root / CODE_REL / 'engine/shop_display.py'
     original = module.read_text(encoding='utf-8')
     assert "f'{name:<{name_width}}'" in original
     assert validate(root) == 2
@@ -63,8 +67,8 @@ with TemporaryDirectory() as folder:
 
     # Retired keys (RETIRED_KEYS): the museum's transitional keys may stay in the content file
     # or be deleted (the writer may already have deleted some), but the code may not use them again.
-    museum_code = root / 'game/quests/museum_visit.py'
-    museum_content = root / 'game/content/quests/museum_visit.json'
+    museum_code = root / CODE_REL / 'quests/museum_visit.py'
+    museum_content = root / CONTENT_REL / 'quests/museum_visit.json'
     code, data = museum_code.read_text(encoding='utf-8'), json.loads(museum_content.read_text(encoding='utf-8'))
     retired = RETIRED_KEYS['quests/museum_visit']
     assert retired == {
@@ -97,7 +101,7 @@ with TemporaryDirectory() as folder:
 
 # Loader: a broken content file raises ContentError naming the file and the position.
 with TemporaryDirectory() as folder:
-    content = Path(folder) / 'game' / 'content'
+    content = Path(folder) / CONTENT_REL
     (content / 'quests').mkdir(parents=True)
     broken = content / 'quests' / 'kapot.json'
     cases = (
@@ -106,23 +110,23 @@ with TemporaryDirectory() as folder:
         (b'["geen object"]', 'expected an object'),
         (b'{"texts": {}, "texts": {}}', "duplicate key 'texts'"),
     )
-    with patch.object(game.content, 'ROOT', content):
+    with patch.object(taalreiziger.content_loader, 'ROOT', content), patch.object(taalreiziger.content_loader, 'PROJECT_ROOT', Path(folder)):
         for raw, detail in cases:
             broken.write_bytes(raw)
             try:
-                load_content('game.quests.kapot')
+                load_content('taalreiziger.quests.kapot')
             except ContentError as error:
                 message = str(error)
-                assert message.startswith('Content file game/content/quests/kapot.json: '), message
+                assert message.startswith(f'Content file {CONTENT_REL.as_posix()}/quests/kapot.json: '), message
                 assert detail in message, message
                 assert isinstance(error, ValueError)
             else:
                 raise AssertionError(detail)
         broken.unlink()
         try:
-            load_content('game.quests.kapot')
+            load_content('taalreiziger.quests.kapot')
         except ContentError as error:
-            assert 'game/content/quests/kapot.json: cannot be read' in str(error), error
+            assert f'{CONTENT_REL.as_posix()}/quests/kapot.json: cannot be read' in str(error), error
         else:
             raise AssertionError('missing file accepted')
     # A file outside the game tree is named by its full path.
@@ -136,12 +140,12 @@ with TemporaryDirectory() as folder:
         raise AssertionError('broken file accepted')
 
 # The real content files all load.
-for path in sorted((ROOT / 'game/content').rglob('*.json')):
+for path in sorted((CONTENT_DIR).rglob('*.json')):
     assert isinstance(read_content(path), dict), path
 
 # Economy checks (CR-E-4): rates, dock_cart quotes and the coin field.
 import copy  # noqa: E402
-real_economy = json.loads((ROOT / 'game/data/economy.json').read_text(encoding='utf-8'))
+real_economy = json.loads((DATA_DIR / 'economy.json').read_text(encoding='utf-8'))
 validate_economy(real_economy)
 
 

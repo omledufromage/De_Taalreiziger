@@ -1,10 +1,10 @@
 """Positive/negative terminal playthroughs for two independent language tasks."""
 from pathlib import Path
 import sys,tempfile,contextlib,io
-ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
-from game.engine import purse
-from game import terminal
-from game.quests.institution_tasks import TASKS
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.quests.institution_tasks import TASKS
 
 def call(game,cmd):
     with io.StringIO() as buffer,contextlib.redirect_stdout(buffer):

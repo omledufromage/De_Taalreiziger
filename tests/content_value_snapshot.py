@@ -25,10 +25,13 @@ def canonical(value):
     raise TypeError(kind.__name__)
 
 
+PACKAGE_NAME = 'taalreiziger'
+
+
 def content_hashes(directory):
-    game = directory / 'game'
-    modules = sorted({f'game.{file.parent.name}.{file.stem}' for category in ('quests', 'story', 'language', 'engine')
-                      for file in (game / category).glob('*.py') if file.stem != '__init__'} | {'game.terminal'})
+    package = directory / 'src' / PACKAGE_NAME   # the package folder
+    modules = sorted({f'{PACKAGE_NAME}.{file.parent.name}.{file.stem}' for category in ('quests', 'story', 'language', 'engine')
+                      for file in (package / category).glob('*.py') if file.stem != '__init__'} | {f'{PACKAGE_NAME}.terminal'})
     result = {}
     for module_name in modules:
         module = import_module(module_name)
@@ -47,5 +50,5 @@ def content_hashes(directory):
 
 if __name__ == '__main__':
     project = Path(sys.argv[1]).resolve()
-    sys.path.insert(0, str(project))
+    sys.path.insert(0, str(project)); sys.path.insert(0, str(project / 'src'))
     print(json.dumps(content_hashes(project), ensure_ascii=False, indent=2))

@@ -1,6 +1,6 @@
 # Quest index
 
-Where each authored quest line starts: 105 lines (60 linked chains, 26 single quests, 12 narrative cases, 5 lessons, plus the caravan contract and the coastal dispatch). Generated on 2026-12-01 from the game data (`game/quests/`, `game/story/`, `game/data/world_export.json`, `game/data/quest_openings.json`) and checked in the game: in a fresh save placed in each start room, `quest neem <title>` accepted every quest except the three guild lines, which correctly refuse a character without the profession. If you add, move or retitle a quest, update this table.
+Where each authored quest line starts: 105 lines (60 linked chains, 26 single quests, 12 narrative cases, 5 lessons, plus the caravan contract and the coastal dispatch). Generated on 2026-12-01 from the game data (`src/taalreiziger/quests/`, `src/taalreiziger/story/`, `resources/data/world_export.json`, `resources/data/quest_openings.json`) and checked in the game: in a fresh save placed in each start room, `quest neem <title>` accepted every quest except the three guild lines, which correctly refuse a character without the profession. If you add, move or retitle a quest, update this table.
 
 Not listed: the short room exercises of the legacy theme worlds, which belong to their rooms, and the later stages of a chain (`quest reeks <city or title>` lists them; each stage unlocks after the previous one).
 

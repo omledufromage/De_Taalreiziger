@@ -1,5 +1,5 @@
 {
-  "game.quests.museum_visit": {
+  "taalreiziger.quests.museum_visit": {
     "constants": {
       "KEY": "museum:guided_visit",
       "TITLE": "Een bezoek voor twee groepen",
@@ -352,7 +352,7 @@
       "reward": "economy:quest.museum_visit"
     }
   },
-  "game.quests.academy_cover": {
+  "taalreiziger.quests.academy_cover": {
     "content": {
       "module": "academy_cover",
       "title": "Kan iemand de lessen overnemen?",
@@ -459,7 +459,7 @@
       "SPLIT_NOTICE": "Woensdag gaan de lessen door in lokaal 3. De vervangers wisselen om 16.30 uur. De lesuren blijven dezelfde."
     }
   },
-  "game.quests.adbar_chain": {
+  "taalreiziger.quests.adbar_chain": {
     "content": {
       "module": "adbar_chain",
       "title": "Van poort tot leeszaal",
@@ -526,7 +526,7 @@
       "CITY": "Citadel Adbar"
     }
   },
-  "game.quests.adbar_echoes": {
+  "taalreiziger.quests.adbar_echoes": {
     "content": {
       "module": "adbar_echoes",
       "title": "De stem naast de deur",
@@ -599,7 +599,7 @@
       "REUNION": "Jaar volgt het licht naar de bank en pakt Elsa’s hand. Boven het bordes vraagt Gerte zacht of er vanavond nog iemand thuiskomt."
     }
   },
-  "game.quests.adbar_iron_door": {
+  "taalreiziger.quests.adbar_iron_door": {
     "content": {
       "module": "adbar_iron_door",
       "title": "Wat er achter de ijzeren deur bleef",
@@ -746,7 +746,7 @@
       "ARCHIVE_GUIDED": "Het archief bewaart het volledige verslag. In het afschrift voor het loket staan de toegang onder begeleiding voor opgeroepen medewerkers en de gewone ingang van de woonhal."
     }
   },
-  "game.quests.adbar_kitchen": {
+  "taalreiziger.quests.adbar_kitchen": {
     "content": {
       "module": "adbar_kitchen",
       "title": "Een kom voor de late ploeg",
@@ -848,7 +848,7 @@
       "TABLE_MESSAGE": "Het ploegbericht verwijst naar de zijtafel vanaf halfacht. Eén ploeglid tekent bij ontvangst."
     }
   },
-  "game.quests.adbar_residents": {
+  "taalreiziger.quests.adbar_residents": {
     "content": {
       "module": "adbar_residents",
       "title": "Een kar voor de woonhal",
@@ -913,7 +913,7 @@
       "TITLE": "Een kar voor de woonhal"
     }
   },
-  "game.quests.adbar_tool_loan": {
+  "taalreiziger.quests.adbar_tool_loan": {
     "content": {
       "module": "adbar_tool_loan",
       "title": "Licht lenen bij de werkplaatsen",
@@ -1000,7 +1000,7 @@
       "TITLE": "Licht lenen bij de werkplaatsen"
     }
   },
-  "game.quests.archive_editing": {
+  "taalreiziger.quests.archive_editing": {
     "content": {
       "module": "archive_editing",
       "quest_id": "archive:silverymoon",
@@ -1045,7 +1045,7 @@
       "REWARD": 30
     }
   },
-  "game.quests.audit_quests": {
+  "taalreiziger.quests.audit_quests": {
     "content": {
       "module": "audit_quests",
       "texts": {
@@ -1088,7 +1088,7 @@
     },
     "constants": {}
   },
-  "game.quests.awning_market": {
+  "taalreiziger.quests.awning_market": {
     "content": {
       "module": "awning_market",
       "title": "Een kraam onder de luifel",
@@ -1173,7 +1173,7 @@
       "TITLE": "Een kraam onder de luifel"
     }
   },
-  "game.quests.awning_trade": {
+  "taalreiziger.quests.awning_trade": {
     "content": {
       "module": "awning_trade",
       "texts": {
@@ -1191,7 +1191,7 @@
       "CANVAS": "De zeildoekkraam krijgt de plek onder de luifel. De doorgang van 120 centimeter blijft vrij."
     }
   },
-  "game.quests.civic_access": {
+  "taalreiziger.quests.civic_access": {
     "content": {
       "module": "civic_access",
       "quest_id": "civic:waterdeep_access",
@@ -1239,7 +1239,7 @@
       "REWARD": 24
     }
   },
-  "game.quests.civic_receipt": {
+  "taalreiziger.quests.civic_receipt": {
     "content": {
       "module": "civic_receipt",
       "title": "Het ontvangstbewijs voor je dossier",
@@ -1341,7 +1341,7 @@
       "COUNTER_RECORD": "Het documentenloket heeft de aanvulling bij het dossier gevoegd. Er is nog geen beslissing over het dossier."
     }
   },
-  "game.quests.coastal_dispatch": {
+  "taalreiziger.quests.coastal_dispatch": {
     "content": {
       "module": "coastal_dispatch",
       "quest_id": "dispatch:coastal",
@@ -1384,7 +1384,7 @@
       "TITLE": "Het bericht voor de herstelploeg"
     }
   },
-  "game.quests.coastal_handoff": {
+  "taalreiziger.quests.coastal_handoff": {
     "content": {
       "module": "coastal_handoff",
       "title": "Een handbrief naar Luskan",
@@ -1437,7 +1437,7 @@
       "CITY": "Neverwinter / Luskan"
     }
   },
-  "game.quests.community_key": {
+  "taalreiziger.quests.community_key": {
     "content": {
       "module": "community_key",
       "texts": {
@@ -1476,7 +1476,7 @@
     },
     "constants": {}
   },
-  "game.quests.courier_round": {
+  "taalreiziger.quests.courier_round": {
     "content": {
       "module": "courier_round",
       "quest_id": "work:waterdeep_courier",
@@ -1522,7 +1522,7 @@
       "REWARD": 18
     }
   },
-  "game.quests.crate_inquiry": {
+  "taalreiziger.quests.crate_inquiry": {
     "content": {
       "module": "crate_inquiry",
       "title": "De kist die verder reisde",
@@ -1671,7 +1671,7 @@
       "CITY": "Waterdeep – Leilon – Neverwinter"
     }
   },
-  "game.quests.delivery_correction": {
+  "taalreiziger.quests.delivery_correction": {
     "content": {
       "module": "delivery_correction",
       "quest_id": "civic:delivery_correction",
@@ -1724,7 +1724,7 @@
       "RULING": "Volgens het ontvangstregister werd kist H17 afgeleverd. Roel zag Merel met een lege handkar vertrekken. Uit zijn verklaring blijkt niet wie de kist heeft afgeleverd. De vermelding dat Merel H17 heeft meegenomen, is geschrapt."
     }
   },
-  "game.quests.discovery": {
+  "taalreiziger.quests.discovery": {
     "content": {
       "module": "discovery",
       "texts": {
@@ -1736,7 +1736,7 @@
     },
     "constants": {}
   },
-  "game.quests.dock_cart": {
+  "taalreiziger.quests.dock_cart": {
     "content": {
       "module": "dock_cart",
       "quest_id": "dock_cart:dispatch",
@@ -1821,7 +1821,7 @@
       "REWARD": 22
     }
   },
-  "game.quests.dock_neighbourhood": {
+  "taalreiziger.quests.dock_neighbourhood": {
     "content": {
       "module": "dock_neighbourhood",
       "quest_id": "dock_neighbourhood:scarf",
@@ -1881,7 +1881,7 @@
       "LEVEL": "B1"
     }
   },
-  "game.quests.dock_permit": {
+  "taalreiziger.quests.dock_permit": {
     "content": {
       "module": "dock_permit",
       "title": "Wie tekende voor de kade?",
@@ -2030,7 +2030,7 @@
       "MEETING": "Lotte schrijft het gilde en de overige gebruikers aan voor een gezamenlijk overleg. In afwachting blijft het bestaande, gedeelde gebruik van de kade gelden."
     }
   },
-  "game.quests.everyday_quests": {
+  "taalreiziger.quests.everyday_quests": {
     "content": {
       "module": "everyday_quests",
       "texts": {
@@ -2158,7 +2158,7 @@
     },
     "constants": {}
   },
-  "game.quests.exhibition_loan": {
+  "taalreiziger.quests.exhibition_loan": {
     "content": {
       "module": "exhibition_loan",
       "title": "Van werkplaats naar tentoonstelling",
@@ -2338,7 +2338,7 @@
       "COPY_END": "De proefdrukken komen terug bij het drukkersloket in Waterdeep. De afdruk aan de werktafel blijft bij het atelier."
     }
   },
-  "game.quests.felbarr_memorial": {
+  "taalreiziger.quests.felbarr_memorial": {
     "content": {
       "module": "felbarr_memorial",
       "title": "Twee versies van de terugkeer",
@@ -2521,7 +2521,7 @@
       "ATTRIBUTED": "De steenhouwer brengt een bronvermelding aan. Op de steen blijft zichtbaar waarover de verklaringen uiteenlopen."
     }
   },
-  "game.quests.gray_harbor_chain": {
+  "taalreiziger.quests.gray_harbor_chain": {
     "content": {
       "module": "gray_harbor_chain",
       "title": "Een levering in twee delen",
@@ -2585,7 +2585,7 @@
       "TITLE": "Een levering in twee delen"
     }
   },
-  "game.quests.guild_techniques": {
+  "taalreiziger.quests.guild_techniques": {
     "content": {
       "module": "guild_techniques",
       "texts": {
@@ -2621,7 +2621,7 @@
       "DRY_COPY": "De bode brengt een afschrift in je gewaxte verzendkoker. “De onafgewerkte proef zat bij de stapel voor bezoekers. De oorspronkelijke gids ligt in Yartar ter inzage.”"
     }
   },
-  "game.quests.guild_work": {
+  "taalreiziger.quests.guild_work": {
     "content": {
       "module": "guild_work",
       "texts": {
@@ -2839,7 +2839,7 @@
     },
     "constants": {}
   },
-  "game.quests.harbor_order": {
+  "taalreiziger.quests.harbor_order": {
     "content": {
       "module": "harbor_order",
       "quest_id": "trade:baldurs_gate",
@@ -2880,7 +2880,7 @@
       "FEE": 20
     }
   },
-  "game.quests.harbor_second_charge": {
+  "taalreiziger.quests.harbor_second_charge": {
     "content": {
       "module": "harbor_second_charge",
       "title": "De tweede heffing",
@@ -3000,7 +3000,7 @@
       "PRIVATE": "Selma opent een vertrouwelijk onderzoek naar de herkomst van het briefje. Ze bewaart de namen in het klachtendossier. Het openbare tariefbord blijft zoals het was."
     }
   },
-  "game.quests.high_captain_commitment": {
+  "taalreiziger.quests.high_captain_commitment": {
     "content": {
       "module": "high_captain_commitment",
       "title": "Van wie is de toezegging?",
@@ -3109,7 +3109,7 @@
       "TITLE": "Van wie is de toezegging?"
     }
   },
-  "game.quests.highroad_chain": {
+  "taalreiziger.quests.highroad_chain": {
     "content": {
       "module": "highroad_chain",
       "title": "Een duidelijk bericht langs de Hoge Weg",
@@ -3194,7 +3194,7 @@
       "CITY": "Waterdeep – Leilon – Neverwinter"
     }
   },
-  "game.quests.housing_quest": {
+  "taalreiziger.quests.housing_quest": {
     "content": {
       "module": "housing_quest",
       "title": "Een herstelling in het gebouw",
@@ -3302,7 +3302,7 @@
       "AFTERNOON": "De beheerder boekt dinsdag van 15.00 tot 17.00 uur. De bewoner ontvangt een bevestiging."
     }
   },
-  "game.quests.institution_tasks": {
+  "taalreiziger.quests.institution_tasks": {
     "content": {
       "module": "institution_tasks",
       "texts": {
@@ -3455,7 +3455,7 @@
     },
     "constants": {}
   },
-  "game.quests.joiners_passage": {
+  "taalreiziger.quests.joiners_passage": {
     "content": {
       "module": "joiners_passage",
       "title": "Een korte weg voor de bewoners",
@@ -3512,7 +3512,7 @@
       "EXIT": "door de bewonerspoort"
     }
   },
-  "game.quests.library_recommendation": {
+  "taalreiziger.quests.library_recommendation": {
     "content": {
       "module": "library_recommendation",
       "quest_id": "library:reading_advice",
@@ -3566,7 +3566,7 @@
       "licht op de trap lamp"
     ]
   },
-  "game.quests.linked_quest": {
+  "taalreiziger.quests.linked_quest": {
     "content": {
       "module": "linked_quest",
       "texts": {
@@ -3607,7 +3607,7 @@
     },
     "constants": {}
   },
-  "game.quests.listening_survey": {
+  "taalreiziger.quests.listening_survey": {
     "content": {
       "module": "listening_survey",
       "title": "Wat zeggen twaalf formulieren?",
@@ -3703,7 +3703,7 @@
       "HOLD": "De redactie wacht met de cijfers. Op het bord staat een oproep om op beide dagen hetzelfde formulier uit te delen aan alle bezoekers, telkens in hetzelfde uur."
     }
   },
-  "game.quests.local_approaches": {
+  "taalreiziger.quests.local_approaches": {
     "content": {
       "module": "local_approaches",
       "texts": {
@@ -3815,7 +3815,7 @@
       "OAK_REPAIRED": "Jef haalt één brede plank. Samen met Noor maakt hij de zitting weer vlak. Eén wandelaar probeert de bank onmiddellijk uit."
     }
   },
-  "game.quests.lower_city_stall": {
+  "taalreiziger.quests.lower_city_stall": {
     "content": {
       "module": "lower_city_stall",
       "title": "Een kraam aan de kade",
@@ -3866,7 +3866,7 @@
       "TITLE": "Een kraam aan de kade"
     }
   },
-  "game.quests.luskan_apprentice": {
+  "taalreiziger.quests.luskan_apprentice": {
     "content": {
       "module": "luskan_apprentice",
       "title": "Iedereen zag een groene sjaal",
@@ -3942,7 +3942,7 @@
       "PRIVATE": "Otte spreekt Riske rustig bij de markt. Ze neemt zijn verontschuldiging aan en kiest morgen zelf met wie ze op de kade werkt."
     }
   },
-  "game.quests.market_allocation": {
+  "taalreiziger.quests.market_allocation": {
     "content": {
       "module": "market_allocation",
       "title": "Acht vellen voor de markt",
@@ -4018,7 +4018,7 @@
       "SPLIT": "De boekbinder krijgt vijf vellen en de werktafel drie. Deze levering gaat vandaag niet naar de handelsschool."
     }
   },
-  "game.quests.medium_quests": {
+  "taalreiziger.quests.medium_quests": {
     "content": {
       "module": "medium_quests",
       "texts": {
@@ -4313,7 +4313,7 @@
     },
     "constants": {}
   },
-  "game.quests.museum_counts": {
+  "taalreiziger.quests.museum_counts": {
     "content": {
       "module": "museum_counts",
       "quest_id": "research:waterdeep_counts",
@@ -4354,7 +4354,7 @@
       "REWARD": 26
     }
   },
-  "game.quests.music_and_markets": {
+  "taalreiziger.quests.music_and_markets": {
     "content": {
       "module": "music_and_markets",
       "texts": {
@@ -4481,7 +4481,7 @@
       "OUTDOOR_TABLE": "Nienke staat met een kan buiten onder het afdak. Janna komt zelf even langs met brood."
     }
   },
-  "game.quests.music_meeting": {
+  "taalreiziger.quests.music_meeting": {
     "content": {
       "module": "music_meeting",
       "title": "Een repetitie met twee mogelijkheden",
@@ -4607,7 +4607,7 @@
       "COURT_CHANGE": "De repetitie blijft op de binnenplaats. Het nieuwe beginuur is 17.45 uur."
     }
   },
-  "game.quests.narrative_cases": {
+  "taalreiziger.quests.narrative_cases": {
     "content": {
       "module": "narrative_cases",
       "texts": {
@@ -4677,7 +4677,7 @@
     },
     "constants": {}
   },
-  "game.quests.neighbourhood_lesson": {
+  "taalreiziger.quests.neighbourhood_lesson": {
     "content": {
       "module": "neighbourhood_lesson",
       "title": "Voor het eerst naar de buurtles",
@@ -4805,7 +4805,7 @@
       "VISITOR_NOTICE": "Wie alleen kijkt, mag op de bezoekersbank zitten zonder zich in te schrijven."
     }
   },
-  "game.quests.northern_everyday": {
+  "taalreiziger.quests.northern_everyday": {
     "content": {
       "module": "northern_everyday",
       "texts": {
@@ -4907,7 +4907,7 @@
     },
     "constants": {}
   },
-  "game.quests.ordinary_lives": {
+  "taalreiziger.quests.ordinary_lives": {
     "content": {
       "module": "ordinary_lives",
       "texts": {
@@ -5023,7 +5023,7 @@
       "REUNITED": "Naima gaat met de halsband naar het afdak. Haar hond herkent haar stem en loopt rustig mee terug naar de tuin."
     }
   },
-  "game.quests.owned_mount": {
+  "taalreiziger.quests.owned_mount": {
     "content": {
       "module": "owned_mount",
       "texts": {
@@ -5072,7 +5072,7 @@
       "STABLE_FEE": 12
     }
   },
-  "game.quests.parcel_practice": {
+  "taalreiziger.quests.parcel_practice": {
     "content": {
       "module": "parcel_practice",
       "quest_id": "practice:parcel",
@@ -5159,7 +5159,7 @@
       "WRITING_MODEL": "Beste,\n\nIk kan vandaag pas om 16.20 uur bij uw winkel zijn. Zou ik mijn pakje woensdag mogen afhalen? Alvast bedankt.\n\nMet vriendelijke groeten\n[je naam]"
     }
   },
-  "game.quests.quest_system": {
+  "taalreiziger.quests.quest_system": {
     "content": {
       "module": "quest_system",
       "texts": {
@@ -5269,7 +5269,7 @@
     },
     "constants": {}
   },
-  "game.quests.rauvin_access": {
+  "taalreiziger.quests.rauvin_access": {
     "content": {
       "module": "rauvin_access",
       "title": "Een weg zonder treden",
@@ -5363,7 +5363,7 @@
       "PRIVATE_NOTICE": "De schoolgroep krijgt een eigen routebrief: volg het hellingpad zonder treden. Reken op vijftig minuten en volg na de bank de gele pijl. Het openbare bord blijft ongewijzigd."
     }
   },
-  "game.quests.rebuilding_yard": {
+  "taalreiziger.quests.rebuilding_yard": {
     "content": {
       "module": "rebuilding_yard",
       "quest_id": "rebuilding_yard:priorities",
@@ -5415,7 +5415,7 @@
       "LEVEL": "B1"
     }
   },
-  "game.quests.regional_tasks": {
+  "taalreiziger.quests.regional_tasks": {
     "content": {
       "module": "regional_tasks",
       "texts": {
@@ -5505,7 +5505,7 @@
     },
     "constants": {}
   },
-  "game.quests.reopening_residents": {
+  "taalreiziger.quests.reopening_residents": {
     "content": {
       "module": "reopening_residents",
       "title": "De bewoners die nog wachten",
@@ -5653,7 +5653,7 @@
       "JOINT": "Liese schrijft de groep voor de wijkvergadering in. Iedere bewoner kan zijn adresbewijs voorgaand aan het overleg afzonderlijk aan het loket laten registreren. De bewoners blijven voorlopig op hun tijdelijke adres."
     }
   },
-  "game.quests.repair_coordination": {
+  "taalreiziger.quests.repair_coordination": {
     "content": {
       "module": "repair_coordination",
       "quest_id": "repair:neverwinter",
@@ -5706,7 +5706,7 @@
       "REWARD": 24
     }
   },
-  "game.quests.repair_record": {
+  "taalreiziger.quests.repair_record": {
     "content": {
       "module": "repair_record",
       "title": "De plank die op papier al vastzat",
@@ -5783,7 +5783,7 @@
       "PUBLIC_NOTICE": "De binnenplaats is open. Gebruik voorlopig het pad aan de oostkant."
     }
   },
-  "game.quests.river_ferry": {
+  "taalreiziger.quests.river_ferry": {
     "content": {
       "module": "river_ferry",
       "texts": {
@@ -5805,7 +5805,7 @@
       "FARE": 4
     }
   },
-  "game.quests.riverward_water": {
+  "taalreiziger.quests.riverward_water": {
     "content": {
       "module": "riverward_water",
       "title": "Water voor de Achterstraat",
@@ -5914,7 +5914,7 @@
       "LATE_NOTICE": "Het waterpunt aan de tuin is dagelijks open van 16.00 tot 18.00 uur. Breng per persoon één lege drinkfles mee."
     }
   },
-  "game.quests.routebook_quest": {
+  "taalreiziger.quests.routebook_quest": {
     "content": {
       "module": "routebook_quest",
       "title": "Het verdwenen routeboek",
@@ -6117,7 +6117,7 @@
       "CHECK_OTHER_ROUTE": "De andere route is nog niet gecontroleerd."
     }
   },
-  "game.quests.sailmakers_trial": {
+  "taalreiziger.quests.sailmakers_trial": {
     "content": {
       "module": "sailmakers_trial",
       "title": "Een proefdag bij de zeilmakers",
@@ -6242,7 +6242,7 @@
       "MEASURED": "De referentie bevestigt dat Elin stroken zeildoek heeft gemeten en de maten heeft genoteerd."
     }
   },
-  "game.quests.silverymoon_ferry": {
+  "taalreiziger.quests.silverymoon_ferry": {
     "content": {
       "module": "silverymoon_ferry",
       "title": "Een snelle oversteek zonder kar",
@@ -6305,7 +6305,7 @@
       "TITLE": "Een snelle oversteek zonder kar"
     }
   },
-  "game.quests.silverymoon_music": {
+  "taalreiziger.quests.silverymoon_music": {
     "content": {
       "module": "silverymoon_music",
       "title": "Een viool voor de repetitie",
@@ -6357,7 +6357,7 @@
       "TITLE": "Een viool voor de repetitie"
     }
   },
-  "game.quests.silverymoon_study": {
+  "taalreiziger.quests.silverymoon_study": {
     "content": {
       "module": "silverymoon_study",
       "title": "Een avond om te lezen",
@@ -6424,7 +6424,7 @@
       "TITLE": "Een avond om te lezen"
     }
   },
-  "game.quests.stable_care": {
+  "taalreiziger.quests.stable_care": {
     "content": {
       "module": "stable_care",
       "title": "De zorg na de rit",
@@ -6490,7 +6490,7 @@
       "CITY": "Neverwinter / Leilon"
     }
   },
-  "game.quests.stable_hire": {
+  "taalreiziger.quests.stable_hire": {
     "content": {
       "module": "stable_hire",
       "title": "Een paard voor één traject",
@@ -6552,7 +6552,7 @@
       "CITY": "Waterdeep – Leilon"
     }
   },
-  "game.quests.sundabar_table": {
+  "taalreiziger.quests.sundabar_table": {
     "content": {
       "module": "sundabar_table",
       "title": "Brood op de oude straat",
@@ -6640,7 +6640,7 @@
       "OVEN_MEAL": "Eske verdeelt het brood op de brede tafel. Iemand vertelt hoe de oude straat rook als er in de ochtend werd gebakken."
     }
   },
-  "game.quests.unsealed_letter": {
+  "taalreiziger.quests.unsealed_letter": {
     "content": {
       "module": "unsealed_letter",
       "title": "Een brief zonder zegel",
@@ -6793,7 +6793,7 @@
       "FORWARD": "Ada stuurt het stuk rechtstreeks naar geïnteresseerde werkplaatsen. De begeleidende brief noemt als afzender de medewerkers van het Sundabarse uitwisselingsloket."
     }
   },
-  "game.quests.waiting_time_study": {
+  "taalreiziger.quests.waiting_time_study": {
     "content": {
       "module": "waiting_time_study",
       "title": "Vijf minuten of acht?",
@@ -6909,7 +6909,7 @@
       "BOTH": "Bij deze vijf bezoekers was de mediaan vijf minuten en het gemiddelde acht minuten. De wachttijd van twintig minuten trekt het gemiddelde omhoog."
     }
   },
-  "game.quests.witness_quest": {
+  "taalreiziger.quests.witness_quest": {
     "content": {
       "module": "witness_quest",
       "title": "De getuige die niet kwam",
@@ -7069,7 +7069,7 @@
       "PUBLIC_END": "Het bord krijgt een anonieme correctie. De verklaring blijft geldig. De griffier ontvangt de stukken vertrouwelijk."
     }
   },
-  "game.quests.workshop_chain": {
+  "taalreiziger.quests.workshop_chain": {
     "content": {
       "module": "workshop_chain",
       "title": "Samen aan de werkbank",
@@ -7131,7 +7131,7 @@
       "CITY": "Neverwinter"
     }
   },
-  "game.story.campaign_journal": {
+  "taalreiziger.story.campaign_journal": {
     "content": {
       "module": "campaign_journal",
       "texts": {
@@ -7166,7 +7166,7 @@
     },
     "constants": {}
   },
-  "game.story.marches_adbar": {
+  "taalreiziger.story.marches_adbar": {
     "content": {
       "module": "marches_adbar",
       "texts": {
@@ -7238,7 +7238,7 @@
       "DELIVERED_GUIDE": "Brina stuurt een begeleider naar de wachtstrook. Die brengt de aankomende groep tot aan de openbare ingang."
     }
   },
-  "game.story.marches_aftercare": {
+  "taalreiziger.story.marches_aftercare": {
     "content": {
       "module": "marches_aftercare",
       "texts": {
@@ -7282,7 +7282,7 @@
     },
     "constants": {}
   },
-  "game.story.marches_authority": {
+  "taalreiziger.story.marches_authority": {
     "content": {
       "module": "marches_authority",
       "texts": {
@@ -7304,7 +7304,7 @@
       "PERSON": "Hoge Maarschalk Methrammar Aerasumé"
     }
   },
-  "game.story.marches_coast": {
+  "taalreiziger.story.marches_coast": {
     "content": {
       "module": "marches_coast",
       "texts": {
@@ -7367,7 +7367,7 @@
       "PUBLIC_SOURCE": "Havenwerker: “Ik hielp in Luskan de trossen vastmaken. Ik sprak met Jelle Veld toen hij van Lottes boot kwam. Hij vroeg naar een droge jas voor een vader met een kind. Ik heb hem na die ochtend niet meer gezien.”"
     }
   },
-  "game.story.marches_council": {
+  "taalreiziger.story.marches_council": {
     "content": {
       "module": "marches_council",
       "texts": {
@@ -7462,7 +7462,7 @@
       "LOCAL": "Er komt vandaag geen gezamenlijke afspraak. Nemi houdt het ontvangsthuis open en de bestaande lokale hulp blijft beschikbaar."
     }
   },
-  "game.story.marches_felbarr": {
+  "taalreiziger.story.marches_felbarr": {
     "content": {
       "module": "marches_felbarr",
       "texts": {
@@ -7569,7 +7569,7 @@
       "PAUSE": "Mara vraagt om tijd voor zichzelf. Ze zal laten weten wanneer ze verder wil praten."
     }
   },
-  "game.story.marches_inland": {
+  "taalreiziger.story.marches_inland": {
     "content": {
       "module": "marches_inland",
       "texts": {
@@ -7661,7 +7661,7 @@
       "FAMILY_TOGETHER": "Nemi houdt de familietafel vrij. Oma en haar kleindochter zitten naast elkaar. Nemi zet er twee kommen bij. De duwkar uit Mirabar staat bij de deur."
     }
   },
-  "game.story.marches_ride": {
+  "taalreiziger.story.marches_ride": {
     "content": {
       "module": "marches_ride",
       "texts": {
@@ -7685,7 +7685,7 @@
       "RIDE": "rit opvangkaart"
     }
   },
-  "game.story.marches_siege": {
+  "taalreiziger.story.marches_siege": {
     "content": {
       "module": "marches_siege",
       "texts": {
@@ -7754,7 +7754,7 @@
       "SUNDABAR_SHARED": "Runa zet bij de oude oven een bank klaar voor de volgende groep. Over Jelle praat ze alleen met Mara."
     }
   },
-  "game.story.marches_south": {
+  "taalreiziger.story.marches_south": {
     "content": {
       "module": "marches_south",
       "title": "Er kan nog iemand bij",
@@ -7831,7 +7831,7 @@
       "SOUP": "Mette stuurt twee kommen mee voor aan de tafel overdag. Timo houdt het ochtendbrood vrij voor de gasten van zijn eigen herberg."
     }
   },
-  "game.story.marches_world_state": {
+  "taalreiziger.story.marches_world_state": {
     "content": {
       "module": "marches_world_state",
       "texts": {
@@ -7869,7 +7869,7 @@
     },
     "constants": {}
   },
-  "game.story.silver_marches": {
+  "taalreiziger.story.silver_marches": {
     "content": {
       "module": "silver_marches",
       "title": "Wie komt er deze keer?",
@@ -7955,7 +7955,7 @@
       "PORT_PUBLIC": "Mara geeft je toestemming om de naam van haar broer aan de havenwerkers te vragen. Haar familiebrief blijft privé."
     }
   },
-  "game.language.answer_quality": {
+  "taalreiziger.language.answer_quality": {
     "content": {
       "module": "answer_quality",
       "texts": {
@@ -7968,7 +7968,7 @@
     },
     "constants": {}
   },
-  "game.language.followup_practice": {
+  "taalreiziger.language.followup_practice": {
     "content": {
       "module": "followup_practice",
       "texts": {
@@ -8170,7 +8170,7 @@
     },
     "constants": {}
   },
-  "game.language.handbook": {
+  "taalreiziger.language.handbook": {
     "content": {
       "module": "handbook",
       "texts": {
@@ -8232,7 +8232,7 @@
     },
     "constants": {}
   },
-  "game.language.language_practice": {
+  "taalreiziger.language.language_practice": {
     "content": {
       "module": "language_practice",
       "texts": {
@@ -8393,7 +8393,7 @@
     },
     "constants": {}
   },
-  "game.engine.advancement": {
+  "taalreiziger.engine.advancement": {
     "content": {
       "module": "advancement",
       "texts": {
@@ -8438,7 +8438,7 @@
       "SWITCH_FEE": 75
     }
   },
-  "game.engine.appearance": {
+  "taalreiziger.engine.appearance": {
     "content": {
       "module": "appearance",
       "texts": {
@@ -8495,7 +8495,7 @@
     },
     "constants": {}
   },
-  "game.engine.campaign_rewards": {
+  "taalreiziger.engine.campaign_rewards": {
     "content": {
       "module": "campaign_rewards",
       "texts": {
@@ -8531,7 +8531,7 @@
     },
     "constants": {}
   },
-  "game.engine.capacity": {
+  "taalreiziger.engine.capacity": {
     "content": {
       "module": "capacity",
       "texts": {
@@ -8542,7 +8542,7 @@
     },
     "constants": {}
   },
-  "game.engine.careers": {
+  "taalreiziger.engine.careers": {
     "content": {
       "module": "careers",
       "texts": {
@@ -8611,7 +8611,7 @@
       "TRAVEL_FUND": 90
     }
   },
-  "game.engine.carried_items": {
+  "taalreiziger.engine.carried_items": {
     "content": {
       "module": "carried_items",
       "texts": {
@@ -8642,7 +8642,7 @@
     },
     "constants": {}
   },
-  "game.engine.class_actions": {
+  "taalreiziger.engine.class_actions": {
     "content": {
       "module": "class_actions",
       "texts": {
@@ -8867,7 +8867,7 @@
     },
     "constants": {}
   },
-  "game.engine.doors": {
+  "taalreiziger.engine.doors": {
     "content": {
       "module": "doors",
       "texts": {
@@ -8889,7 +8889,7 @@
     },
     "constants": {}
   },
-  "game.engine.foundation": {
+  "taalreiziger.engine.foundation": {
     "content": {
       "module": "foundation",
       "texts": {
@@ -9079,7 +9079,7 @@
     },
     "constants": {}
   },
-  "game.engine.guilds": {
+  "taalreiziger.engine.guilds": {
     "content": {
       "module": "guilds",
       "texts": {
@@ -9099,7 +9099,7 @@
     },
     "constants": {}
   },
-  "game.engine.harptos": {
+  "taalreiziger.engine.harptos": {
     "content": {
       "module": "harptos",
       "texts": {
@@ -9129,7 +9129,7 @@
     },
     "constants": {}
   },
-  "game.engine.journey_planner": {
+  "taalreiziger.engine.journey_planner": {
     "content": {
       "module": "journey_planner",
       "texts": {
@@ -9162,7 +9162,7 @@
     },
     "constants": {}
   },
-  "game.engine.journey_progress": {
+  "taalreiziger.engine.journey_progress": {
     "content": {
       "module": "journey_progress",
       "texts": {
@@ -9193,7 +9193,7 @@
     },
     "constants": {}
   },
-  "game.engine.lighting": {
+  "taalreiziger.engine.lighting": {
     "content": {
       "module": "lighting",
       "texts": {
@@ -9225,7 +9225,7 @@
     },
     "constants": {}
   },
-  "game.engine.local_maps": {
+  "taalreiziger.engine.local_maps": {
     "content": {
       "module": "local_maps",
       "texts": {
@@ -9237,7 +9237,7 @@
     },
     "constants": {}
   },
-  "game.engine.magic_items": {
+  "taalreiziger.engine.magic_items": {
     "content": {
       "module": "magic_items",
       "texts": {
@@ -9303,7 +9303,7 @@
       "GUILD_LIE": "Vertegenwoordiger: “Het stadsbestuur heeft ons voorstel al goedgekeurd.”"
     }
   },
-  "game.engine.newbie": {
+  "taalreiziger.engine.newbie": {
     "content": {
       "module": "newbie",
       "texts": {
@@ -9316,7 +9316,7 @@
     },
     "constants": {}
   },
-  "game.engine.professions": {
+  "taalreiziger.engine.professions": {
     "content": {
       "module": "professions",
       "texts": {
@@ -9484,7 +9484,7 @@
     },
     "constants": {}
   },
-  "game.engine.reward_perks": {
+  "taalreiziger.engine.reward_perks": {
     "content": {
       "module": "reward_perks",
       "texts": {
@@ -9510,7 +9510,7 @@
       "SHOP_DISCOUNT": 25
     }
   },
-  "game.engine.roaming_npcs": {
+  "taalreiziger.engine.roaming_npcs": {
     "content": {
       "module": "roaming_npcs",
       "texts": {
@@ -9529,7 +9529,7 @@
     },
     "constants": {}
   },
-  "game.engine.shop_display": {
+  "taalreiziger.engine.shop_display": {
     "content": {
       "module": "shop_display",
       "texts": {
@@ -9541,7 +9541,7 @@
     },
     "constants": {}
   },
-  "game.engine.transit": {
+  "taalreiziger.engine.transit": {
     "content": {
       "module": "transit",
       "texts": {
@@ -9566,7 +9566,7 @@
     },
     "constants": {}
   },
-  "game.engine.world_clock": {
+  "taalreiziger.engine.world_clock": {
     "content": {
       "module": "world_clock",
       "texts": {
@@ -9588,7 +9588,7 @@
     },
     "constants": {}
   },
-  "game.engine.world_maps": {
+  "taalreiziger.engine.world_maps": {
     "content": {
       "module": "world_maps",
       "texts": {
@@ -9636,7 +9636,7 @@
     },
     "constants": {}
   },
-  "game.terminal": {
+  "taalreiziger.terminal": {
     "content": {
       "module": "terminal",
       "texts": {
@@ -10036,7 +10036,7 @@
     },
     "constants": {}
   },
-  "game.engine.money": {
+  "taalreiziger.engine.money": {
     "content": {
       "module": "money",
       "texts": {

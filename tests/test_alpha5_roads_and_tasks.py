@@ -1,11 +1,11 @@
 """Check actual caravan graph, four-city recovery, NPCs, reading and delayed payments."""
 import json,sys,tempfile,io,contextlib
 from pathlib import Path
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game.engine import purse
-from game import terminal
-from game.engine import foundation
-from game.quests import regional_tasks
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.engine import foundation
+from taalreiziger.quests import regional_tasks
 W=terminal.WORLD;R=terminal.ROOMS
 assert len(R)>=2418
 for stop,links in foundation.ROAD_LINKS.items():

@@ -6,11 +6,11 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import journey_planner
-from game.quests import medium_quests as medium
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import medium_quests as medium
+from taalreiziger import terminal
 
 
 def command(game, action, fragment=''):

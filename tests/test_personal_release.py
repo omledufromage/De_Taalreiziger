@@ -13,11 +13,12 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.language.answer_quality import grade
-from game.language import handbook
-from game.story import silver_marches
-from game import terminal
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.language.answer_quality import grade
+from taalreiziger.language import handbook
+from taalreiziger.story import silver_marches
+from taalreiziger import terminal
 
 
 def run(game, command):
@@ -125,8 +126,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     # of the current working directory and of the in-process fixture above.
     install = Path(folder) / 'install'
     install.mkdir()
-    shutil.copy2(ROOT / 'terminal.py', install)
-    shutil.copytree(ROOT / 'game', install / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(install)
     created = cli(install, ['nieuw', 'Gezond', '1', 'mens', 'ontdekkingsreiziger', 'stop'])
     assert 'Personage aangemaakt: Gezond' in created
     slots = install / 'saves'

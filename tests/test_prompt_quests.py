@@ -1,8 +1,8 @@
 """Persistent prompt and unified room-quest tracking smoke test."""
 from pathlib import Path
 import sys,tempfile,contextlib,io
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from game import terminal
+sys.path.insert(0,str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal
 s=terminal.fresh();r=terminal.ROOMS[s['room']]
 assert '4 Alturiak 1490 DR' in terminal.prompt_text(s,r)
 assert 'N Z O' in terminal.prompt_text(s,r)

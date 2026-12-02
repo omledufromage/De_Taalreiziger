@@ -10,13 +10,16 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, PROJECT_ROOT
+CODE_REL = PACKAGE_DIR.relative_to(PROJECT_ROOT)
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
 sys.path.insert(0, str(ROOT / 'tests'))
 
-from game import terminal  # noqa: E402
-from game.engine import answer_fields as af, purse  # noqa: E402
-from game.engine.money import money  # noqa: E402
-from game.language import numbers  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.engine import answer_fields as af, purse  # noqa: E402
+from taalreiziger.engine.money import money  # noqa: E402
+from taalreiziger.language import numbers  # noqa: E402
 from tools import validate_content as vc  # noqa: E402
 
 CODE2 = "CONTENT = load_content(__name__)\nANSWER_FIELDS = dict(price=1)\n"
@@ -24,10 +27,10 @@ ECONOMY = {'other': {}, 'quests': {}}
 
 
 def write_module(root, name, code, record):
-    (root / 'game/content/quests').mkdir(parents=True, exist_ok=True)
-    (root / 'game/quests').mkdir(parents=True, exist_ok=True)
-    (root / f'game/quests/{name}.py').write_text(code, encoding='utf-8')
-    (root / f'game/content/quests/{name}.json').write_text(json.dumps({'module': name, **record}), encoding='utf-8')
+    (root / CONTENT_REL / 'quests').mkdir(parents=True, exist_ok=True)
+    (root / CODE_REL / 'quests').mkdir(parents=True, exist_ok=True)
+    (root / CODE_REL / f'quests/{name}.py').write_text(code, encoding='utf-8')
+    (root / CONTENT_REL / f'quests/{name}.json').write_text(json.dumps({'module': name, **record}), encoding='utf-8')
     return {f'quests/{name}': {}}
 
 
@@ -109,7 +112,7 @@ errors, reports = tvm.check({'texts': {'cost': 'Afhalen kost 12 koperstukken.', 
 assert errors == [] and len(reports) == 1 and 'typed amount' in reports[0], reports       # the hour does not hide an amount
 errors, reports = tvm.check({'answers': {'a': ['afhalen 12 koperstukken 12']}, 'literal_numbers': {'12': 'the hour'}}, CODE2)
 assert len(reports) == 1 and 'typed amount' in reports[0], reports
-CODE3 = CODE2 + "from game.data.economy import money as economy_money\nP = economy_money('other', 'q', 'amount')\nprint(CONTENT.text('t', p=P))\n"
+CODE3 = CODE2 + "from taalreiziger.records.economy import money as economy_money\nP = economy_money('other', 'q', 'amount')\nprint(CONTENT.text('t', p=P))\n"
 errors, reports = tvm.check({'answers': {'a': ['bezorgen {price} half twaalf', 'bezorgen {price} 12 uur']}}, CODE3,
                             {'other': {'q': {'amount': 12}}, 'quests': {}})
 assert not any('half twaalf' in r or '12 uur' in r for r in reports), reports              # times are not amounts
@@ -117,8 +120,8 @@ assert vc.amount_tokens('bezorgen 17 half twaalf') == ['bezorgen', '17', 'half']
 
 # --- CR1-9: engine/money.json is in the snapshots ----------------------------------------------------------------------------
 snapshot = json.loads((ROOT / 'tests/fixtures/content_snapshot.json').read_text(encoding='utf-8'))
-assert 'change_line' in snapshot['game.engine.money']['content']['texts']
-assert 'FORMS' in json.loads((ROOT / 'tests/fixtures/exported_content_hashes.json').read_text(encoding='utf-8'))['game.engine.money']
+assert 'change_line' in snapshot['taalreiziger.engine.money']['content']['texts']
+assert 'FORMS' in json.loads((ROOT / 'tests/fixtures/exported_content_hashes.json').read_text(encoding='utf-8'))['taalreiziger.engine.money']
 
 # --- CR1-4: the change line at every payment site (a purse of gold only; the value drops by exactly the price) ------------------
 def run(game, command):
@@ -142,8 +145,8 @@ def paid_with_change(game, command, price, *extra):
     return out
 
 
-from game.quests import adbar_tool_loan as loan, owned_mount as horse, river_ferry as ferry  # noqa: E402
-from game.engine import advancement  # noqa: E402
+from taalreiziger.quests import adbar_tool_loan as loan, owned_mount as horse, river_ferry as ferry  # noqa: E402
+from taalreiziger.engine import advancement  # noqa: E402
 
 
 def start(temp, name, room, **profile):

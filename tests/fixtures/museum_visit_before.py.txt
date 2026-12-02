@@ -1,5 +1,5 @@
 """Plan a museum visit by interpreting a condition and an exception."""
-from game.engine import foundation
+from taalreiziger.engine import foundation
 
 KEY = 'museum:guided_visit'
 TITLE = 'Een bezoek voor twee groepen'

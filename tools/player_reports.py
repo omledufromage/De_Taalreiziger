@@ -24,12 +24,14 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine.player_reports import ANSI, CONTROL  # the rule the game uses when it writes
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, DATA_DIR, PROJECT_ROOT
+from taalreiziger.engine.player_reports import ANSI, CONTROL  # the rule the game uses when it writes
 REPORTS = ROOT / 'meldingen'
 TRIAGE = ROOT / 'quality' / 'player_reports.json'
 STATUSES = ('new', 'accepted', 'fixed', 'rejected')
-SOURCE_DIRS = ('game/data', 'game/content', 'game/quests', 'game/story', 'game/engine', 'game/language')
+SOURCE_DIRS = tuple(path.relative_to(PROJECT_ROOT).as_posix() for path in (
+    DATA_DIR, CONTENT_DIR, PACKAGE_DIR / 'quests', PACKAGE_DIR / 'story', PACKAGE_DIR / 'engine', PACKAGE_DIR / 'language'))
 SOURCE_LIMIT = 4  # files listed per ID
 BRIEF_SCREEN = 15
 

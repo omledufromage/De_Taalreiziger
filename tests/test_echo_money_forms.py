@@ -2,10 +2,10 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
-from game.engine import echo
-from game.engine.money import money, number, purse
+from taalreiziger.engine import echo
+from taalreiziger.engine.money import money, number, purse
 
 FOLDER = {'id': 'folder', 'nl': 'de folder', 'number': 'sg', 'countable': True, 'pronoun': 'hem'}
 failures = []

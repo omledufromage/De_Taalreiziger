@@ -9,9 +9,9 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal as t
-from game.engine import journey_planner, world_maps
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal as t
+from taalreiziger.engine import journey_planner, world_maps
 
 
 rooms, legacy = t.ROOMS, t.LEGACY_AREAS

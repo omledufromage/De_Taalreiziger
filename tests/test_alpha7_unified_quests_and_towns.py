@@ -1,11 +1,11 @@
 """End-to-end: one quest namespace, six substantive cases, new towns, paid road travel."""
 import sys, io, tempfile, contextlib, json
 from pathlib import Path
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game.engine import purse
-from game import terminal
-from game.engine import foundation
-from game.quests import narrative_cases, quest_system
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.engine import foundation
+from taalreiziger.quests import narrative_cases, quest_system
 assert len(terminal.ROOMS)>=2418
 assert len(narrative_cases.CASES)>=10
 assert len(foundation.STOPS)>=10

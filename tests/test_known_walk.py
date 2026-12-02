@@ -7,11 +7,11 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import journey_planner
-from game.quests import quest_system
-from game import terminal
-from game.engine.world_clock import clock_minutes
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import clock_minutes
 
 EVERLUND = 'fd_ev_r00'
 SILVERYMOON = 'fd_sm_r00'

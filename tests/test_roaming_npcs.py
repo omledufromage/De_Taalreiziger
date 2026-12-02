@@ -6,9 +6,9 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal
-from game.engine import natural_commands, roaming_npcs
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal
+from taalreiziger.engine import natural_commands, roaming_npcs
 
 NAME = 'Mandendrager Marrit'
 GATE = 'fd_wd_gate'

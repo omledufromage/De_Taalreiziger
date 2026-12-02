@@ -11,18 +11,18 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine import journey_planner
-from game.story import marches_council as council
-from game.story import marches_felbarr
-from game.quests import ordinary_lives
-from game.quests import music_and_markets
-from game.quests import luskan_apprentice
-from game.quests import sundabar_table
-from game.story.marches_inland import REFUGE
-from game.quests import quest_system
-from game.story import silver_marches
-from game import terminal
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.engine import journey_planner
+from taalreiziger.story import marches_council as council
+from taalreiziger.story import marches_felbarr
+from taalreiziger.quests import ordinary_lives
+from taalreiziger.quests import music_and_markets
+from taalreiziger.quests import luskan_apprentice
+from taalreiziger.quests import sundabar_table
+from taalreiziger.story.marches_inland import REFUGE
+from taalreiziger.quests import quest_system
+from taalreiziger.story import silver_marches
+from taalreiziger import terminal
 
 
 def build_replay(slot_dir, mixed=False):

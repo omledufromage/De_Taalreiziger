@@ -1,4 +1,4 @@
-"""Natural command forms in every room (TODO items 11 and 12; game/engine/natural_commands.py).
+"""Natural command forms in every room (TODO items 11 and 12; src/taalreiziger/engine/natural_commands.py).
 
 Covered: `lees <ding>` (fixtures, room object, carried item, crate desk before and after acceptance),
 `praat [met] <persoon>`, `praat|vraag <persoon> over|naar <onderwerp>` with name, role, article, capitals and
@@ -18,13 +18,13 @@ from tempfile import TemporaryDirectory
 from time import perf_counter
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game import terminal  # noqa: E402
-from game.engine import carried_items, natural_commands as natural  # noqa: E402
-from game.quests import crate_inquiry, museum_visit as museum, narrative_cases, quest_system  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.engine import carried_items, natural_commands as natural  # noqa: E402
+from taalreiziger.quests import crate_inquiry, museum_visit as museum, narrative_cases, quest_system  # noqa: E402
 
 SQUARE, COURT, HALL, GALLERY = 'r0_0_0', 'fd_wd_knowledge_court', 'fd_wd_museum', 'fd_wd_memorial_gallery'
 DESK, FIEN = 'crate_wd_desk', 'fd_nw_guild'

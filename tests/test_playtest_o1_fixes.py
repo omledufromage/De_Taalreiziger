@@ -1,10 +1,10 @@
 """Playtest 2026-12-02 older items: PT-O1-2 (drinkwater sale), PT-O1-3 (bare koop/verkoop), PT-O1-6 (status line), PT-O1-9."""
 from pathlib import Path
 import sys, tempfile, io, contextlib
-p = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(p))
-from game.engine import purse
-from game import terminal
-from game.engine import foundation
+p = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.engine import foundation
 
 with tempfile.TemporaryDirectory() as tmp:
     old = (terminal.SAVES, terminal.BACKUPS); terminal.SAVES = Path(tmp) / 's'; terminal.BACKUPS = terminal.SAVES / 'b'
@@ -58,7 +58,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert terminal.CONTENT.text('prompt_text_label') in terminal.prompt_text(g.s, g.room)
 
     # PT-B1-2: the parcel is not for sale; nothing changes
-    from game.engine import natural_commands
+    from taalreiziger.engine import natural_commands
     receiver = natural_commands.display(g, max(foundation.CONTRACT_RECEIVERS, key=len))
     f['quest_state'] = 'delivery'; g.s['room'] = market
     before = (purse.purse_value(f), dict(f['goods']), list(f['bag']), f['quest_state'])
@@ -74,7 +74,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert g.s['wilderness']['water'] == 0 and purse.purse_value(f) == before[0], out
 
     # PT-B1-3: the free change is announced only while it is still free
-    from game.engine import advancement
+    from taalreiziger.engine import advancement
     free = advancement.CONTENT.text('specialization_print', SWITCH_FEE=advancement.SWITCH_FEE).strip()
     paid = advancement.CONTENT.text('specialization_print_paid', SWITCH_FEE=advancement.SWITCH_FEE).strip()
     g.s['profile'].pop('specialisation_changed', None)

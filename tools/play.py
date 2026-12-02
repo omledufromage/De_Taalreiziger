@@ -3,12 +3,12 @@
 
 The game writes its saves to `saves/`, and player error reports (`meld fout`) to `meldingen/`,
 next to the launcher it runs from. This tool copies
-`terminal.py` and `game/` into a play folder (by default `scratch/play-<name>-<date>/`), pipes
+`terminal.py`, `src/` and `resources/` into a play folder (by default `scratch/play-<name>-<date>/`), pipes
 a list of commands into `NO_COLOR=1 python3 terminal.py` there, and writes the transcript next
 to it. The project's own `saves/` and `meldingen/` are never read or written.
 
 Safety: the tool works only in folders it created itself (they hold a `.play-folder` marker with
-the project root). Inside the play folder, `terminal.py`, `game/`, `saves/`, `meldingen/` and
+the project root). Inside the play folder, `terminal.py`, `src/`, `resources/`, `saves/`, `meldingen/` and
 `snapshots/` and everything under them must be real files and folders: a symbolic link there, or a
 path that resolves outside the play folder or into the project's `saves/` or `meldingen/`, is
 refused, and every path is
@@ -32,6 +32,11 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+for _entry in (ROOT, ROOT / 'src'):
+    if str(_entry) not in sys.path:
+        sys.path.insert(0, str(_entry))
+from tools.project_copy import PACKAGE_REL, RUNTIME_ITEMS, copy_project
+
 SCRATCH = ROOT / 'scratch'
 PROJECT_SAVES = ROOT / 'saves'
 PROJECT_REPORTS = ROOT / 'meldingen'
@@ -39,7 +44,8 @@ LABEL = re.compile(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,63}')
 QUIT = {'stop', 'quit', 'exit', 'afsluiten'}
 MARKER = '.play-folder'
 # What a play folder holds; nothing under these may be a symbolic link.
-GUARDED = ('terminal.py', 'game', 'saves', 'meldingen', 'snapshots')
+# 'game' is the stale pre-rename copy in an adopted old play folder: never run, but still checked.
+GUARDED = ('terminal.py', *RUNTIME_ITEMS, 'game', 'saves', 'meldingen', 'snapshots')
 
 
 class PlayError(Exception):
@@ -101,21 +107,22 @@ def check_path(folder, path, tree=False):
 
 
 def check_tree(folder):
-    """Check terminal.py, game/, saves/, meldingen/ and snapshots/ of the play folder and all below them."""
+    """Check terminal.py, src/, resources/, saves/, meldingen/ and snapshots/ of the play folder and all below them."""
     for name in GUARDED:
         check_path(folder, folder / name, tree=True)
 
 
 def _legacy_folder(folder, entries):
     """A play folder made by this tool before the marker existed: a direct subfolder of scratch/
-    with the tool's SOURCE.txt and only what the tool creates (terminal.py, game/, saves/,
+    with the tool's SOURCE.txt and only what the tool creates (terminal.py, game/ or src/ and resources/, saves/,
     snapshots/, SOURCE.txt, and .txt transcripts and command lists)."""
     if folder.parent != SCRATCH.resolve() or 'SOURCE.txt' not in {entry.name for entry in entries}:
         return False
     for entry in entries:
         if entry.is_symlink():
             return False
-        if entry.name in ('game', 'saves', 'snapshots'):
+        if entry.name in {'game', *RUNTIME_ITEMS,  # 'game': play folders from before the rename
+                           'saves', 'snapshots'}:
             if not entry.is_dir():
                 return False
         elif entry.name == 'terminal.py' or entry.suffix == '.txt':
@@ -160,12 +167,13 @@ def _write(folder, name, text):
 def copy_game(folder):
     """Copy the launcher and game package as the tests do (tests/test_first_run.py)."""
     folder.mkdir(parents=True, exist_ok=True)
-    game = check_path(folder, folder / 'game')
     launcher = check_path(folder, folder / 'terminal.py')
-    if game.exists():
-        shutil.rmtree(game)
-    shutil.copy2(ROOT / 'terminal.py', launcher)
-    shutil.copytree(ROOT / 'game', game, ignore=shutil.ignore_patterns('__pycache__'))
+    for item in RUNTIME_ITEMS:
+        old = check_path(folder, folder / item)
+        if old.exists():
+            shutil.rmtree(old)
+    copy_project(folder, source=ROOT)   # terminal.py and every RUNTIME_ITEMS folder; copytree refuses an existing one
+    check_path(folder, launcher)
     _write(folder, 'SOURCE.txt', _source_note())
 
 
@@ -176,10 +184,10 @@ def _source_note():
                                   text=True, check=True).stdout.strip()
         except (OSError, subprocess.CalledProcessError):
             return 'unknown'
-    dirty = git('status', '--short', '--', 'terminal.py', 'game')
+    dirty = git('status', '--short', '--', 'terminal.py', *RUNTIME_ITEMS)
     return (f'Copied {datetime.now().isoformat(timespec="seconds")} from {ROOT}\n'
             f'Commit: {git("rev-parse", "--short", "HEAD")}\n'
-            f'Uncommitted changes in terminal.py/game: {dirty or "none"}\n')
+            f'Uncommitted changes in terminal.py/{"/".join(RUNTIME_ITEMS)}: {dirty or "none"}\n')
 
 
 def _snapshot_dir(folder, label):
@@ -224,12 +232,13 @@ def snapshots(folder):
 def run_game(folder, commands, args=(), width=80):
     """Run the copied launcher with the commands on stdin; return (exit code, output)."""
     check_tree(folder)
-    # The game finds saves/ from the resolved path of game/terminal.py: it must be this copy.
-    if (folder / 'game' / 'terminal.py').resolve().parents[1] != folder:
-        raise PlayError(f'refusing to run in {folder}: its game/ is not its own copy')
+    # The game finds saves/ from the resolved path of its terminal.py: it must be this copy.
+    own = folder / PACKAGE_REL / 'terminal.py'
+    if own.resolve().parents[len(PACKAGE_REL.parts)] != folder:
+        raise PlayError(f'refusing to run in {folder}: its {PACKAGE_REL.as_posix()}/ is not its own copy')
     env = {key: value for key, value in os.environ.items() if not key.startswith('PYTHON')}
     env.update(NO_COLOR='1', COLUMNS=str(width))
-    # -E ignores PYTHONPATH and friends, -s the user site: `game` must come from the copy.
+    # -E ignores PYTHONPATH and friends, -s the user site: `taalreiziger` must come from the copy.
     result = subprocess.run(
         [sys.executable, '-E', '-s', 'terminal.py', *args], cwd=folder, env=env,
         input=''.join(line + '\n' for line in commands),
@@ -259,7 +268,7 @@ def parser():
     p.add_argument('--list', action='store_true', help='list the characters saved in the play folder')
     p.add_argument('--commands', metavar='FILE', help="file with one command per line ('-' = stdin; lines starting with # are skipped)")
     p.add_argument('-c', '--command', action='append', help='one command (repeatable), after those from --commands')
-    p.add_argument('--refresh', action='store_true', help='recopy terminal.py and game/ from the project (keeps the saves)')
+    p.add_argument('--refresh', action='store_true', help='recopy terminal.py and the code and data folders from the project (keeps the saves)')
     p.add_argument('--fresh', action='store_true', help="delete the play folder's own saves before running")
     p.add_argument('--restore', metavar='LABEL', help="replace the play folder's saves with snapshot LABEL before running")
     p.add_argument('--snapshot', metavar='LABEL', help="copy the play folder's saves to snapshot LABEL after running")
@@ -278,9 +287,9 @@ def main(argv=None):
         folder = play_folder(args.name, args.folder, args.date)
         claim_folder(folder)
         commands = read_commands(args)
-        if args.refresh or not (folder / 'terminal.py').is_file() or not (folder / 'game').is_dir():
+        if args.refresh or not (folder / 'terminal.py').is_file() or not all((folder / item).is_dir() for item in RUNTIME_ITEMS):
             copy_game(folder)
-            print(f'[play] copied terminal.py and game/ into {folder}', file=sys.stderr)
+            print(f'[play] copied terminal.py and {", ".join(RUNTIME_ITEMS)}/ into {folder}', file=sys.stderr)
         if args.fresh:
             reset_saves(folder)
         if args.restore:

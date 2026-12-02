@@ -6,26 +6,26 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game.quests import archive_editing
-from game.quests import courier_round
-from game.quests import exhibition_loan
-from game.quests import felbarr_memorial
-from game.quests import guild_work
-from game.quests import harbor_order
-from game.engine import journey_planner
-from game.engine import journey_progress
-from game.quests import market_allocation
-from game.quests import museum_counts
-from game.quests import quest_system
-from game.quests import routebook_quest
-from game.quests import stable_hire
-from game import terminal
-from game.quests import workshop_chain
-from game.engine.professions import GUILD_BOARD, JOBS
+from taalreiziger.quests import archive_editing
+from taalreiziger.quests import courier_round
+from taalreiziger.quests import exhibition_loan
+from taalreiziger.quests import felbarr_memorial
+from taalreiziger.quests import guild_work
+from taalreiziger.quests import harbor_order
+from taalreiziger.engine import journey_planner
+from taalreiziger.engine import journey_progress
+from taalreiziger.quests import market_allocation
+from taalreiziger.quests import museum_counts
+from taalreiziger.quests import quest_system
+from taalreiziger.quests import routebook_quest
+from taalreiziger.quests import stable_hire
+from taalreiziger import terminal
+from taalreiziger.quests import workshop_chain
+from taalreiziger.engine.professions import GUILD_BOARD, JOBS
 
 
 def act(game, command, expected=''):

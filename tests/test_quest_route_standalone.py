@@ -7,9 +7,9 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal  # noqa: E402
-from game.quests import quest_system  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.quests import quest_system  # noqa: E402
 
 ids = quest_system.standalone_ids()
 assert len(ids) == 19 and len(set(ids)) == 19, ids

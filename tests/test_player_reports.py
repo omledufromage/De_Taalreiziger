@@ -20,18 +20,20 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.paths import DATA_DIR, PROJECT_ROOT
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game import help as game_help
-from game import terminal
-from game.content import load_content
-from game.engine import lighting, player_reports
-from game.quests import narrative_cases, quest_system
+from taalreiziger import help_loader as game_help
+from taalreiziger import terminal
+from taalreiziger.content_loader import load_content
+from taalreiziger.engine import lighting, player_reports
+from taalreiziger.quests import narrative_cases, quest_system
 
-TEXT = load_content('game.engine.player_reports').text
-TERMINAL_TEXT = load_content('game.terminal').text
+TEXT = load_content('taalreiziger.engine.player_reports').text
+TERMINAL_TEXT = load_content('taalreiziger.terminal').text
 FIELDS = {'id', 'created', 'install_id', 'nickname', 'release', 'commit', 'save_version', 'room_id',
           'room_name', 'area', 'clock', 'quest', 'quest_state', 'screen', 'commands', 'text', 'form'}
 PROJECT_REPORTS = ROOT / 'meldingen'
@@ -421,8 +423,7 @@ with TemporaryDirectory() as temp:
     # report made there goes to the copy's meldingen/ with the screen log of the session.
     copy = temp / 'kopie'
     copy.mkdir()
-    shutil.copy2(ROOT / 'terminal.py', copy)
-    shutil.copytree(ROOT / 'game', copy / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(copy)
     result = subprocess.run(
         [sys.executable, 'terminal.py'], cwd=copy,
         env={**os.environ, 'NO_COLOR': '1', 'COLUMNS': '80'},
@@ -497,7 +498,7 @@ with TemporaryDirectory() as temp:
     assert 'Lidwoord fout' in shown and '| regel twee' in shown and 'case:kruid' in shown
     brief = tool.format_brief(tool.find(loaded, '0' * 31 + '2'))
     assert '`fd_wd_gate`' in brief and '`case:kruid`' in brief and '> Lidwoord fout' in brief
-    assert 'regel twee' in brief and 'game/data/narrative_cases.json' in brief
+    assert 'regel twee' in brief and (DATA_DIR / 'narrative_cases.json').relative_to(PROJECT_ROOT).as_posix() in brief
     try:
         tool.find(loaded, '0')
     except tool.ToolError as error:

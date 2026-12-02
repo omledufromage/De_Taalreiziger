@@ -12,11 +12,12 @@ from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game import help as game_help
-from game.data import economy
-from game.engine import numbers_help as nh
-from game.language.numbers import diagnose_number, number_word, parse_number, MAX_NUMBER
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import HELP_DIR
+from taalreiziger import help_loader as game_help
+from taalreiziger.records import economy
+from taalreiziger.engine import numbers_help as nh
+from taalreiziger.language.numbers import diagnose_number, number_word, parse_number, MAX_NUMBER
 
 T = nh.CONTENT.text
 
@@ -59,7 +60,7 @@ assert 'zevenenveertig' in via_help
 for cmd in ('getalletjes', 'help', 'geld', 'getallen 5', 'hulp'):
     handled, text = out(nh.handle, cmd)
     assert not handled and not text, cmd
-index = json.loads((ROOT / 'game/help/commands/_index.json').read_text(encoding='utf-8'))
+index = json.loads((HELP_DIR / 'commands/_index.json').read_text(encoding='utf-8'))
 assert any(e[0] == 'getallen' for c in index['categories'].values() for e in c['entries'])
 # narrow and wide layouts both print every section
 for width in (60, 80, 100, 120):
@@ -177,7 +178,7 @@ assert handled and T('getal_usage') in text
 assert convert('een miljoen')[0] == T('refuse_range')
 
 # ---- huge, Unicode and control-character input never raises
-from game.language.numbers import diagnose_number
+from taalreiziger.language.numbers import diagnose_number
 for n in (4301, 10_000, 100_000):
     for text in ('9' * n, '1' + '0' * (n - 1), '1.' + '000.' * (n // 4) + '000', '1 ' + '000 ' * (n // 4) + '000'):
         assert parse_number(text) is None, n
@@ -197,7 +198,7 @@ assert 'blabla' in convert('blabla')[0] and '\u2026' not in convert('blabla')[0]
 
 # ---- through Game.dispatch
 import tempfile
-from game import terminal
+from taalreiziger import terminal
 with tempfile.TemporaryDirectory() as folder, patch.multiple(terminal, SAVES=Path(folder), BACKUPS=Path(folder) / 'backups'):
     terminal.persist('numtest', terminal.fresh())
     game = terminal.Game('numtest', autosave=False)

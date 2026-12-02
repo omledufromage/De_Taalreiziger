@@ -6,12 +6,12 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.quests import coastal_dispatch as dispatch
-from game.engine import foundation
-from game import terminal
-from game.engine.world_clock import advance_clock
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.quests import coastal_dispatch as dispatch
+from taalreiziger.engine import foundation
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import advance_clock
 
 outbound = (dispatch.LANDING, 'boot', 'coastal', 38, 36)
 inbound = (dispatch.PIER, 'boot', 'coastal', 38, 36)

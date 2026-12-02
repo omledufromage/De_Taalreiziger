@@ -3,7 +3,7 @@
 - TODO 9: harbor_order never crashes on an edited `perform_match`; dock_cart keys its answers by plan, not by position;
   the validator reports both kinds of mismatch.
 - TODO 6: words the code printed itself are content keys. While a key was missing, `optional_text`
-  (game/engine/pending_content.py) used the old word and the validator tied the call to a PENDING_KEYS entry; all keys
+  (src/taalreiziger/engine/pending_content.py) used the old word and the validator tied the call to a PENDING_KEYS entry; all keys
   have landed, the lists are empty and the mechanism stays tested below with a throwaway module.
 - TODO 7: amounts in Dutch text are template fields filled from economy.json; PENDING_FIELDS lets the code pass a
   field the text does not use yet; the validator reports money literals.
@@ -20,16 +20,20 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, DATA_DIR, PROJECT_ROOT
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
+CODE_REL = PACKAGE_DIR.relative_to(PROJECT_ROOT)
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
 sys.path.insert(0, str(ROOT / 'tests'))
-from game.engine import echo  # noqa: E402
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # noqa: E402,E702  (default `uit`; the echo is switched on per check below)
-from game import terminal  # noqa: E402
-from game.data import economy  # noqa: E402
-from game.engine import class_actions, foundation, lighting, reward_perks  # noqa: E402
-from game.engine.pending_content import optional_text  # noqa: E402
-from game.quests import dock_cart, harbor_order  # noqa: E402
-from game.story import marches_authority  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.records import economy  # noqa: E402
+from taalreiziger.engine import class_actions, foundation, lighting, reward_perks  # noqa: E402
+from taalreiziger.engine.pending_content import optional_text  # noqa: E402
+from taalreiziger.quests import dock_cart, harbor_order  # noqa: E402
+from taalreiziger.story import marches_authority  # noqa: E402
 import tools.validate_content as vc  # noqa: E402
 
 
@@ -108,8 +112,8 @@ assert out_of(harbor_order.perform, game, good) == harbor_order.CONTENT.text('pe
 assert task['order'] == 'balie' and task['attempts'] == 2 and game.saved == 2
 
 # ---------------------------------------------------------------------------------------------------------------- TODO 9: dock_cart
-from game.engine import answer_fields  # noqa: E402
-from game.language.answer_quality import normalize  # noqa: E402
+from taalreiziger.engine import answer_fields  # noqa: E402
+from taalreiziger.language.answer_quality import normalize  # noqa: E402
 answers = dock_cart.CONTENT.answers('main')          # templates with amount fields (spec 03, 3.6)
 expanded = [a for template in answers for a in answer_fields.expand((template,), **dock_cart.ANSWER_FIELDS)]
 assert set(dock_cart.ANSWERS.values()) == set(dock_cart.PLANS) == {'afhalen', 'bezorgen'}
@@ -166,18 +170,18 @@ with texts(marches_authority, local_scene_choice='{taern} / {road}'):
 # The validator ties optional_text to PENDING_KEYS, in both directions, and a landed key is reported.
 with TemporaryDirectory() as folder:
     root = Path(folder)
-    for name in ('game/engine/shop_display.py', 'game/content/engine/shop_display.json', 'game/data/economy.json',
-                 'game/quests/museum_visit.py', 'game/content/quests/museum_visit.json'):
+    for name in (CODE_REL / 'engine/shop_display.py', CONTENT_REL / 'engine/shop_display.json', DATA_REL / 'economy.json',
+                 CODE_REL / 'quests/museum_visit.py', CONTENT_REL / 'quests/museum_visit.json'):
         (root / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, root / name)
     (root / 'tools').mkdir()
     exceptions = json.loads((ROOT / 'tools/content_exceptions.json').read_text(encoding='utf-8'))
     (root / 'tools/content_exceptions.json').write_text(
         json.dumps({'engine/shop_display': exceptions['engine/shop_display']}), encoding='utf-8')
-    data = json.loads((root / 'game/data/economy.json').read_text(encoding='utf-8'))
-    (root / 'game/data/economy.json').write_text(json.dumps({key: {} for key in data} | {
+    data = json.loads((root / DATA_REL / 'economy.json').read_text(encoding='utf-8'))
+    (root / DATA_REL / 'economy.json').write_text(json.dumps({key: {} for key in data} | {
         'quests': {'quest.museum_visit': data['quests']['quest.museum_visit']}}), encoding='utf-8')
-    module = root / 'game/engine/shop_display.py'
+    module = root / CODE_REL / 'engine/shop_display.py'
     original = module.read_text(encoding='utf-8')
     base = vc.validate(root)
 
@@ -196,7 +200,7 @@ with TemporaryDirectory() as folder:
         with patch.object(vc, 'PENDING_KEYS', set(pending)), patch.object(vc, 'PENDING_FIELDS', set(fields)):
             assert vc.validate(root) == base
 
-    call = "\nfrom game.engine.pending_content import optional_text\nTAIL = optional_text(CONTENT, 'nieuw', 'Nog niet door de schrijver.', a=1)\n"
+    call = "\nfrom taalreiziger.engine.pending_content import optional_text\nTAIL = optional_text(CONTENT, 'nieuw', 'Nog niet door de schrijver.', a=1)\n"
     entry = ('shop_display', 'texts', 'nieuw')
     accepts(original + call, pending=[entry])                                 # key missing, entry present, fallback allowed
     rejects('only for a key in PENDING_KEYS', original + call)                 # no entry
@@ -212,7 +216,7 @@ with TemporaryDirectory() as folder:
     # CR-F1-1: the same holds for the other groups: optional_text reaches only `texts`, so a pending feedback key is reported.
     feedback_call = "\nPLAIN_FB = CONTENT.feedback('nieuw_fb')\n"
     rejects('missing or unused keys', original + feedback_call, pending=[('shop_display', 'feedback', 'nieuw_fb')])
-    content_file = root / 'game/content/engine/shop_display.json'
+    content_file = root / CONTENT_REL / 'engine/shop_display.json'
     record = json.loads(content_file.read_text(encoding='utf-8'))
     original_content = content_file.read_text(encoding='utf-8')
     record['texts']['nieuw'] = 'Er is {a}.'
@@ -251,7 +255,7 @@ assert {'gewone 40 2', 'gewone veertig twee'} <= set(foundation.answer_fields.ex
 assert vc.money_literals('Beloning: 110 koperstukken. En twaalf koperstukken, 1 goudstuk.') == [
     '110 koperstukken', 'twaalf koperstukken', '1 goudstuk']
 assert vc.money_literals('Je krijgt {reward} koperstukken om 12 uur.') == []
-reports = vc.money_literal_reports(ROOT / 'game/content')
+reports = vc.money_literal_reports(CONTENT_DIR)
 # the texts that now use a template field are no longer reported; literals that remain are (TODO 7, for the designer)
 assert not any('foundation: texts.run_print_84' in line for line in reports), reports
 assert not any('foundation: texts.run_print_77_message' in line for line in reports), reports   # now a template field

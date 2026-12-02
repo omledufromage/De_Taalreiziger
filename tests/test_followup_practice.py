@@ -7,11 +7,11 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.language import followup_practice as practice
-from game.quests import market_allocation
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.language import followup_practice as practice
+from taalreiziger.quests import market_allocation
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def run(game, command, text):

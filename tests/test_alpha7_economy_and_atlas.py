@@ -1,10 +1,10 @@
 """Recovery from zero currency at every caravan hub, plus atlas/transport single source."""
 from pathlib import Path
 import sys, tempfile, io, contextlib
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game.engine import purse
-from game import terminal
-from game.engine import foundation
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.engine import foundation
 from fare_recovery import earn_fare
 with tempfile.TemporaryDirectory() as tmp:
  old=(terminal.SAVES,terminal.BACKUPS);terminal.SAVES=Path(tmp)/'s';terminal.BACKUPS=terminal.SAVES/'b'

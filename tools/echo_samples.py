@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Print every narrated-echo variant filled with a fixed sample set, for the taalcoach (spec 02-narrated-echo, 9.4).
 
-    python3 tools/echo_samples.py                  # everything in game/content/engine/echo.json
+    python3 tools/echo_samples.py                  # everything in resources/content/engine/echo.json
     python3 tools/echo_samples.py --key koop       # only keys containing "koop"
     python3 tools/echo_samples.py --content FILE   # another content file (a copy to try, a test fixture)
 
@@ -19,11 +19,14 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
 
-from game.engine import echo
-from game.engine.money import money, number, purse
-from game.content import read_content
+from taalreiziger.engine import echo
+from taalreiziger.engine.money import money, number, purse
+from taalreiziger.content_loader import read_content
+from taalreiziger.paths import CONTENT_DIR, PROJECT_ROOT
+
+ECHO_FILE = (CONTENT_DIR / 'engine' / 'echo.json').relative_to(PROJECT_ROOT).as_posix()
 
 SAMPLE_ITEMS = {
     'folder': {'id': 'folder', 'nl': 'de folder', 'number': 'sg', 'countable': True, 'pronoun': 'hem'},
@@ -123,12 +126,12 @@ def sample_lines(key_filter=''):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     parser.add_argument('--key', default='', help='only keys containing this text')
-    parser.add_argument('--content', type=Path, help='use this content file instead of game/content/engine/echo.json')
+    parser.add_argument('--content', type=Path, help=f'use this content file instead of {ECHO_FILE}')
     args = parser.parse_args(argv)
     if args.content:
         echo.use_content(read_content(args.content))
     if not echo.content():
-        print('No echo content: game/content/engine/echo.json is missing or empty (the echo is off).')
+        print(f'No echo content: {ECHO_FILE} is missing or empty (the echo is off).')
         return 0
     titles = echo.content().get('person_titles') or []
     print(f'# Narrated echo samples. person_titles: {", ".join(titles) if titles else "(none)"}')

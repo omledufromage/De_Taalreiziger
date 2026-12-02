@@ -9,11 +9,11 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal
-from game.data import economy
-from game.data.economy import Money
-from game.engine import foundation, purse
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal
+from taalreiziger.records import economy
+from taalreiziger.records.economy import Money
+from taalreiziger.engine import foundation, purse
 
 
 def counts(g=0, s=0, c=0):

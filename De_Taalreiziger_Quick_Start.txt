@@ -14,7 +14,8 @@ Help shows Dutch and English side by side on a wide terminal and one after the
 other in a narrow window.
 Type newbie off to hide the short interaction hints in parentheses, or
 newbie on to restore them until you reach vakkracht (8 XP in one profession).
-Keep the game/ folder next to terminal.py. It contains the game code and data.
+Keep the src/ and resources/ folders next to terminal.py. They contain the game code and data.
+After `pipx install -e .` (see README, "Start") you can also start the game with the command: taalreiziger
 
 START AND RETURN
   onderzoek wegwijzer           Read the map at the village square.

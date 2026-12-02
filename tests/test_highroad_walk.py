@@ -6,15 +6,15 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import foundation
-from game.engine import geography, lighting
-from game.quests import highroad_chain
-from game.engine import journey_planner
-from game.quests import quest_system
-from game import terminal
-from game.engine.world_clock import clock_minutes
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import foundation
+from taalreiziger.engine import geography, lighting
+from taalreiziger.quests import highroad_chain
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import clock_minutes
 
 WATERDEEP = 'fd_wd_stop'
 LEILON = 'fd_ll_stop'

@@ -8,7 +8,7 @@ A text adventure for the terminal, in the style of a single-player MUD, written 
 
 - **Language:** standard Belgian Dutch, from A1 up to B2 and C1 where the situation calls for it, without overwhelming the player. Every quest shows its level. Informal Flemish speech (*ge/gij*, *'k*, *nen* …) appears only in what characters say, and the context always shows it is informal.
 - **World:** 2,850 rooms in 17 settlements and caravan stops (Waterdeep, Neverwinter, Luskan, Baldur's Gate, Silverymoon, Citadel Adbar …), connected by walking routes, caravans, coastal boats and hired horses. Some learning areas show everyday situations in present-day Belgium.
-- **Quests:** 76 quest modules in `game/quests/` and 14 story modules (the main campaign) in `game/story/`, plus paid jobs in three professions (koerier, handelaar, geleerde).
+- **Quests:** 76 quest modules in `src/taalreiziger/quests/` and 14 story modules (the main campaign) in `src/taalreiziger/story/`, plus paid jobs in three professions (koerier, handelaar, geleerde).
 
 ## How to start
 
@@ -23,8 +23,24 @@ python3 terminal.py
 - Type `nieuw`, give a name, then choose a gender, a race (`mens`, `elf`, `dwerg`, `halfling`, `gnoom`) and a specialization. At the race and specialization prompts, `help` compares the choices and `help elf` or `help onderzoeker` explains one.
 - You start on the village square (*het dorpsplein*). Type `oost` to walk to Waterdeep.
 - Type `stop` to quit. The game asks **Spel opslaan? (J/n)**: Enter saves, `n` discards this session's changes.
-- Saves are kept in `saves/`, next to `terminal.py`. Keep the `game/` folder next to `terminal.py`. Next time, type the character's name at the first prompt.
+- Saves are kept in `saves/`, next to `terminal.py`. Keep the `src/` and `resources/` folders next to `terminal.py`. Next time, type the character's name at the first prompt.
 - `De_Taalreiziger_Quick_Start.txt` has more starting tips and explains how to recover a save from a backup.
+
+### The `taalreiziger` command
+
+To start the game from any folder by typing `taalreiziger`, install it once with pipx:
+
+```bash
+sudo apt install pipx        # once; on other systems see https://pipx.pypa.io
+cd path/to/De_Taalreiziger   # the checkout
+pipx install -e .            # editable install: the command runs the code in this checkout
+pipx ensurepath              # once; then open a new terminal so ~/.local/bin is on your PATH
+taalreiziger
+```
+
+Use the editable install (`-e`): the game reads its `resources/` folder and writes saves (`saves/`) and error reports (`meldingen/`) next to the code, so it must run from the checkout. Your saves stay in the checkout's `saves/`, the same ones `python3 terminal.py` uses, and `git pull` updates the installed game. A normal (non-editable) install copies only the code and would leave the game without its content. To remove it: `pipx uninstall taalreiziger`. From the checkout, `PYTHONPATH=src python3 -m taalreiziger` also works.
+
+Why pipx and not `pip install`: recent Debian and Ubuntu mark the system Python as "externally managed" (PEP 668), so `pip install` into it is refused. pipx gives the game its own small environment and puts only the command on your PATH. Do not use `--break-system-packages`.
 
 ## How to play
 
@@ -75,19 +91,19 @@ If you find a mistake, type `meld fout` followed by what is wrong, in Dutch or E
 | What | Where |
 | --- | --- |
 | Launcher (the player's entry point) | `terminal.py` |
-| Command handling, rooms, prompts, saves | `game/terminal.py` |
-| Player-facing Dutch of quests, story, language and engine modules: texts, accepted answers, feedback | `game/content/<kind>/<module>.json` (same name as the module); shared terminal text in `game/content/terminal.json` |
-| Money: prices, fares, wages, rewards | `game/data/economy.json`, by stable ID (design table: `docs/design/ECONOMY.md`) |
-| Quests (logic, IDs, stages) | `game/quests/` |
-| Main campaign and its consequences | `game/story/` |
-| Travel, money, inventory, careers, calendar, light | `game/engine/` |
-| Handbook, exercises, answer checks | `game/language/` |
-| Help pages (Dutch and English) | `game/help/commands/`, `game/help/creation/` |
-| Rooms, districts, residents | `game/data/regions/` (then run `python3 tools/build_world.py`, which rebuilds `game/data/world_export.json`) |
-| Items, fixed objects, doors, shops, transport | `game/data/items/`, `game/data/fixtures/`, `game/data/placements/`, `game/data/transport/` |
+| Command handling, rooms, prompts, saves | `src/taalreiziger/terminal.py` |
+| Player-facing Dutch of quests, story, language and engine modules: texts, accepted answers, feedback | `resources/content/<kind>/<module>.json` (same name as the module); shared terminal text in `resources/content/terminal.json` |
+| Money: prices, fares, wages, rewards | `resources/data/economy.json`, by stable ID (design table: `docs/design/ECONOMY.md`) |
+| Quests (logic, IDs, stages) | `src/taalreiziger/quests/` |
+| Main campaign and its consequences | `src/taalreiziger/story/` |
+| Travel, money, inventory, careers, calendar, light | `src/taalreiziger/engine/` |
+| Handbook, exercises, answer checks | `src/taalreiziger/language/` |
+| Help pages (Dutch and English) | `resources/help/commands/`, `resources/help/creation/` |
+| Rooms, districts, residents | `resources/data/regions/` (then run `python3 tools/build_world.py`, which rebuilds `resources/data/world_export.json`) |
+| Items, fixed objects, doors, shops, transport | `resources/data/items/`, `resources/data/fixtures/`, `resources/data/placements/`, `resources/data/transport/` |
 | Archived browser client and old world generators | `legacy/` |
 
-Python modules keep logic, IDs, command words and save-state keys. Dutch text and amounts live only in the files above. `python3 tools/validate_content.py` checks the content keys, templates and economy references. `python3 tools/economy_report.py` lists every amount. Before changing anything in `game/`, read `docs/WORLD_BUILDING_AND_MODULES.md`; [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) has the file-level recipes.
+Python modules keep logic, IDs, command words and save-state keys. Dutch text and amounts live only in the files above. `python3 tools/validate_content.py` checks the content keys, templates and economy references. `python3 tools/economy_report.py` lists every amount. Before changing anything in `src/` or `resources/`, read `docs/WORLD_BUILDING_AND_MODULES.md`; [docs/DEVELOPER_GUIDE.md](docs/DEVELOPER_GUIDE.md) has the file-level recipes.
 
 Never change a stable ID (room, item, NPC, quest) without saying so: saves and other content depend on them.
 

@@ -1,8 +1,10 @@
 from pathlib import Path
 import json,collections,re,subprocess,sys,tempfile,shutil,os,importlib.util,builtins
 P=Path(__file__).resolve().parents[1]
-W=json.loads((P / 'game/data/world_export.json').read_text());R=W['rooms']; by={r['id']:r for r in R};L=json.loads((P / 'game/data/noun_lexicon.json').read_text()); notes=[]
-manifest=json.loads((P / 'game/data/world_manifest.json').read_text())
+sys.path.insert(0,str(P)); sys.path.insert(0, str(P / 'src'))
+from taalreiziger.paths import DATA_DIR
+W=json.loads((DATA_DIR / 'world_export.json').read_text());R=W['rooms']; by={r['id']:r for r in R};L=json.loads((DATA_DIR / 'noun_lexicon.json').read_text()); notes=[]
+manifest=json.loads((DATA_DIR / 'world_manifest.json').read_text())
 assert len(R)==len(by)==manifest['rooms']
 assert len(W['areas'])==manifest['regions'] and len(W['districts'])==manifest['subregions']
 assert all(r.get('intro') and r.get('name') for r in R)
@@ -12,9 +14,9 @@ while stack:
  for id in by[stack.pop()]['exits'].values():
   if id not in seen:seen.add(id);stack.append(id)
 assert len(seen)==manifest['room_exit_reachability'],(len(seen),set(by)-seen)
-sys.path.insert(0,str(P))
-from game.engine import foundation, geography
-from game import terminal
+sys.path.insert(0,str(P)); sys.path.insert(0, str(P / 'src'))
+from taalreiziger.engine import foundation, geography
+from taalreiziger import terminal
 seen2 = geography.reachable('r0_0_0', by, terminal.LEGACY_AREAS, foundation.travel_services, True, True)
 assert seen2 == by.keys(), set(by) - seen2
 print('WORLD rooms/areas/subregions',len(R),len(W['areas']),len(W['districts']),'reachable',len(seen),'unique intro',len(set(r['intro'] for r in R)))
@@ -47,21 +49,21 @@ for r in R:
 assert not unknown_context,unknown_context[:20]
 print('LEXICON entries',len(L),'explicit prose disagreements',len(unknown_context),'raw article+next-token not in dictionary',len(unseen))
 # Test standardized answer grading and typo / article / alternative logic.
-sys.path.insert(0,str(P))
-from game.language.answer_quality import grade
+sys.path.insert(0,str(P)); sys.path.insert(0, str(P / 'src'))
+from taalreiziger.language.answer_quality import grade
 assert grade('de buur',['de buur'],True)=='correct'
 assert grade('buurr',['de buur'],True)=='typo'
 assert grade('het buur',['de buur'],True)=='wrong_article'
 assert grade('de boom',['de buur'],True)=='incorrect'
 assert grade('Hoewel de brug gesloten was vonden we een andere route', ['Hoewel de brug gesloten was, vonden we een andere route.'])=='correct'
 assert grade('de leerkracht',['de juf','de leerkracht'],True)=='correct'
-assert len(json.loads((P / 'game/data/sentence_models.json').read_text()))==136
+assert len(json.loads((DATA_DIR / 'sentence_models.json').read_text()))==136
 print('ANSWER QUALITY exact/typo/article/alternatives/punctuation OK')
-for f in ['terminal.py','game/terminal.py','game/engine/world_clock.py','game/language/answer_quality.py']:subprocess.run([sys.executable,'-m','py_compile',str(P/f)],check=True)
+for f in ['terminal.py','src/taalreiziger/terminal.py','src/taalreiziger/engine/world_clock.py','src/taalreiziger/language/answer_quality.py']:subprocess.run([sys.executable,'-m','py_compile',str(P/f)],check=True)
 for f in ['data.js','quality_data.js','quality_story.js','noun_lexicon.js','answer_quality.js','wilderness.js','room_prose.js','sentence_models.js']:subprocess.run(['node','--check',str(P/'legacy/world_generator'/f)],check=True)
 print('SYNTAX Python and JavaScript OK')
 # Terminal exercise and save state test in temporary folder; DO NOT touch users' saves.
-from game import terminal
+from taalreiziger import terminal
 with tempfile.TemporaryDirectory() as tmp:
  original=(terminal.SAVES,terminal.BACKUPS)
  terminal.SAVES=Path(tmp)/'saves';terminal.BACKUPS=terminal.SAVES/'backups'

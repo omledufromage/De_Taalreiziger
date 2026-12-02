@@ -2,10 +2,10 @@
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import foundation
-from game.engine import geography
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import foundation
+from taalreiziger.engine import geography
+from taalreiziger import terminal
 
 places = {place['name']: place for place in terminal.GEOGRAPHY_REGISTRY}
 assert set(places) == set(foundation.STOP_NAMES.values())

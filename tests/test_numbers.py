@@ -5,8 +5,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.language.numbers import (number_word, parse_number, diagnose_number, format_digits,
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.language.numbers import (number_word, parse_number, diagnose_number, format_digits,
                                    capitalize_number_word, MAX_NUMBER)
 
 FIX = json.loads((ROOT / 'tests' / 'fixtures' / 'number_words.json').read_text(encoding='utf-8'))
@@ -118,7 +118,7 @@ for n in (4301, 10_000, 100_000):
 print('test_numbers ok')
 
 # ---- a million or more: correct Dutch, outside the range (TAAL-G1-1)
-from game.language.numbers import diagnose_number as _diag
+from taalreiziger.language.numbers import diagnose_number as _diag
 for _t in ('een miljoen', 'Miljoen', 'twee miljoen', 'een miljard', '1.000.000', '1 000 000', '1000000', 'een miljoen tweehonderd'):
     assert _diag(_t) == 'range' and parse_number(_t) is None, _t
 for _t in ('miljoenen abc', 'foo miljoen', 'een miljoen abc', 'nul miljoen'):

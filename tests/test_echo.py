@@ -3,7 +3,7 @@ the `vertelling` setting and its save, the hooks in the pilot commands, refusals
 helper, the validator rules and the sample tool.
 
 The Dutch used here is a test fixture (`tests/fixtures/echo_sample.json`), not game content: the real
-`game/content/engine/echo.json` is the writer's. Every game test below runs with the fixture; the section
+`resources/content/engine/echo.json` is the writer's. Every game test below runs with the fixture; the section
 "no content" runs without it.
 """
 from contextlib import redirect_stdout
@@ -19,14 +19,17 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, DATA_DIR, PROJECT_ROOT
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
 
-from game.engine import purse
-from game import terminal
-from game.content import read_content
-from game.engine import echo, foundation
-from game.engine import money as money_format
-from game.quests import museum_visit
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.content_loader import read_content
+from taalreiziger.engine import echo, foundation
+from taalreiziger.engine import money as money_format
+from taalreiziger.quests import museum_visit
 from tools import echo_samples
 from tools.validate_content import validate_echo
 
@@ -595,7 +598,7 @@ game = new_game('quest-echo', echo='uit')
 with redirect_stdout(StringIO()) as out:
     museum_visit.echo([6])
 check(out.getvalue().startswith('Ada schrijft op:'), out.getvalue())
-source = (ROOT / 'game/quests/museum_visit.py').read_text(encoding='utf-8')
+source = (PACKAGE_DIR / 'quests/museum_visit.py').read_text(encoding='utf-8')
 check('magicSettings' not in source and 'echo_settings' not in source)
 
 # --- items with a tag fall back; item_record and the parcel ------------------------------------------------------------------------------------------------------------------------
@@ -613,7 +616,7 @@ LEXICON = {'folder': {'article': 'de'}, 'mes': {'article': 'het'}, 'laarzen': {'
 def validate_root(echo_data=None, items=None, rooms=None, npcs=None, shops=None):
     folder = TemporaryDirectory()
     root = Path(folder.name)
-    data = root / 'game/data'
+    data = root / DATA_REL
     (data / 'items').mkdir(parents=True)
     (data / 'npcs').mkdir()
     (data / 'placements').mkdir()
@@ -625,8 +628,8 @@ def validate_root(echo_data=None, items=None, rooms=None, npcs=None, shops=None)
     (data / 'npcs/x.json').write_text(json.dumps(npcs or {}), encoding='utf-8')
     (data / 'placements/shops.json').write_text(json.dumps({'markets': shops or {}}), encoding='utf-8')
     if echo_data is not None:
-        (root / 'game/content/engine').mkdir(parents=True)
-        (root / 'game/content/engine/echo.json').write_text(json.dumps(echo_data), encoding='utf-8')
+        (root / CONTENT_REL / 'engine').mkdir(parents=True)
+        (root / CONTENT_REL / 'engine/echo.json').write_text(json.dumps(echo_data), encoding='utf-8')
     try:
         return validate_echo(root)
     finally:
@@ -738,12 +741,12 @@ check(not errors)
 for strict in (False, True):
     folder = TemporaryDirectory()
     root = Path(folder.name)
-    shutil.copytree(ROOT / 'game/data', root / 'game/data', ignore=shutil.ignore_patterns('world_export.json'))
-    (root / 'game/data/world_export.json').write_text(json.dumps({'rooms': []}), encoding='utf-8')
+    shutil.copytree(DATA_DIR, root / DATA_REL, ignore=shutil.ignore_patterns('world_export.json'))
+    (root / DATA_REL / 'world_export.json').write_text(json.dumps({'rooms': []}), encoding='utf-8')
     errors, reports = validate_echo(root, strict_names=strict)
     names = [problem for problem in (errors if strict else reports) if 'equipment.json:' in problem and '[R3]' in problem]
     other = [problem for problem in (reports if strict else errors) if '[R3]' in problem]
-    equipment = read_content(root / 'game/data/items/equipment.json')
+    equipment = read_content(root / DATA_REL / 'items/equipment.json')
     wrong = [key for key, record in equipment.items()
              if not record.get('proper') and not record['nl'].startswith(('de ', 'het '))
              or record.get('proper') and record['nl'].startswith(('De ', 'Het '))]
@@ -960,7 +963,7 @@ check(game.s['foundation']['bag'] == ['appel'] and game.s['foundation']['goods']
 check(say(game, 'verkoop appel').count('\n') == 1 and game.s['foundation']['bag'] == ['appel'])   # the packed one stays
 
 # the rugzak lines get the item (the text may use {item}; the current texts do not)
-from game.engine import natural_commands
+from taalreiziger.engine import natural_commands
 check(say(game, 'haal appel uit rugzak') == 'Je haalt de appel uit de rugzak.\n')
 with patch.dict(foundation.CONTENT.record['texts'], {'run_print_14': 'Je stopt {item} weg.', 'run_print_15': 'Je pakt {item} uit.'}):
     check(say(game, 'leg appel in rugzak') == 'Je stopt de appel weg.\n')

@@ -4,10 +4,10 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT))
-from game import terminal
-from game.quests.linked_quest import Source
-from game.terminal_colors import dialogue, spoken_line
+sys.path.insert(0,str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger import terminal
+from taalreiziger.quests.linked_quest import Source
+from taalreiziger.terminal_colors import dialogue, spoken_line
 assert set(terminal.ROOM_SETTINGS)==set(terminal.ROOMS)
 assert set(terminal.ROOM_SETTINGS.values())==set(terminal.SETTING_COLORS)
 r=terminal.ROOMS['r0_0_0']

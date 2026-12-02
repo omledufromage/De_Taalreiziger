@@ -8,12 +8,12 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # noqa: E402,E702
-from game import terminal  # noqa: E402
-from game.engine import foundation, natural_commands as natural  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.engine import foundation, natural_commands as natural  # noqa: E402
 
 PLURAL = foundation.coin_label(5)
 ONE = foundation.coin_label(1)

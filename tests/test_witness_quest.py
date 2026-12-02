@@ -6,12 +6,12 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import journey_planner
-from game.quests import quest_system
-from game import terminal
-from game.quests.witness_quest import PRESSURE_LINKS, STAGES, TITLE, pressure_link
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
+from taalreiziger.quests.witness_quest import PRESSURE_LINKS, STAGES, TITLE, pressure_link
 
 
 def command(game, action, contains=''):

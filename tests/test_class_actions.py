@@ -6,14 +6,14 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import advancement
-from game.engine import class_actions
-from game.quests import dock_cart
-from game.quests import quest_system
-from game.quests import silverymoon_music
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import advancement
+from taalreiziger.engine import class_actions
+from taalreiziger.quests import dock_cart
+from taalreiziger.quests import quest_system
+from taalreiziger.quests import silverymoon_music
+from taalreiziger import terminal
 
 
 def command(game, *commands):

@@ -19,7 +19,7 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 What this licence does not cover
 --------------------------------
-The game's text, its Dutch content (including the JSON files under game/content/ and game/data/), the
+The game's text, its Dutch content (including the JSON files under resources/content/ and resources/data/), the
 world material, the quests and the story are NOT covered by this licence; all rights in them are
 reserved by their author unless stated otherwise.
 

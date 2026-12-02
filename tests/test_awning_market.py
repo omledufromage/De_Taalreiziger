@@ -6,15 +6,15 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game.quests import awning_market as market
-from game.engine import foundation
-from game.engine import journey_planner
-from game.quests import quest_system
-from game import terminal
+from taalreiziger.quests import awning_market as market
+from taalreiziger.engine import foundation
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def run(game, command, *fragments):

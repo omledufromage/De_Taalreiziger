@@ -7,11 +7,11 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine import purse
-from game import terminal
-from game.engine import capacity, doors
-from game.engine.careers import BONUS_XP
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger import terminal
+from taalreiziger.engine import capacity, doors
+from taalreiziger.engine.careers import BONUS_XP
 
 
 class TTY(io.StringIO):

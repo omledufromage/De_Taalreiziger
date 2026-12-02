@@ -1,7 +1,7 @@
 import sys,pathlib
 p=pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(p))
-from game.terminal import noun_decision,NOUNS
+sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.terminal import noun_decision,NOUNS
 cases=[
 ('Op het dorpsplein komen mensen elkaar tegen bij de fontein','bij',None),
 ('Een wegwijzer bij de toegang','bij',None),

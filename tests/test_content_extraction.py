@@ -7,9 +7,12 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import CONTENT_DIR, DATA_DIR, PACKAGE_REL, PROJECT_ROOT
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
 
-from game.data.economy import amount, coin
+from taalreiziger.records.economy import amount, coin
 from tools.validate_content import validate
 from content_value_snapshot import content_hashes
 
@@ -43,7 +46,7 @@ for module_path, record in SNAPSHOT.items():
         assert module.ANSWERS == tuple(record['answers']), f'{module_path}: ANSWERS differ'
     if 'sources' in record:
         assert sorted(module.SOURCES) == record['sources'], f'{module_path}: SOURCES differ'
-    current_content = ROOT.joinpath('game/content', *module_path.split('.')[1:]).with_suffix('.json')
+    current_content = CONTENT_DIR.joinpath(*module_path.split('.')[1:]).with_suffix('.json')
     stored = json.loads(current_content.read_text(encoding='utf-8'))
     assert stored == record['content'], f'{module_path}: content differs at ' + differences(record['content'], stored)
 
@@ -83,13 +86,13 @@ def rejects(root, message):
 
 with TemporaryDirectory() as folder:
     root = Path(folder)
-    paths = ('game/quests/museum_visit.py', 'game/content/quests/museum_visit.json', 'game/data/economy.json')
+    paths = (PACKAGE_REL / 'quests/museum_visit.py', CONTENT_REL / 'quests/museum_visit.json', DATA_REL / 'economy.json')
     for name in paths:
         path = root / name
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, path)
     # Exercise isolated validation with the museum pilot's original single entry.
-    money = root / 'game/data/economy.json'
+    money = root / DATA_REL / 'economy.json'
     data = json.loads(money.read_text(encoding='utf-8'))
     data = {key: {} for key in data} | {'quests': {'quest.museum_visit': data['quests']['quest.museum_visit']}}
     money.write_text(json.dumps(data), encoding='utf-8')

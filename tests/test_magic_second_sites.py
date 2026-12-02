@@ -6,11 +6,11 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.quests import harbor_second_charge
-from game.engine import magic_items as magic
-from game.quests import riverward_water
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.quests import harbor_second_charge
+from taalreiziger.engine import magic_items as magic
+from taalreiziger.quests import riverward_water
+from taalreiziger import terminal
 
 
 def run(game, cmd, *fragments):

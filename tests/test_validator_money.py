@@ -7,10 +7,13 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from taalreiziger.paths import PACKAGE_DIR, CONTENT_DIR, PROJECT_ROOT
+CODE_REL = PACKAGE_DIR.relative_to(PROJECT_ROOT)
+CONTENT_REL = CONTENT_DIR.relative_to(PROJECT_ROOT)
 
-from game.engine import echo  # noqa: E402
-from game.engine.money import money, number, purse  # noqa: E402
+from taalreiziger.engine import echo  # noqa: E402
+from taalreiziger.engine.money import money, number, purse  # noqa: E402
 from tools import echo_samples, validate_content as vc  # noqa: E402
 
 ECONOMY = {
@@ -88,15 +91,15 @@ assert vc.typed_amounts('In de ks-kolom en de zs-lijst staat niets.', set()) == 
 
 
 def write_module(root, name, code, record, economy=ECONOMY):
-    (root / 'game/content/quests').mkdir(parents=True, exist_ok=True)
-    (root / 'game/quests').mkdir(parents=True, exist_ok=True)
-    (root / f'game/quests/{name}.py').write_text(code, encoding='utf-8')
-    (root / f'game/content/quests/{name}.json').write_text(json.dumps({'module': name, **record}), encoding='utf-8')
+    (root / CONTENT_REL / 'quests').mkdir(parents=True, exist_ok=True)
+    (root / CODE_REL / 'quests').mkdir(parents=True, exist_ok=True)
+    (root / CODE_REL / f'quests/{name}.py').write_text(code, encoding='utf-8')
+    (root / CONTENT_REL / f'quests/{name}.json').write_text(json.dumps({'module': name, **record}), encoding='utf-8')
     return {f'quests/{name}': {}}
 
 
 CODE = '''
-from game.data.economy import amount as economy_amount, money as economy_money
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 CONTENT = load_content(__name__)
 PRICE = economy_money('other', 'dock_cart.quote.afhalen', 'amount')
 DEPOSIT = economy_money('other', 'loan.deposit', 'amount')
@@ -171,14 +174,14 @@ with TemporaryDirectory() as folder:
         record = {'texts': {}, 'feedback': {}, 'answers': {}, 'literal_numbers': bad}
         write_module(root, 'sample', 'CONTENT = load_content(__name__)\n', record)
         try:
-            vc.validate_module(root / 'game/content/quests/sample.json', root / 'game/quests/sample.py', set(), ECONOMY, set())
+            vc.validate_module(root / CONTENT_REL / 'quests/sample.json', root / CODE_REL / 'quests/sample.py', set(), ECONOMY, set())
         except ValueError as error:
             assert 'literal_numbers' in str(error), error
         else:
             raise AssertionError(f'literal_numbers {bad!r} accepted')
     write_module(root, 'sample', 'CONTENT = load_content(__name__)\n',
                  {'texts': {}, 'feedback': {}, 'answers': {}, 'literal_numbers': {'12': 'inleveruur, not money'}})
-    vc.validate_module(root / 'game/content/quests/sample.json', root / 'game/quests/sample.py', set(), ECONOMY, set())
+    vc.validate_module(root / CONTENT_REL / 'quests/sample.json', root / CODE_REL / 'quests/sample.py', set(), ECONOMY, set())
 
 # the switch: one constant turns every report into an error
 assert vc.money_form_verdict([], ['x: typed amount']) is None

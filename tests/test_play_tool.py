@@ -1,7 +1,7 @@
 """tools/play.py: play in a throwaway copy, snapshots, refusals, symlink and foreign-folder safety.
 
 Everything runs in a fake project root built in a temporary folder: a copy of tools/play.py,
-terminal.py and game/, with a dummy saves/ and meldingen/ holding dummy files. The tool copy is
+terminal.py, src/ and resources/, with a dummy saves/ and meldingen/ holding dummy files. The tool copy is
 run (and imported) from there, so the project's real saves/ and meldingen/ are never opened,
 listed or touched.
 """
@@ -15,14 +15,16 @@ import sys
 from tempfile import TemporaryDirectory
 
 REAL_ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REAL_ROOT)); sys.path.insert(0, str(REAL_ROOT / 'src'))
+from tools.project_copy import copy_project
 
 
 def build_fake_root(base):
     root = base / 'root'
     (root / 'tools').mkdir(parents=True)
-    shutil.copy2(REAL_ROOT / 'tools' / 'play.py', root / 'tools' / 'play.py')
-    shutil.copy2(REAL_ROOT / 'terminal.py', root / 'terminal.py')
-    shutil.copytree(REAL_ROOT / 'game', root / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    for name in ('play.py', 'project_copy.py'):   # play.py imports its sibling helper
+        shutil.copy2(REAL_ROOT / 'tools' / name, root / 'tools' / name)
+    copy_project(root, source=REAL_ROOT)
     (root / 'saves' / 'backups').mkdir(parents=True)
     (root / 'saves' / 'Echt.json').write_text('{"dummy": "echt"}\n', encoding='utf-8')
     (root / 'saves' / 'backups' / 'b1.json').write_text('{"dummy": "backup"}\n', encoding='utf-8')
@@ -60,7 +62,7 @@ with TemporaryDirectory() as temp:
     REPORTS = ROOT / 'meldingen'
     saves_before = tree_state(SAVES)
     reports_before = tree_state(REPORTS)
-    game_before = sorted(str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game').rglob('*'))
+    code_before = sorted(str(p.relative_to(ROOT / 'src')) for p in (ROOT / 'src').rglob('*'))
     tool = load_tool(ROOT)
     PlayError, play_folder = tool.PlayError, tool.play_folder
 
@@ -80,28 +82,28 @@ with TemporaryDirectory() as temp:
 
     # Folder naming and refusals: the root, its parents, other project folders, scratch/ itself.
     assert play_folder('tester', day=date(2026, 12, 1)) == ROOT / 'scratch' / 'play-tester-2026-12-01'
-    for bad in (ROOT, ROOT.parent, ROOT / 'game', ROOT / 'saves', ROOT / 'saves' / 'x', ROOT / 'scratch',
+    for bad in (ROOT, ROOT.parent, ROOT / 'src', ROOT / 'src' / 'taalreiziger', ROOT / 'resources', ROOT / 'saves', ROOT / 'saves' / 'x', ROOT / 'scratch',
                 ROOT / 'meldingen', ROOT / 'meldingen' / 'x',
                 ROOT / 'scratch' / '..', ROOT / 'tools' / '..' / 'scratch' / '..'):
         expect_error(lambda: play_folder(folder=bad), 'refusing')
     for name in ('../x', 'a/b', '', '.hidden'):
         expect_error(lambda: play_folder(name))
-    for bad in ('.', str(ROOT), 'game'):
+    for bad in ('.', str(ROOT), 'src'):
         refused(play('--folder', bad, '-c', 'kijk', '-c', 'stop'), 'refusing')
-    assert not (ROOT / 'game' / 'saves').exists() and not (ROOT / 'game' / 'game').exists()
+    assert not (ROOT / 'src' / 'saves').exists() and not (ROOT / 'src' / 'src').exists()
 
     # A symlinked saves/ in a new folder is refused before anything runs.
     linked = temp / 'linked'
     linked.mkdir()
     (linked / 'saves').symlink_to(temp / 'elsewhere', target_is_directory=True)
     refused(play('--folder', str(linked), '-c', 'stop'), 'symbolic link')
-    assert not (linked / 'game').exists() and not (linked / tool.MARKER).exists()
+    assert not (linked / 'src').exists() and not (linked / tool.MARKER).exists()
 
     # Nothing to run: the copy is made and marked, no transcript is written.
     folder = temp / 'play'
     result = play('--folder', str(folder))
     assert result.returncode == 0 and 'nothing to run' in result.stderr, result
-    assert (folder / 'terminal.py').is_file() and (folder / 'game' / 'terminal.py').is_file()
+    assert (folder / 'terminal.py').is_file() and (folder / 'src' / 'taalreiziger' / 'terminal.py').is_file()
     assert 'Commit:' in (folder / 'SOURCE.txt').read_text(encoding='utf-8')
     assert (folder / tool.MARKER).read_text(encoding='utf-8').strip() == str(ROOT)
     assert not list(folder.glob('transcript*'))
@@ -143,9 +145,9 @@ with TemporaryDirectory() as temp:
     # --list shows the copy's characters; a refresh keeps the saves; --fresh removes them.
     result = play('--folder', str(folder), '--list')
     assert 'Proef (' in result.stdout, result
-    (folder / 'game' / 'marker.txt').write_text('old copy', encoding='utf-8')
+    (folder / 'src' / 'taalreiziger' / 'marker.txt').write_text('old copy', encoding='utf-8')
     result = play('--folder', str(folder), '--refresh')
-    assert result.returncode == 0 and not (folder / 'game' / 'marker.txt').exists(), result
+    assert result.returncode == 0 and not (folder / 'src' / 'taalreiziger' / 'marker.txt').exists(), result
     assert (folder / 'saves' / saved[0]).read_bytes() == snap
     result = play('--folder', str(folder), '--fresh', '--slot', 'Proef', '-c', 'stop')
     assert result.returncode != 0 and not list((folder / 'saves').glob('slot_*.json')), result
@@ -165,7 +167,7 @@ with TemporaryDirectory() as temp:
     assert (folder / 'meldingen' / 'installatie.json').is_file()
     assert tree_state(REPORTS) == reports_before
 
-    # CR1-1: game/ or terminal.py linked to the project (review D1, D2), or a link anywhere below.
+    # CR1-1: src/ or terminal.py linked to the project (review D1, D2), or a link anywhere below.
     def swap_in_link(name, target, is_dir):
         os.rename(folder / name, folder / (name + '.real'))
         (folder / name).symlink_to(target, target_is_directory=is_dir)
@@ -175,21 +177,21 @@ with TemporaryDirectory() as temp:
         os.rename(folder / (name + '.real'), folder / name)
 
     run_args = ('--slot', 'Proef', '-c', 'kijk', '-c', 'stop')
-    swap_in_link('game', ROOT / 'game', True)
+    swap_in_link('src', ROOT / 'src', True)
     for args in (run_args, ('--list',), ('--refresh',), ('--fresh',), ('--snapshots',)):
         refused(play('--folder', str(folder), *args), 'symbolic link')
     expect_error(lambda: tool.copy_game(folder), 'symbolic link')  # refuses, does not skip or crash
-    assert (folder / 'game').is_symlink()
-    swap_back('game')
+    assert (folder / 'src').is_symlink()
+    swap_back('src')
     swap_in_link('terminal.py', ROOT / 'terminal.py', False)
     for args in (run_args, ('--list',), ('--refresh',)):
         refused(play('--folder', str(folder), *args), 'symbolic link')
     expect_error(lambda: tool.copy_game(folder), 'symbolic link')
     assert (ROOT / 'terminal.py').read_bytes() == (REAL_ROOT / 'terminal.py').read_bytes()
     swap_back('terminal.py')
-    inner = folder / 'game' / 'terminal.py'
+    inner = folder / 'src' / 'taalreiziger' / 'terminal.py'
     os.rename(inner, inner.with_name('terminal.py.real'))
-    inner.symlink_to(ROOT / 'game' / 'terminal.py')
+    inner.symlink_to(ROOT / 'src' / 'taalreiziger' / 'terminal.py')
     refused(play('--folder', str(folder), *run_args), 'symbolic link')
     expect_error(lambda: tool.run_game(folder, ['stop']), 'symbolic link')
     inner.unlink()
@@ -244,9 +246,9 @@ with TemporaryDirectory() as temp:
     # CR1-3: an existing non-empty folder the tool did not create is refused (review D4).
     other = temp / 'other'
     (other / 'saves').mkdir(parents=True)
-    (other / 'game').mkdir()
+    (other / 'src').mkdir()
     (other / 'saves' / 'old.json').write_text('{"own": "save"}\n', encoding='utf-8')
-    (other / 'game' / 'notes.txt').write_text('notes', encoding='utf-8')
+    (other / 'src' / 'notes.txt').write_text('notes', encoding='utf-8')
     (other / 'terminal.py').write_text('# another installation\n', encoding='utf-8')
     other_before = tree_state(other)
     for args in (('--fresh',), ('--refresh',), ('--restore', 'x'), ('--snapshot', 'x'), run_args,
@@ -271,12 +273,13 @@ with TemporaryDirectory() as temp:
     # SOURCE.txt and nothing but what the tool creates; anything else must be recreated.
     legacy = ROOT / 'scratch' / 'play-old-2026-12-01'
     legacy.mkdir()
-    for name in ('terminal.py', 'game', 'saves', 'snapshots', 'SOURCE.txt', 't1.txt', 't1.commands.txt'):
+    for name in ('terminal.py', 'src', 'resources', 'saves', 'snapshots', 'SOURCE.txt', 't1.txt', 't1.commands.txt'):
         source = folder / name
         if source.is_dir():
             shutil.copytree(source, legacy / name)
         else:
             shutil.copy2(source if source.exists() else folder / 'create.txt', legacy / name)
+    (legacy / 'game').mkdir()   # a folder from before the rename still holds an (unused) game/
     hand_made = ROOT / 'scratch' / 'play-hand-2026-12-01'
     shutil.copytree(legacy, hand_made)
     (hand_made / 'base_fresh.json').write_text('{}', encoding='utf-8')
@@ -292,20 +295,27 @@ with TemporaryDirectory() as temp:
         refused(play('--folder', str(bad), '--fresh'), 'not empty')
         assert tree_state(bad) == before, bad
     linked_legacy = ROOT / 'scratch' / 'play-linked-2026-12-01'
-    shutil.copytree(legacy, linked_legacy, ignore=shutil.ignore_patterns('game'))
-    (linked_legacy / 'game').symlink_to(ROOT / 'game', target_is_directory=True)
+    shutil.copytree(legacy, linked_legacy, ignore=shutil.ignore_patterns('src'))
+    (linked_legacy / 'src').symlink_to(ROOT / 'src', target_is_directory=True)
     refused(play('--folder', str(linked_legacy), *run_args), 'symbolic link')
     assert not (linked_legacy / tool.MARKER).exists()
+    # CR1-3: a link inside the stale game/ copy of an old play folder is refused too.
+    stale_game = ROOT / 'scratch' / 'play-stalegame-2026-12-01'
+    shutil.copytree(legacy, stale_game)
+    (stale_game / 'game').mkdir(exist_ok=True)
+    (stale_game / 'game' / 'link.json').symlink_to(SAVES / 'Echt.json')
+    refused(play('--folder', str(stale_game), *run_args), 'symbolic link')
+    assert not (stale_game / tool.MARKER).exists()
     result = play('--folder', str(legacy), '--slot', 'Proef', '-c', 'kijk', '-c', 'stop')
     assert result.returncode == 0 and 'adopted' in result.stderr, result
     assert (legacy / tool.MARKER).read_text(encoding='utf-8').strip() == str(ROOT)
     result = play('--folder', str(legacy), '--snapshots')
     assert result.returncode == 0 and 'adopted' not in result.stderr, result
 
-    # The fake project's saves/ and game/ are untouched by all of the above.
+    # The fake project's saves/ and src/ are untouched by all of the above.
     assert tree_state(SAVES) == saves_before
     assert tree_state(REPORTS) == reports_before
-    assert sorted(str(p.relative_to(ROOT / 'game')) for p in (ROOT / 'game').rglob('*')) == game_before
+    assert sorted(str(p.relative_to(ROOT / 'src')) for p in (ROOT / 'src').rglob('*')) == code_before
 
 print('PASS play tool: copy, commands, transcript, snapshots, refusals, symlink and foreign-folder '
       'safety; fake project saves and meldingen untouched')

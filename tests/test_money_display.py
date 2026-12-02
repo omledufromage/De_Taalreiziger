@@ -6,11 +6,11 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # terse lines, see tests/echo_switch.py
-from game import terminal
-from game.engine import money, purse, shop_display
+from taalreiziger import terminal
+from taalreiziger.engine import money, purse, shop_display
 
 
 def set_purse(game, g=0, s=0, c=0):
@@ -67,7 +67,7 @@ with TemporaryDirectory() as temp:
 
 # the order after `koop` and `verkoop` (spec 4.3): the purchase and the reaction, the price, the change, what is left
 with TemporaryDirectory() as temp, patch.multiple(terminal, SAVES=Path(temp), BACKUPS=Path(temp) / 'backups'):
-    from game.engine import echo
+    from taalreiziger.engine import echo
 
     def market(slot, **settings):
         save = terminal.fresh()

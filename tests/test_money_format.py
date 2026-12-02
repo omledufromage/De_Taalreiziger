@@ -1,10 +1,10 @@
 """Spec 03 step E3: the money formatter (money, purse, number) and the coin_label wrapper."""
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
-from game.engine import foundation
-from game.engine.money import NBSP, money, number, purse
+from taalreiziger.engine import foundation
+from taalreiziger.engine.money import NBSP, money, number, purse
 
 
 def f(value, spec):

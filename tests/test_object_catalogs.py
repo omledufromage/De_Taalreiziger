@@ -8,11 +8,14 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.paths import DATA_DIR, PROJECT_ROOT
+DATA_REL = DATA_DIR.relative_to(PROJECT_ROOT)
 from tools.build_world import WorldBuildError, export_world
-from game.data import objects
-from game.quests import quest_system
-from game.quests.linked_quest import Stage
+from taalreiziger.records import objects
+from taalreiziger.quests import quest_system
+from taalreiziger.quests.linked_quest import Stage
 
 
 assert all(isinstance(quest_system.LOCAL_QUESTS[key], Stage)
@@ -25,9 +28,8 @@ def write(path, value):
 
 with TemporaryDirectory() as folder:
     install = Path(folder)
-    shutil.copy2(ROOT / 'terminal.py', install)
-    shutil.copytree(ROOT / 'game', install / 'game', ignore=shutil.ignore_patterns('__pycache__'))
-    data = install / 'game' / 'data'
+    copy_project(install)
+    data = install / DATA_REL
     region_file = data / 'regions' / 'het-dorpsplein.json'
     region = json.loads(region_file.read_text(encoding='utf-8'))
     square = next(room for room in region['rooms'] if room['id'] == 'r0_0_0')

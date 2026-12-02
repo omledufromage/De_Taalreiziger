@@ -8,13 +8,13 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse as purse_state
-from game.engine import echo  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse as purse_state
+from taalreiziger.engine import echo  # noqa: E402
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game.engine import foundation
-from game.engine import journey_planner
-from game import terminal
+from taalreiziger.engine import foundation
+from taalreiziger.engine import journey_planner
+from taalreiziger import terminal
 
 from fare_recovery import earn_fare
 starting_port = 'fd_nw_ext01'

@@ -8,11 +8,12 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine import purse
-from game.engine import journey_planner
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.engine import purse
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def walk(origin, destination):
@@ -45,8 +46,7 @@ def session(directory, lines, *args):
 
 with TemporaryDirectory() as tmp:
     directory = Path(tmp)
-    shutil.copy2(ROOT / 'terminal.py', directory)
-    shutil.copytree(ROOT / 'game', directory / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(directory)
     name = 'Nieuwe reiziger'
     output = session(directory, [
         'nieuw', name, '1', 'mens', 'ontdekkingsreiziger',

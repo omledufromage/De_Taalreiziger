@@ -4,9 +4,9 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
 
-from game.data.economy import records
+from taalreiziger.records.economy import records
 from tools.validate_content import AMOUNT_FIELDS
 
 

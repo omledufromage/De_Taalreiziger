@@ -9,8 +9,9 @@ import sys
 from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
-from game.engine.professions import RACES, SPECIALISATIONS
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
+from tools.project_copy import copy_project
+from taalreiziger.engine.professions import RACES, SPECIALISATIONS
 
 
 def session(folder, lines, *args, width=80):
@@ -23,8 +24,7 @@ def session(folder, lines, *args, width=80):
 
 with TemporaryDirectory() as temp:
     folder = Path(temp)
-    shutil.copy2(ROOT / 'terminal.py', folder)
-    shutil.copytree(ROOT / 'game', folder / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(folder)
 
     for race, specialization in zip(RACES, SPECIALISATIONS, strict=True):
         name = f'Releasetest {race}'
@@ -109,8 +109,7 @@ with TemporaryDirectory() as temp:
 
 with TemporaryDirectory() as tmp:
     install = Path(tmp)
-    shutil.copy2(ROOT / 'terminal.py', install)
-    shutil.copytree(ROOT / 'game', install / 'game', ignore=shutil.ignore_patterns('__pycache__'))
+    copy_project(install)
     prefix = ['nieuw', 'Helpproef', '1', 'mens', 'ontdekkingsreiziger']
     index = session(install, [*prefix, 'help', 'praat mevrouw peeters', 'kijk', 'stop'])
     assert 'TERMINAL ·' not in index

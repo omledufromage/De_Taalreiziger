@@ -1,10 +1,10 @@
-"""The shared opening matcher (game/quests/discovery.py) and the opening hint in quest_system."""
+"""The shared opening matcher (src/taalreiziger/quests/discovery.py) and the opening hint in quest_system."""
 from pathlib import Path
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.quests import quest_system  # noqa: E402
-from game.quests.discovery import Opening, conversation, person_names  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.quests import quest_system  # noqa: E402
+from taalreiziger.quests.discovery import Opening, conversation, person_names  # noqa: E402
 
 # Reading a fixture: onderzoek, bekijk or lees, with or without an article, trailing marks ignored.
 board = Opening('', 'onderzoek het bord')

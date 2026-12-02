@@ -7,15 +7,15 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import campaign_rewards
-from game.engine.echo import capitalize_first
-from game.quests import coastal_dispatch
-from game.engine import journey_planner
-from game.engine import journey_progress
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import campaign_rewards
+from taalreiziger.engine.echo import capitalize_first
+from taalreiziger.quests import coastal_dispatch
+from taalreiziger.engine import journey_planner
+from taalreiziger.engine import journey_progress
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def run(game, action, snippet=''):

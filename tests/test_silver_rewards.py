@@ -8,13 +8,13 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
 
-from game import terminal  # noqa: E402
-from game.data import economy  # noqa: E402
-from game.data.economy import Money  # noqa: E402
-from game.engine import foundation, purse  # noqa: E402
-from game.quests import archive_editing, coastal_dispatch, delivery_correction, linked_quest  # noqa: E402
+from taalreiziger import terminal  # noqa: E402
+from taalreiziger.records import economy  # noqa: E402
+from taalreiziger.records.economy import Money  # noqa: E402
+from taalreiziger.engine import foundation, purse  # noqa: E402
+from taalreiziger.quests import archive_editing, coastal_dispatch, delivery_correction, linked_quest  # noqa: E402
 
 SILVER = {key for key, entry in economy.records()['quests'].items() if entry.get('coin') == 'zilver'}
 assert len(SILVER) == 29, len(SILVER)

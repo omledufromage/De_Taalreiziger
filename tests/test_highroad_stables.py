@@ -6,15 +6,15 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import foundation
-from game.engine import journey_planner
-from game.quests import owned_mount as mount
-from game.quests import quest_system
-from game.quests import stable_care as care
-from game import terminal
-from game.engine.world_clock import clock_minutes
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import foundation
+from taalreiziger.engine import journey_planner
+from taalreiziger.quests import owned_mount as mount
+from taalreiziger.quests import quest_system
+from taalreiziger.quests import stable_care as care
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import clock_minutes
 
 WATERDEEP = 'fd_wd_hire_stable'
 

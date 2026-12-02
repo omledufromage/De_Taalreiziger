@@ -1,11 +1,12 @@
 """Current alpha5 connectivity and traceable educational gateway contract."""
 from pathlib import Path
 import json,sys,tempfile,io,contextlib
-p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
-from game import terminal
-from game.engine import foundation, geography
-w=json.loads((p / 'game/data/world_export.json').read_text());reg=json.loads((p / 'game/data/legacy_region_registry.json').read_text());R={r['id']:r for r in w['rooms']}
-manifest=json.loads((p / 'game/data/world_manifest.json').read_text())
+p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p)); sys.path.insert(0, str(p / 'src'))
+from taalreiziger.paths import DATA_DIR
+from taalreiziger import terminal
+from taalreiziger.engine import foundation, geography
+w=json.loads((DATA_DIR / 'world_export.json').read_text());reg=json.loads((DATA_DIR / 'legacy_region_registry.json').read_text());R={r['id']:r for r in w['rooms']}
+manifest=json.loads((DATA_DIR / 'world_manifest.json').read_text())
 assert len(R)==manifest['rooms']
 assert len(reg['entries'])==33
 assert len({x['legacy_area_id'] for x in reg['entries']})==33

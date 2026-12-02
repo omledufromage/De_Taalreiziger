@@ -7,14 +7,14 @@ from types import SimpleNamespace
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game import terminal
-from game.engine import answer_fields as af, foundation
-from game.engine.money import money, number
-from game.language.answer_quality import normalize
-from game.quests import adbar_tool_loan as loan
-from game.quests import dock_cart as cart
-from game.quests import linked_quest
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger import terminal
+from taalreiziger.engine import answer_fields as af, foundation
+from taalreiziger.engine.money import money, number
+from taalreiziger.language.answer_quality import normalize
+from taalreiziger.quests import adbar_tool_loan as loan
+from taalreiziger.quests import dock_cart as cart
+from taalreiziger.quests import linked_quest
 
 # ---------------------------------------------------------------------------------------------- variants and expand
 v = set(af.variants(money(12, 'koper')))

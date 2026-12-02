@@ -7,10 +7,10 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.language import language_practice
-from game.quests import quest_system
-from game import terminal
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.language import language_practice
+from taalreiziger.quests import quest_system
+from taalreiziger import terminal
 
 
 def act(game, command, *replies):

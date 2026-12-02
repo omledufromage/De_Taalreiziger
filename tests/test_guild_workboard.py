@@ -6,12 +6,12 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import careers
-from game.engine.professions import GUILD_BOARD
-from game import terminal
-from game.engine.world_clock import clock_minutes
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import careers
+from taalreiziger.engine.professions import GUILD_BOARD
+from taalreiziger import terminal
+from taalreiziger.engine.world_clock import clock_minutes
 
 
 def act(game, command, *expected):

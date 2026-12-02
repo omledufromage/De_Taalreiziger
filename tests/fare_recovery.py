@@ -1,7 +1,7 @@
 """Exercise the real terminal commands for a zero-cash ordinary fare."""
-from game.engine import purse
-from game.engine.careers import RECOVERY_PAY, TRAVEL_FUND
-from game.engine.professions import JOBS
+from taalreiziger.engine import purse
+from taalreiziger.engine.careers import RECOVERY_PAY, TRAVEL_FUND
+from taalreiziger.engine.professions import JOBS
 
 
 def earn_fare(game, command, required):

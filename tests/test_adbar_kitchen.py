@@ -7,13 +7,13 @@ import sys
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from game.engine import purse
-from game.engine import echo
+sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+from taalreiziger.engine import purse
+from taalreiziger.engine import echo
 import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
-from game.quests import adbar_kitchen as quest
-from game.engine import foundation
-from game import terminal
+from taalreiziger.quests import adbar_kitchen as quest
+from taalreiziger.engine import foundation
+from taalreiziger import terminal
 
 
 def run(game, action, expected):

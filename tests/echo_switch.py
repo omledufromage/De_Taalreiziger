@@ -31,7 +31,7 @@ def mode():
 
 
 def apply(echo):
-    """Set the echo mode the tests run in (call right after importing game.engine.echo)."""
+    """Set the echo mode the tests run in (call right after importing taalreiziger.engine.echo)."""
     echo.DEFAULT_MODE = mode()
 
 
