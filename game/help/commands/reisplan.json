@@ -13,6 +13,16 @@
       "reisplan <stad> vermijd trappen",
       "Vermijd gemarkeerde trappen op het pad langs de Rauvin.",
       "Avoid marked stairs on the Rauvin path"
+    ],
+    [
+      "loop bekend <stad>",
+      "Loop naar een halte waar je al geweest bent, alleen langs plaatsen die je kent. Het spel toont de reistijd.",
+      "Walk to a stop you have already visited, only through places you know. The game shows the travel time."
+    ],
+    [
+      "loop bekend <stad> vermijd trappen",
+      "Hetzelfde, zonder gemarkeerde trappen.",
+      "The same, without marked stairs."
     ]
   ]
 }

@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests.everyday_quests import ASSIGNMENTS
 from game.engine import journey_planner
 from game import terminal
@@ -33,21 +34,21 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_wd_gate'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('short', save)
     game = terminal.Game('short')
     for stage in ASSIGNMENTS:
         walk(game, stage.START)
         command(game, 'quest neem ' + stage.TITLE, stage.TITLE)
         command(game, 'quest antwoord ' + stage.answers[0], 'Lees eerst')
-        before = game.s['foundation']['coins']
+        before = purse.purse_value(game.s['foundation'])
         for source in stage.sources:
             walk(game, source.room or stage.START)
             command(game, source.command, source.text)
         game = terminal.Game('short')
         walk(game, stage.START)
         command(game, 'quest antwoord onjuist', stage.feedback)
-        assert game.s['foundation']['coins'] == before
+        assert purse.purse_value(game.s['foundation']) == before
         command(game, 'quest antwoord ' + stage.answers[0], stage.self_check)
         expected = stage.result
         if stage.alternatives:
@@ -58,7 +59,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'onderzoek ' + stage.outcome_fixture, expected)
         game = terminal.Game('short')
         command(game, 'quest inleveren', expected)
-        assert game.s['foundation']['coins'] == before + stage.reward
+        assert purse.purse_value(game.s['foundation']) == before + stage.reward
         assert game.s['foundation']['learning_evidence'][-1]['result'] == expected
     assert len(game.s['foundation']['learning_evidence']) == 7
     assert not game.s['foundation']['journeys']

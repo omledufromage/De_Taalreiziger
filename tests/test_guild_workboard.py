@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import careers
 from game.engine.professions import GUILD_BOARD
 from game import terminal
@@ -45,12 +46,12 @@ with TemporaryDirectory() as folder, patch.multiple(
         game = terminal.Game(role)
         act(game, 'werk', first['text'])
         f = game.s['foundation']
-        before = f['coins']
+        before = purse.purse_value(f)
         time = clock_minutes(game.s['worldClock'])
         act(game, 'werk antwoord onzin', first['hint'])
-        assert f['coins'] == before and clock_minutes(game.s['worldClock']) == time
+        assert purse.purse_value(f) == before and clock_minutes(game.s['worldClock']) == time
         act(game, 'werk antwoord ' + first['answers'][0], '25 koperstukken')
-        assert f['coins'] == before + 25
+        assert purse.purse_value(f) == before + 25
         assert f['profession_xp'][role] == 4
         assert clock_minutes(game.s['worldClock']) - time == careers.SHIFT_HOURS * 60
         act(game, 'werk antwoord ' + first['answers'][-1], 'Lees eerst')
@@ -62,10 +63,10 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'werk antwoord ' + advanced['answers'][-1], '30 koperstukken')
         game = terminal.Game(role)
         f = game.s['foundation']
-        assert f['coins'] == before + 55 and f['profession_xp'][role] == 9
+        assert purse.purse_value(f) == before + 55 and f['profession_xp'][role] == 9
         assert {first['id'],advanced['id']} <= set(f['career']['paid_jobs'])
         assert advanced['title'] not in act(game, 'werk kies ' + advanced['id'])
-        assert f['coins'] == before + 55
+        assert purse.purse_value(f) == before + 55
         assert [item['task'] for item in f['learning_evidence']] == [
             'job:' + first['id'], 'job:' + advanced['id']
         ]

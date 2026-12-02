@@ -26,6 +26,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game import terminal  # noqa: E402
 from game.quests import museum_counts, museum_visit as museum, quest_system  # noqa: E402
 
@@ -111,7 +112,7 @@ def expected_interview(plan):
 def game_at(slot, scenario=None, sources=True, accepted=True, room=museum.START, **task):
     save = terminal.fresh()
     save['room'] = room
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     if accepted:
         save['acceptedQuests'] = [museum.KEY]
         save['trackedQuest'] = museum.KEY
@@ -215,10 +216,23 @@ for word, shown in out_of_range:
         assert size(typed) == (None, 'interview_size_out_of_range', {'number': shown}), typed
 assert size('Één') == size('E\u0301e\u0301n') == (None, 'interview_size_out_of_range', {'number': ONE})
 assert size('dertig.') == (None, 'interview_size_out_of_range', {'number': 'dertig'})
+# The tail `zeker` and the frames `de/een groep van {n} mensen` (TODO 5); bare `zeker` stays refused.
+for typed in ('ja zeker', 'ja, zeker', 'jawel, zeker', 'Ja, zeker.'):
+    assert booking(typed) == (True, None, {}), typed
+for typed in ('de groep van zes mensen', 'een groep van zes mensen', 'de groep van 6 mensen'):
+    assert size(typed) == (6, None, {}), typed
+assert size('de groep van vier mensen') == (4, None, {})
+# CR-I2-1: a very long digit string is out of range, not a crash; leading zeros do not count.
+for digits in ('9' * 5000, '1' + '0' * 4300, '9' * 10):
+    assert size(digits)[1] == 'interview_size_out_of_range', digits[:5]
+    assert size(digits)[2]['number'] == digits[:9]
+    assert size(f'de groep van {digits}')[1] == 'interview_size_out_of_range'
+assert size('0' * 5000 + '6') == (6, None, {})
+assert size('0' * 5000) == (None, 'interview_size_out_of_range', {'number': '0'})
 # Anything else: more than one word outside a frame, a unit inside a frame that does not name it, a part
 # of the day, ja/nee, a time that is no tour hour, a unit alone, a non-ASCII digit, an unknown frame.
 invalid_sizes = ('zes zeven', 'zes personen mensen', 'het zijn er vier personen', 'de groep van vier man',
-                 'de groep van vier mensen', 'voormiddag', 'ja', 'nee', 'zes uur', 'om zes', '6u', 'om', 'uur',
+                 'voormiddag', 'ja', 'nee', 'zes uur', 'om zes', '6u', 'om', 'uur',
                  'personen', '6.5', 'zesje', '٦', 'zes-personen', 'de groep van', 'de groep van zes zeven',
                  'de groep is zes', 'groep zes', 'er zijn zes', 'om 10 personen', '10 uur personen', 'tienu')
 for typed in invalid_sizes:
@@ -236,7 +250,7 @@ contradictions = [f'{word}{gap}{tail}' for words, tails, other in ((YES, NO_TAIL
 assert {'ja, dat hoeft niet', 'nee, dat moet', 'nee met reservatie', 'ja, zonder reservatie'} <= set(contradictions)
 for typed in contradictions:
     assert booking(typed) == (None, 'interview_invalid_booking', {}), typed
-for typed in ('ja nee', 'ja zeker', 'oké', 'ok', 'zeker', 'wel', 'niet', 'met reservatie', 'zes', '10',
+for typed in ('ja nee', 'nee zeker', 'nee, zeker', 'oké', 'ok', 'zeker', 'wel', 'niet', 'met reservatie', 'zes', '10',
               'misschien', 'j', 'jaa', 'nee, ja', 'jahoor', 'neehoor', 'nee, dat moet niet', 'ja, graag',
               'hoor', 'dat moet', 'ja hoor hoor', 'nee, hoor, dat hoeft niet'):
     assert booking(typed) == (None, 'interview_invalid_booking', {}), typed
@@ -266,11 +280,11 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert out.splitlines() == [feedback('handin_ok')] + [
             feedback('outcome_ok', size=WORDS[size], hour=hour) for size, hour, _ in plan] + [
             feedback('paid', amount=24)], (code, out)
-        assert g.s['foundation']['coins'] == 24 and museum.REWARD == 24
+        assert purse.purse_value(g.s['foundation']) == 24 and museum.REWARD == 24
         assert g.s['foundation']['learning_evidence'] == [evidence_for(code)], code
         task = museum.state(g.s)
         assert task['plan'] == plan and 'draft' not in task and 'interview' not in task
-        assert feedback('completed') in run(g, 'quest inleveren') and g.s['foundation']['coins'] == 24
+        assert feedback('completed') in run(g, 'quest inleveren') and purse.purse_value(g.s['foundation']) == 24
         for command in ('quest plan', 'quest antwoord zes', 'quest lees'):
             assert run(g, command).strip().endswith(feedback('completed')), command
         assert run(g, 'onderzoek bezoekbord').strip() == text(
@@ -320,7 +334,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
               for typed in ('voormiddag', 'ja', 'nee', 'zes zeven', 'het zijn er vier personen', 'zes uur',
                             'personen')],
         1: [(typed, [feedback('interview_invalid_booking')] + ask_booking(6))
-            for typed in ('zes', '10', 'oké', 'ja zeker', 'nee, dat moet', 'ja, dat hoeft niet', 'met reservatie',
+            for typed in ('zes', '10', 'oké', 'zeker', 'nee, zeker', 'nee, dat moet', 'ja, dat hoeft niet', 'met reservatie',
                           'niet', 'misschien', 'nee, dat moet niet')],
         2: [(typed, [feedback('interview_same_group', size='zes', other_hour=10, hour=14),
                      text('interview_format_size')]) for typed in ('zes', '6', '06', 'Zes personen.', '"6"',
@@ -463,7 +477,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert museum.state(g.s)['draft'] == plan and 'interview' not in museum.state(g.s)
         assert feedback('handin_ok') in run(g, 'quest inleveren')
         g = terminal.Game(f'reload_{step}')
-        assert g.s['foundation']['learning_evidence'] == [evidence_for('s4')] and g.s['foundation']['coins'] == 24
+        assert g.s['foundation']['learning_evidence'] == [evidence_for('s4')] and purse.purse_value(g.s['foundation']) == 24
         assert feedback('completed') in run(g, 'quest inleveren')
         assert len(terminal.Game(f'reload_{step}').s['foundation']['learning_evidence']) == 1
 
@@ -499,7 +513,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert out.splitlines() == expected, (number, out.splitlines(), expected)
         task = museum.state(g.s)
         assert task['errors'] == codes and task['failed_plan'] == plan and 'draft' not in task, number
-        assert task['attempts'] == 1 and g.s['foundation']['coins'] == 0, number
+        assert task['attempts'] == 1 and purse.purse_value(g.s['foundation']) == 0, number
         assert [key for key in ('notice', 'request') if key not in task] == cleared, number
         assert museum.progress(g.s) == text('progress_sources', count=2 - len(cleared))
         assert lines(g, 'quest inleveren') == [feedback('interview_need_plan')]
@@ -514,7 +528,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert interview(g, CORRECT[code]) == expected_interview(CORRECT[code]), number
         run(g, 'quest inleveren')
         assert g.s['foundation']['learning_evidence'] == [evidence_for(code, 2, codes)], number
-        assert g.s['foundation']['coins'] == 24
+        assert purse.purse_value(g.s['foundation']) == 24
 
     # --- Unknown sizes are judged at hand-in: an attempt, an outcome, a tip, Ivo cleared ---
     for code, (morning, afternoon) in museum.SCENARIOS.items():
@@ -530,7 +544,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
             feedback('handin_retry'), feedback('need_request')], (code, out)
         task = museum.state(g.s)
         assert task['attempts'] == 1 and task['errors'] == ['unknown_group'] and museum.missing_sources(task) == [
-            'request'] and task['failed_plan'] == plan and g.s['foundation']['coins'] == 0
+            'request'] and task['failed_plan'] == plan and purse.purse_value(g.s['foundation']) == 0
         # Two unknown groups (one of them a size from 8 up): the closing line for both once, the tip once.
         plan = [[unknown[0], 10, False], [unknown[-1], 14, True]]
         run(g, 'zuid', 'praat ivo over groepsbezoek', 'noord')
@@ -556,7 +570,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         run(g, 'quest inleveren')
         evidence = g.s['foundation']['learning_evidence'][-1]
         assert evidence == evidence_for(code, 4, task['errors']), code
-        assert evidence['errors'].count('unknown_group') == 4 and g.s['foundation']['coins'] == 24
+        assert evidence['errors'].count('unknown_group') == 4 and purse.purse_value(g.s['foundation']) == 24
 
     # --- Retries: three wrong hand-ins, then the right one ---
     g = game_at('retries', 's2')
@@ -569,7 +583,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     run(g, 'quest inleveren')
     assert g.s['foundation']['learning_evidence'] == [
         evidence_for('s2', 4, ['threshold_missed', 'exception_missed', 'time', 'time'])]
-    assert g.s['foundation']['coins'] == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
+    assert purse.purse_value(g.s['foundation']) == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
 
     # --- CR1-1 for the interview: the same answers give the same messages in all eight scenarios ---
     probes = ['quest lees', 'quest antwoord zes', 'quest inleveren', 'quest plan zes 10 nee, vier 14 ja']

@@ -1,12 +1,12 @@
 """Compare two cart offers and record a Dock Ward dispatch decision."""
 
 from game.content import load_content
-from game.data.economy import amount as economy_amount
+from game.data.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
 from game.language.answer_quality import normalize, strip_article
-from game.engine import foundation
+from game.engine import answer_fields, foundation
 
 CITY = CONTENT.text('city')
 KEY = 'dock_cart:dispatch'
@@ -20,17 +20,46 @@ ALLEY = 'fd_wd_cart_alley'
 RETURN = 'fd_wd_cart_return'
 REWARD = CONTENT.quest_reward()
 
-TEXTS = {
-    REQUEST: ('werkbrief', CONTENT.text('texts_2')),
-    OFFERS: ('offertes', CONTENT.text('texts_2_2')),
-}
-
 PLANS = {
     'afhalen': (economy_amount('other', 'dock_cart.quote.afhalen', 'amount'), '12', CONTENT.text('plans_afhalen_3')),
     'bezorgen': (economy_amount('other', 'dock_cart.quote.bezorgen', 'amount'), '11.30', CONTENT.text('plans_bezorgen_3')),
 }
-# Accepted proposals in content order -> plan ID kept in code (stored in saves as 'draft' and 'issued').
-ANSWERS = dict(zip(CONTENT.answers('main'), ('afhalen',) * 4 + ('bezorgen',) * 5, strict=True))
+# The puzzle's other two amounts (spec 03, section 7.3): the work order's ceiling and the rush quote above it. Read here
+# so that the registry is their single source.
+BUDGET = economy_amount('other', 'dock_cart.budget', 'amount')
+RUSH_QUOTE = economy_amount('other', 'dock_cart.quote.haast', 'amount')
+# Each accepted proposal names its plan with the first word, so the plan ID (stored in saves as 'draft' and 'issued')
+# follows from the answer itself, not from its position in the content file. The stem is the part all spellings share
+# (`bezorgen`, `bezorger`). An answer that names no plan is never accepted; tools/validate_content.py reports it.
+PLAN_STEMS = {'afhalen': 'afhal', 'bezorgen': 'bezorg'}
+
+
+def plan_of(answer):
+    words = answer.split()
+    return next((plan for plan, stem in PLAN_STEMS.items() if words and words[0].startswith(stem)), None)
+
+
+# The amounts the texts and answers name as fields (spec 03, 3.6): `{price_afhalen}`, `{price_bezorgen}`, `{budget}` and
+# `{price_haast}`, as the registry's typed values. The hours ("12", "11.30") stay typed.
+PRICE_AFHALEN = economy_money('other', 'dock_cart.quote.afhalen', 'amount')
+PRICE_BEZORGEN = economy_money('other', 'dock_cart.quote.bezorgen', 'amount')
+BUDGET_MONEY = economy_money('other', 'dock_cart.budget', 'amount')
+PRICE_HAAST = economy_money('other', 'dock_cart.quote.haast', 'amount')
+ANSWER_FIELDS = dict(price_afhalen=PRICE_AFHALEN, price_bezorgen=PRICE_BEZORGEN, budget=BUDGET_MONEY, price_haast=PRICE_HAAST)
+TEXTS = {
+    REQUEST: ('werkbrief', CONTENT.text('texts_2', budget=BUDGET_MONEY)),
+    OFFERS: ('offertes', CONTENT.text('texts_2_2', price_afhalen=PRICE_AFHALEN, price_bezorgen=PRICE_BEZORGEN,
+                                           price_haast=PRICE_HAAST)),
+}
+TEMPLATES = CONTENT.answers('main')
+ANSWERS = {}
+for _template in TEMPLATES:
+    _plan = plan_of(normalize(_template))
+    if _plan:
+        for _answer in answer_fields.expand((_template,), **ANSWER_FIELDS):
+            ANSWERS[_answer] = _plan
+# What perform() looks up: the normalised spelling, so `afhalen 12 12.00` reads like the other spellings.
+READABLE = {normalize(answer): plan for answer, plan in ANSWERS.items()}
 
 
 def state(save):
@@ -78,14 +107,21 @@ def perform(game, action):
         if set(task.get('read', [])) != set(TEXTS):
             print(CONTENT.text('perform_print_7'))
             return True
+        proposal = action.removeprefix('voorstel ')
+        slip = answer_fields.find_slip(proposal, TEMPLATES, **ANSWER_FIELDS)
+        if refusal := answer_fields.form_refusal(slip):
+            print(refusal)   # a form slip, not a misreading: no attempt counted
+            return True
         task['attempts'] = task.get('attempts', 0) + 1
-        choice = ANSWERS.get(normalize(action.removeprefix('voorstel ')))
+        choice = READABLE.get(normalize(proposal))
         if choice:
             task['draft'] = choice
             print(CONTENT.text('perform_print_11_message', value=PLANS[choice][2]))
             print(CONTENT.text('perform_print_8'))
         else:
             print(CONTENT.text('perform_print_9'))
+            if pointer := answer_fields.coin_pointer(slip):
+                print(pointer)
         game.save()
     elif action == 'inleveren':
         choice = task.get('draft')

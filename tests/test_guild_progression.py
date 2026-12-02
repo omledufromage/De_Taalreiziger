@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import guild_work
 from game.engine import journey_planner
 from game.engine import journey_progress
@@ -37,7 +38,7 @@ def walk(game, target):
 
 
 def prove_success(game, stage):
-    money = game.s['foundation']['coins']
+    money = purse.purse_value(game.s['foundation'])
     xp = game.s['foundation']['profession_xp'][stage.profession]
     verb = 'maak ' if stage.craft else 'quest antwoord '
     if stage.KEY not in game.s['acceptedQuests']:
@@ -50,7 +51,7 @@ def prove_success(game, stage):
         run(game, source.command, source.text)
     walk(game, stage.START)
     run(game, verb + 'onzin', stage.feedback)
-    assert game.s['foundation']['coins'] == money
+    assert purse.purse_value(game.s['foundation']) == money
     if stage.craft:
         run(game, 'quest antwoord ' + stage.answers[0], 'Typ maak voor het recept')
         run(game, 'maak', stage.prompt)
@@ -60,13 +61,13 @@ def prove_success(game, stage):
         run(game, 'quest volg ' + stage.TITLE, 'Je volgt:')
     game = terminal.Game(game.slot)
     assert stage.craft not in guild_work.crafts(game.s) if stage.craft else True
-    run(game, 'quest inleveren', f'{stage.reward} koperstukken')
-    assert game.s['foundation']['coins'] == money + stage.reward
+    run(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
+    assert purse.purse_value(game.s['foundation']) == money + stage.reward
     assert game.s['foundation']['profession_xp'][stage.profession] == xp + 1
     assert game.s['foundation']['learning_evidence'][-1]['task'] == stage.KEY
     run(game, 'onderzoek ' + stage.outcome_fixture, stage.result)
     run(game, 'quest inleveren', stage.result)
-    assert game.s['foundation']['coins'] == money + stage.reward
+    assert purse.purse_value(game.s['foundation']) == money + stage.reward
     return terminal.Game(game.slot)
 
 

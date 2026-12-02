@@ -19,9 +19,12 @@ from time import perf_counter
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game import terminal  # noqa: E402
 from game.engine import carried_items, natural_commands as natural  # noqa: E402
-from game.quests import crate_inquiry, museum_visit as museum, narrative_cases  # noqa: E402
+from game.quests import crate_inquiry, museum_visit as museum, narrative_cases, quest_system  # noqa: E402
 
 SQUARE, COURT, HALL, GALLERY = 'r0_0_0', 'fd_wd_knowledge_court', 'fd_wd_museum', 'fd_wd_memorial_gallery'
 DESK, FIEN = 'crate_wd_desk', 'fd_nw_guild'
@@ -225,9 +228,9 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     for number, command in enumerate(('geef pakket aan fien', 'geef het pakket aan bibliothecaris fien',
                                       'Geef Fien het pakket.', 'geef de bibliothecaris pakket')):
         game = delivery(f'hand{number}', FIEN)
-        coins = game.s['foundation']['coins']
+        coins = purse.purse_value(game.s['foundation'])
         text = run(game, command)
-        assert game.s['foundation']['quest_state'] == 'complete' and game.s['foundation']['coins'] > coins, (command, text)
+        assert game.s['foundation']['quest_state'] == 'complete' and purse.purse_value(game.s['foundation']) > coins, (command, text)
         assert terminal.Game(f'hand{number}').s['foundation']['quest_state'] == 'complete'
     other = delivery('hand_other', FIEN)
     assert run(other, 'opdracht afleveren fien') == run(delivery('hand_same', FIEN), 'geef pakket aan fien')
@@ -274,7 +277,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert run(game, 'geef joren de').strip() == message('give_what', name='Bewaker Joren')
         assert run(game, 'geef aan ivo').strip() == message('talk_absent_company', name='Ivo', names=two)
         assert run(game, 'geef ivo pen').strip() == message('talk_absent_company', name='Ivo', names=two)
-        assert run(game, 'geef aan') == run(game, 'geef')  # nothing at all: today's hint
+        assert run(game, 'geef aan') == run(game, 'geef')  # nothing at all: the same question as bare geef
         for command in ('geef de pen', 'geef aan joren', 'geef joren'):
             assert 'Aan is' not in run(game, command) and 'De is' not in run(game, command)
     # CR1-4/PT1-1: the parcel, while a delivery is active, is never "not carried".
@@ -331,6 +334,49 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     plain = game_at('r1_noquest', SQUARE)
     run(plain, 'neem notitieboekje')
     assert terminal.CONTENT.text('run_print_25') not in run(plain, 'geef notitieboekje aan peeters')
+    # CR2-2: a finished quest no longer brings the hint back (acceptedQuests never shrinks).
+    with patch.object(quest_system, 'done', lambda save, qid: True):
+        assert terminal.CONTENT.text('run_print_25') not in run(game, 'geef notitieboekje aan peeters')
+    assert natural.unfinished_quest(game) and not natural.unfinished_quest(plain)
+    # TAAL2-1: bare `geef` asks what and to whom (CR1-5: no fallback any more).
+    written = natural.CONTENT.text('give_usage')
+    assert run(plain, 'geef').strip() == run(plain, 'geef .').strip() == written
+    usage = 'test usage line'
+    with patch.dict(natural.CONTENT.record['texts'], {'give_usage': usage}):
+        assert run(plain, 'geef').strip() == run(plain, 'geef .').strip() == run(plain, 'geef ?').strip() == usage
+        assert terminal.CONTENT.text('run_print_25') not in run(game, 'geef')
+        assert run(plain, 'geef notitieboekje aan peeters').strip() != usage  # other forms unchanged
+    # CR2-3: `onderzoek .` has no object: the same hint as `lees .`, not the character sheet.
+    for command in ('onderzoek .', 'bekijk !', 'onderzoek ?'):
+        assert run(plain, command).strip() == message('read_what'), command
+    # CR2-1: a compound ending needs 5 letters and a head of 4: no false friends, real compounds stay.
+    for typed, word, expected in (('raam', 'kraam', False), ('tekening', 'aantekening', False), ('lage', 'etalage', False),
+                                  ('vraag', 'aanvraag', False), ('omslag', 'verzendomslag', True),
+                                  ('plattegrond', 'museumplattegrond', True), ('bord', 'bezoekbord', False),
+                                  ('bericht', 'doorgangsbericht', True), ('raam', 'raam', True)):
+        assert natural.word_run(typed, 'de ' + word) is expected, (typed, word)
+    card = {'id': 'x_card', 'nl': 'de afspraakkaart voor de kraam', 'slot': 'voorwerp', 'collectible': False}
+    with patch.dict(terminal.ROOMS, {SQUARE: dict(terminal.ROOMS[SQUARE], items=[card])}):
+        game2 = game_at('r2_raam', SQUARE)
+        for command in ('onderzoek raam', 'lees raam'):
+            # `raam` is not a compound ending (kraam), but the one object that ends in it gets a question, no action
+            assert run(game2, command).strip() == natural.CONTENT.text(
+                'did_you_mean', object=card['nl']), command
+        assert run(game2, 'lees afspraakkaart').strip() and UNKNOWN not in run(game2, 'lees afspraakkaart')
+    # CR1-2: bare `onderzoek` gives the read hint; bare `bekijk` stays the inventory shortcut
+    assert run(plain, 'onderzoek').strip() == message('read_what')
+    # PT1-6: asking the room's person about the thing the room offers runs that action.
+    market, guild = 'fd_wd_market', 'fd_wd_guild'
+    shop = game_at('r2_shop', market)
+    prices = run(shop, 'prijzen')
+    assert prices.strip()
+    for command in ('vraag linde naar prijzen', 'praat linde over prijzen', 'vraag koopvrouw linde over de prijzen'):
+        assert run(shop, command) == prices, command
+    assert message('talk_nothing_about', name='Koopvrouw Linde', topic='werk') in run(shop, 'vraag linde naar werk')  # not offered here
+    work = game_at('r2_work', guild)
+    asked = run(work, 'vraag bas naar werk')   # the first `werk` starts the training, the second reads it again
+    assert 'WERK' in asked and 'niets vertellen' not in asked and 'WERK' in run(work, 'werk')
+    assert message('talk_nothing_about', name='Koerier Bas', topic='prijzen') in run(work, 'vraag bas naar prijzen')
     # PT1-3: a part of an object's name is enough; two candidates are asked; people stay people.
     game = game_at('r1_parts', DESK)
     full = run(game, 'lees het bericht uit triboar')

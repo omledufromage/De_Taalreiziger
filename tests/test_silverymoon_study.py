@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game.quests import silverymoon_study as study
 from game import terminal
@@ -40,7 +41,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('study')
     assert study.TITLE in command(game, 'quest reeks')
     assert 'naar Silverymoon' in command(game, 'reis silverymoon gewone')
-    balance = game.s['foundation']['coins']
+    balance = purse.purse_value(game.s['foundation'])
     command(game, *(['zuid'] * 4))
     assert game.s['room'] == study.ENTRY
     command(game, 'west')
@@ -86,7 +87,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'oost', 'oost', 'oost', 'noord')
     assert 'boeken bovenaan' in command(game, 'onderzoek kaartje op het rek')
     assert new_rooms <= set(game.s['visited'])
-    assert game.s['foundation']['coins'] == balance + sum(stage.reward for stage in study.STAGES)
+    assert purse.purse_value(game.s['foundation']) == balance + sum(stage.reward for stage in study.STAGES)
     assert [e['task'] for e in game.s['foundation']['learning_evidence']] == [stage.KEY for stage in study.STAGES]
 
     command(game, 'zuid', 'oost', *(['noord'] * 4))

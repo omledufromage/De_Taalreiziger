@@ -131,14 +131,17 @@
       "item": "item_fd_av_rest",
       "npc": "Bakker Veerle",
       "npc_description": "Veerle snijdt een brood in tweeën en legt beide helften op een schone plank.",
-      "dialogue": "Hier kun je brood en water kopen. Zet je tas maar daar.",
+      "dialogue": "Hier kunt u brood en water kopen. Zet uw tas maar daar.",
       "intro": "Het lage afdak ruikt naar warm brood. Naast de oven staat een kruik water. Wie uit de pas komt, kan de tas even op de plank leggen. Veerle houdt één van de bekers apart. Op de halte hangt een briefje voor de reizigers.",
       "exits": {
         "west": "fd_av_stop",
         "zuidwest": "fd_av_beekbank"
       },
       "quests": [],
-      "feature": null
+      "feature": null,
+      "npc_pronoun": "zij",
+      "npc_short_name": "Veerle",
+      "npc_register": "u"
     }
   ]
 }

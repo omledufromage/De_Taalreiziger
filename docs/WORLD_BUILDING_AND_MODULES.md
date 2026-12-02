@@ -123,14 +123,16 @@ Run these from the project directory:
 
 ```bash
 python3 tools/build_world.py --check
-python3 quality/audit.py
+python3 tools/run_tests.py
 python3 terminal.py
 ```
+
+Before a release, also run the project's quality audit (kept in the private repository; not part of the public copy).
 
 Replay the changed feature from its normal entry point. Walk there and
 back, find the clue with beginner hints off, accept by the displayed title,
 try a wrong answer, finish the quest, and reload. For a service, check the
 relevant price, clock change, blocked route or item transfer. Inspect
-the current audit report (`quality/reports/latest.md`) for world counts and
+the current audit report (written by the quality audit) for world counts and
 test results, and update the release report when shipping changes. Automated checks document playable behaviour. Report
 editorial review, CEFR calibration and learner transfer separately.

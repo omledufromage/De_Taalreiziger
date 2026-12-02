@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game import terminal
@@ -78,7 +79,7 @@ with TemporaryDirectory() as tmp:
     assert [entry['task'] for entry in state['foundation']['learning_evidence']] == [
         'market_allocation:receipt', 'neighbourhood_lesson:arrival',
     ]
-    assert state['foundation']['coins'] == 300 + 12 - 40 + 8
+    assert purse.purse_value(state['foundation']) == 300 + 12 - 40 + 8
     resumed = session(directory, ['quest route voor het eerst naar de buurtles', 'stop'], '--slot', name)
     assert 'Ik wil graag meedoen' in resumed
     print('PASS: from a new character, use required clues in the old shipping office and library, complete both stages and resume.')

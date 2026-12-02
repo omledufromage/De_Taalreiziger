@@ -33,5 +33,5 @@ def observe(game, command):
 
 def local_scene(game):
     if game.s['room'] == GARDEN:
-        return CONTENT.text('local_scene_return') + ROAD + ' of ' + TAERN + '.'
+        return CONTENT.text('local_scene_return') + CONTENT.text('local_scene_choice', road=ROAD, taern=TAERN)
     return ''

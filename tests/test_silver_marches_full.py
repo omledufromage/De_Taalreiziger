@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_coast as coast
 from game.story import marches_aftercare as aftercare
@@ -50,10 +51,10 @@ def resolve(game, stage, answer):
         act(game, source.command, source.text)
     walk(game, stage.START)
     if stage.KEY == council.DECISION:
-        before = game.s['foundation']['coins']
+        before = purse.purse_value(game.s['foundation'])
         if not council.can_renew(game.s):
             act(game, 'quest antwoord liga reizigers', 'niet met een nieuwe Liga ingestemd')
-            assert game.s['foundation']['coins'] == before
+            assert purse.purse_value(game.s['foundation']) == before
         act(game, 'quest antwoord pact mijn', stage.feedback)
     act(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
     if physical := stage.required_action:
@@ -65,7 +66,7 @@ def resolve(game, stage, answer):
         walk(game, stage.START)
     if stage.KEY == council.DECISION:
         assert set(council.stations(game.s)) <= {south.COURT}
-    act(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+    act(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
 
 with TemporaryDirectory() as folder, patch.multiple(
@@ -137,10 +138,10 @@ with TemporaryDirectory() as folder, patch.multiple(
             walk(game, 'fd_ev_r00')
             act(game, 'routes', 'verzameling rit opvangkaart')
             act(game, 'verzameling rit opvangkaart', 'Silverymoon', '38 uur, 0 koperstukken')
-            coins = game.s['foundation']['coins']
+            coins = purse.purse_value(game.s['foundation'])
             act(game, 'verzameling rit opvangkaart silverymoon', 'Betaald: 0 koperstukken')
             assert game.s['room'] == 'fd_sm_r00'
-            assert game.s['foundation']['coins'] == coins
+            assert purse.purse_value(game.s['foundation']) == coins
             assert game.s['foundation']['journeys'][-1]['kind'] == 'opvangrit'
             game = terminal.Game(tag)
             assert ride.AVAILABLE_AT in game.s['foundation']
@@ -201,7 +202,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             act(game, aftercare.MARA_VISIT, 'als Mara zelf vraagt')
             assert aftercare.VISIT not in game.s['foundation']
         assert len(game.s['foundation']['learning_evidence']) == len(silver_marches.STAGES) + (2 if tag == 'pact' else 0)
-        assert game.s['foundation']['coins'] == (
+        assert purse.purse_value(game.s['foundation']) == (
             300 + sum(stage.reward for stage in silver_marches.STAGES) + (41 if tag == 'pact' else 0)
         )
 

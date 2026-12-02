@@ -15,11 +15,13 @@ import random
 import re
 import shutil
 import uuid
+from game.engine import purse
+from game.engine import money as money_format
 from datetime import datetime, timezone
 from pathlib import Path
 from game.data import DATA_DIR, objects
 from game import help as game_help
-from game.engine import appearance, capacity, carried_items, doors, guilds, lighting, local_maps, newbie, roaming_npcs, world_maps
+from game.engine import appearance, capacity, carried_items, doors, echo, guilds, lighting, local_maps, newbie, roaming_npcs, world_maps
 from game.terminal_colors import bold, dialogue, italic, named_entrance, styled
 from game.engine.harptos import date_on
 from game.engine.world_clock import advance_clock, clean_clock, daylight_text, is_night, weather_info
@@ -52,6 +54,8 @@ from game.quests import regional_tasks
 from game.quests import narrative_cases
 from game.quests import quest_system
 from game.engine import player_reports
+from game.engine import numbers_help
+from game.engine import bank
 from game.engine.professions import RACES, SPECIALISATIONS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -168,7 +172,8 @@ def prompt_text(s,r):
     first=CONTENT.text('prompt_text_first', label=current.label, t=t, season=current.season, weather=weather, directions=directions)
     tracked=s.get('trackedQuest')
     label=quest_system.label(tracked,quest_lookup) if tracked else None
-    if not label:label=CONTENT.text('prompt_text_label')
+    if not label and foundation.parcel_held(s):label=foundation.status_label()      # the starting delivery is not a tracked quest
+    elif not label:label=CONTENT.text('prompt_text_label')
     elif quest_system.done(s,tracked):label='✓ '+label
     else:label+=' '+quest_system.progress(s,tracked)
     w=s['wilderness'];second=CONTENT.text('prompt_text_second', value=w['thirst'], value_2=w['hunger'], label=label)
@@ -228,6 +233,8 @@ def load(slot):
     if out.get('trackedQuest') not in out['acceptedQuests']:
         out['trackedQuest'] = None
     out.setdefault('magicSettings',{}).setdefault('nouns',True)
+    if out['magicSettings'].setdefault('echo', echo.DEFAULT_MODE) not in echo.MODES:
+        out['magicSettings']['echo'] = echo.DEFAULT_MODE
     try:
         foundation.clean(out)
     except (AttributeError, KeyError, TypeError, ValueError, OverflowError) as error:
@@ -382,7 +389,8 @@ class Game:
     def interaction_hint(self, *commands):
         if not newbie.enabled(self.s):
             return ''
-        return ' (typ ' + ' · '.join(italic(command) for command in commands) + ')'
+        return CONTENT.text('interaction_hint',
+                            commands=' · '.join(italic(command) for command in commands))
 
     def show_room_exits(self):
         r = self.room
@@ -465,7 +473,7 @@ class Game:
         magic_items.local_hint(self)
         if r['id'] in foundation.GUILDS:
             print(CONTENT.text('look_print_12_message', value=self.interaction_hint(CONTENT.text('look_print_16'), 'werk', CONTENT.text('look_print_17'))))
-        elif r['id'] in foundation.RECOVERY_SITES and self.s['foundation']['coins'] < economy_amount('other', 'recovery.notice_threshold', 'amount'):
+        elif r['id'] in foundation.RECOVERY_SITES and purse.purse_value(self.s['foundation']) < economy_amount('other', 'recovery.notice_threshold', 'amount'):
             print(CONTENT.text('look_print_18_message', value=self.interaction_hint('werk nood')))
         if r['id'] == 'fd_wd_gate' and not quest_system.done(self.s, quest_system.STARTER_ID):
             print(CONTENT.text('look_print_13_message', value=self.interaction_hint(CONTENT.text('look_print_19'))))
@@ -702,7 +710,9 @@ class Game:
             if quest not in self.s['done']:
                 self.s['done'].append(quest)
         self.save()
-        print(CONTENT.text('take_item_print_3'), item['nl'] + lighting.item_tags(item))
+        tags = lighting.item_tags(item)
+        if tags or not echo.act(self, 'neem', item=item):
+            print(CONTENT.text('take_item_print_3'), item['nl'] + tags)
 
     def inspect_fixture(self, subject):
         for item in self.room.get('items', ()):
@@ -1037,6 +1047,7 @@ class Game:
         self.previous_room = self.s['room']
         self.previous_clock = self.s['worldClock'].copy()
         s=' '.join(cmd.lower().strip().split())
+        echo.begin_command(self)  # also for an empty line: it ends a streak of repeated echoes
         if not s:return True
         if natural_commands.route(self, s, self.dispatch):return True
         return self.dispatch(s)
@@ -1044,6 +1055,10 @@ class Game:
     def dispatch(self, s, probe=False):
         """Run one normalised command. With `probe`, stop before the generic fallbacks and say whether a
         specific handler accepted it (natural_commands tries rewritten forms this way)."""
+        if echo.handle_setting(self, s):
+            return True
+        if numbers_help.handle(s):
+            return True
         if (newbie.handle(self, s) or lighting.handle(self, s)
                 or appearance.inspect_self(self, s) or appearance.handle(self, s)
                 or guilds.handle(self, s)):
@@ -1059,6 +1074,8 @@ class Game:
             if s in {'reisplan', 'wacht', 'slaap'} or s.startswith(('reisplan ', 'wacht ')):
                 print(CONTENT.text('run_print_5'))
                 return True
+        if bank.handle(self, s, probe):
+            return True
         if s=='prompt':print(CONTENT.text('run_print_12_message', value=self.s.get('promptMode', 'standaard')));return True
         if s.startswith('prompt '):
             mode=s.split(' ',1)[1]
@@ -1218,9 +1235,9 @@ class Game:
         elif s=='personage':
             print(CONTENT.text('run_print_26'),self.s['profile'].get('name') or self.slot,CONTENT.text('run_print_27'),len(self.s['visited']))
             print(CONTENT.text('run_print_28'),self.s['correct'],CONTENT.text('run_print_29'),self.s['attempted'],CONTENT.text('run_print_30'),self.wild['hunger'],CONTENT.text('run_print_31'),self.wild['thirst'])
-            print(CONTENT.text('run_print_32'),foundation.initialize(self.s)['coins'],CONTENT.text('run_print_33'),len(self.s['foundation']['learning_evidence']))
+            print(CONTENT.text('run_print_32'),money_format.purse_short(purse.purse_of(foundation.initialize(self.s))) + CONTENT.text('run_print_33'),len(self.s['foundation']['learning_evidence']))
             f = self.s['foundation']
-            profession = f['profession'] if f['career']['started'] else 'nog niet gekozen'
+            profession = f['profession'] if f['career']['started'] else CONTENT.text('profession_none')
             print(CONTENT.text('run_print_34'),self.s['profile'].get('race','mens'),CONTENT.text('run_print_35'),CONTENT.text('run_print_37').join(advancement.active_classes(self.s)),CONTENT.text('run_print_36'),profession)
             print(journey_progress.summary(self))
             campaign_journal.show_character_progress(self.s)

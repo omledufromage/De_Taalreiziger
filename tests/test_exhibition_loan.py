@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import exhibition_loan as quest
 from game.engine import journey_planner
 from game import terminal
@@ -42,7 +43,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_nw_market'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest reeks leilon', quest.TITLE)
@@ -60,10 +61,10 @@ with TemporaryDirectory() as tmp, patch.multiple(
         for stage in quest.STAGES:
             if slot == 'afdruk' and stage.KEY == 'exhibition_loan:packing':
                 walk(game, 'fd_ll_stop')
-                balance = game.s['foundation']['coins']
+                balance = purse.purse_value(game.s['foundation'])
                 journey = run(game, 'reis waterdeep gewone', 'Betaald')
                 assert game.s['room'] == 'fd_wd_stop'
-                paid = balance - game.s['foundation']['coins']
+                paid = balance - purse.purse_value(game.s['foundation'])
                 assert paid == 25
                 print('> reis waterdeep gewone\n' + journey.splitlines()[0])
 
@@ -112,7 +113,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             else:
                 paid_out = run(game, 'quest inleveren', result)
                 if stage is quest.STAGES[-1]:
-                    assert 'Bijzondere beloning: De handelaarskaart' in paid_out
+                    assert 'bijzondere beloning: de handelaarskaart' in paid_out.lower() and '\nBijzondere beloning: ' in '\n' + paid_out
             game = terminal.Game(slot)
             run(game, 'quest inleveren', result)
             run(game, 'onderzoek ' + stage.outcome_fixture, result)
@@ -137,6 +138,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert (quest.COPY_END if permitted == quest.ORIGINAL else quest.ORIGINAL_END) not in waiting
         evidence = game.s['foundation']['learning_evidence']
         assert [row['task'] for row in evidence] == [stage.KEY for stage in quest.STAGES]
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in quest.STAGES) - paid
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in quest.STAGES) - paid
         assert len(game.s['foundation']['journeys']) == (1 if paid else 0)
         print(f'PASS: {slot}, three settlements, consent-specific packing, caption and pickup')

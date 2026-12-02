@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import delivery_correction as case
 from game.quests import dock_permit
 from game.engine import journey_planner
@@ -40,7 +41,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_wd_civic_court'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('report', save)
     game = terminal.Game('report')
 
@@ -63,17 +64,18 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'H17 en H71' in command(game, 'quest besluit verdwenen onbekend')
     assert 'naam van de koerier' in command(game, 'quest besluit afgeleverd bekend')
     assert 'Geef eerst een besluit' in command(game, 'quest inleveren')
-    assert game.s['foundation']['coins'] == 0
+    assert purse.purse_value(game.s['foundation']) == 0
     assert case.RULING in command(game, 'quest besluit ontvangen onbekend')
     assert case.REPORT in command(game, 'onderzoek meldingsblad')
     output = command(game, 'quest inleveren')
-    assert 'zet de melding recht' in output and 'Magische beloning: De onzichtbaarheidsmantel' in output
+    assert 'zet de melding recht' in output and 'magische beloning: de onzichtbaarheidsmantel' in output.lower() and '\nMagische beloning: ' in '\n' + output
 
     game = terminal.Game('report')
     assert case.RULING in command(game, 'onderzoek meldingsblad')
     command(game, 'quest inleveren', 'zuid', 'zuid')
     assert game.s['room'] == 'fd_wd_civic_court'
-    assert game.s['foundation']['coins'] == case.REWARD
+    assert purse.purse_value(game.s['foundation']) == case.REWARD
+    assert game.s['foundation']['purse'] == {'goud': 0, 'zilver': 3, 'koper': 0}      # paid as 3 silver coins
     evidence, = game.s['foundation']['learning_evidence']
     assert evidence['task'] == case.KEY and evidence['attempts'] == 5
 
@@ -85,7 +87,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             assert source.text in command(game, source.command)
         walk(game, earlier.START)
         assert earlier.result in command(game, 'quest antwoord ' + earlier.answers[0])
-        assert str(earlier.reward) + ' koperstukken' in command(game, 'quest inleveren')
+        assert format(earlier.reward_money, 'cijfer') in command(game, 'quest inleveren')
     lobby = dock_permit.STAGES[2]
     walk(game, lobby.START)
     assert lobby.TITLE in command(game, 'quest neem ' + lobby.KEY)

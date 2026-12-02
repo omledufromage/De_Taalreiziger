@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import repair_record as quest
 from game import terminal
 
@@ -30,7 +31,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_nw_residents_desk'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(recipient, save)
         game = terminal.Game(recipient)
         command(game, 'quest reeks neverwinter', quest.TITLE)
@@ -78,7 +79,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert recipient not in notice and 'Oud bericht' not in notice
         command(game, 'onderzoek opdrachtbrief', consequence)
         command(game, 'quest inleveren', consequence)
-        assert game.s['foundation']['coins'] == status.reward + dispatch.reward
+        assert purse.purse_value(game.s['foundation']) == status.reward + dispatch.reward
         assert len(game.s['foundation']['learning_evidence']) == 2
         assert not game.s['foundation']['journeys']
         command(game, 'w', 'Het loket voor meldingen')

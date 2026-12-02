@@ -2756,6 +2756,7 @@
         "fd_wd_ext07",
         "fd_wd_ext08",
         "fd_wd_ext09",
+        "fd_wd_wisselkantoor",
         "fd_wd_civic_court",
         "fd_wd_civic_entry",
         "fd_wd_civic_loading",
@@ -7208,6 +7209,7 @@
         "fd_wd_ext07",
         "fd_wd_ext08",
         "fd_wd_ext09",
+        "fd_wd_wisselkantoor",
         "fd_wd_civic_court",
         "fd_wd_civic_entry",
         "fd_wd_civic_loading",
@@ -214145,6 +214147,10 @@
       "item": {
         "id": "item_wild_0_0",
         "nl": "het droge takje",
+        "number": "sg",
+        "countable": true,
+        "pronoun": "het",
+        "indef": "een droog takje",
         "en": "dry twig",
         "slot": "voorwerp",
         "collectible": true
@@ -214441,6 +214447,10 @@
       "item": {
         "id": "item_wild_4_0",
         "nl": "het droge takje",
+        "number": "sg",
+        "countable": true,
+        "pronoun": "het",
+        "indef": "een droog takje",
         "en": "dry twig",
         "slot": "voorwerp",
         "collectible": true
@@ -216534,6 +216544,10 @@
       "item": {
         "id": "item_wild_0_4",
         "nl": "het droge takje",
+        "number": "sg",
+        "countable": true,
+        "pronoun": "het",
+        "indef": "een droog takje",
         "en": "dry twig",
         "slot": "voorwerp",
         "collectible": true
@@ -216834,6 +216848,10 @@
       "item": {
         "id": "item_wild_4_4",
         "nl": "het droge takje",
+        "number": "sg",
+        "countable": true,
+        "pronoun": "het",
+        "indef": "een droog takje",
         "en": "dry twig",
         "slot": "voorwerp",
         "collectible": true
@@ -219287,7 +219305,7 @@
         "collectible": false
       },
       "npc": "Handelaarster Noor",
-      "intro": "Op deze markt kun je voedsel en een rugzak kopen. Een handelaar noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
+      "intro": "Op deze markt kun je voedsel en een rugzak kopen. Handelaarster Noor noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
       "focus": [
         {
           "nl": "de prijs",
@@ -220081,8 +220099,11 @@
         "oost": "fd_df_guild"
       },
       "quests": [],
-      "dialogue": "Je kunt hier brood en water kopen. Vraag naar de prijs als je wilt vergelijken.",
-      "npc_description": "Timo heeft grijs haar, draagt een wit schort en klopt het meel van zijn handen. Hij controleert de broden op de houten toonbank."
+      "dialogue": "U kunt hier brood en water kopen. Vraag naar de prijs als u wilt vergelijken.",
+      "npc_description": "Timo heeft grijs haar, draagt een wit schort en klopt het meel van zijn handen. Hij controleert de broden op de houten toonbank.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Timo",
+      "npc_register": "u"
     },
     {
       "id": "fd_df_guild",
@@ -220369,8 +220390,11 @@
         "oost": "fd_ls_guild"
       },
       "quests": [],
-      "dialogue": "De prijzen staan op het bord. Je kunt hier ook een rugzak kopen.",
-      "npc_description": "Elin draagt een wollen muts en een blauw schort. Ze weegt appels zorgvuldig en legt de prijzen in grote letters neer."
+      "dialogue": "De prijzen staan op het bord. U kunt hier ook een rugzak kopen.",
+      "npc_description": "Elin draagt een wollen muts en een blauw schort. Ze weegt appels zorgvuldig en legt de prijzen in grote letters neer.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Elin",
+      "npc_register": "u"
     },
     {
       "id": "fd_ls_guild",
@@ -221082,10 +221106,13 @@
         "oost": "fd_ll_guild"
       },
       "quests": [],
-      "dialogue": "Een brood kost acht koperstukken. Bekijk de prijzen voordat je iets koopt.",
+      "dialogue": "Een brood kost acht koperstukken. Bekijk de prijzen voordat u iets koopt.",
       "npc_description": "Janna is een halfling. Haar krullen komen onder een groene doek uit. Ze telt het wisselgeld hardop en zet het brood dat ze wil meenemen apart.",
       "feature": null,
-      "npc_ancestry": "halfling"
+      "npc_ancestry": "halfling",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Janna",
+      "npc_register": "u"
     },
     {
       "id": "fd_ll_stop",
@@ -221548,9 +221575,12 @@
         "oost": "fd_am_guild"
       },
       "quests": [],
-      "dialogue": "Voor de reis kun je brood kopen. Paardenvoer wordt apart verkocht.",
+      "dialogue": "Voor de reis kunt u brood kopen. Paardenvoer wordt apart verkocht.",
       "npc_description": "Wout draagt een groene pet en een schort met veel zakken. Hij zet duidelijke prijsbordjes voor de producten.",
-      "feature": null
+      "feature": null,
+      "npc_pronoun": "hij",
+      "npc_short_name": "Wout",
+      "npc_register": "u"
     },
     {
       "id": "fd_am_stop",
@@ -222340,10 +222370,13 @@
         "oost": "fd_tr_r08"
       },
       "quests": [],
-      "dialogue": "Op het bord staan de prijzen. Wil je de hoeveelheid en de prijs vergelijken?",
+      "dialogue": "Op het bord staan de prijzen. Wilt u de hoeveelheid en de prijs vergelijken?",
       "feature": null,
       "npc_description": "Cato is een halfelf met een blauwe schort. Ze schrijft de prijs in krijt op de plank, veegt één cijfer weg en legt uit waarom het bedrag verandert.",
-      "npc_ancestry": "halfelf"
+      "npc_ancestry": "halfelf",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Cato",
+      "npc_register": "u"
     },
     {
       "id": "fd_tr_r08",
@@ -223668,7 +223701,10 @@
       "dialogue": "Vraag gerust hoe oud de vangst is en hoeveel een portie kost.",
       "feature": null,
       "npc_description": "Merel is een mens uit Yartar. Op haar blauwe schort zitten druppels. Ze legt de vis van vandaag in een ondiepe bak dicht bij het bord met de vangstdatum.",
-      "npc_ancestry": "mens"
+      "npc_ancestry": "mens",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Merel",
+      "npc_register": "u"
     },
     {
       "id": "fd_yt_r08",
@@ -224985,7 +225021,10 @@
       "quests": [],
       "dialogue": "Alle producten liggen op de markt. Vraag gerust naar de prijs per stuk.",
       "feature": null,
-      "npc_description": "Sanne draagt een eenvoudige wollen rok en heeft aarde aan haar handen. Ze wijst klanten vriendelijk op de oogstdatum van de groenten."
+      "npc_description": "Sanne draagt een eenvoudige wollen rok en heeft aarde aan haar handen. Ze wijst klanten vriendelijk op de oogstdatum van de groenten.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Sanne",
+      "npc_register": "u"
     },
     {
       "id": "fd_lo_r08",
@@ -226303,9 +226342,12 @@
         "oost": "fd_mi_r08"
       },
       "quests": [],
-      "dialogue": "Op het bord vind je de prijs per stuk. Hoeveel heb je nodig?",
+      "dialogue": "Op het bord vindt u de prijs per stuk. Hoeveel hebt u nodig?",
       "feature": null,
-      "npc_description": "Froukje heeft korte rossige haren en draagt een leren schort. Ze weegt kleine bestellingen zorgvuldig af voordat ze de prijs bevestigt."
+      "npc_description": "Froukje heeft korte rossige haren en draagt een leren schort. Ze weegt kleine bestellingen zorgvuldig af voordat ze de prijs bevestigt.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Froukje",
+      "npc_register": "u"
     },
     {
       "id": "fd_mi_r08",
@@ -227478,7 +227520,10 @@
       "quests": [],
       "dialogue": "Kijk naar de prijs per stuk. De lijst zegt hoeveel katoenen doeken en hoeveel zeildoeken ik vandaag nog heb.",
       "feature": null,
-      "npc_description": "Zara draagt een eenvoudige rode schort en veegt haar prijslijst schoon. Ze vergelijkt hoeveelheden voordat ze een klant een prijs voorstelt."
+      "npc_description": "Zara draagt een eenvoudige rode schort en veegt haar prijslijst schoon. Ze vergelijkt hoeveelheden voordat ze een klant een prijs voorstelt.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Zara",
+      "npc_register": "u"
     },
     {
       "id": "fd_bg_r05",
@@ -228294,9 +228339,12 @@
         "zuid": "fd_sm_r08"
       },
       "quests": [],
-      "dialogue": "Wil je één voorwerp of een voordelige set?",
+      "dialogue": "Wilt u één voorwerp of een voordelige set?",
       "feature": null,
-      "npc_description": "Jon draagt een blauwe schort en legt brood en schrijfmateriaal in aparte bakken. Hij vermeldt de prijs voordat iemand iets koopt."
+      "npc_description": "Jon draagt een blauwe schort en legt brood en schrijfmateriaal in aparte bakken. Hij vermeldt de prijs voordat iemand iets koopt.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Jon",
+      "npc_register": "u"
     },
     {
       "id": "fd_sm_r05",
@@ -229154,7 +229202,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Handelaar Nori",
+      "npc": "Handelaarster Nori",
       "intro": "In de overdekte markt worden brood, water en werkhandschoenen verkocht. Twee handelaren leggen uit waarom sommige producten hier meer kosten dan in het dal.",
       "focus": [
         {
@@ -229169,9 +229217,16 @@
         "zuid": "fd_ca_r09"
       },
       "quests": [],
-      "dialogue": "Wat wil je kopen voor de volgende reis?",
+      "dialogue": "Wat wilt u kopen voor de volgende reis?",
       "feature": null,
-      "npc_description": "Nori draagt een donkere schort en houdt een overzicht van de voorraden bij. Ze geeft klanten rustig uitleg over de prijzen."
+      "npc_description": "Nori draagt een donkere schort en houdt een overzicht van de voorraden bij. Ze geeft klanten rustig uitleg over de prijzen.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Nori",
+      "npc_register": "u",
+      "npc_aliases": [
+        "handelaar",
+        "Handelaar Nori"
+      ]
     },
     {
       "id": "fd_ca_r06",
@@ -229583,10 +229638,13 @@
         "zuid": "music_meeting_ev_options"
       },
       "quests": [],
-      "dialogue": "Welke voorraad heb je voor je reis nodig?",
+      "dialogue": "Welke voorraad hebt u voor uw reis nodig?",
       "feature": null,
       "npc_description": "Ria is een halfling. Onder haar gebonden sjaal piept een lok haar uit. Ze zet het brood en de flessen apart op de toonbank zodat reizigers kunnen zien wat ze meenemen.",
-      "npc_ancestry": "halfling"
+      "npc_ancestry": "halfling",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Ria",
+      "npc_register": "u"
     },
     {
       "id": "fd_ev_r02",
@@ -230122,7 +230180,7 @@
         "collectible": false
       },
       "npc": "",
-      "intro": "Tussen lage bomen lezen koeriers hun nieuwe berichten door. Een bord vraagt iedereen geen namen of adressen van anderen hardop te herhalen.",
+      "intro": "Tussen lage bomen lezen koeriers hun nieuwe berichten door. Een bord vraagt iedereen geen namen of adressen van anderen hardop te herhalen. Aan de zuidkant van de tuin hangt een uithangbord met drie munten: daar is het wisselkantoor.",
       "focus": [
         {
           "nl": "het privacybericht",
@@ -230131,7 +230189,8 @@
       ],
       "exits": {
         "west": "fd_wd_ext08",
-        "oost": "witness_wd_desk"
+        "oost": "witness_wd_desk",
+        "zuid": "fd_wd_wisselkantoor"
       },
       "quests": [],
       "dialogue": "",
@@ -247038,14 +247097,17 @@
       },
       "npc": "Bakker Veerle",
       "npc_description": "Veerle snijdt een brood in tweeën en legt beide helften op een schone plank.",
-      "dialogue": "Hier kun je brood en water kopen. Zet je tas maar daar.",
+      "dialogue": "Hier kunt u brood en water kopen. Zet uw tas maar daar.",
       "intro": "Het lage afdak ruikt naar warm brood. Naast de oven staat een kruik water. Wie uit de pas komt, kan de tas even op de plank leggen. Veerle houdt één van de bekers apart. Op de halte hangt een briefje voor de reizigers.",
       "exits": {
         "west": "fd_av_stop",
         "zuidwest": "fd_av_beekbank"
       },
       "quests": [],
-      "feature": null
+      "feature": null,
+      "npc_pronoun": "zij",
+      "npc_short_name": "Veerle",
+      "npc_register": "u"
     },
     {
       "id": "fd_su_stop",
@@ -247293,14 +247355,17 @@
       },
       "npc": "Verkoper Loek",
       "npc_description": "Loek is een dwerg. Vanachter zijn rek kan hij de wagens buiten niet zien. Hij weet wanneer ze aankomen doordat hij hun wielen over de vrijgemaakte strook hoort rijden.",
-      "dialogue": "Brood en water staan vooraan. Zeg maar wat je nodig hebt.",
+      "dialogue": "Brood en water staan vooraan. Zeg maar wat u nodig hebt.",
       "intro": "Bij de deur staan een broodmand en twee waterkannen. Achter het rek loopt een doorgang naar het personeel. Voor klanten is alleen de ruimte bij de plank vrij.",
       "exits": {
         "west": "fd_su_exchange"
       },
       "quests": [],
       "feature": null,
-      "npc_ancestry": "dwerg"
+      "npc_ancestry": "dwerg",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Loek",
+      "npc_register": "u"
     },
     {
       "id": "fd_fe_stop",
@@ -247553,7 +247618,10 @@
         "zuid": "fd_fe_workbench"
       },
       "quests": [],
-      "feature": null
+      "feature": null,
+      "npc_short_name": "Jora",
+      "npc_register": "u",
+      "npc_pronoun": "zij"
     },
     {
       "id": "fd_fe_workbench",
@@ -248221,7 +248289,10 @@
         "west": "fd_bg_awning_desk"
       },
       "quests": [],
-      "feature": null
+      "feature": null,
+      "npc_pronoun": "zij",
+      "npc_short_name": "Nienke",
+      "npc_register": "u"
     },
     {
       "id": "fd_sm_ferry_north",
@@ -248847,6 +248918,64 @@
       "dialogue": "",
       "feature": null,
       "lighting": "dark"
+    },
+    {
+      "id": "fd_wd_wisselkantoor",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2390,
+      "name": "Het wisselkantoor",
+      "level": "A2",
+      "theme": "Munten wisselen in de handelswijk",
+      "grammar": "een beleefde vraag met kunnen (Kunt u …?)",
+      "words": [
+        {
+          "nl": "het wisselkantoor",
+          "en": "exchange office"
+        },
+        {
+          "nl": "de munt",
+          "en": "coin"
+        },
+        {
+          "nl": "het wisselgeld",
+          "en": "change (money given back)"
+        }
+      ],
+      "verb": {
+        "base": "wisselen",
+        "present": "wissel",
+        "past": "wisselde",
+        "participle": "gewisseld"
+      },
+      "item": {
+        "id": "item_fd_wd_wisselkantoor",
+        "nl": "het muntenbord",
+        "en": "coin board",
+        "slot": "voorwerp",
+        "collectible": false,
+        "description": "Op het bord staan drie munten: een koperstuk, een zilverstuk en een goudstuk. Daaronder staat: Hier kunt u munten wisselen. Wisselen is gratis. U krijgt altijd hele munten."
+      },
+      "npc": "Wisselaar Govert",
+      "intro": "Achter een lage toonbank staat een kist met drie vakken: koperstukken, zilverstukken en goudstukken. Aan de muur hangt het muntenbord. Klanten wachten rustig op hun beurt.",
+      "focus": [
+        {
+          "nl": "de toonbank",
+          "en": "counter"
+        }
+      ],
+      "exits": {
+        "noord": "fd_wd_ext09"
+      },
+      "quests": [],
+      "dialogue": "Goedendag. Bij mij kunt u munten wisselen. U kunt het zo vragen: Kunt u een goudstuk in zilverstukken wisselen? Of zeg: Ik wil graag twintig koperstukken in zilverstukken wisselen. In een winkel hoeft u niet te wisselen, want daar krijgt u wisselgeld terug. Hier in Waterdeep noemen de mensen een goudstuk ook een “draak”, maar aan mijn toonbank zeg ik gewoon goudstuk.",
+      "feature": null,
+      "npc_description": "Govert is een gnoom met een bril op het puntje van zijn neus. Hij telt munten in nette stapeltjes en schuift ze met één vinger over de toonbank.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Govert",
+      "npc_register": "u",
+      "npc_manner": "formeel",
+      "bank": true
     }
   ],
   "verbs": [

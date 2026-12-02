@@ -10,6 +10,7 @@ from time import perf_counter
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import routebook_quest as q
 from game import terminal
@@ -44,7 +45,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         slot = f'routebook{index}'
         save = terminal.fresh()
         save['room'] = 'fd_wd_gate'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         other_route = 'kust' if route == 'binnenland' else 'binnenland'
@@ -125,11 +126,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
             assert terminal.load(slot) == snapshot
             paid_out = run(game, 'quest inleveren', result)
             if stage is q.STAGES[-1]:
-                assert 'Bijzondere beloning: De karavaanpas' in paid_out
+                assert 'bijzondere beloning: de karavaanpas' in paid_out.lower() and '\nBijzondere beloning: ' in '\n' + paid_out
             game = terminal.Game(slot)
-            balance = game.s['foundation']['coins']
+            balance = purse.purse_value(game.s['foundation'])
             run(game, 'quest inleveren', result)
-            assert game.s['foundation']['coins'] == balance
+            assert purse.purse_value(game.s['foundation']) == balance
             run(game, 'onderzoek ' + stage.outcome_fixture, result)
 
         card = run(game, 'verzameling routekaart', q.CORRECTIONS[route])
@@ -143,6 +144,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
             assert 'Bevestigde route:' not in outcome
         assert len(game.s['foundation']['learning_evidence']) == 6
         assert not game.s['foundation']['journeys']
-        assert game.s['foundation']['coins'] == sum(s.reward for s in q.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(s.reward for s in q.STAGES)
         elapsed = perf_counter() - started
         print(f'PASS: {route}, {recipient}, {public_choice}; saved case and private drafts ({elapsed:.2f} s scripted)')

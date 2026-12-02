@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import civic_access as civic
 from game.quests.market_allocation import BOARD
 from game import terminal
@@ -37,7 +38,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         state = terminal.fresh()
         state['room'] = 'fd_wd_ext08'
-        state['foundation']['coins'] = 0
+        state['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(gate, state)
         game = terminal.Game(gate)
         command(game, 'n')
@@ -68,7 +69,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert civic.PLANS[gate]['reaction'] in command(game, 'praat nadia over doorgang')
         command(game, 'w', 'quest inleveren', 'z')
         assert game.s['room'] == 'fd_wd_ext08'
-        assert game.s['foundation']['coins'] == civic.REWARD
+        assert purse.purse_value(game.s['foundation']) == civic.REWARD
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['poort'] == gate and evidence['attempts'] == 3
 

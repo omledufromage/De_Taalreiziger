@@ -1,10 +1,11 @@
 {
   "module": "advancement",
   "texts": {
-    "specialization_print": "De eerste herkeuze is gratis. Daarna kost specialisatie wissel <naam> {SWITCH_FEE} koperstukken.",
+    "specialization_print": "Je mag één keer gratis van specialisatie wisselen. Daarna kost het {SWITCH_FEE} koperstukken per keer. Typ specialisatie wissel <naam>.",
+    "specialization_print_paid": "Je hebt je gratis keer al gebruikt. Wisselen van specialisatie kost nu {SWITCH_FEE} koperstukken. Typ specialisatie wissel <naam>.",
     "collection_print": "Herdenkingsmunten: {count}/{value}.",
     "specialization_print_2": "  {value}: {count} afgeronde klasseacties.",
-    "specialization_print_3": "De wissel kost {SWITCH_FEE} koperstukken. Bevestig met specialisatie wissel {choice}.",
+    "specialization_print_3": "Wisselen kost {SWITCH_FEE} koperstukken. Bevestig met specialisatie wissel {choice}.",
     "specialization_print_4": "Je hebt {SWITCH_FEE} koperstukken nodig om te wisselen.",
     "collection_print_2": "  {value} — {clue}",
     "coins_case_verdwijning_2": "Waterdeep · vermiste kaartenmaker",

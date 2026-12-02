@@ -9,9 +9,23 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from game.data.economy import amount
+from game.data.economy import amount, coin
 from tools.validate_content import validate
 from content_value_snapshot import content_hashes
+
+
+def differences(old, new, path=''):
+    """The keys (as a/b/c) where two JSON values differ, first few only."""
+    if isinstance(old, dict) and isinstance(new, dict):
+        found = []
+        for key in sorted(set(old) | set(new)):
+            if key not in old or key not in new:
+                found.append(f'{path}{key} ({"added" if key in new else "removed"})')
+            else:
+                found.append(differences(old[key], new[key], f'{path}{key}/'))
+        found = [item for item in found if item]
+        return ', '.join(found[:5]) + (f' (+{len(found) - 5} more)' if len(found) > 5 else '')
+    return '' if old == new else path.rstrip('/') or '(value)'
 
 
 FIXTURES = ROOT / 'tests' / 'fixtures'
@@ -22,26 +36,34 @@ for module_path, record in SNAPSHOT.items():
     for constant, old in record['constants'].items():
         current = getattr(module, constant)
         if isinstance(old, str):
-            assert current.encode('utf-8') == old.encode('utf-8'), constant
+            assert current.encode('utf-8') == old.encode('utf-8'), f'{module_path}: constant {constant} differs'
         else:
-            assert current == old, constant
+            assert current == old, f'{module_path}: constant {constant} differs'
     if 'answers' in record:
-        assert module.ANSWERS == tuple(record['answers'])
+        assert module.ANSWERS == tuple(record['answers']), f'{module_path}: ANSWERS differ'
     if 'sources' in record:
-        assert sorted(module.SOURCES) == record['sources']
+        assert sorted(module.SOURCES) == record['sources'], f'{module_path}: SOURCES differ'
     current_content = ROOT.joinpath('game/content', *module_path.split('.')[1:]).with_suffix('.json')
-    assert json.loads(current_content.read_text(encoding='utf-8')) == record['content']
+    stored = json.loads(current_content.read_text(encoding='utf-8'))
+    assert stored == record['content'], f'{module_path}: content differs at ' + differences(record['content'], stored)
 
 
 exported = json.loads((FIXTURES / 'exported_content_hashes.json').read_text(encoding='utf-8'))
 current = content_hashes(ROOT)
-assert {module: {key: current[module][key] for key in values}
-        for module, values in exported.items()} == exported
+for module, values in exported.items():
+    for key, value in values.items():
+        assert current[module][key] == value, f'{module}: exported hash of {key} differs'
 amounts = json.loads((FIXTURES / 'economy_snapshot.json').read_text(encoding='utf-8'))
 for reference, expected in amounts.items():
     category, identifier = reference.split(':', 1)
     key, field = identifier.rsplit(':', 1)
-    assert amount(category, key, field) == expected, reference
+    if field == 'coin':        # the coin type of an entry (spec 03, section 7.1); amounts are values in copper
+        entry_field = 'amount'
+        if category == 'quests' and key.endswith(':reward'):     # quests:<id>:reward:coin
+            key, entry_field = key.removesuffix(':reward'), 'reward'
+        assert coin(category, key, entry_field) == expected, reference
+    else:
+        assert amount(category, key, field) == expected, reference
 
 
 # The replay of a version-6 save made by the pre-extraction museum module

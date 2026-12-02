@@ -489,6 +489,7 @@
       "read",
       "result",
       "reward",
+      "reward_money",
       "room",
       "route",
       "skill",
@@ -734,20 +735,13 @@
     "Parser syntax, identifiers, lookup keys and formatting": [
       " ",
       "acceptedQuests",
+      "afhal",
       "afhalen",
-      "afhalen 12 12",
-      "afhalen 12 12 uur",
-      "afhalen 12 12.00",
-      "afhalen twaalf 12",
       "assessment_limits",
       "attempts",
       "bekijk",
+      "bezorg",
       "bezorgen",
-      "bezorgen 17 11 30",
-      "bezorgen 17 11 30 uur",
-      "bezorgen 17 half twaalf",
-      "bezorgen zeventien 11 30",
-      "bezorger 17 11 30",
       "complete",
       "dock_cart:dispatch",
       "draft",
@@ -1646,14 +1640,11 @@
       "praat otte over de nieuwe ploeg",
       "praat riske over haar volgende dienst",
       "praat riske over wat voor haar helpt",
-      "result",
       "room",
       "wie elin bedoelde"
     ],
     "Single-token code, vocabulary lookup or separator": [
-      "",
-      " Typ ",
-      "."
+      ""
     ]
   },
   "quests/market_allocation": {
@@ -2134,9 +2125,7 @@
     ],
     "Single-token code, vocabulary lookup or separator": [
       "",
-      "paardenvoer",
-      "riding",
-      "stalgeld"
+      "riding"
     ]
   },
   "quests/parcel_practice": {
@@ -3168,7 +3157,6 @@
     ],
     "Single-token code, vocabulary lookup or separator": [
       "",
-      " Typ ",
       ".",
       "afgerond",
       "gepland",
@@ -3184,9 +3172,7 @@
       "room"
     ],
     "Single-token code, vocabulary lookup or separator": [
-      "",
-      " of ",
-      "."
+      ""
     ]
   },
   "story/marches_coast": {
@@ -3292,7 +3278,6 @@
       "praat mara veld over het nieuws",
       "praat mara veld over hilde",
       "praat tithmel over de nieuwe hulp",
-      "result",
       "room",
       "shelter",
       "trial",
@@ -3301,8 +3286,6 @@
     ],
     "Single-token code, vocabulary lookup or separator": [
       "",
-      " Typ ",
-      ".",
       "listen",
       "shelter",
       "trial",
@@ -3563,6 +3546,46 @@
       "participle",
       "past",
       "present"
+    ]
+  },
+  "language/numbers": {
+    "Regex and text-normalisation fragments for number parsing, and dictionary keys of numbers_words.json (language data, no content file)": [
+      "(0|[1-9][0-9]*)",
+      "[1-9][0-9]{0,2}(\\.[0-9]{3})+",
+      "[1-9][0-9]{0,2}( [0-9]{3})+",
+      "none",
+      "units",
+      "tens",
+      "and",
+      "hundred",
+      "thousand",
+      "million",
+      "billion",
+      "NFD",
+      "ok",
+      "[0-9]{1,3}(,[0-9]{3})+|[0-9]+,[0-9]+",
+      "comma",
+      "hyphen",
+      "spacing",
+      "utf-8",
+      "and_after_trema_units",
+      "one_alone",
+      "one_alone_slips",
+      "hundred_plural",
+      ",",
+      ".",
+      " ",
+      "[. ]",
+      "range",
+      "-",
+      "numbers_words.json",
+      "\\s+",
+      "trema_units",
+      "number_word needs an int, got ",
+      "number out of range 0..",
+      ": ",
+      "one_alone_capital",
+      "format_digits needs a non-negative int, got "
     ]
   },
   "language/language_practice": {
@@ -3956,8 +3979,6 @@
       "onderhandelaar",
       "onderzoeker",
       "toegang",
-      "uitgevoerd",
-      "vergeleken",
       "viool",
       "wachttijd"
     ]
@@ -3994,6 +4015,42 @@
       "ontgrendel "
     ]
   },
+  "engine/money": {
+    "Form names, coin kinds, type names, separators and format fragments of the money formatter (spec 03, section 3.3); no Dutch text": [
+      "",
+      " ",
+      " (",
+      " for ",
+      ")",
+      ", ",
+      "beide",
+      "cijfer",
+      "goud",
+      "koper",
+      "kort",
+      "money",
+      "money(",
+      "number",
+      "number(",
+      "purse",
+      "value",
+      "woord",
+      "zilver",
+      "|",
+      " ",
+      "purse({goud}, {zilver}, {koper})"
+    ],
+    "English error messages of the formatter (developer-facing)": [
+      "a count has no kort form",
+      "a purse has no bare form: give it a form (cijfer, woord, beide or kort)",
+      "an empty purse has no printed form: use a text of its own",
+      "money needs a non-negative int, got ",
+      "number needs a non-negative int, got ",
+      "purse needs non-negative ints, got ",
+      "unknown coin type ",
+      "unknown form "
+    ]
+  },
   "engine/foundation": {
     "Parser syntax, identifiers, lookup keys and formatting": [
       " ",
@@ -4002,7 +4059,6 @@
       " uit rugzak",
       ",",
       "2",
-      "40",
       "A2",
       "aan",
       "accepts",
@@ -4163,6 +4219,7 @@
       "prijzen",
       "profession",
       "profession_xp",
+      "purse",
       "quest_attempts",
       "quest_due",
       "quest_id",
@@ -4177,6 +4234,7 @@
       "resolved",
       "result",
       "reward",
+      "reward_money",
       "riding",
       "road",
       "room",
@@ -4242,7 +4300,6 @@
       "hoeveelheden",
       "horen",
       "koerier",
-      "leeg",
       "openingstijden",
       "paard",
       "prijs",
@@ -4258,6 +4315,18 @@
     ],
     "Code, formatting or identifier fragment": [
       "shop_sales:"
+    ],
+    "Narrated echo action, event and status names (docs/design/02-narrated-echo.md)": [
+      "bedankt",
+      "betaald",
+      "geef",
+      "in_rugzak",
+      "koop",
+      "koopt_in",
+      "ontvangen",
+      "uit_rugzak",
+      "verkoop",
+      "verkoopt"
     ]
   },
   "engine/geography": {
@@ -4406,7 +4475,6 @@
   "engine/lighting": {
     "Single-token code, vocabulary lookup or separator": [
       "",
-      " (Magisch)",
       "dark",
       "fakkel",
       "lampolie",
@@ -4564,9 +4632,11 @@
       "over",
       "pakket",
       "praat",
+      "prijzen",
       "praat ",
       "spreek",
-      "vraag"
+      "vraag",
+      "werk"
     ],
     "Parser syntax, identifiers, lookup keys and formatting": [
       " ",
@@ -5004,23 +5074,8 @@
       "B1",
       "B2",
       "C1",
-      "Een bord wijst de weg naar een volgende ruimte",
-      "Een gang leidt je verder door de wijk",
-      "Een medewerker geeft uitleg over de plek",
-      "Er staan rekken met spullen die je kunt benoemen",
       "Goedendag",
-      "Hier ontmoet je iemand uit de buurt",
-      "Hier staat een bord met lokale regels",
-      "Je bekijkt de wijk voordat je verder reist",
-      "Je krijgt een tip voor een volgende opdracht",
-      "Je leest een korte aanwijzing in het Nederlands",
-      "Je oefent nieuwe werkwoordsvormen",
-      "Je ontdekt een opdracht om een woord te gebruiken",
-      "Je stelt een vraag en krijgt een duidelijk antwoord",
-      "Je wacht op je beurt en luistert naar een gesprek",
       "NO_COLOR",
-      "Op een werktafel liggen enkele voorwerpen",
-      "Twee bezoekers bespreken een praktisch probleem",
       "Welkom",
       "^(de|het|een) ",
       "__main__",
@@ -5202,13 +5257,11 @@
       "nieuw",
       "nl",
       "no",
-      "nog niet gekozen",
       "noord",
       "notice",
       "noun_lexicon.json",
       "nouns",
       "npc",
-      "npc_aliases",
       "npc_description",
       "o",
       "oefen",
@@ -5390,13 +5443,10 @@
       "\u001b[4;32m",
       "\u001b[4;36m",
       " ",
-      " (typ ",
       " [",
       " · ",
       " — ",
       "%Y%m%dT%H%M%S%fZ",
-      ")",
-      ", ",
       "--list",
       "--slot",
       ".",
@@ -5652,6 +5702,57 @@
       "_",
       "ga ",
       "school_"
+    ],
+    "Narrated echo action, event and status names (docs/design/02-narrated-echo.md)": [
+      "echo",
+      "neem"
+    ]
+  },
+  "engine/numbers_help": {
+    "Number display and command words (non-Dutch literals)": [
+      "\n",
+      " ",
+      ", ",
+      "? getallen",
+      "cijfer",
+      "comma",
+      "getal",
+      "getallen",
+      "goud",
+      "help getallen",
+      "hulp getallen",
+      "hyphen",
+      "koper",
+      "kort",
+      "range",
+      "spacing",
+      "woord",
+      "zilver"
+    ]
+  },
+  "engine/bank": {
+    "Room flag name and input-normalising patterns (non-Dutch literals)": [
+      "bank",
+      "[?!;,]+",
+      "\\.+$",
+      "ok",
+      "not_whole",
+      "none_of_coin",
+      "noun_number",
+      "usage",
+      "unknown_coin",
+      "same_coin",
+      "zero",
+      "target_plural",
+      "purse",
+      "not_enough",
+      " ",
+      "foundation"
+    ],
+    "Reason codes (English identifiers, no Dutch)": [
+      "frame_infinitive",
+      "frame_order",
+      "coin_alias"
     ]
   }
 }

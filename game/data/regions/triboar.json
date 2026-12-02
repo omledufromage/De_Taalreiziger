@@ -446,10 +446,13 @@
         "oost": "fd_tr_r08"
       },
       "quests": [],
-      "dialogue": "Op het bord staan de prijzen. Wil je de hoeveelheid en de prijs vergelijken?",
+      "dialogue": "Op het bord staan de prijzen. Wilt u de hoeveelheid en de prijs vergelijken?",
       "feature": null,
       "npc_description": "Cato is een halfelf met een blauwe schort. Ze schrijft de prijs in krijt op de plank, veegt één cijfer weg en legt uit waarom het bedrag verandert.",
-      "npc_ancestry": "halfelf"
+      "npc_ancestry": "halfelf",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Cato",
+      "npc_register": "u"
     },
     {
       "id": "fd_tr_r08",

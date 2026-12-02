@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game import terminal
 from game.quests import workshop_chain as chain
 from game.quests import quest_system
@@ -30,7 +31,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_nw_ext04'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('chain', save)
     g = terminal.Game('chain')
 
@@ -75,7 +76,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             run(g, move)
             assert chain.STAGES[index + 1].KEY in quest_system.available(g)
 
-    assert g.s['foundation']['coins'] == sum(stage.reward for stage in chain.STAGES)
+    assert purse.purse_value(g.s['foundation']) == sum(stage.reward for stage in chain.STAGES)
     assert run(g, 'quest reeks').split('Citadel Adbar')[0].count('afgerond') == 3
     assert [e['task'] for e in g.s['foundation']['learning_evidence']] == [s.KEY for s in chain.STAGES]
 

@@ -72,7 +72,7 @@ def build_replay(slot_dir, mixed=False):
                 walk(game, sundabar_table.OVEN)
                 send(game, sundabar_table.SET_DOWN, 'Je zet de mand op de tafel')
                 walk(game, stage.START)
-            send(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+            send(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
         side_stories = {
             silver_marches.SHELTER: ordinary_lives.LOST_DOG.STAGES,

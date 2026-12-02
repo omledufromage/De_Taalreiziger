@@ -72,6 +72,10 @@ def command(topic):
     index = load_page(directory / '_index.json')
     categories = index['categories']
     base, _, _ = topic.partition(' ')
+    if base == 'getallen':      # generated page, see game/engine/numbers_help.py
+        from game.engine import numbers_help
+        numbers_help.show_page()
+        return
     base = COMMAND_ALIASES.get(base, base)
     if base in categories:
         show(page_rows(categories[base]))

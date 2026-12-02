@@ -12051,6 +12051,13 @@
     "slot": "voorwerp",
     "collectible": false
   },
+  "item_fd_wd_wisselkantoor": {
+    "nl": "het muntenbord",
+    "en": "coin board",
+    "slot": "voorwerp",
+    "collectible": false,
+    "description": "Op het bord staan drie munten: een koperstuk, een zilverstuk en een goudstuk. Daaronder staat: Hier kunt u munten wisselen. Wisselen is gratis. U krijgt altijd hele munten."
+  },
   "item_fd_wd_civic_court": {
     "nl": "het buurtbord",
     "en": "community notice board",

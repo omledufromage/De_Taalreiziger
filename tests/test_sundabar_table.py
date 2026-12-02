@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game.story import silver_marches
@@ -44,7 +45,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     ):
         name = f'bread{choice}'
         save = terminal.fresh()
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(name, save)
         game = terminal.Game(name)
         act(game, 'ga leerportaal waterdeep')
@@ -70,7 +71,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             invalid, answer = answer, invalid
         act(game, 'quest antwoord ' + invalid, second.feedback)
         act(game, 'quest antwoord ' + answer, meal)
-        assert game.s['foundation']['coins'] == 13
+        assert purse.purse_value(game.s['foundation']) == 13
         act(game, 'quest inleveren', 'Zet de broodmand eerst')
         walk(game, destination)
         act(game, story.SET_DOWN, 'Haal de broodmand bij Loek op')
@@ -91,6 +92,6 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, story.SET_DOWN, 'staat al op de afgesproken tafel')
         assert not game.s['foundation']['journeys']
         assert not any(quest_system.done(game.s, stage.KEY) for stage in silver_marches.STAGES)
-        assert game.s['foundation']['coins'] == 32
+        assert purse.purse_value(game.s['foundation']) == 32
 
 print('PASS: both Sundabar tables, actual protected delivery after a reload, visible gathering and free access')

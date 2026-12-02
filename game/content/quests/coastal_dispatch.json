@@ -8,7 +8,7 @@
     "read_notice_print_2": "Bericht van loketbediende Nele: “{value} Bezorg dit bericht binnen {value_2} uur bij depotbeheerder Ilyas. Het vervoer mag maximaal {value_3} koperstukken kosten.”",
     "read_notice_label": "{kind} karavaan",
     "read_notice_print_3": "  {label}: {fare} koperstukken, {hours} uur onderweg.",
-    "perform_print": "Ilyas geeft het bericht door. {value} Beloning: {value_2} koperstukken.",
+    "perform_print": "Ilyas geeft het bericht door. {value} Beloning: {value_2:cijfer}.",
     "perform_print_2": "Controleer beide voorwaarden. Het vervoer mag hoogstens {value} koperstukken kosten en moet binnen {value_2} uur passen. Geef ook de prijs en het aantal uren.",
     "perform_print_3": "Dat past binnen de termijn en het budget. Nele geeft je het bericht mee. Ga naar de {departure}, typ reis neverwinter {kind} en bezorg het bericht bij Ilyas. Je kunt bij Nele opnieuw beginnen als de termijn verstrijkt.",
     "briefs_depot_need": "De herstelploeg heeft een laadplaats bij het depot nodig.",

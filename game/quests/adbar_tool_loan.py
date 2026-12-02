@@ -1,12 +1,16 @@
 """A small visitor loan service at Citadel Adbar's working halls."""
+from game.engine import purse
+from game.engine import money as money_format
 
 from game.content import load_content
-from game.data.economy import amount as economy_amount
+from game.data.economy import amount as economy_amount, money as economy_money
+from game.engine import answer_fields
 
 CONTENT = load_content(__name__)
 
 from game.data import objects
 from game.language.answer_quality import strip_article
+from game.quests import linked_quest
 from game.quests.linked_quest import Source, Stage, WritingPractice
 
 CITY = CONTENT.text('city')
@@ -19,6 +23,11 @@ MODEL_BAY = 'fd_ca_lamp_model_bay'
 REPAIRS = 'fd_ca_r06'
 FOUNDRY = 'fd_ca_foundry_service'
 DEPOSIT = LOAN['deposit']
+# The deposit as an amount for the answers (spec 03, 3.6): `{deposit}` (and `{DEPOSIT}`, the name the texts use) in an
+# answer expands to the digits, the words, the noun and the abbreviation.
+DEPOSIT_MONEY = economy_money('other', 'loan.adbar_lamp_loan.deposit', 'amount')
+ANSWER_FIELDS = dict(deposit=DEPOSIT_MONEY, DEPOSIT=DEPOSIT_MONEY)
+PICK_TEMPLATES = CONTENT.answers('stages_1_answers')
 MODEL_COMMAND = 'onderzoek het modelkaartje'
 
 
@@ -47,15 +56,15 @@ STAGES = (
     Stage(
         'adbar_lamp:pick', CONTENT.text('stages_1_title'), 'A2', COUNTER,
         (Source('onderzoek het uitleenbord',
-                CONTENT.text('stages_sources_1_text')),
+                CONTENT.text('stages_sources_1_text', DEPOSIT=DEPOSIT_MONEY)),
          Source('onderzoek de opdracht voor het oefenmodel',
                 CONTENT.text('1_sources_2_text'),
                 REPAIRS, CONTENT.text('1_sources_2_location'))),
         CONTENT.text('stages_1_goal'),
         CONTENT.text('stages_1_prompt'),
-        CONTENT.answers('stages_1_answers'),
+        answer_fields.expand(PICK_TEMPLATES, **ANSWER_FIELDS),
         CONTENT.feedback('stages_1_feedback'),
-        CONTENT.feedback('stages_1_result'),
+        CONTENT.feedback('stages_1_result', DEPOSIT=DEPOSIT_MONEY),
         CONTENT.text('stages_1_followup'),
         economy_amount('quests', 'adbar_lamp:pick', 'reward'), CONTENT.text('stages_1_location'), outcome_fixture='uitleentoestemming voor het model', profession='handelaar',
         writing=WritingPractice(
@@ -102,6 +111,8 @@ STAGES = (
     ),
 )
 
+linked_quest.register_answer_fields(STAGES[0].KEY, PICK_TEMPLATES, ANSWER_FIELDS)
+
 
 def held(save):
     return bool(save['foundation'].get(RECORD, {}).get('held'))
@@ -121,18 +132,19 @@ def loan_service(game, command):
             print(CONTENT.text('loan_service_print_5'))
             return True
         account.update(held=False, returned=True)
-        foundation['coins'] += DEPOSIT
+        purse.receive(foundation, DEPOSIT)
         game.save()
-        print(CONTENT.text('loan_service_print', DEPOSIT=DEPOSIT))
+        print(CONTENT.text('loan_service_print', DEPOSIT=DEPOSIT_MONEY))
     elif held(game.s):
         print(CONTENT.text('loan_service_print_6'))
     elif not foundation.get(STAGES[0].KEY, {}).get('complete'):
         print(CONTENT.text('loan_service_print_7'))
-    elif foundation['coins'] < DEPOSIT:
-        print(CONTENT.text('loan_service_print_2', DEPOSIT=DEPOSIT))
+    elif purse.purse_value(foundation) < DEPOSIT:
+        print(CONTENT.text('loan_service_print_2', DEPOSIT=DEPOSIT_MONEY))
     else:
-        foundation['coins'] -= DEPOSIT
+        paid = purse.pay(foundation, DEPOSIT)
         foundation.setdefault(RECORD, {})['held'] = True
         game.save()
-        print(CONTENT.text('loan_service_print_3', DEPOSIT=DEPOSIT))
+        print(CONTENT.text('loan_service_print_3', DEPOSIT=DEPOSIT_MONEY))
+        money_format.announce_change(paid)
     return True

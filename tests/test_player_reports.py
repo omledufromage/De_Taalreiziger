@@ -21,6 +21,9 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game import help as game_help
 from game import terminal
 from game.content import load_content
@@ -255,7 +258,7 @@ with TemporaryDirectory() as temp:
         assert reports(meldingen)[-1]['room_id'] == 'mi_quarry_cavern'
         assert reports(meldingen)[-1]['room_name'] == terminal.ROOMS['mi_quarry_cavern']['name']
         travel = new_game('slot_travel', 'fd_wd_stop')
-        travel.s['foundation']['coins'] = 300
+        travel.s['foundation']['purse'] = purse.from_legacy(300)
         run(travel, 'reis Neverwinter gewone verken')
         assert travel.s['foundation'].get('transit') and travel.s['room'].startswith('transit_')
         before_s = deepcopy(travel.s)
@@ -276,6 +279,7 @@ with TemporaryDirectory() as temp:
         for hooked in (True, False):
             twin = new_game('slot_twin_' + str(hooked))
             random.seed(7)
+            echo.seed(7)    # the twin runs must meet the same echo variants (echo has its own RNG)
             with nullcontext() if hooked else patch.object(player_reports, 'intercept', return_value=False):
                 outputs.append(([run(twin, command) for command in sequence], deepcopy(twin.s)))
         assert outputs[0] == outputs[1]

@@ -247,6 +247,11 @@ TAILS = {booked: frozenset(' '.join(tail.replace(',', ' ').split()) for tail in 
 ONE_DISPLAY = CONTENT.text('number_een_display')
 
 
+ZERO = str(0)
+MAX_DIGITS = 9  # longer digit strings are not read as a value
+OVERLONG = 10 ** MAX_DIGITS  # their stand-in: a number far outside every group size
+
+
 def number_value(word):
     """The number a single word stands for, or None if it is no number.
 
@@ -254,7 +259,9 @@ def number_value(word):
     hour forms and `interview_other_numbers` (the last have no value the game needs: -1).
     """
     if word.isascii() and word.isdigit():
-        return int(word)
+        # Python refuses `int()` of a very long digit string (4300 digits): such a number is out of range
+        # anyway. Leading zeros do not count, so `0000...6` is still 6.
+        return int(word.lstrip(ZERO) or ZERO) if len(word.lstrip(ZERO)) <= MAX_DIGITS else OVERLONG
     for value, forms in (*SIZE_FORMS.items(), *HOUR_ANSWERS.items()):
         if word in forms:
             return value
@@ -308,6 +315,8 @@ def shown_number(word, value):
     """The number as Ada repeats it: digits without leading zeros; `een`/`één`/`1` as `één` (TAAL-I1-4)."""
     if value == 1 or bare_letters(word) == bare_letters(ONE_DISPLAY):
         return ONE_DISPLAY
+    if value == OVERLONG:
+        return word.lstrip(ZERO)[:MAX_DIGITS]  # the first digits only: the whole string is not echoed
     return str(value) if word.isdigit() else word
 
 

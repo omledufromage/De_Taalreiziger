@@ -39,7 +39,7 @@ try:
   game.look()
   game.run('praat mevrouw peeters')
   output = terminal.sys.stdout.getvalue()
-  assert ('\033[1mMEVROUW PEETERS:\033[0m (typ \033[3mpraat mevrouw peeters\033[0m)'
+  assert ('\033[1mMEVROUW PEETERS:\033[0m (Typ \033[3mpraat mevrouw peeters\033[0m.)'
           '\n\033[3m“Goedemorgen!') in output
   game.run('newbie off')
   game.look()

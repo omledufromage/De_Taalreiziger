@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.engine import geography
 from game import terminal
@@ -23,7 +24,7 @@ def command(game, text):
 def new_game(slot, room, coins=300, contract=False):
     save = terminal.fresh()
     save['room'] = room
-    save['foundation']['coins'] = coins
+    save['foundation']['purse'] = purse.from_legacy(coins)
     if contract:
         save['foundation']['quest_state'] = 'delivery'
     terminal.persist(slot, save)
@@ -85,7 +86,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             departure = command(game, depart)
             assert name in departure and f'{fare} koperstukken' in departure
             assert game.s['room'] == transit.entry_room(key)
-            assert game.s['foundation']['coins'] == 300 - fare
+            assert purse.purse_value(game.s['foundation']) == 300 - fare
             assert not game.s['foundation']['journeys']
             assert clock_minutes(game.s['worldClock']) == clock + hours * 30
             assert f'verder → {name}' in command(game, 'kaart')
@@ -122,7 +123,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             assert f'{hours} uur' in arrival and name in arrival
             assert 'niet onderweg' in command(game, 'verder')
             assert game.s['room'] == destination and 'transit' not in game.s['foundation']
-            assert game.s['foundation']['coins'] == 300 - fare
+            assert purse.purse_value(game.s['foundation']) == 300 - fare
             assert clock_minutes(game.s['worldClock']) == clock + hours * 60
             journey, = game.s['foundation']['journeys']
             assert journey['from'] == origin and journey['to'] == destination

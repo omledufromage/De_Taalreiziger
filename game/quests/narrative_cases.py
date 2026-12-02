@@ -7,6 +7,7 @@ from game.content import load_content
 CONTENT = load_content(__name__)
 
 import json
+from game.engine import purse
 from game.terminal_colors import dialogue, italic
 from game.data import DATA_DIR
 from game.data.economy import resolve
@@ -187,7 +188,7 @@ def perform(g,key,action):
         options = followup['options'] if followup else {}
         choice = st.get('followup')
         outcome = options.get(choice, t['outcome'])
-        f=g.s['foundation'];f['coins']+=t['reward'];evidence={
+        f=g.s['foundation'];purse.receive(f, t['reward']);evidence={
             'task':'case_'+key,'skill':'; '.join(t['objectives']),
             'result':CONTENT.feedback('perform_evidence_result'),
             'attempts':st['attempts'], 'assessment_limits':CONTENT.text('perform_evidence_assessment_limits')}

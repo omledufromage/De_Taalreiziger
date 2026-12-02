@@ -154,10 +154,13 @@
         "oost": "fd_ll_guild"
       },
       "quests": [],
-      "dialogue": "Een brood kost acht koperstukken. Bekijk de prijzen voordat je iets koopt.",
+      "dialogue": "Een brood kost acht koperstukken. Bekijk de prijzen voordat u iets koopt.",
       "npc_description": "Janna is een halfling. Haar krullen komen onder een groene doek uit. Ze telt het wisselgeld hardop en zet het brood dat ze wil meenemen apart.",
       "feature": null,
-      "npc_ancestry": "halfling"
+      "npc_ancestry": "halfling",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Janna",
+      "npc_register": "u"
     },
     {
       "id": "fd_ll_stop",

@@ -2,6 +2,7 @@
 from pathlib import Path
 import sys, tempfile, io, contextlib
 p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
+from game.engine import purse
 from game import terminal
 from game.engine import foundation
 from fare_recovery import earn_fare
@@ -20,15 +21,15 @@ with tempfile.TemporaryDirectory() as tmp:
   guild,stop,market=((prefix+'_r08',prefix+'_stop',prefix+'_r07') if prefix in ('fd_tr','fd_yt','fd_lo','fd_mi') else (prefix+'_'+suffix for suffix in ('guild','stop','market')))
   assert all(k in terminal.ROOMS for k in (guild,stop,market))
   g.s['room']=stop
-  g.s['foundation']['coins']=0
+  g.s['foundation']['purse'] = purse.from_legacy(0)
   g.save()
   target=next(iter(foundation.ROAD_LINKS[stop]));dest=foundation.STOP_NAMES[target]
   cost=foundation.ROAD_LINKS[stop][target]['price']
   earn_fare(g, cmd, cost)
-  balance=g.s['foundation']['coins']
+  balance=purse.purse_value(g.s['foundation'])
   assert dest in cmd('reis '+dest.casefold()+' gewone')
   assert g.s['room']==target
-  assert g.s['foundation']['coins']==balance-cost
+  assert purse.purse_value(g.s['foundation'])==balance-cost
   assert terminal.load('economy')['room']==target
  terminal.SAVES,terminal.BACKUPS=old
 print('PASS alpha7: all ten stops can recover fares from zero coins; incorrect work earns nothing; route atlas matches every implemented link')

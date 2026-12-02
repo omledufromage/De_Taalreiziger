@@ -10,6 +10,16 @@
       "Read an assignment at a workpost"
     ],
     [
+      "werk kies",
+      "Bekijk de opdrachten waaruit je zelf kunt kiezen. Dat kan pas als je genoeg punten hebt in je beroep.",
+      "See the assignments you can choose yourself. This is possible only once you have enough points in your profession."
+    ],
+    [
+      "werk kies <code>",
+      "Kies een opdracht uit die lijst.",
+      "Choose an assignment from that list."
+    ],
+    [
       "werk antwoord <tekst>",
       "Beantwoord een feitelijke vraag bij een werkopdracht.",
       "Answer a factual Dutch work question"

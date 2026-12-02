@@ -111,7 +111,10 @@
     "available": "beschikbaar",
     "handle_print_17_message": "Lees eerst beide bronnen met klasse {key}.",
     "handle_print_21_message": "{hint} Lees beide bronnen met klasse {key}.",
-    "handle_print_20_message": "Voorbeeld voor zelfcontrole: {model}"
+    "handle_print_20_message": "Voorbeeld voor zelfcontrole: {model}",
+    "status_compared": "vergeleken",
+    "status_performed": "uitgevoerd",
+    "status_prepared": "voorbereid"
   },
   "answers": {
     "actions_1": [

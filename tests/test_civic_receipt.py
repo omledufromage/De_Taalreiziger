@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import civic_receipt as quest
 from game.engine import foundation
 from game.engine import geography
@@ -49,7 +50,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = house
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'kaart', 'De Belgische oefenstudio [leerdoorgang]')
@@ -111,5 +112,5 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert game.s['worldClock'] == before_exit
         assert len(game.s['foundation']['learning_evidence']) == 3
         assert not game.s['foundation']['journeys']
-        assert game.s['foundation']['coins'] == sum(step.reward for step in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(step.reward for step in quest.STAGES)
         print(f'PASS: {slot}, exact fictional acknowledgement, private practice and curated map return')

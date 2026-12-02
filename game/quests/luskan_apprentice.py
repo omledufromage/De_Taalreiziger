@@ -103,7 +103,7 @@ def observe(game, command):
 def local_scene(room, state):
     task = state.get(REPAIR, {})
     if task.get('complete') and (room, chosen(task, REPAIR)) in {(QUAY, CORRECTED), (MARKET, PRIVATE)}:
-        return chosen(task, REPAIR) + ' Typ ' + RISKE_REPLY + '.'
+        return chosen(task, REPAIR) + CONTENT.text('type_hint', command=RISKE_REPLY)
     if room == MARKET and not task.get('complete'):
         return CONTENT.text('local_scene_return')
     return ''

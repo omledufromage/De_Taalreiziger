@@ -9,6 +9,9 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game import terminal
 from game.data import objects
 from game.engine import natural_commands
@@ -37,11 +40,11 @@ with TemporaryDirectory() as temp:
         assert 'staat niet' in run('bekijk 0')
         run('oost')
         run('oost')
-        assert re.search(r'de sleutelring +12 koperstukken', run('prijzen'))
+        assert re.search(r'de sleutelring +12\xa0ks', run('prijzen'))
         assert 'Gekocht: de sleutelring' in run('koop sleutelring')
-        coins = game.s['foundation']['coins']
+        coins = purse.purse_value(game.s['foundation'])
         assert 'al een sleutelring' in run('koop sleutelring')
-        assert game.s['foundation']['coins'] == coins
+        assert purse.purse_value(game.s['foundation']) == coins
         run('koop rugzak')
         run('koop brood')
         run('leg brood in rugzak')

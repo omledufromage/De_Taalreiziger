@@ -332,11 +332,12 @@
       "quest_stage": "academy_cover:publish"
     },
     "adbar:entry": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/adbar_chain.py:adbar:entry",
-      "quest_stage": "adbar:entry"
+      "quest_stage": "adbar:entry",
+      "coin": "zilver"
     },
     "adbar:freight": {
       "reward": 17,
@@ -395,11 +396,12 @@
       "quest_stage": "adbar_iron_door:archive"
     },
     "adbar_kitchen:request": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/adbar_kitchen.py:adbar_kitchen:request",
-      "quest_stage": "adbar_kitchen:request"
+      "quest_stage": "adbar_kitchen:request",
+      "coin": "zilver"
     },
     "adbar_kitchen:plan": {
       "reward": 16,
@@ -416,11 +418,12 @@
       "quest_stage": "adbar_kitchen:message"
     },
     "adbar_halls:door": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/adbar_residents.py:adbar_halls:door",
-      "quest_stage": "adbar_halls:door"
+      "quest_stage": "adbar_halls:door",
+      "coin": "zilver"
     },
     "adbar_halls:storage": {
       "reward": 16,
@@ -458,11 +461,12 @@
       "quest_stage": "adbar_lamp:return"
     },
     "quest.archive_editing": {
-      "reward": 30,
+      "reward": 3,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/archive_editing.py:REWARD",
-      "quest_stage": "archive:silverymoon"
+      "quest_stage": "archive:silverymoon",
+      "coin": "zilver"
     },
     "audit:waterdeep_hours": {
       "reward": 14,
@@ -500,11 +504,12 @@
       "quest_stage": "civic:waterdeep_access"
     },
     "civic_receipt:intake": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/civic_receipt.py:civic_receipt:intake",
-      "quest_stage": "civic_receipt:intake"
+      "quest_stage": "civic_receipt:intake",
+      "coin": "zilver"
     },
     "civic_receipt:channel": {
       "reward": 14,
@@ -528,11 +533,12 @@
       "quest_stage": "dispatch:coastal"
     },
     "coastal_dispatch.omleiding.reward": {
-      "reward": 120,
+      "reward": 12,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/coastal_dispatch.py:omleiding",
-      "quest_stage": "dispatch:coastal"
+      "quest_stage": "dispatch:coastal",
+      "coin": "zilver"
     },
     "coast_handoff:choice": {
       "reward": 19,
@@ -556,11 +562,12 @@
       "quest_stage": "work:waterdeep_courier"
     },
     "quest.delivery_correction": {
-      "reward": 30,
+      "reward": 3,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/delivery_correction.py:REWARD",
-      "quest_stage": "civic:delivery_correction"
+      "quest_stage": "civic:delivery_correction",
+      "coin": "zilver"
     },
     "quest.dock_cart": {
       "reward": 22,
@@ -654,11 +661,12 @@
       "quest_stage": "exhibition_loan:intake"
     },
     "exhibition_loan:permission": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/exhibition_loan.py:exhibition_loan:permission",
-      "quest_stage": "exhibition_loan:permission"
+      "quest_stage": "exhibition_loan:permission",
+      "coin": "zilver"
     },
     "exhibition_loan:packing": {
       "reward": 18,
@@ -668,11 +676,12 @@
       "quest_stage": "exhibition_loan:packing"
     },
     "exhibition_loan:register": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/exhibition_loan.py:exhibition_loan:register",
-      "quest_stage": "exhibition_loan:register"
+      "quest_stage": "exhibition_loan:register",
+      "coin": "zilver"
     },
     "exhibition_loan:caption": {
       "reward": 24,
@@ -892,18 +901,20 @@
       "quest_stage": "housing:book"
     },
     "housing:update": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/housing_quest.py:housing:update",
-      "quest_stage": "housing:update"
+      "quest_stage": "housing:update",
+      "coin": "zilver"
     },
     "housing:access": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/housing_quest.py:housing:access",
-      "quest_stage": "housing:access"
+      "quest_stage": "housing:access",
+      "coin": "zilver"
     },
     "housing:finish": {
       "reward": 23,
@@ -969,11 +980,12 @@
       "quest_stage": "listening_survey:publish"
     },
     "approaches:brother": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/local_approaches.py:approaches:brother",
-      "quest_stage": "approaches:brother"
+      "quest_stage": "approaches:brother",
+      "coin": "zilver"
     },
     "approaches:pass_on": {
       "reward": 15,
@@ -1004,18 +1016,20 @@
       "quest_stage": "lower_city:permit"
     },
     "lower_city:notice": {
-      "reward": 30,
+      "reward": 3,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/lower_city_stall.py:lower_city:notice",
-      "quest_stage": "lower_city:notice"
+      "quest_stage": "lower_city:notice",
+      "coin": "zilver"
     },
     "luskan_apprentice:check": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/luskan_apprentice.py:luskan_apprentice:check",
-      "quest_stage": "luskan_apprentice:check"
+      "quest_stage": "luskan_apprentice:check",
+      "coin": "zilver"
     },
     "luskan_apprentice:repair": {
       "reward": 26,
@@ -1109,11 +1123,12 @@
       "quest_stage": "neighbourhood_lesson:arrival"
     },
     "neighbourhood_lesson:activity": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/neighbourhood_lesson.py:neighbourhood_lesson:activity",
-      "quest_stage": "neighbourhood_lesson:activity"
+      "quest_stage": "neighbourhood_lesson:activity",
+      "coin": "zilver"
     },
     "neighbourhood_lesson:update": {
       "reward": 14,
@@ -1137,11 +1152,12 @@
       "quest_stage": "northern_everyday:water"
     },
     "northern_everyday:threshold": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/northern_everyday.py:northern_everyday:threshold",
-      "quest_stage": "northern_everyday:threshold"
+      "quest_stage": "northern_everyday:threshold",
+      "coin": "zilver"
     },
     "northern_everyday:proofboard": {
       "reward": 11,
@@ -1165,11 +1181,12 @@
       "quest_stage": "ordinary:invitation"
     },
     "ordinary:paw": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/ordinary_lives.py:ordinary:paw",
-      "quest_stage": "ordinary:paw"
+      "quest_stage": "ordinary:paw",
+      "coin": "zilver"
     },
     "ordinary:dog_home": {
       "reward": 14,
@@ -1193,11 +1210,12 @@
       "quest_stage": "rauvin_access:marker"
     },
     "rauvin_access:notice": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/rauvin_access.py:rauvin_access:notice",
-      "quest_stage": "rauvin_access:notice"
+      "quest_stage": "rauvin_access:notice",
+      "coin": "zilver"
     },
     "regional_tasks.afhaalbericht.reward": {
       "reward": 28,
@@ -1228,11 +1246,12 @@
       "quest_stage": "reopening_residents:inspection"
     },
     "reopening_residents:proof": {
-      "reward": 30,
+      "reward": 3,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/reopening_residents.py:reopening_residents:proof",
-      "quest_stage": "reopening_residents:proof"
+      "quest_stage": "reopening_residents:proof",
+      "coin": "zilver"
     },
     "reopening_residents:next": {
       "reward": 35,
@@ -1284,11 +1303,12 @@
       "quest_stage": "riverwater:publish"
     },
     "routebook:copies": {
-      "reward": 20,
+      "reward": 2,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/routebook_quest.py:routebook:copies",
-      "quest_stage": "routebook:copies"
+      "quest_stage": "routebook:copies",
+      "coin": "zilver"
     },
     "routebook:field": {
       "reward": 24,
@@ -1375,11 +1395,12 @@
       "quest_stage": "southbank_music:return"
     },
     "study:room": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/silverymoon_study.py:study:room",
-      "quest_stage": "study:room"
+      "quest_stage": "study:room",
+      "coin": "zilver"
     },
     "study:booking": {
       "reward": 16,
@@ -1403,11 +1424,12 @@
       "quest_stage": "stable_care:arrival"
     },
     "stable_hire:offer": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/stable_hire.py:stable_hire:offer",
-      "quest_stage": "stable_hire:offer"
+      "quest_stage": "stable_hire:offer",
+      "coin": "zilver"
     },
     "stable_hire:return": {
       "reward": 16,
@@ -1459,11 +1481,12 @@
       "quest_stage": "unsealed_letter:circulation"
     },
     "waiting_time_study:read": {
-      "reward": 10,
+      "reward": 1,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/quests/waiting_time_study.py:waiting_time_study:read",
-      "quest_stage": "waiting_time_study:read"
+      "quest_stage": "waiting_time_study:read",
+      "coin": "zilver"
     },
     "waiting_time_study:calculate": {
       "reward": 14,
@@ -1578,18 +1601,20 @@
       "quest_stage": "marches:lead"
     },
     "foundation.contract.reward": {
-      "reward": 110,
+      "reward": 11,
       "repeatable": false,
       "flow": "source",
       "used_in": "game/engine/foundation.py:reward",
-      "quest_stage": "contract:caravan"
+      "quest_stage": "contract:caravan",
+      "coin": "zilver"
     },
     "lesson:dossier": {
       "flow": "source",
       "repeatable": false,
       "used_in": "game/engine/foundation.py",
-      "reward": 30,
-      "quest_stage": "lesson:dossier"
+      "reward": 3,
+      "quest_stage": "lesson:dossier",
+      "coin": "zilver"
     },
     "class_action.aanlegplaats": {
       "flow": "source",
@@ -1770,8 +1795,9 @@
       "flow": "source",
       "repeatable": false,
       "used_in": "game/quests/silverymoon_ferry.py:river_ferry:notice",
-      "reward": 20,
-      "quest_stage": "river_ferry:notice"
+      "reward": 2,
+      "quest_stage": "river_ferry:notice",
+      "coin": "zilver"
     },
     "stable_care:change": {
       "flow": "source",
@@ -1819,15 +1845,17 @@
       "flow": "source",
       "repeatable": false,
       "used_in": "game/story/marches_council.py:marches:decision",
-      "reward": 40,
-      "quest_stage": "marches:decision"
+      "reward": 4,
+      "quest_stage": "marches:decision",
+      "coin": "zilver"
     },
     "marches:felbarr_truth": {
       "flow": "source",
       "repeatable": false,
       "used_in": "game/story/marches_felbarr.py:marches:felbarr_truth",
-      "reward": 30,
-      "quest_stage": "marches:felbarr_truth"
+      "reward": 3,
+      "quest_stage": "marches:felbarr_truth",
+      "coin": "zilver"
     },
     "marches:felbarr_terms": {
       "flow": "source",
@@ -1840,8 +1868,9 @@
       "flow": "source",
       "repeatable": false,
       "used_in": "game/story/marches_felbarr.py:marches:mara_closure",
-      "reward": 20,
-      "quest_stage": "marches:mara_closure"
+      "reward": 2,
+      "quest_stage": "marches:mara_closure",
+      "coin": "zilver"
     },
     "marches:workshop": {
       "flow": "source",
@@ -2055,7 +2084,8 @@
       "flow": "source",
       "repeatable": false,
       "used_in": "game/engine/foundation.py",
-      "amount": 300
+      "amount": 3,
+      "coin": "goud"
     },
     "loan.adbar_lamp_loan.deposit": {
       "flow": "both",
@@ -2093,6 +2123,36 @@
       "used_in": "game/quests/dock_cart.py:PLANS",
       "quest_stage": "dock_cart:dispatch",
       "note": "Reference amount recorded in the dispatch decision."
+    },
+    "dock_cart.quote.haast": {
+      "amount": 21,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/quests/dock_cart.py:PLANS",
+      "quest_stage": "dock_cart:dispatch",
+      "note": "Rush service quote; above the budget on purpose (spec 03 section 7.3). Copper."
+    },
+    "dock_cart.budget": {
+      "amount": 18,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/quests/dock_cart.py:PLANS",
+      "quest_stage": "dock_cart:dispatch",
+      "note": "The work order's ceiling (spec 03 section 7.3). Copper. Puzzle: afhalen <= budget, bezorgen <= budget, haast > budget."
+    },
+    "coins.zilverstuk": {
+      "amount": 10,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/engine/foundation.py (purse model, from E2)",
+      "note": "Copper value of one zilverstuk (spec 03 section 4.1)."
+    },
+    "coins.goudstuk": {
+      "amount": 100,
+      "flow": "parameter",
+      "repeatable": false,
+      "used_in": "game/engine/foundation.py (purse model, from E2)",
+      "note": "Copper value of one goudstuk (spec 03 section 4.1)."
     }
   }
 }

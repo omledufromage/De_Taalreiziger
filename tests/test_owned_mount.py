@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.engine import journey_planner
 from game.quests import owned_mount as horse
@@ -48,9 +49,9 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'routes', '72 koper / 12 uur', 'paard prijzen')
     menu = ' '.join(run(game, 'paard prijzen').split())
     for line in ('een paard kopen 155', 'een paard verkopen 95', 'paardenvoer 4', 'stalgeld 12'):
-        assert line + ' koperstukken' in menu
+        assert line + ' ks' in menu
     run(game, 'paard koop', 'Je koopt een paard voor 155')
-    assert game.s['foundation']['coins'] == 300 - horse.BUY_PRICE
+    assert purse.purse_value(game.s['foundation']) == 300 - horse.BUY_PRICE
     run(game, 'paard koop', 'hebt al')
     run(game, 'paard reis leilon', 'voer nodig')
     run(game, 'paard voer', '4 koperstukken')
@@ -63,7 +64,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'paard routes', 'Eigen paard naar Leilon', '12 uur')
     run(game, 'paard reis leilon', 'Betaald: 12 koperstukken', 'Je eigen paard staat nu in de stal')
     assert game.s['room'] == LEILON and game.s['foundation'][horse.RECORD]['stable'] == LEILON
-    assert game.s['foundation']['coins'] == 300 - horse.BUY_PRICE - horse.FEED_PRICE - horse.STABLE_FEE
+    assert purse.purse_value(game.s['foundation']) == 300 - horse.BUY_PRICE - horse.FEED_PRICE - horse.STABLE_FEE
     assert clock_minutes(game.s['worldClock']) - start == 720
     assert game.s['foundation']['journeys'][-1]['kind'] == 'eigenpaard'
     game = terminal.Game('rider')
@@ -79,7 +80,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert game.s['room'] == LEILON and horse.RECORD in game.s['foundation']
 
     # Fare recovery at either stable covers feed and stabling from zero.
-    game.s['foundation']['coins'] = 0
+    game.s['foundation']['purse'] = purse.from_legacy(0)
     run(game, 'paard voer', 'nodig voor voer')
     run(game, 'werk nood', '20 koperstukken')
     taskid = game.s['foundation']['job_info']
@@ -87,10 +88,10 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'werk antwoord ' + job['answers'][0], '20 koperstukken')
     run(game, 'paard voer', '4 koperstukken')
     run(game, 'paard reis waterdeep', 'Betaald: 12 koperstukken')
-    assert game.s['room'] == WATERDEEP and game.s['foundation']['coins'] == 4
+    assert game.s['room'] == WATERDEEP and purse.purse_value(game.s['foundation']) == 4
     run(game, 'paard verkoop', '95 koperstukken')
     run(game, 'paard verkoop', 'geen eigen paard')
-    assert game.s['foundation']['coins'] == 4 + horse.SALE_PRICE
+    assert purse.purse_value(game.s['foundation']) == 4 + horse.SALE_PRICE
     game = terminal.Game('rider')
     run(game, 'paard', 'geen eigen paard')
 

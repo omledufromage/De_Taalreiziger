@@ -7,6 +7,9 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game.engine import foundation
 from game.quests import harbor_order as harbor
 from game.quests import parcel_practice as parcel
@@ -30,12 +33,12 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         base = terminal.fresh()
         base['room'] = 'fd_df_stop'
-        base['foundation']['coins'] = 90
+        base['foundation']['purse'] = purse.from_legacy(90)
         base['foundation']['has_bag'] = True
         terminal.persist(order, base)
         game = terminal.Game(order)
         assert "Baldur's Gate" in command(game, "reis baldur's gate gewone")
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         command(game, 'z', 'o', 'z', 'z')
         assert game.s['room'] == harbor.START
         assert 'Remy' in command(game, 'bekijk remy')
@@ -56,7 +59,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert 'niet genoeg' in command(game, 'quest inleveren')
         command(game, 'n', 'w')
         assert 'Gekocht' in command(game, *(['koop ' + item] * amount))
-        assert game.s['foundation']['coins'] == 25 - harbor.terms(order)[2]
+        assert purse.purse_value(game.s['foundation']) == 25 - harbor.terms(order)[2]
         command(game, 'leg ' + item + ' in rugzak')
         assert foundation.HARBOR_GOODS[item]['name'] in command(game, 'onderzoek rugzak')
         command(game, 'o', 'z')
@@ -64,16 +67,16 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'haal ' + item + ' uit rugzak')
         assert harbor.ORDERS[order][2] in command(game, 'quest inleveren')
         game = terminal.Game(order)
-        assert game.s['foundation']['coins'] == 45
+        assert purse.purse_value(game.s['foundation']) == 45
         assert game.s['foundation']['goods'][item] == 0
         assert game.s['foundation']['profession_xp']['handelaar'] == 1
         assert 'handelaar: 1' in command(game, 'beroep')
         assert harbor.ORDERS[order][2] in command(game, 'praat liv')
         assert 'al afgehandeld' in command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == 45
+        assert purse.purse_value(game.s['foundation']) == 45
 
     base['room'] = 'fd_bg_r04'
-    base['foundation']['coins'] = 100
+    base['foundation']['purse'] = purse.from_legacy(100)
     terminal.persist('stock', base)
     game = terminal.Game('stock')
     command(game, 'koop zeildoek', 'koop het zeildoek')
@@ -81,7 +84,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('stock')
     assert '0 op voorraad' in command(game, 'prijzen')
     assert '7 koperstukken' in command(game, 'verkoop zeildoek')
-    assert game.s['foundation']['coins'] == 79
+    assert purse.purse_value(game.s['foundation']) == 79
     assert 'Uitverkocht' in command(game, 'koop zeildoek')
     command(game, 'wacht 12', 'wacht 12')
     assert 'Gekocht' in command(game, 'koop zeildoek')
@@ -123,6 +126,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         saved = terminal.load(minutes)
         evidence, = saved['foundation']['learning_evidence']
         assert evidence['slot'] == f'17:{minutes}'
-        assert saved['foundation']['coins'] == 300
+        assert purse.purse_value(saved['foundation']) == 300
 
 print('PASS: both harbor orders, local stock, sale loss, bag access, paid work, merchant XP, and parcel practice with retries and reload')

@@ -138,7 +138,7 @@ def local_scene(game):
         return CONTENT.text('local_scene_return') + MARA_VISIT + '.'
     if room == felbarr.NURSE_ROOM and state.get(VISIT):
         text = CONTENT.text('local_scene_text') if state[VISIT] == 'afgerond' else CONTENT.text('local_scene_text_2')
-        return text + ' Typ ' + HILDE + '.'
+        return text + CONTENT.text('type_hint', command=HILDE)
     if room == inland.SHED and state.get(inland.WORKSHOP, {}).get('complete'):
         return CONTENT.text('local_scene_return_2') + TAREK + '.'
     if room in RESPONSES and council.outcome(game.s):

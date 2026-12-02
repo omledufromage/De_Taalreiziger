@@ -30,6 +30,11 @@
           "Check or change interaction hints. Type help newbie for the syntax."
         ],
         [
+          "vertelling",
+          "Kies hoe het spel je handelingen vertelt (volledig, kort of uit). Typ help vertelling voor de uitleg.",
+          "Choose how the game narrates your actions (full, short or off). Type help vertelling for details."
+        ],
+        [
           "meld fout <tekst>",
           "Meld een fout in het spel. Typ help fout voor alle vormen en meer uitleg.",
           "Report a mistake in the game. Type help fout for all forms and more details."
@@ -167,8 +172,8 @@
         ],
         [
           "loop bekend <stad>",
-          "Loop via bezochte kamers naar een bekende halte.",
-          "Walk to a known stop through rooms you already visited"
+          "Loop via bezochte plaatsen naar een bekende halte. Typ help reisplan voor de vormen.",
+          "Walk to a known stop through places you already visited. Type help reisplan for the syntax."
         ],
         [
           "onderweg / verder",
@@ -225,6 +230,16 @@
           "prijzen",
           "Bekijk wat de verkoper aanbiedt en hoeveel het kost.",
           "See what the seller offers and what it costs."
+        ],
+        [
+          "getallen",
+          "Bekijk getallen, munten en wisselgeld. Zoek één getal op met getal <getal>.",
+          "See numbers, coins and change. Look up one number with getal <number>."
+        ],
+        [
+          "wissel",
+          "Wissel munten bij het wisselkantoor in Waterdeep. Typ help wissel voor voorbeelden.",
+          "Exchange coins at the exchange office in Waterdeep. Type help wissel for examples."
         ],
         [
           "koop / verkoop",
@@ -331,13 +346,13 @@
         ],
         [
           "specialisatie",
-          "Bekijk je specialisaties en wisselkosten",
-          "See your specializations and the cost of changing them."
+          "Bekijk of wissel je specialisatie. Typ help specialisatie voor de vormen.",
+          "See or change your specialization. Type help specialisatie for the syntax."
         ],
         [
           "klasse",
-          "Bekijk acties voor je actieve klassen",
-          "See actions for your active specializations."
+          "Klasseacties voor je specialisaties. Typ help klasse voor de vormen.",
+          "Class actions for your specializations. Type help klasse for the syntax."
         ],
         [
           "gebruik <mantel/amulet/lens>",
@@ -346,13 +361,13 @@
         ],
         [
           "verzameling [naam]",
-          "Bekijk beloningen, munten en de Speld van Twee Vakken",
-          "See rewards, coins and the Pin of Two Trades."
+          "Bekijk beloningen, munten en de Speld van Twee Vakken. Typ help verzameling voor de vormen.",
+          "See rewards, coins and the Pin of Two Trades. Type help verzameling for the syntax."
         ],
         [
           "speld <naam/af>",
-          "Kies of verwijder een tweede specialisatie",
-          "Choose or remove a second specialization."
+          "Kies of verwijder een tweede specialisatie. Typ help speld voor de uitleg.",
+          "Choose or remove a second specialization. Type help speld for details."
         ]
       ]
     },

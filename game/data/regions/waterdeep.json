@@ -33,6 +33,7 @@
       "fd_wd_ext07",
       "fd_wd_ext08",
       "fd_wd_ext09",
+      "fd_wd_wisselkantoor",
       "fd_wd_civic_court",
       "fd_wd_civic_entry",
       "fd_wd_civic_loading",
@@ -141,6 +142,7 @@
         "fd_wd_ext07",
         "fd_wd_ext08",
         "fd_wd_ext09",
+        "fd_wd_wisselkantoor",
         "fd_wd_civic_court",
         "fd_wd_civic_entry",
         "fd_wd_civic_loading",
@@ -1571,7 +1573,7 @@
       },
       "item": "item_fd_wd_ext09",
       "npc": "",
-      "intro": "Tussen lage bomen lezen koeriers hun nieuwe berichten door. Een bord vraagt iedereen geen namen of adressen van anderen hardop te herhalen.",
+      "intro": "Tussen lage bomen lezen koeriers hun nieuwe berichten door. Een bord vraagt iedereen geen namen of adressen van anderen hardop te herhalen. Aan de zuidkant van de tuin hangt een uithangbord met drie munten: daar is het wisselkantoor.",
       "focus": [
         {
           "nl": "het privacybericht",
@@ -1580,12 +1582,64 @@
       ],
       "exits": {
         "west": "fd_wd_ext08",
-        "oost": "witness_wd_desk"
+        "oost": "witness_wd_desk",
+        "zuid": "fd_wd_wisselkantoor"
       },
       "quests": [],
       "dialogue": "",
       "feature": null,
       "npc_description": ""
+    },
+    {
+      "id": "fd_wd_wisselkantoor",
+      "area": 34,
+      "district": "fd_waterdeep",
+      "pos": 2390,
+      "name": "Het wisselkantoor",
+      "level": "A2",
+      "theme": "Munten wisselen in de handelswijk",
+      "grammar": "een beleefde vraag met kunnen (Kunt u …?)",
+      "words": [
+        {
+          "nl": "het wisselkantoor",
+          "en": "exchange office"
+        },
+        {
+          "nl": "de munt",
+          "en": "coin"
+        },
+        {
+          "nl": "het wisselgeld",
+          "en": "change (money given back)"
+        }
+      ],
+      "verb": {
+        "base": "wisselen",
+        "present": "wissel",
+        "past": "wisselde",
+        "participle": "gewisseld"
+      },
+      "item": "item_fd_wd_wisselkantoor",
+      "npc": "Wisselaar Govert",
+      "intro": "Achter een lage toonbank staat een kist met drie vakken: koperstukken, zilverstukken en goudstukken. Aan de muur hangt het muntenbord. Klanten wachten rustig op hun beurt.",
+      "focus": [
+        {
+          "nl": "de toonbank",
+          "en": "counter"
+        }
+      ],
+      "exits": {
+        "noord": "fd_wd_ext09"
+      },
+      "quests": [],
+      "dialogue": "Goedendag. Bij mij kunt u munten wisselen. U kunt het zo vragen: Kunt u een goudstuk in zilverstukken wisselen? Of zeg: Ik wil graag twintig koperstukken in zilverstukken wisselen. In een winkel hoeft u niet te wisselen, want daar krijgt u wisselgeld terug. Hier in Waterdeep noemen de mensen een goudstuk ook een “draak”, maar aan mijn toonbank zeg ik gewoon goudstuk.",
+      "feature": null,
+      "npc_description": "Govert is een gnoom met een bril op het puntje van zijn neus. Hij telt munten in nette stapeltjes en schuift ze met één vinger over de toonbank.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Govert",
+      "npc_register": "u",
+      "npc_manner": "formeel",
+      "bank": true
     },
     {
       "id": "fd_wd_civic_court",

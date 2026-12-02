@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import neighbourhood_lesson as quest
 from game import terminal
 
@@ -30,7 +31,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_nw_ext05'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest route ' + quest.TITLE, arrival.TITLE)
@@ -101,7 +102,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'onderzoek bezoekersbank', 'naar de les kijken')
         run(game, 'w', 'Het bord')
         run(game, 'n', 'De kleine stadsbibliotheek')
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in quest.STAGES)
         assert len(game.s['foundation']['learning_evidence']) == 4
         assert not game.s['foundation']['journeys']
         print(f'PASS: {slot}, beginner sources, matching change, private draft and public visitor rule')

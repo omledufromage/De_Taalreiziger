@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import housing_quest as q
 from game import terminal
 
@@ -28,7 +29,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         slot = correction.split()[0]
         save = terminal.fresh()
         save['room'] = 'fd_wd_modern_studio'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         command(game, 'quest reeks', q.TITLE)
@@ -59,7 +60,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             command(game, 'quest antwoord ' + answer, expected)
             paid_out = command(game, 'quest inleveren', expected)
             if stage is q.STAGES[-1]:
-                assert 'Bijzondere beloning: De reizigersrugzak' in paid_out
+                assert 'bijzondere beloning: de reizigersrugzak' in paid_out.lower() and '\nBijzondere beloning: ' in '\n' + paid_out
             game = terminal.Game(slot)
             command(game, 'onderzoek ' + stage.outcome_fixture, expected)
             command(game, 'quest inleveren', expected)
@@ -67,6 +68,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'verzameling onderhoudsmap', booking_outcome)
         command(game, 'onderzoek het opvolgkaartje', 'Opvolgkaartje')
         assert len(game.s['foundation']['learning_evidence']) == 5
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in q.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in q.STAGES)
         assert not game.s['foundation']['journeys']
 print('PASS: contemporary housing practice, two timelines, invalid opposite branch and saved outcomes')

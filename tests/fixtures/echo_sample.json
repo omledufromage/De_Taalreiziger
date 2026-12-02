@@ -1,0 +1,183 @@
+{
+ "_comment": "Test fixture for the narrated echo (not game content): the shape of game/content/engine/echo.json with simple Dutch lines.",
+ "person_titles": [
+  "bewaker",
+  "koopvrouw",
+  "koerier",
+  "schipper",
+  "handelaarster",
+  "handelaar",
+  "conservator",
+  "archivaris",
+  "bibliothecaris",
+  "mevrouw",
+  "meneer"
+ ],
+ "echo": {
+  "neem": [
+   "Je neemt {item} mee.",
+   "Je pakt {item} op en stopt {it} in je zak.",
+   "Daarna neem je {item_een} mee.",
+   "{Item} {n:ligt|liggen} nu bij je.",
+   "Zorgvuldig pak je {item_deze} op."
+  ],
+  "koop": [
+   "Je koopt {item}.",
+   "Voor {price} neem je {item} mee.",
+   "Je koopt {item_een} en stopt {it} weg.",
+   {
+    "text": "{Item} is nu van jou.",
+    "tags": [
+     "voornaamwoord"
+    ]
+   },
+   "Je krijgt {item_deze} mee."
+  ],
+  "verkoop": [
+   "Je verkoopt {item}.",
+   "Je geeft {item} af en krijgt er {price} voor.",
+   "{Item} is nu verkocht."
+  ],
+  "in_rugzak": [
+   "Je stopt {item} in je rugzak.",
+   {
+    "text": "{Item} gaat in je rugzak.",
+    "tags": [
+     "inversie"
+    ]
+   },
+   "Voorzichtig leg je {item} onder in je rugzak.",
+   "{Item} {n:ligt|liggen} nu veilig in je rugzak.",
+   {
+    "text": "Je pakt {item} op en stopt {it} in je rugzak.",
+    "tags": [
+     "scheidbaar",
+     "voornaamwoord"
+    ]
+   }
+  ],
+  "uit_rugzak": [
+   "Je haalt {item} uit je rugzak.",
+   "{Item} komt uit je rugzak.",
+   "Je pakt {item} uit je rugzak en houdt {it} vast."
+  ],
+  "geef": [
+   "Je geeft {item} aan {person}.",
+   "{Person} neemt {item} van je aan.",
+   "Je overhandigt {item} aan {person}.",
+   "Daarna geef je {item} aan {person}.",
+   "Je geeft {item} af, zodat {p_subj} {it} kan bekijken."
+  ],
+  "bied_aan": [
+   "Je biedt {person} {item} aan.",
+   "{Person} kijkt verrast op als je {item} aanbiedt.",
+   "Je houdt {item} naar {person} uit."
+  ]
+ },
+ "item": {
+  "lantaarn": {
+   "in_rugzak": [
+    "Je dooft {item} en stopt {it} in je rugzak."
+   ]
+  }
+ },
+ "status": {
+  "betaald": "De prijs is {price}.",
+  "ontvangen": "Je ontvangt {price}."
+ },
+ "messages": {
+  "status": "Vertelling: {mode}.",
+  "set": "Vertelling staat nu op {mode}.",
+  "usage": "Typ vertelling volledig, vertelling kort of vertelling uit."
+ },
+ "reaction": {
+  "bedankt": {
+   "vriendelijk": [
+    "{Person} glimlacht: “Bedankt!”",
+    "{Person} knikt tevreden: “{p:Heel hartelijk|Hartelijk} dank.”",
+    "{Person} bekijkt het even: “Precies wat ik nodig had.”"
+   ],
+   "formeel": [
+    "{Person} knikt: “Dat is in orde.”",
+    "{Person} controleert het en zegt: “{p:Dank je wel|Dank u wel}.”",
+    "{Person} noteert het stil."
+   ],
+   "druk": [
+    "{Person} knikt kort: “Goed zo.”",
+    "{Person} neemt het snel aan: “Bedankt.”",
+    "{Person} legt het meteen opzij."
+   ],
+   "nors": [
+    "{Person} gromt: “Eindelijk.”",
+    "{Person} haalt de schouders op: “Het werd tijd.”",
+    "{Person} neemt het zonder een woord aan."
+   ]
+  },
+  "verkoopt": {
+   "vriendelijk": [
+    "{Person} lacht: “Veel plezier ermee!”",
+    "{Person} knikt: “{p:Alsjeblieft|Alstublieft}.”",
+    "{Person} wenst je een fijne dag."
+   ],
+   "formeel": [
+    "{Person} knikt kort: “Dat is in orde.”",
+    "{Person} zegt: “{p:Alsjeblieft|Alstublieft}.”",
+    "{Person} noteert de verkoop."
+   ],
+   "druk": [
+    "{Person} knikt kort: “Volgende!”",
+    "{Person} telt snel het geld.",
+    "{Person} zegt: “{p:Alsjeblieft|Alstublieft}.”"
+   ],
+   "nors": [
+    "{Person} gromt: “Zo.”",
+    "{Person} haalt de schouders op.",
+    "{Person} gromt: “{p:Alsjeblieft|Alstublieft}.”"
+   ]
+  },
+  "koopt_in": {
+   "vriendelijk": [
+    "{Person} knikt: “Dat is een eerlijke prijs.”",
+    "{Person} lacht: “Goed geruild!”",
+    "{Person} bekijkt het goed en knikt."
+   ],
+   "formeel": [
+    "{Person} bekijkt het zorgvuldig: “Dat is in orde.”",
+    "{Person} zegt: “Wij zijn akkoord.”",
+    "{Person} noteert de aankoop."
+   ],
+   "druk": [
+    "{Person} zegt snel: “Akkoord.”",
+    "{Person} legt het meteen weg.",
+    "{Person} knikt kort: “Volgende!”"
+   ],
+   "nors": [
+    "{Person} gromt: “Vooruit dan.”",
+    "{Person} bromt wat in zichzelf.",
+    "{Person} neemt het zonder een woord aan."
+   ]
+  },
+  "weigert": {
+   "vriendelijk": [
+    "{Person} lacht vriendelijk: “Houd het zelf maar.”",
+    "{Person} schudt het hoofd: “Nee, bewaar het maar.”",
+    "{Person} glimlacht en schudt het hoofd."
+   ],
+   "formeel": [
+    "{Person} schudt het hoofd: “Dat kan ik niet aannemen.”",
+    "{Person} zegt kalm: “Het spijt me.”",
+    "{Person} wijst het beleefd af."
+   ],
+   "druk": [
+    "{Person} schudt kort het hoofd: “Geen tijd.”",
+    "{Person} wuift het weg.",
+    "{Person} zegt: “Nee, bedankt.”"
+   ],
+   "nors": [
+    "{Person} gromt: “Dat hoeft niet.”",
+    "{Person} schudt het hoofd.",
+    "{Person} duwt het terug."
+   ]
+  }
+ }
+}

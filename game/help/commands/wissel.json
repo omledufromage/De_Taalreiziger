@@ -1,0 +1,42 @@
+{
+  "title": [
+    "MUNTEN WISSELEN",
+    "EXCHANGING COINS"
+  ],
+  "entries": [
+    [
+      "wissel <aantal> <munt> in <munten>",
+      "Wissel munten in andere munten. Bijvoorbeeld: wissel 1 goudstuk in zilverstukken. Je mag ook zeggen: wissel 1 goudstuk om in zilverstukken.",
+      "Exchange coins for other coins. Example: wissel 1 goudstuk in zilverstukken. You may also say: wissel 1 goudstuk om in zilverstukken."
+    ],
+    [
+      "Kunt u … wisselen?",
+      "Je mag het ook beleefd vragen. Bijvoorbeeld: Kunt u 1 goudstuk in zilverstukken wisselen?",
+      "You may also ask politely. Example: Kunt u 1 goudstuk in zilverstukken wisselen?"
+    ],
+    [
+      "Ik wil graag … wisselen.",
+      "Zo kan het ook. Bijvoorbeeld: Ik wil graag 20 koperstukken in zilverstukken wisselen.",
+      "This works too. Example: Ik wil graag 20 koperstukken in zilverstukken wisselen."
+    ]
+  ],
+  "notes": [
+    [
+      "Wisselen kan alleen bij het wisselkantoor in Waterdeep, in de handelswijk. Het is gratis.",
+      "You can only exchange at the exchange office in Waterdeep, in the Trades Ward. It is free."
+    ],
+    [
+      "Na “in” komt het meervoud: in zilverstukken, in koperstukken. Je krijgt altijd hele munten: 25 koperstukken kun je niet in zilverstukken wisselen, 20 of 30 wel.",
+      "After “in” comes the plural: in zilverstukken, in koperstukken. You always get whole coins: you cannot exchange 25 copper pieces for silver pieces, but 20 or 30 you can."
+    ],
+    [
+      "Je hoeft nooit te wisselen. Winkels nemen alle munten aan en geven wisselgeld terug.",
+      "You never need to exchange. Shops accept all coins and give change back."
+    ]
+  ],
+  "related": [
+    "geld",
+    "getallen",
+    "prijzen"
+  ]
+}

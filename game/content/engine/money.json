@@ -1,0 +1,24 @@
+{
+  "module": "money",
+  "texts": {
+    "coin_koper_one": "koperstuk",
+    "coin_koper_many": "koperstukken",
+    "coin_zilver_one": "zilverstuk",
+    "coin_zilver_many": "zilverstukken",
+    "coin_goud_one": "goudstuk",
+    "coin_goud_many": "goudstukken",
+    "symbol_koper": "ks",
+    "symbol_zilver": "zs",
+    "symbol_goud": "gs",
+    "list_and": " en ",
+    "list_comma": ", ",
+    "purse_empty": "Je hebt geen geld.",
+    "purse_none_short": "geen",
+    "change_line": "Je geeft {handed:cijfer}. Je krijgt {change:cijfer} terug."
+  },
+  "answers": {},
+  "feedback": {
+    "wrong_noun_number": "Het bedrag klopt, maar na {n} schrijf je “{noun}”.",
+    "wrong_coin": "Let op de munt: in de tekst staat {amount}. Antwoord met dezelfde munt."
+  }
+}

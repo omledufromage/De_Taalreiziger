@@ -1,0 +1,669 @@
+{
+ "rows": [
+  {
+   "n": 0,
+   "word": "nul",
+   "also": []
+  },
+  {
+   "n": 1,
+   "word": "één",
+   "also": [
+    "een"
+   ]
+  },
+  {
+   "n": 2,
+   "word": "twee",
+   "also": []
+  },
+  {
+   "n": 3,
+   "word": "drie",
+   "also": []
+  },
+  {
+   "n": 4,
+   "word": "vier",
+   "also": []
+  },
+  {
+   "n": 5,
+   "word": "vijf",
+   "also": []
+  },
+  {
+   "n": 6,
+   "word": "zes",
+   "also": []
+  },
+  {
+   "n": 7,
+   "word": "zeven",
+   "also": []
+  },
+  {
+   "n": 8,
+   "word": "acht",
+   "also": []
+  },
+  {
+   "n": 9,
+   "word": "negen",
+   "also": []
+  },
+  {
+   "n": 10,
+   "word": "tien",
+   "also": []
+  },
+  {
+   "n": 11,
+   "word": "elf",
+   "also": []
+  },
+  {
+   "n": 12,
+   "word": "twaalf",
+   "also": []
+  },
+  {
+   "n": 13,
+   "word": "dertien",
+   "also": []
+  },
+  {
+   "n": 14,
+   "word": "veertien",
+   "also": []
+  },
+  {
+   "n": 15,
+   "word": "vijftien",
+   "also": []
+  },
+  {
+   "n": 16,
+   "word": "zestien",
+   "also": []
+  },
+  {
+   "n": 17,
+   "word": "zeventien",
+   "also": []
+  },
+  {
+   "n": 18,
+   "word": "achttien",
+   "also": []
+  },
+  {
+   "n": 19,
+   "word": "negentien",
+   "also": []
+  },
+  {
+   "n": 20,
+   "word": "twintig",
+   "also": []
+  },
+  {
+   "n": 21,
+   "word": "eenentwintig",
+   "also": []
+  },
+  {
+   "n": 22,
+   "word": "tweeëntwintig",
+   "also": [
+    "tweeentwintig"
+   ]
+  },
+  {
+   "n": 23,
+   "word": "drieëntwintig",
+   "also": [
+    "drieentwintig"
+   ]
+  },
+  {
+   "n": 24,
+   "word": "vierentwintig",
+   "also": []
+  },
+  {
+   "n": 28,
+   "word": "achtentwintig",
+   "also": []
+  },
+  {
+   "n": 30,
+   "word": "dertig",
+   "also": []
+  },
+  {
+   "n": 32,
+   "word": "tweeëndertig",
+   "also": [
+    "tweeendertig"
+   ]
+  },
+  {
+   "n": 33,
+   "word": "drieëndertig",
+   "also": [
+    "drieendertig"
+   ]
+  },
+  {
+   "n": 40,
+   "word": "veertig",
+   "also": []
+  },
+  {
+   "n": 42,
+   "word": "tweeënveertig",
+   "also": [
+    "tweeenveertig"
+   ]
+  },
+  {
+   "n": 43,
+   "word": "drieënveertig",
+   "also": [
+    "drieenveertig"
+   ]
+  },
+  {
+   "n": 47,
+   "word": "zevenenveertig",
+   "also": []
+  },
+  {
+   "n": 50,
+   "word": "vijftig",
+   "also": []
+  },
+  {
+   "n": 52,
+   "word": "tweeënvijftig",
+   "also": [
+    "tweeenvijftig"
+   ]
+  },
+  {
+   "n": 53,
+   "word": "drieënvijftig",
+   "also": [
+    "drieenvijftig"
+   ]
+  },
+  {
+   "n": 55,
+   "word": "vijfenvijftig",
+   "also": []
+  },
+  {
+   "n": 60,
+   "word": "zestig",
+   "also": []
+  },
+  {
+   "n": 62,
+   "word": "tweeënzestig",
+   "also": [
+    "tweeenzestig"
+   ]
+  },
+  {
+   "n": 63,
+   "word": "drieënzestig",
+   "also": [
+    "drieenzestig"
+   ]
+  },
+  {
+   "n": 70,
+   "word": "zeventig",
+   "also": []
+  },
+  {
+   "n": 72,
+   "word": "tweeënzeventig",
+   "also": [
+    "tweeenzeventig"
+   ]
+  },
+  {
+   "n": 73,
+   "word": "drieënzeventig",
+   "also": [
+    "drieenzeventig"
+   ]
+  },
+  {
+   "n": 80,
+   "word": "tachtig",
+   "also": []
+  },
+  {
+   "n": 81,
+   "word": "eenentachtig",
+   "also": []
+  },
+  {
+   "n": 82,
+   "word": "tweeëntachtig",
+   "also": [
+    "tweeentachtig"
+   ]
+  },
+  {
+   "n": 83,
+   "word": "drieëntachtig",
+   "also": [
+    "drieentachtig"
+   ]
+  },
+  {
+   "n": 88,
+   "word": "achtentachtig",
+   "also": []
+  },
+  {
+   "n": 90,
+   "word": "negentig",
+   "also": []
+  },
+  {
+   "n": 92,
+   "word": "tweeënnegentig",
+   "also": [
+    "tweeennegentig"
+   ]
+  },
+  {
+   "n": 93,
+   "word": "drieënnegentig",
+   "also": [
+    "drieennegentig"
+   ]
+  },
+  {
+   "n": 99,
+   "word": "negenennegentig",
+   "also": []
+  },
+  {
+   "n": 100,
+   "word": "honderd",
+   "also": [
+    "eenhonderd"
+   ]
+  },
+  {
+   "n": 101,
+   "word": "honderdeen",
+   "also": [
+    "honderdeneen"
+   ]
+  },
+  {
+   "n": 102,
+   "word": "honderdtwee",
+   "also": [
+    "honderdentwee"
+   ]
+  },
+  {
+   "n": 108,
+   "word": "honderdacht",
+   "also": [
+    "honderdenacht"
+   ]
+  },
+  {
+   "n": 110,
+   "word": "honderdtien",
+   "also": [
+    "honderdentien"
+   ]
+  },
+  {
+   "n": 111,
+   "word": "honderdelf",
+   "also": [
+    "honderdenelf"
+   ]
+  },
+  {
+   "n": 112,
+   "word": "honderdtwaalf",
+   "also": [
+    "honderdentwaalf"
+   ]
+  },
+  {
+   "n": 119,
+   "word": "honderdnegentien",
+   "also": [
+    "honderdennegentien"
+   ]
+  },
+  {
+   "n": 120,
+   "word": "honderdtwintig",
+   "also": [
+    "honderdentwintig"
+   ]
+  },
+  {
+   "n": 121,
+   "word": "honderdeenentwintig",
+   "also": [
+    "honderdeneenentwintig"
+   ]
+  },
+  {
+   "n": 122,
+   "word": "honderdtweeëntwintig",
+   "also": [
+    "honderdtweeentwintig",
+    "honderdentweeëntwintig"
+   ]
+  },
+  {
+   "n": 123,
+   "word": "honderddrieëntwintig",
+   "also": [
+    "honderddrieentwintig",
+    "honderdendrieëntwintig"
+   ]
+  },
+  {
+   "n": 155,
+   "word": "honderdvijfenvijftig",
+   "also": [
+    "honderdenvijfenvijftig"
+   ]
+  },
+  {
+   "n": 200,
+   "word": "tweehonderd",
+   "also": []
+  },
+  {
+   "n": 288,
+   "word": "tweehonderdachtentachtig",
+   "also": [
+    "tweehonderdenachtentachtig"
+   ]
+  },
+  {
+   "n": 300,
+   "word": "driehonderd",
+   "also": []
+  },
+  {
+   "n": 333,
+   "word": "driehonderddrieëndertig",
+   "also": [
+    "driehonderddrieendertig",
+    "driehonderdendrieëndertig"
+   ]
+  },
+  {
+   "n": 500,
+   "word": "vijfhonderd",
+   "also": []
+  },
+  {
+   "n": 678,
+   "word": "zeshonderdachtenzeventig",
+   "also": [
+    "zeshonderdenachtenzeventig"
+   ]
+  },
+  {
+   "n": 999,
+   "word": "negenhonderdnegenennegentig",
+   "also": [
+    "negenhonderdennegenennegentig"
+   ]
+  },
+  {
+   "n": 1000,
+   "word": "duizend",
+   "also": [
+    "eenduizend"
+   ]
+  },
+  {
+   "n": 1001,
+   "word": "duizend een",
+   "also": [
+    "duizend en een"
+   ]
+  },
+  {
+   "n": 1002,
+   "word": "duizend twee",
+   "also": [
+    "duizend en twee"
+   ]
+  },
+  {
+   "n": 1010,
+   "word": "duizend tien",
+   "also": [
+    "duizend en tien"
+   ]
+  },
+  {
+   "n": 1100,
+   "word": "duizend honderd",
+   "also": [
+    "elfhonderd",
+    "duizend en honderd"
+   ]
+  },
+  {
+   "n": 1101,
+   "word": "duizend honderdeen",
+   "also": [
+    "elfhonderdeen",
+    "elfhonderdeneen",
+    "duizend honderdeneen"
+   ]
+  },
+  {
+   "n": 1122,
+   "word": "duizend honderdtweeëntwintig",
+   "also": [
+    "elfhonderdtweeëntwintig"
+   ]
+  },
+  {
+   "n": 1250,
+   "word": "duizend tweehonderdvijftig",
+   "also": [
+    "twaalfhonderdvijftig",
+    "twaalfhonderdenvijftig",
+    "duizend en tweehonderdvijftig"
+   ]
+  },
+  {
+   "n": 1500,
+   "word": "duizend vijfhonderd",
+   "also": [
+    "vijftienhonderd"
+   ]
+  },
+  {
+   "n": 1999,
+   "word": "duizend negenhonderdnegenennegentig",
+   "also": [
+    "negentienhonderdnegenennegentig"
+   ]
+  },
+  {
+   "n": 2000,
+   "word": "tweeduizend",
+   "also": []
+  },
+  {
+   "n": 2001,
+   "word": "tweeduizend een",
+   "also": [
+    "tweeduizend en een"
+   ]
+  },
+  {
+   "n": 2022,
+   "word": "tweeduizend tweeëntwintig",
+   "also": [
+    "tweeduizend en tweeëntwintig"
+   ]
+  },
+  {
+   "n": 2026,
+   "word": "tweeduizend zesentwintig",
+   "also": [
+    "tweeduizend en zesentwintig"
+   ]
+  },
+  {
+   "n": 2100,
+   "word": "tweeduizend honderd",
+   "also": [
+    "eenentwintighonderd"
+   ]
+  },
+  {
+   "n": 3577,
+   "word": "drieduizend vijfhonderdzevenenzeventig",
+   "also": [
+    "vijfendertighonderdzevenenzeventig",
+    "drieduizend en vijfhonderdzevenenzeventig"
+   ]
+  },
+  {
+   "n": 9999,
+   "word": "negenduizend negenhonderdnegenennegentig",
+   "also": [
+    "negenennegentighonderdnegenennegentig"
+   ]
+  },
+  {
+   "n": 10000,
+   "word": "tienduizend",
+   "also": []
+  },
+  {
+   "n": 12345,
+   "word": "twaalfduizend driehonderdvijfenveertig",
+   "also": []
+  },
+  {
+   "n": 21000,
+   "word": "eenentwintigduizend",
+   "also": []
+  },
+  {
+   "n": 22222,
+   "word": "tweeëntwintigduizend tweehonderdtweeëntwintig",
+   "also": []
+  },
+  {
+   "n": 30000,
+   "word": "dertigduizend",
+   "also": []
+  },
+  {
+   "n": 100000,
+   "word": "honderdduizend",
+   "also": []
+  },
+  {
+   "n": 100001,
+   "word": "honderdduizend een",
+   "also": [
+    "honderdduizend en een"
+   ]
+  },
+  {
+   "n": 101000,
+   "word": "honderdeenduizend",
+   "also": [
+    "honderdeneenduizend"
+   ]
+  },
+  {
+   "n": 123456,
+   "word": "honderddrieëntwintigduizend vierhonderdzesenvijftig",
+   "also": []
+  },
+  {
+   "n": 500500,
+   "word": "vijfhonderdduizend vijfhonderd",
+   "also": []
+  },
+  {
+   "n": 678000,
+   "word": "zeshonderdachtenzeventigduizend",
+   "also": []
+  },
+  {
+   "n": 999999,
+   "word": "negenhonderdnegenennegentigduizend negenhonderdnegenennegentig",
+   "also": []
+  }
+ ],
+ "negative": [
+  {
+   "text": "honderd-en-een",
+   "not": 101,
+   "diagnosis": "hyphen"
+  },
+  {
+   "text": "duizend-en-een",
+   "not": 1001,
+   "diagnosis": "hyphen"
+  },
+  {
+   "text": "twintighonderdzesentwintig",
+   "not": 2026,
+   "diagnosis": "none"
+  },
+  {
+   "text": "achttig",
+   "not": 80,
+   "diagnosis": "none"
+  },
+  {
+   "text": "viertien",
+   "not": 14,
+   "diagnosis": "none"
+  },
+  {
+   "text": "duizendtweehonderdvijftig",
+   "not": 1250,
+   "diagnosis": "spacing"
+  },
+  {
+   "text": "honderd twaalf",
+   "not": 112,
+   "diagnosis": "spacing"
+  },
+  {
+   "text": "10,000",
+   "not": 10000,
+   "diagnosis": "comma"
+  },
+  {
+   "text": "1000000",
+   "not": null,
+   "diagnosis": "range"
+  }
+ ]
+}

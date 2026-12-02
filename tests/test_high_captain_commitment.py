@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import high_captain_commitment as story
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -83,7 +84,7 @@ with TemporaryDirectory() as temp, patch.multiple(
     walk(game, story.QUAY)
     run(game, 'praat jelle over het vertrek', 'zodra plek vier is bevestigd')
     assert 'Mijn eigen antwoord' not in str(game.s)
-    assert game.s['foundation']['coins'] == 300 - 30 + 17 + 25 + 32
+    assert purse.purse_value(game.s['foundation']) == 300 - 30 + 17 + 25 + 32
     evidence = game.s['foundation']['learning_evidence']
     assert [entry['task'] for entry in evidence] == [stage.KEY for stage in story.STAGES]
     assert all(entry['attempts'] == 2 for entry in evidence)

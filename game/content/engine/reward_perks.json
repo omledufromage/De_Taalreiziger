@@ -9,7 +9,7 @@
     "show_delivery_due_print_2": "Je kunt eenmaal {EXTENSION_HOURS} uur uitstel vragen met quest verleng.",
     "extend_delivery_print": "Je griffierszegel geeft je {EXTENSION_HOURS} uur extra. Je hebt nog {hours} uur en {minutes} minuten.",
     "perks_marches_decision_2": "Vul je fles bij een onthaalpunt en reis soms kosteloos mee. Typ verzameling opvangkaart.",
-    "perks_2_5": "Je krijgt blijvend korting bij markten en eetloketten. Brood kost bijvoorbeeld 6 in plaats van 8 koperstukken. Typ prijzen voor jouw prijs.",
+    "perks_2_5": "Je krijgt blijvend korting bij markten en eetloketten. Brood kost bijvoorbeeld {discounted} in plaats van {price} koperstukken. Typ prijzen voor jouw prijs.",
     "show_delivery_due_print_3": "Je bezorgtermijn is verstreken.",
     "extend_delivery_print_2": "Voor dit uitstel heb je het griffierszegel nodig.",
     "extend_delivery_print_3": "Je kunt alleen uitstel vragen zolang de bevestigde bezorgtermijn nog loopt.",

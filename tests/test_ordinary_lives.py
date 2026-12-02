@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import ordinary_lives as ordinary
 from game.quests import quest_system
@@ -45,7 +46,7 @@ def play(game, stage, wrong, answer):
     walk(game, stage.START)
     act(game, 'quest antwoord ' + wrong, stage.feedback)
     act(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
-    act(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+    act(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
 
 with TemporaryDirectory() as folder, patch.multiple(
@@ -83,6 +84,6 @@ with TemporaryDirectory() as folder, patch.multiple(
     act(game, 'onderzoek de hond bij het tuinhok', 'terug bij Naima')
     walk(game, ordinary.GARDEN)
     act(game, 'kijk', 'witte voorpoot steekt')
-    assert game.s['foundation']['coins'] == 324
+    assert purse.purse_value(game.s['foundation']) == 324
 
 print('PASS: two independent local stories, both Nadia outcomes, old tracks and the dog’s location after reload')

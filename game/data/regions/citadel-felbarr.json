@@ -282,7 +282,10 @@
         "zuid": "fd_fe_workbench"
       },
       "quests": [],
-      "feature": null
+      "feature": null,
+      "npc_short_name": "Jora",
+      "npc_register": "u",
+      "npc_pronoun": "zij"
     },
     {
       "id": "fd_fe_workbench",

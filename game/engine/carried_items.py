@@ -7,9 +7,13 @@ from collections import Counter
 from copy import deepcopy
 from dataclasses import dataclass
 import re
+from game.engine import purse
+from game.engine import money as money_format
 
 from game.data import objects
 from game.engine import advancement, campaign_rewards, capacity, foundation, lighting, magic_items, reward_perks
+from game.engine import echo
+from game.engine.echo import name_key
 from game.language.answer_quality import strip_article
 from game.quests import adbar_tool_loan, guild_techniques, guild_work
 
@@ -53,6 +57,9 @@ def entries(save):
     for key, count in sorted(goods.items()):
         if count and key != 'sleutelring':
             yield entry(key, catalog, count=count)
+    if foundation.parcel_held(save):        # the delivery contract holds the parcel until it is handed in
+        parcel, label, detail = echo.parcel_listing()
+        yield Entry(parcel, parcel, label, detail=detail)
     if lighting.active(save) == lighting.TORCH:
         yield Entry(CONTENT.text('entries'), lighting.TORCH, CONTENT.text('entries_2'))
     for key in trade['found']:
@@ -63,10 +70,11 @@ def entries(save):
     if goods.get('sleutelring'):
         yield entry('sleutelring', catalog, container='sleutelring')
 
-    catalog_ids = {item['nl']: key for key, item in catalog.items()
+    # Names are matched without their capital or article (names_key): the writer stores them with a lower-case article.
+    catalog_ids = {name_key(item['nl']): key for key, item in catalog.items()
                    if item.get('kind') in {'reward', 'craft'}}
     for craft in guild_work.crafts(save):
-        yield entry(catalog_ids[craft], catalog)
+        yield entry(catalog_ids[name_key(craft)], catalog)
     if trade.get(guild_techniques.KIT):
         yield entry('travel_kit', catalog)
     if adbar_tool_loan.held(save):
@@ -76,7 +84,7 @@ def entries(save):
             yield entry(key, catalog)
     for quest, (label, detail) in reward_perks.PERKS.items():
         if quest != reward_perks.TRAVEL_PACK and reward_perks.earned(save, quest):
-            yield entry(catalog_ids[label], catalog, detail=detail)
+            yield entry(catalog_ids[name_key(label)], catalog, detail=detail)
     for key, reward in campaign_rewards.REWARDS.items():
         if campaign_rewards.owned(save, reward) and reward.quest not in reward_perks.PERKS:
             yield entry(key, catalog)
@@ -84,7 +92,7 @@ def entries(save):
     reward_state = {**save, 'foundation': deepcopy(trade)}
     for quest, (label, detail) in advancement.COINS.items():
         if advancement.has_reward(reward_state, quest):
-            yield entry(catalog_ids[label], catalog, detail=detail)
+            yield entry(catalog_ids[name_key(label)], catalog, detail=detail)
     if advancement.has_reward(reward_state, advancement.BROOCH):
         yield entry('two_trades_pin', catalog, detail=CONTENT.text('entries_detail_2'))
 
@@ -108,7 +116,7 @@ def show_inventory(save):
         print(CONTENT.text('show_inventory_print_8_message', strip_article=strip_article(objects.item('travel_kit')['nl'])))
     if adbar_tool_loan.held(save):
         print(CONTENT.text('show_inventory_print_9_message', ITEM_NAME=adbar_tool_loan.ITEM_NAME))
-    print(CONTENT.text('show_inventory_print_3'), save['foundation']['coins'], CONTENT.text('show_inventory_print_4'))
+    print(CONTENT.text('show_inventory_print_3'), money_format.purse_short(purse.purse_of(save['foundation'])))
 
 
 def stored_entries(save):

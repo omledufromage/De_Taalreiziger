@@ -33,7 +33,8 @@
     "private_visit_print_spoken_line_6": "Mara: “Dan ga ik er zelf heen. Ik neem twee kopjes mee. Dank je dat je de rest aan ons laat.”",
     "private_visit_print_spoken_line_7": "Mara: “Ik ga er zelf heen zodra ik een rustig moment heb. Jij hoeft het gesprek niet voor ons te voeren.”",
     "private_visit_print_spoken_line_8": "Mara: “We hebben bij het raam gezeten toen het stil was. Dat hielp me.”",
-    "everlund_pending": "Het gesprek in Everlund moet nog plaatsvinden."
+    "everlund_pending": "Het gesprek in Everlund moet nog plaatsvinden.",
+    "type_hint": " Typ {command}."
   },
   "answers": {},
   "feedback": {}

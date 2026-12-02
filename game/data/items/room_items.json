@@ -244,12 +244,20 @@
   },
   "item_wild_0_0": {
     "nl": "het droge takje",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het",
+    "indef": "een droog takje",
     "en": "dry twig",
     "slot": "voorwerp",
     "collectible": true
   },
   "item_wild_4_0": {
     "nl": "het droge takje",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het",
+    "indef": "een droog takje",
     "en": "dry twig",
     "slot": "voorwerp",
     "collectible": true
@@ -292,12 +300,20 @@
   },
   "item_wild_0_4": {
     "nl": "het droge takje",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het",
+    "indef": "een droog takje",
     "en": "dry twig",
     "slot": "voorwerp",
     "collectible": true
   },
   "item_wild_4_4": {
     "nl": "het droge takje",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het",
+    "indef": "een droog takje",
     "en": "dry twig",
     "slot": "voorwerp",
     "collectible": true

@@ -11,7 +11,8 @@ TITLE = CONTENT.title
 LEVEL = CONTENT.level
 START = 'fd_wd_watch_desk'
 OFFICE = 'fd_wd_receiving_office'
-REWARD = CONTENT.quest_reward()
+REWARD = CONTENT.quest_reward()   # the value in copper
+REWARD_MONEY = CONTENT.quest_reward_money()   # the same reward in its registry coin
 
 REPORT = (
     CONTENT.text('report')
@@ -112,13 +113,13 @@ def perform(g, action):
             print(CONTENT.text('perform_print_14'))
             return True
         task['complete'] = True
-        foundation.finish_paid_quest(g.s, 'geleerde', REWARD, {
+        foundation.finish_paid_quest(g.s, 'geleerde', REWARD_MONEY, {
             'task': KEY, 'attempts': task['witness_attempts'] + task['conclusion_attempts'],
             'result': CONTENT.feedback('perform_result'),
             'assessment_limits': CONTENT.text('perform_assessment_limits'),
         })
         g.save()
-        print(CONTENT.text('perform_print', REWARD=REWARD))
+        print(CONTENT.text('perform_print', REWARD=REWARD_MONEY))
     else:
         print(CONTENT.text('perform_print_12'))
     return True

@@ -21,6 +21,7 @@ ORDERS = {
     'buitenkade': ('zeildoek', 1, CONTENT.text('orders_buitenkade_3')),
 }
 FEE = economy_amount('other', 'harbor_order.fee', 'amount')
+COUNTS = {'een': 1, 'één': 1, '1': 1, 'twee': 2, '2': 2}   # what the count group of `perform_match` may hold
 
 
 def state(s):
@@ -30,6 +31,23 @@ def state(s):
 def terms(choice):
     item, quantity, _ = ORDERS[choice]
     return item, quantity, quantity * foundation.HARBOR_GOODS[item]['price']
+
+
+def read_order(action):
+    """(choice, item, quantity, total) of a `bestel ...` action, or None. Never raises: an edited `perform_match` that
+    does not compile, has another number of groups or names a choice or count the code does not know reads as no match."""
+    try:
+        match = re.fullmatch(CONTENT.text('perform_match'), action.rstrip('.!?'))
+    except re.error:
+        return None
+    groups = match.groups() if match else ()
+    if len(groups) != 4:
+        return None
+    choice, count, item, total = groups
+    quantity = COUNTS.get(count)
+    if choice not in ORDERS or quantity is None or item is None or not (total or '').isascii() or not (total or '').isdigit():
+        return None
+    return choice, (item.removesuffix('en') if item == 'katoenen doeken' else item), quantity, int(total)
 
 
 def progress(s):
@@ -84,17 +102,11 @@ def perform(g, action):
         if not task.get('prices') or not task.get('notice'):
             print(CONTENT.text('perform_print_9'))
             return True
-        match = re.fullmatch(
-            CONTENT.text('perform_match'),
-            action.rstrip('.!?'),
-        )
+        order = read_order(action)
         task['attempts'] = task.get('attempts', 0) + 1
-        if match:
-            choice, count, item, total = match.groups()
-            quantity = {'een': 1, 'één': 1, '1': 1, 'twee': 2, '2': 2}[count]
-            proposed = (item.removesuffix('en') if item == 'katoenen doeken' else item,
-                        quantity, int(total))
-            if proposed == terms(choice):
+        if order:
+            choice, *proposed = order
+            if tuple(proposed) == terms(choice):
                 task['order'] = choice
                 g.save()
                 print(CONTENT.text('perform_print_12'))

@@ -20,6 +20,14 @@ BAG_CAPACITY = objects.item('rugzak')['capacity']
 CARAVAN_DISCOUNT = economy_amount('other', 'reward_perks.caravan_discount', 'amount')
 SHOP_DISCOUNT = economy_amount('other', 'reward_perks.shop_discount', 'amount')
 MOUNTAIN_DISCOUNT = 40
+# The example in the shop-card text: bread, at the registry price and at the card price.
+BREAD_PRICE = economy_amount('items', 'brood', 'price')
+BREAD_BUYBACK = economy_amount('items', 'brood', 'buyback')
+
+
+def discounted_price(price, buyback):
+    # An item can never be sold back for as much as the discounted price.
+    return max(buyback + 1, (price * (100 - SHOP_DISCOUNT)) // 100)
 
 PERKS = {
     'marches:decision': (objects.item('opvangkaart')['nl'], CONTENT.text('perks_marches_decision_2')),
@@ -30,7 +38,7 @@ PERKS = {
     CARAVAN_PASS: (objects.item('caravan_pass')['nl'],
                    CONTENT.text('perks_2_3', CARAVAN_DISCOUNT=CARAVAN_DISCOUNT)),
     SHOP_CARD: (objects.item('merchant_card')['nl'],
-               CONTENT.text('perks_2_5')),
+               CONTENT.text('perks_2_5', price=BREAD_PRICE, discounted=discounted_price(BREAD_PRICE, BREAD_BUYBACK))),
     MOUNTAIN_BOOTS: (objects.item('mountain_boots')['nl'],
                      CONTENT.text('perks_2_4', MOUNTAIN_DISCOUNT=MOUNTAIN_DISCOUNT)),
 }
@@ -53,8 +61,7 @@ def caravan_fare(save, kind, fare):
 def shop_price(save, item):
     price = item['price']
     if earned(save, SHOP_CARD):
-        # An item can never be sold back for as much as the discounted price.
-        return max(item['buyback'] + 1, (price * (100 - SHOP_DISCOUNT)) // 100)
+        return discounted_price(price, item['buyback'])
     return price
 
 

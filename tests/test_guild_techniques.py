@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import guild_techniques as skill
 from game.engine import magic_items
 from game.quests import routebook_quest
@@ -58,7 +59,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'koop water', '2 koperstukken')
     run(game, 'koop water', '2 koperstukken')
     run(game, 'koop brood', '8 koperstukken')
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     run(game, 'maak reispakket 2 water 2 brood', 'gebruikt twee porties')
     assert game.s['wilderness']['water'] == 2 and game.s['foundation']['goods']['brood'] == 1
     run(game, 'maak reispakket twee water één brood', 'eigen voorraad')
@@ -71,7 +72,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'noord')
     run(game, 'gebruik reispakket', 'Je eet het brood')
     assert game.s['wilderness']['hunger'] == 35 and game.s['wilderness']['thirst'] == 10
-    assert game.s['foundation']['coins'] == before
+    assert purse.purse_value(game.s['foundation']) == before
     run(game, 'gebruik reispakket', 'geen reispakket')
 
     game = start('scholar', 'witness_yt_desk', {

@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import advancement
 from game.engine import class_actions
 from game.quests import dock_cart
@@ -56,7 +57,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         assert 'Voorstel genoteerd' in command(game, f'klasse {a.key} {choice[-1]} | {reason[-1]}')
         assert a.writing in command(game, f'klasse oefen {a.key}')
         assert a.model in command(game, f'klasse voorbeeld {a.key}')
-        assert game.s['foundation']['coins'] == 300
+        assert purse.purse_value(game.s['foundation']) == 300
         assert game.s['class_actions'][a.key] == 'vergeleken'
         assert not game.s['foundation']['learning_evidence']
 
@@ -75,7 +76,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     game = terminal.Game('dock')
     assert 'zonder toeslag' in command(game, 'onderzoek de verhuurbon')
     assert 'Extra beloning' not in command(game, 'quest inleveren')
-    assert game.s['foundation']['coins'] == 300 + dock_cart.REWARD + 8
+    assert purse.purse_value(game.s['foundation']) == 300 + dock_cart.REWARD + 8
     assert command(game, 'klasse balans').count('2 opdrachten.') == 5
 
     loan, repair = silverymoon_music.STAGES
@@ -88,7 +89,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     command(game, 'quest antwoord werkplaats losse stemknop')
     assert 'Extra beloning: 8' in command(game, 'quest inleveren')
     assert 'terug in het uitleenrek' in command(game, 'onderzoek de terugbrengkaart')
-    assert game.s['foundation']['coins'] == 300 + repair.reward + 8
+    assert purse.purse_value(game.s['foundation']) == 300 + repair.reward + 8
     game = terminal.Game('violin')
     assert 'Voorbeeld voor zelfcontrole' in command(game, 'klasse voorbeeld viool')
     evidence = [i for i in game.s['foundation']['learning_evidence'] if i['task'] == 'klasse:viool']

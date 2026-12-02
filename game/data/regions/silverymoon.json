@@ -383,9 +383,12 @@
         "zuid": "fd_sm_r08"
       },
       "quests": [],
-      "dialogue": "Wil je één voorwerp of een voordelige set?",
+      "dialogue": "Wilt u één voorwerp of een voordelige set?",
       "feature": null,
-      "npc_description": "Jon draagt een blauwe schort en legt brood en schrijfmateriaal in aparte bakken. Hij vermeldt de prijs voordat iemand iets koopt."
+      "npc_description": "Jon draagt een blauwe schort en legt brood en schrijfmateriaal in aparte bakken. Hij vermeldt de prijs voordat iemand iets koopt.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Jon",
+      "npc_register": "u"
     },
     {
       "id": "fd_sm_r05",

@@ -7,7 +7,7 @@
 A text adventure for the terminal, in the style of a single-player MUD, written in Python. It is set in western and northwestern Faerûn after the War of the Silver Marches. Old allies no longer trust each other, and the player travels between the cities to help them work together again. To travel, trade, work and solve quests, the player has to read, understand and produce Dutch.
 
 - **Language:** standard Belgian Dutch, from A1 up to B2 and C1 where the situation calls for it, without overwhelming the player. Every quest shows its level. Informal Flemish speech (*ge/gij*, *'k*, *nen* …) appears only in what characters say, and the context always shows it is informal.
-- **World:** 2,849 rooms in 17 settlements and caravan stops (Waterdeep, Neverwinter, Luskan, Baldur's Gate, Silverymoon, Citadel Adbar …), connected by walking routes, caravans, coastal boats and hired horses. Some learning areas show everyday situations in present-day Belgium.
+- **World:** 2,850 rooms in 17 settlements and caravan stops (Waterdeep, Neverwinter, Luskan, Baldur's Gate, Silverymoon, Citadel Adbar …), connected by walking routes, caravans, coastal boats and hired horses. Some learning areas show everyday situations in present-day Belgium.
 - **Quests:** 76 quest modules in `game/quests/` and 14 story modules (the main campaign) in `game/story/`, plus paid jobs in three professions (koerier, handelaar, geleerde).
 
 ## How to start

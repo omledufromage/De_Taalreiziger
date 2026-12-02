@@ -136,6 +136,8 @@ def validate_regions(entries, settings):
             raise WorldBuildError(f'{location}: NPC needs a short description')
         if 'lighting' in room and room['lighting'] not in ROOM_LIGHT:
             raise WorldBuildError(f'{location}: invalid lighting mode {room["lighting"]!r}')
+        if 'bank' in room and not isinstance(room['bank'], bool):
+            raise WorldBuildError(f'{location}: bank must be true or false')
         aliases = room.get('exit_aliases', {})
         if not isinstance(aliases, dict):
             raise WorldBuildError(f'{location}: exit_aliases must be an object')

@@ -4,7 +4,7 @@
   "title": "Een naam in de kantlijn",
   "level": "B2",
   "texts": {
-    "perform_print": "Sela zet de melding recht. Je krijgt {REWARD} koperstukken en 1 beroepservaring als geleerde.",
+    "perform_print": "Sela zet de melding recht. Je krijgt {REWARD:cijfer} en 1 beroepservaring als geleerde.",
     "report": "Melding: “Kist H17 is verdwenen. Volgens Roel nam koerier Merel ze mee.”",
     "account": "Roel: “Ik zag Merel met een lege handkar vertrekken. Pas daarna hoorde ik van iemand op de binnenplaats dat er een kist weg was. Ik heb Merel geen kist zien meenemen.”",
     "register": "Ontvangstregister\nH71 — Werkplaats — Nog niet afgeleverd.\nH17 — Werkplaats — Ontvangen door Linde vóór de middag.\nH19 — Werkplaats — Geweigerd wegens een gebroken deksel.",

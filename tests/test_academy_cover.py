@@ -57,7 +57,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             else:
                 run(game, 'quest antwoord dinsdag 16.30-19.00', chapter.feedback)
             run(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
-            run(game, 'quest inleveren', str(chapter.reward) + ' koperstukken')
+            run(game, 'quest inleveren', format(chapter.reward_money, 'cijfer'))
             game = terminal.Game(slot)
 
         notice = cover.SPLIT_NOTICE if split else cover.FULL_NOTICE

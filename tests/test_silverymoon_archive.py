@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import archive_editing as archive
 from game import terminal
 
@@ -27,7 +28,7 @@ for edition, source_month in (
     ):
         initial = terminal.fresh()
         initial['room'] = 'fd_ev_r00'
-        initial['foundation']['coins'] = 36
+        initial['foundation']['purse'] = purse.from_legacy(36)
         terminal.persist('bijschrift', initial)
         game = terminal.Game('bijschrift')
         assert 'naar Silverymoon' in command(game, 'reis silverymoon gewone')
@@ -57,14 +58,15 @@ for edition, source_month in (
         assert archive.EDITIONS[edition][2] in command(game, f'quest redigeer {edition} {source_month}.')
         game = terminal.Game('bijschrift')
         assert 'nagekeken' in command(game, 'quest lijst')
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         output = command(game, 'quest inleveren')
-        assert 'gepubliceerd' in output and 'Magische beloning: De lens voor oude inkt' in output
+        assert 'gepubliceerd' in output and 'magische beloning: de lens voor oude inkt' in output.lower() and '\nMagische beloning: ' in '\n' + output
         game = terminal.Game('bijschrift')
         assert archive.EDITIONS[edition][2] in command(game, 'onderzoek samenvattingskaart')
-        assert game.s['foundation']['coins'] == archive.REWARD
+        assert purse.purse_value(game.s['foundation']) == archive.REWARD
+        assert game.s['foundation']['purse'] == {'goud': 0, 'zilver': 3, 'koper': 0}      # paid as 3 silver coins
         assert 'gepubliceerd' in command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == archive.REWARD
+        assert purse.purse_value(game.s['foundation']) == archive.REWARD
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['edition'] == edition and evidence['attempts'] == 2
         assert 'modeltekst' in evidence['assessment_limits']

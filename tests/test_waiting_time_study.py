@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game import terminal
 from game.quests import waiting_time_study as quest
 
@@ -33,7 +34,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_wd_study'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest route ' + quest.TITLE, read.TITLE)
@@ -101,6 +102,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'w', 'Het onderzoeksbord')
         run(game, 'n', 'Het Onderzoeksatelier')
         run(game, 'oefen vervolg', 'wachttijd')
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in quest.STAGES)
         assert len(game.s['foundation']['learning_evidence']) == 4
         print(f'PASS: {slot}, duration and unit, verified measurement, scoped summary and local evidence')

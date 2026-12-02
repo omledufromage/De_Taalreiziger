@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.engine import journey_planner
 from game.quests import owned_mount as mount
@@ -45,7 +46,7 @@ def complete(game, stage, bad):
     walk(game, stage.START)
     run(game, 'quest antwoord ' + bad, stage.feedback)
     run(game, 'quest antwoord ' + stage.answers[0], 'Gebruik quest inleveren')
-    run(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+    run(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
 
 assert foundation.RIDE_LINKS[care.NEVERWINTER] == {care.LEILON: (76, 13)}
@@ -82,14 +83,14 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert mount.has_feed_voucher(game.s['foundation'])
     game = terminal.Game('rider')
     walk(game, care.NEVERWINTER)
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     run(game, 'paard routes', 'Je hebt één voerbon')
     run(game, 'paard voer', 'Je betaalt niets')
-    assert game.s['foundation']['coins'] == before
+    assert purse.purse_value(game.s['foundation']) == before
     assert not mount.has_feed_voucher(game.s['foundation'])
     run(game, 'paard reis leilon', '13 uur')
     run(game, 'paard voer', '4 koperstukken')
-    assert game.s['foundation']['coins'] == before - 12 - 4
+    assert purse.purse_value(game.s['foundation']) == before - 12 - 4
     run(game, 'paard reis waterdeep', '8 uur en 0 minuten rusten')
     run(game, 'wacht 8')
     run(game, 'paard reis waterdeep', '12 uur')

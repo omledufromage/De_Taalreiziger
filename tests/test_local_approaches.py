@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner, lighting
 from game.quests import local_approaches as stories
 from game.quests import quest_system
@@ -53,7 +54,7 @@ def play(game, stage, wrong, answer):
     at(game, stage.START)
     act(game, 'quest antwoord ' + wrong, stage.feedback)
     act(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
-    act(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+    act(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
 
 with TemporaryDirectory() as folder, patch.multiple(
@@ -95,9 +96,9 @@ with TemporaryDirectory() as folder, patch.multiple(
         assert not any(quest_system.done(game.s, stage.KEY) for stage in silver_marches.STAGES)
 
         walk(game, 'fd_lo_stop')
-        before = game.s['foundation']['coins']
+        before = purse.purse_value(game.s['foundation'])
         act(game, 'reis triboar gewone')
         assert game.s['room'] == 'fd_tr_stop'
-        assert game.s['foundation']['coins'] == before - 39
+        assert purse.purse_value(game.s['foundation']) == before - 39
 
 print('PASS: approach encounters, both sibling outcomes, northbound and southbound paths, and paid return')

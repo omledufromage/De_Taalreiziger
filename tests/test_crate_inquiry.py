@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import crate_inquiry as crate
 from game.engine import journey_planner
 from game import terminal
@@ -40,7 +41,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     for lead, ending, denied in (('mensen', 'balie', 'bewaren'), ('register', 'bewaren', 'balie')):
         save = terminal.fresh()
         save['room'] = 'fd_wd_ext04'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(lead, save)
         game = terminal.Game(lead)
         walk(game, crate.DESK)
@@ -60,7 +61,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'quest antwoord L42', 'Leilon krijgt')
         command(game, 'quest inleveren', 'Volgende hoofdstuk')
         command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == 18
+        assert purse.purse_value(game.s['foundation']) == 18
         walk(game, crate.LEILON)
         command(game, 'quest neem', crate.STAGES[1].TITLE)
         inspect(game, 'loket')
@@ -81,7 +82,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'quest antwoord 2', 'klaarstaan')
         command(game, 'quest antwoord klaar en vertrokken', 'twee verschillende handelingen')
         command(game, 'quest inleveren', 'Volgende hoofdstuk')
-        assert game.s['foundation']['coins'] == 42
+        assert purse.purse_value(game.s['foundation']) == 42
 
         walk(game, crate.DEPOT)
         command(game, 'quest neem', crate.STAGES[2].TITLE)
@@ -94,7 +95,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(game, 'quest antwoord 1', 'inhoud blijft onbevestigd')
         command(game, 'quest keuze ' + denied, 'ontbreekt')
         command(game, 'quest inleveren', 'Bevestig je keuze')
-        assert game.s['foundation']['coins'] == 42
+        assert purse.purse_value(game.s['foundation']) == 42
         command(game, 'quest keuze ' + ending, 'Voorgestelde afhandeling')
         game = terminal.Game(lead)
         result = crate.OUTCOMES[ending][2]
@@ -105,7 +106,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         evidence = game.s['foundation']['learning_evidence']
         assert [x['task'] for x in evidence] == [stage.KEY for stage in crate.STAGES]
         assert [x['attempts'] for x in evidence] == [2, 2, 2]
-        assert game.s['foundation']['coins'] == 76
+        assert purse.purse_value(game.s['foundation']) == 76
         assert not game.s['foundation']['journeys']
         print(f'PASS: {lead} evidence, {ending} ending, saved journal, no duplicate payout')
 

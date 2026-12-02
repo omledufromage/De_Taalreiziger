@@ -7,6 +7,9 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game import terminal
 from game.engine import capacity, careers, guilds
 
@@ -30,9 +33,9 @@ with TemporaryDirectory() as temp:
         full = f'{capacity.LIMIT}/{capacity.LIMIT}'
         assert f'Losse plaatsen {full}' in command(game, 'inventaris')
         assert f'[*{capacity.LIMIT}] fakkel' in command(game, 'inventaris')
-        coins = trade['coins']
+        coins = purse.purse_value(trade)
         assert 'geen vrije plaats' in command(game, 'koop brood')
-        assert trade['coins'] == coins
+        assert purse.purse_value(trade) == coins
         assert 'Gekocht' in command(game, 'koop rugzak')
         assert 'Je steekt je fakkel aan.' in command(game, 'steek fakkel aan')
         assert capacity.used(game.s) == capacity.LIMIT

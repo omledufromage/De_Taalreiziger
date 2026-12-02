@@ -439,7 +439,10 @@
       "quests": [],
       "dialogue": "Alle producten liggen op de markt. Vraag gerust naar de prijs per stuk.",
       "feature": null,
-      "npc_description": "Sanne draagt een eenvoudige wollen rok en heeft aarde aan haar handen. Ze wijst klanten vriendelijk op de oogstdatum van de groenten."
+      "npc_description": "Sanne draagt een eenvoudige wollen rok en heeft aarde aan haar handen. Ze wijst klanten vriendelijk op de oogstdatum van de groenten.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Sanne",
+      "npc_register": "u"
     },
     {
       "id": "fd_lo_r08",

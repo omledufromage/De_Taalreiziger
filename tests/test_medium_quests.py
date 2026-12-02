@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import medium_quests as medium
 from game import terminal
@@ -33,7 +34,7 @@ def play(game, stage, proposal='tegoed', take_alternate=False):
     walk(game, stage.START)
     command(game, 'quest neem', stage.TITLE)
     command(game, 'quest inleveren', 'Geef eerst')
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     if isinstance(stage, medium.Mediation):
         command(game, 'quest voorstel ' + proposal, 'Lees eerst')
     else:
@@ -77,13 +78,13 @@ def play(game, stage, proposal='tegoed', take_alternate=False):
             choices, expected = stage.alternatives[0]
             right = choices[0]
     command(game, 'quest antwoord ' + right, expected)
-    assert game.s['foundation']['coins'] == before
+    assert purse.purse_value(game.s['foundation']) == before
     game = terminal.Game(game.slot)
     command(game, 'quest inleveren', expected)
     command(game, 'onderzoek besluitbriefje', expected)
     game = terminal.Game(game.slot)
     command(game, 'quest inleveren', expected)
-    assert game.s['foundation']['coins'] == before + stage.reward
+    assert purse.purse_value(game.s['foundation']) == before + stage.reward
     assert game.s['foundation']['learning_evidence'][-1]['result'] == expected
     return game
 
@@ -93,7 +94,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_wd_gate'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('long', save)
     game = terminal.Game('long')
     for arc in medium.ARCS:

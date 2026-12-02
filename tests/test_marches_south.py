@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_south as south
 from game.quests import quest_system
@@ -43,7 +44,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         ('tafel', 'eten overdag samen', 'kommen brood hier', 'deken brood hier', 'twee kommen uit Daggerford'),
     ):
         untouched = terminal.fresh()
-        untouched['foundation']['coins'] = 0
+        untouched['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(kind, untouched)
         game = terminal.Game(kind)
         act(game, 'ga leerportaal waterdeep')
@@ -62,7 +63,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             walk(game, stage.START)
             act(game, 'quest antwoord ' + mistaken, stage.feedback)
             act(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
-            act(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+            act(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
         game = terminal.Game(kind)
         walk(game, south.COURT)
         act(game, 'kijk', 'kruik drinkwater')
@@ -73,9 +74,9 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'kijk', outcome)
         act(game, 'bekijk juna', 'gnoom')
         assert south.reception(game.s['foundation']) == kind
-        assert game.s['foundation']['coins'] == 41
+        assert purse.purse_value(game.s['foundation']) == 41
         assert not any(quest_system.done(game.s, stage.KEY) for stage in silver_marches.STAGES)
         walk(game, 'fd_wd_gate')
-        assert game.s['foundation']['coins'] == 41
+        assert purse.purse_value(game.s['foundation']) == 41
 
 print('PASS: both household and supply outcomes, fresh characters, free route and independent quest state')

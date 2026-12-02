@@ -1,0 +1,55 @@
+{
+  "title": [
+    "VERTELLING",
+    "NARRATION"
+  ],
+  "intro": [
+    "Als je iets doet met een kort commando, zoals koop brood of neem folder, vertelt het spel in één Nederlandse zin wat je net gedaan hebt. Soms reageert de persoon bij wie je bent. Zo lees je bij elke handeling een volledige zin.",
+    "When you do something with a short command, such as koop brood or neem folder, the game tells you in one Dutch sentence what you just did. Sometimes the person you are with reacts. So with every action you read a full sentence."
+  ],
+  "entries": [
+    [
+      "vertelling",
+      "Bekijk hoe de vertelling nu staat.",
+      "See the current narration setting."
+    ],
+    [
+      "vertelling volledig",
+      "De zin over je handeling en de reactie van de persoon. Dit is de standaard.",
+      "The sentence about your action and the person's reaction. This is the default."
+    ],
+    [
+      "vertelling kort",
+      "Alleen de zin over je handeling, zonder reactie. Neemt iemand iets niet aan, dan zegt een korte regel dat je het zelf houdt.",
+      "Only the sentence about your action, without a reaction. If someone does not accept something, a short line tells you that you keep it."
+    ],
+    [
+      "vertelling uit",
+      "Geen zin en geen reactie: je ziet weer de korte meldingen, zoals ‘Gekocht’ en ‘Gevonden’.",
+      "No sentence and no reaction: you see the short messages again, such as ‘Gekocht’ and ‘Gevonden’."
+    ]
+  ],
+  "notes": [
+    [
+      "De vertelling werkt nu bij koop, verkoop, neem, geef, leg … in rugzak en haal … uit rugzak. Ze telt niet als oefening: je leest ze alleen, het spel controleert niets.",
+      "The narration now works with koop, verkoop, neem, geef, leg … in rugzak and haal … uit rugzak. It does not count as an exercise: you only read it, the game checks nothing."
+    ],
+    [
+      "Antwoorden in quests krijgen ook een volledige zin, bijvoorbeeld in het gesprek in het museum. Die zinnen horen bij de quest en blijven staan, ook met vertelling uit.",
+      "Answers in quests also get a full sentence, for example in the conversation at the museum. Those sentences belong to the quest and stay, even with vertelling uit."
+    ],
+    [
+      "Doe je drie keer of vaker na elkaar hetzelfde (bijvoorbeeld vijf keer koop brood), dan laat het spel vanaf de derde keer de reactie weg. Neemt iemand iets niet aan, dan zie je dat altijd, maar in een korte regel.",
+      "If you do the same thing three or more times in a row (for example koop brood five times), the game leaves out the reaction from the third time on. If someone does not accept something, you always see that, but in a short line."
+    ],
+    [
+      "Het geld dat je betaalt of krijgt, staat in de zin of op de regel eronder.",
+      "The money you pay or receive is in the sentence or on the line below it."
+    ]
+  ],
+  "related": [
+    "koop",
+    "neem",
+    "inventaris"
+  ]
+}

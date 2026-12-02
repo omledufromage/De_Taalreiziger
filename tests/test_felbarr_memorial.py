@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_chain
 from game.quests import felbarr_memorial as quest
 from game.engine import foundation
@@ -89,7 +90,7 @@ with TemporaryDirectory() as temp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = SILVERYMOON
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('return', save)
     game = terminal.Game('return')
     run(game, 'atlas', 'Alle 17 nederzettingen', 'Silverymoon via Auvandell naar Sundabar',
@@ -117,7 +118,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         steps = walk(game, start)
         assert any(step.destination == landmark for step in steps)
         assert sum(step.minutes for step in steps) == hours * 120
-    assert game.s['foundation']['coins'] == 0
+    assert purse.purse_value(game.s['foundation']) == 0
     assert not game.s['foundation']['journeys']
 
     copy, waybill, shelter, compare, inscription = quest.STAGES
@@ -136,7 +137,7 @@ with TemporaryDirectory() as temp, patch.multiple(
 
         walk(game, SILVERYMOON)
         run(game, 'reis auvandell gewone verken', 'geen verkenbare tussenstop')
-        assert game.s['foundation']['coins'] == 317
+        assert purse.purse_value(game.s['foundation']) == 317
         clock = clock_minutes(game.s['worldClock'])
         run(game, 'reis auvandell gewone', '38 koperstukken')
         assert clock_minutes(game.s['worldClock']) - clock == 40 * 60
@@ -181,7 +182,8 @@ with TemporaryDirectory() as temp, patch.multiple(
         with patch('builtins.input', return_value='Een eigen voorstel'):
             run(game, 'quest schrijf', engraving, 'Je tekst blijft buiten je opgeslagen spel')
         game = terminal.Game(branch)
-        run(game, 'quest inleveren', '45 koperstukken', 'Bijzondere beloning: De berglaarzen van Felbarr')
+        handed_in = run(game, 'quest inleveren', '45 koperstukken')
+        assert 'bijzondere beloning: de berglaarzen van felbarr' in handed_in.lower() and '\nBijzondere beloning: ' in '\n' + handed_in
         assert 'Bijzondere beloning' not in run(game, 'quest inleveren')
         run(game, 'verzameling steenafdruk', engraving, 'praat bera over drorn')
         walk(game, quest.FEL_MEMORIAL)
@@ -193,7 +195,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         run(game, 'praat bera over de afgewerkte tekst',
             'Ik ben blij' if branch == 'joint' else 'kunnen verschillen')
         assert 'Een eigen voorstel' not in str(game.s)
-        assert game.s['foundation']['coins'] == 300 + 17 - 38 + 22 - 8 - 56 + 27 + 33 + 45
+        assert purse.purse_value(game.s['foundation']) == 300 + 17 - 38 + 22 - 8 - 56 + 27 + 33 + 45
         assert [data['task'] for data in game.s['foundation']['learning_evidence']] == [stage.KEY for stage in quest.STAGES]
         assert [data['attempts'] for data in game.s['foundation']['learning_evidence']] == [2, 2, 2, 2, 3]
         run(game, 'quest route twee versies van de terugkeer', 'Deze reeks is afgerond.')

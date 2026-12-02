@@ -2,7 +2,7 @@
   "module": "shop_display",
   "texts": {
     "show_prices_print": "PRIJSLIJST — {seller}",
-    "show_prices_print_2": "  {name}  {price} koperstukken{note}"
+    "show_prices_print_2": "  {name}  {price:kort}{note}"
   },
   "answers": {},
   "feedback": {}

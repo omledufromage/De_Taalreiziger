@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import music_meeting as m
 from game import terminal
@@ -40,7 +41,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         slot = place.split()[0]
         save = terminal.fresh()
         save['room'] = 'fd_sm_music_rehearsal'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         for stage in m.STAGES:
@@ -98,5 +99,5 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert '19 uur' not in command(game, 'onderzoek de deelnemersbrief', m.UPDATES[record][2])
         assert not game.s['foundation']['journeys']
         assert len(game.s['foundation']['learning_evidence']) == 4
-        assert game.s['foundation']['coins'] == sum(s.reward for s in m.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(s.reward for s in m.STAGES)
 print('PASS: both rehearsal choices, corresponding update, separated audience notices and reload')

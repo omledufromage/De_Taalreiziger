@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.story import marches_council as council
 from game.story import marches_ride as ride
@@ -33,7 +34,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         save = terminal.fresh()
         save['room'] = 'fd_ev_r00'
         save['visited'].append(save['room'])
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         save['foundation'][council.DECISION] = {'complete': True, 'result': outcome}
         terminal.persist(name, save)
         game = terminal.Game(name)
@@ -52,7 +53,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'verzameling rit opvangkaart silverymoon', 'Betaald: 0 koperstukken')
         assert game.s['room'] == 'fd_sm_r00'
         assert clock_minutes(game.s['worldClock']) - clock_minutes(before['worldClock']) == 38 * 60
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         assert not game.s['foundation']['learning_evidence']
         trip = game.s['foundation']['journeys'][-1]
         assert trip['kind'] == 'opvangrit' and trip['hours'] == 38
@@ -68,6 +69,6 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'verzameling rit opvangkaart everlund', 'Betaald: 0 koperstukken')
         assert game.s['room'] == 'fd_ev_r00'
         assert len(game.s['foundation']['journeys']) == 2
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
 
 print('PASS: one, three or four routes by outcome, original fares, safe retries, cooldown and zero coins after reload')

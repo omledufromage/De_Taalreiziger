@@ -8,6 +8,7 @@ from dataclasses import dataclass
 
 from game.terminal_colors import spoken_line
 from game.engine import lighting
+from game.engine.echo import capitalize_first
 from game.data import objects
 
 from game.language.answer_quality import strip_article
@@ -134,14 +135,14 @@ def list_items(game, lookup):
     print(CONTENT.text('list_items_print_4'))
     for code, item in ITEMS.items():
         if owned(game.s, item):
-            label = item.title + lighting.item_tags(objects.item(code))
+            label = capitalize_first(item.title) + lighting.item_tags(objects.item(code))
             print(CONTENT.text('list_items_print_2', label=label, code=code))
         else:
-            print(CONTENT.text('list_items_print_3', title=item.title, value=title(item.award, lookup)))
+            print(CONTENT.text('list_items_print_3', title=capitalize_first(item.title), value=title(item.award, lookup)))
     if lighting.STAFF in objects.carried_ids(game.s):
         staff = objects.item(lighting.STAFF)
         tags = lighting.item_tags(staff, gives_light=lighting.active(game.s) == lighting.STAFF)
-        print(CONTENT.text('list_items_print', value=staff['nl'], tags=tags))
+        print(CONTENT.text('list_items_print', value=capitalize_first(staff['nl']), tags=tags))
     if ring_worn(game.s):
         print(CONTENT.text('list_items_print_5'))
 
@@ -154,7 +155,7 @@ def collection(game, action):
     if not owned(game.s, item):
         print(CONTENT.text('collection_print', value=item.title.lower()))
     else:
-        print(CONTENT.text('collection_print_3_message', title=item.title, hint=item.hint))
+        print(CONTENT.text('collection_print_3_message', title=capitalize_first(item.title), hint=item.hint))
         if action.startswith('route '):
             game.plan_route(item.room)
         else:
@@ -254,7 +255,7 @@ def local_hint(game):
     for code in ('mantel', 'amulet', 'lens'):
         item = ITEMS[code]
         if room in item_sites(code) and owned(game.s, item):
-            print(CONTENT.text('local_hint_print', title=item.title) + game.interaction_hint(CONTENT.text('local_hint_print_2', code=code)))
+            print(CONTENT.text('local_hint_print', title=capitalize_first(item.title)) + game.interaction_hint(CONTENT.text('local_hint_print_2', code=code)))
 
 
 def handle(game, command):

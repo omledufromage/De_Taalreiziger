@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_residents as halls
 from game.quests import quest_system
 from game import terminal
@@ -64,7 +65,10 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'quest antwoord Door de brede deur!', 'Gebruik quest inleveren')
     game = terminal.Game('adbar')
     assert not quest_system.done(game.s, halls.STAGES[0].KEY)
-    command(game, 'quest inleveren', '10 koperstukken')
+    before = dict(game.s['foundation']['purse'])
+    command(game, 'quest inleveren', '1 zilverstuk')
+    after = game.s['foundation']['purse']                      # a silver reward is received as a silver coin, not 10 copper
+    assert after['zilver'] == before['zilver'] + 1 and after['koper'] == before['koper'] and after['goud'] == before['goud'], (before, after)
     command(game, 'quest inleveren')
     command(game, 'onderzoek de routekaart', 'brede deur als ingang')
     command(game, 'west', room=halls.ROUTE)
@@ -95,7 +99,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'quest inleveren')
     game = terminal.Game('adbar')
     command(game, 'onderzoek het bewonersbericht', 'De kleine deur blijft vrij')
-    assert game.s['foundation']['coins'] == 300 - 78 + 10 + 16 + 29
+    assert purse.purse_value(game.s['foundation']) == 300 - 78 + 10 + 16 + 29
     assert all(quest_system.done(game.s, stage.KEY) for stage in halls.STAGES)
     evidence = game.s['foundation']['learning_evidence']
     assert [entry['task'] for entry in evidence] == [stage.KEY for stage in halls.STAGES]

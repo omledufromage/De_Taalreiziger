@@ -5,19 +5,24 @@ factual-choice evidence, never grammatical proficiency.
 """
 from __future__ import annotations
 from game.content import load_content
-from game.data.economy import amount as economy_amount
+from game.data.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
+# The copper value of one coin of each type; the purse module reads the same registry entries (a test compares them).
+STARTING_WALLET = economy_money('other', 'new_character.starting_wallet', 'amount')   # a Money: 3 goudstukken
+SILVER_RATE = economy_amount('other', 'coins.zilverstuk', 'amount')
+GOLD_RATE = economy_amount('other', 'coins.goudstuk', 'amount')
 
 from collections import Counter
 from game.data import objects
 from game.data.transport import link_index, read_definition
 
 from game.engine.world_clock import advance_clock, clean_clock, clock_minutes
-from game.language.answer_quality import strip_article
+from game.language.answer_quality import normalize, strip_article
 
-from game.engine import transit
-from game.engine import capacity, careers
+from game.engine import answer_fields, echo, transit
+from game.engine import capacity, careers, purse
+from game.engine import money as money_format
 from game.engine import lighting, reward_perks, shop_display
 from game.quests import owned_mount
 from game.quests import awning_trade
@@ -54,9 +59,12 @@ JOBS = [
     {'text':CONTENT.text('jobs_4_text'),'answers':list(CONTENT.answers('jobs_4_answers')),'skill':'tijdsaanduidingen'},
 ]
 ROUTES = {
-    'gewone': {'price':economy_amount('transport', 'foundation.gewone.price', 'fare'), 'hours':48, 'description':CONTENT.text('routes_gewone_description')},
-    'snelle': {'price':economy_amount('transport', 'foundation.snelle.price', 'fare'), 'hours':24, 'description':CONTENT.text('routes_snelle_description')},
+    'gewone': {'price':economy_amount('transport', 'foundation.gewone.price', 'fare'), 'hours':48},
+    'snelle': {'price':economy_amount('transport', 'foundation.snelle.price', 'fare'), 'hours':24},
 }
+# The descriptions quote the fare: the template field `price` comes from the same registry amount as the payment.
+ROUTES['gewone']['description'] = CONTENT.text('routes_gewone_description', price=ROUTES['gewone']['price'])
+ROUTES['snelle']['description'] = CONTENT.text('routes_snelle_description', price=ROUTES['snelle']['price'])
 # Service endpoints, fares and times live in game/data/transport/.
 caravans = read_definition('caravans.json')
 STOP_NAMES = caravans['stops']
@@ -119,26 +127,30 @@ CONTRACT = {
   'story_goal':CONTENT.text('contract_story_goal'),
   'cefr_target':'A2','language_objectives':[CONTENT.text('contract_language_objectives_1'),CONTENT.text('contract_language_objectives_2'),CONTENT.text('contract_language_objectives_3')],
   'transfer_scenario':CONTENT.text('contract_transfer_scenario'),
-  'input_evidence':[CONTENT.text('contract_input_evidence_1'),
-                    CONTENT.text('contract_input_evidence_2'),
+  'input_evidence':[CONTENT.text('contract_input_evidence_1', price=ROUTES['gewone']['price']),
+                    CONTENT.text('contract_input_evidence_2', price=ROUTES['snelle']['price']),
                     CONTENT.text('contract_input_evidence_3')],
   'player_language_action':CONTENT.text('contract_player_language_action'),
   'validation_contract':CONTENT.text('contract_validation_contract'),
   'feedback':CONTENT.feedback('contract_feedback'),
   'recovery':CONTENT.text('contract_recovery'),
-  'reward':economy_amount('quests', 'foundation.contract.reward', 'reward'),
+  'reward':economy_amount('quests', 'foundation.contract.reward', 'reward'),   # the value in copper
+  'reward_money':economy_money('quests', 'foundation.contract.reward', 'reward'),   # the same reward in its registry coin
   'skill_tags':['prijs','tijd','vergelijken',CONTENT.text('contract_skill_tags_4')],
   'educational_checks':[CONTENT.text('contract_educational_checks_1'),CONTENT.text('contract_educational_checks_2'),CONTENT.text('contract_educational_checks_3'),CONTENT.text('contract_educational_checks_4'),CONTENT.text('contract_educational_checks_5'),CONTENT.text('contract_educational_checks_6'),CONTENT.text('contract_educational_checks_7')],
 }
 
 def fresh():
-    return {'coins':economy_amount('other', 'new_character.starting_wallet', 'amount'),'goods':{},'bag':[], 'has_bag':False, 'keyring': [],'found':[],
+    return {'purse':purse.starting(STARTING_WALLET),'goods':{},'bag':[], 'has_bag':False, 'keyring': [],'found':[],
             'career':careers.fresh(),'job_index':0,'job_pending':False,'job_info':None,'profession':'koerier','profession_xp':{},'job_days':{},'quest_state':'not_started',
             'quest_attempts':0,'learning_evidence':[],'journeys':[], 'museum_dossier':'not_started','museum_attempts':0}
 
 def initialize(s):
     s.setdefault('foundation',{})
     f=s['foundation']
+    if 'purse' not in f and 'coins' in f:       # an old save: its integer `coins` becomes that many koperstukken
+        f['purse']=purse.from_legacy(f['coins'])
+    f.pop('coins',None)
     for k,v in fresh().items():
         if k == 'career':
             continue
@@ -156,7 +168,7 @@ def initialize(s):
 
 def clean(s):
     f=initialize(s)
-    f['coins']=max(0,min(economy_amount('other', 'wallet.maximum', 'amount'), int(f['coins'])))
+    f['purse']=purse.normalise(f['purse'], economy_amount('other', 'wallet.maximum', 'amount'))
     f['goods']={k:max(0,min(999,int(v))) for k,v in f['goods'].items() if k in SHOP and k not in {'rugzak', 'water'}}
     f['bag'] = [key for key in f['bag'] if packable(s, key)][:reward_perks.pack_capacity(s)]
     f['keyring'] = list(dict.fromkeys(objects.keyring_contents(s)))
@@ -170,12 +182,34 @@ def clean(s):
 
 def finish_paid_quest(s, profession, reward, evidence):
     f = initialize(s)
-    f['coins'] += reward
+    purse.receive(f, reward)
     f['profession_xp'][profession] = f['profession_xp'].get(profession, 0) + 1
     f['learning_evidence'].append(evidence)
 
 
-def coin_label(n):return CONTENT.text('coin_label_return', n=n)
+# The contract answer `gewone <fare> <days>` (the fare as digits, words, with noun or abbreviation: spec 03, 3.6).
+CONTRACT_ANSWER_TEMPLATES = tuple(' '.join(('gewone', answer_fields.field_ref('price'), days)) for days in ('2', 'twee'))
+
+
+def contract_fare():
+    """The fare of the ordinary caravan as an amount for the answer fields."""
+    return money_format.money(ROUTES['gewone']['price'], 'koper')
+
+
+def _contract_reply(choice):
+    """The reply without the filler words: `de`, `karavaan`, `dagen` and the old `koper`."""
+    tokens = normalize(choice).split()
+    if tokens and tokens[0] == 'de':
+        tokens = tokens[1:]
+    if len(tokens) > 1 and tokens[1] == 'karavaan':
+        tokens.pop(1)
+    return ' '.join(word for word in tokens if word not in {'koper', 'dagen'})
+
+
+def coin_label(n):
+    """The copper amount with its coin word: a wrapper over the money formatter, form `cijfer` (spec 03, section 3.3)."""
+    return money_format.label(n)
+
 
 def format_goods(f):
     lines=[]
@@ -215,7 +249,7 @@ def container_contents(save, container):
         slots = len(contents)
         capacity = SHOP['sleutelring']['capacity']
     return CONTENT.text('container_contents_return', value=container.capitalize(), slots=slots, capacity=capacity) + (
-        ', '.join(contents) if contents else 'leeg'
+        ', '.join(contents) if contents else CONTENT.text('container_empty')
     )
 
 
@@ -298,6 +332,19 @@ def harbor_stock(s, key):
 CONTRACT_WINDOW = 3 * 24 * 60
 
 
+def parcel_held(save):
+    """The delivery contract holds a parcel until it is handed in."""
+    return save['foundation']['quest_state'] == 'delivery'
+
+
+def status_label():
+    return CONTENT.text('status_delivery')
+
+
+def parcel_handed_in(save):
+    return save['foundation']['quest_state'] == 'complete'
+
+
 def parcel_due(foundation):
     deadline = foundation.get('quest_due')
     if deadline is not None and foundation.get('extension_used'):
@@ -306,10 +353,11 @@ def parcel_due(foundation):
 
 
 def offer_text():
-    return (CONTENT.text('offer_text_return_2')
+    return (CONTENT.text('offer_text_return_2', reward=CONTRACT['reward_money'])
             + '\n'.join(x['description'] for x in ROUTES.values())+CONTENT.text('offer_text_return'))
 
-def finish_journey(game, journey, minutes):
+def finish_journey(game, journey, minutes, change=''):
+    """`change`: the change line of the payment, printed right after the journey line that names the price."""
     save = game.s
     state = save['foundation']
     advance_clock(save, minutes)
@@ -323,6 +371,8 @@ def finish_journey(game, journey, minutes):
     game.save()
     mode = {'coastal': 'met de boot', 'road': 'met de karavaan', 'riding': 'te paard'}[journey['medium']]
     print(CONTENT.text('finish_journey_print', value=journey['hours'], mode=mode, value_3=destination_name(target), value_4=coin_label(journey['price'])))
+    if change:
+        print(change)
     if journey['kind'] == 'eigenpaard':
         print(CONTENT.text('finish_journey_print_2'))
     elif journey['medium'] == 'riding':
@@ -383,11 +433,11 @@ def run(g, raw):
         if raw=='dossier inleveren':
             if loc!=museum:print(CONTENT.text('run_print_74'));return True
             if state!='ready':print(CONTENT.text('run_print_75'));return True
-            f['museum_dossier']='complete';f['coins']+=economy_amount('quests', 'lesson:dossier', 'reward')
+            f['museum_dossier']='complete';purse.receive(f, economy_money('quests', 'lesson:dossier', 'reward'))
             f['learning_evidence'].append({'task':'museum_sources_1917_1944','skill':CONTENT.text('run_skill'),
                 'result':CONTENT.feedback('run_result'),
                 'attempts':f['museum_attempts'],'assessment_limits':CONTENT.text('run_assessment_limits')})
-            g.save();print(CONTENT.text('run_print_18'))
+            g.save();print(CONTENT.text('run_print_18', reward=economy_money('quests', 'lesson:dossier', 'reward')))
             return True
         print(CONTENT.text('run_print_9'))
         return True
@@ -412,7 +462,8 @@ def run(g, raw):
         f['goods']['appel']-=1;s['wilderness']['hunger']=max(0,s['wilderness']['hunger']-25)
         g.save();print(CONTENT.text('run_print_11'));return True
     if raw in {'geld','beurs'}:
-        print(CONTENT.text('run_print_77_message', coin_label=coin_label(f['coins'])));return True
+        if purse.purse_value(f) == 0:print(money_format.purse_text(purse.purse_of(f)));return True
+        print(CONTENT.text('run_print_77_message', purse=money_format.purse.of(purse.purse_of(f))));return True
     if loc == awning_trade.STALL and cmd in {'koop', 'verkoop', 'winkel', 'prijzen'} and not awning_trade.stock(f):
         print(CONTENT.text('run_print_12'))
         return True
@@ -437,6 +488,8 @@ def run(g, raw):
         if loc not in SHOP_ROOMS:print(CONTENT.text('run_print_26'));return True
         stock = market_items(loc, s)
         key = trade_key(' '.join(bits[1:]), stock)
+        if not key and len(bits) == 1:
+            print(CONTENT.text('buy_usage'));return True
         if key not in stock:print(CONTENT.text('run_print_27'));return True
         item=SHOP[key]
         if key in HARBOR_GOODS and harbor_stock(s, key) == 0:
@@ -445,7 +498,7 @@ def run(g, raw):
         if key != 'rugzak' and held >= 999:
             print(CONTENT.text('run_print_29'));return True
         price = reward_perks.shop_price(s, item)
-        if f['coins'] < price:print(CONTENT.text('run_print_30'));return True
+        if purse.purse_value(f) < price:print(CONTENT.text('run_print_30'));return True
         if key=='rugzak' and f['has_bag']:print(CONTENT.text('run_print_31'));return True
         if key == lighting.LANTERN and (held or key in f['bag']):
             print(CONTENT.text('run_print_32'))
@@ -455,7 +508,7 @@ def run(g, raw):
             return True
         if key not in {'rugzak', 'water'} and not capacity.room_for(s):
             return True
-        f['coins'] -= price
+        paid = purse.pay(f, price)
         if key=='rugzak':f['has_bag']=True
         elif key=='water':s['wilderness']['water']+=1
         else:f['goods'][key]=f['goods'].get(key,0)+1
@@ -466,9 +519,22 @@ def run(g, raw):
                 f[record] = {'day': day, 'items': {}}
             sales = f[record]['items']
             sales[key] = sales.get(key, 0) + 1
-        print(CONTENT.text('run_print_106_message', value=item['name'], coin_label=coin_label(price)));g.save();return True
+        change_text = money_format.change_line(*paid)
+        if not echo.act(g, 'koop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='verkoopt',
+                        status='betaald', change_text=change_text, price=money_format.money(price, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0):
+            print(CONTENT.text('run_print_106_message', value=item['name'], coin_label=coin_label(price)))
+            if change_text:
+                print(change_text)      # the echo prints it itself when it ran
+        g.save();return True
     if cmd=='verkoop':
         key = trade_key(' '.join(bits[1:]), SHOP | JEWEL)
+        if len(bits) == 1:
+            print(CONTENT.text('sell_usage'));return True
+        if parcel_held(s):
+            from game.engine import natural_commands      # lazy: natural_commands imports this module
+            if strip_article(' '.join(bits[1:])) in natural_commands.PARCEL_NAMES:
+                receiver = natural_commands.display(g, max(CONTRACT_RECEIVERS, key=len))
+                print(CONTENT.text('sell_parcel_refused', receiver=receiver));return True
         if SHOP_ROOMS.get(loc) == 'awning' and key != awning_trade.stock(f):
             print(CONTENT.text('run_print_35'))
             return True
@@ -487,16 +553,23 @@ def run(g, raw):
                 and key in s.get('wear', {}).values() and f['goods'].get(key, 0) <= 1):
             print(CONTENT.text('run_print_2', key=key))
             return True
-        if key in f['bag'] and (SHOP.get(key, {}).get('kind') != 'clothing' or not f['goods'].get(key)):
-            print(CONTENT.text('run_print_41'));return True
+        loose_copy = f['goods'].get(key, 0) > 0 or key in f['found']      # a copy in the rugzak is not for sale, a loose one is
+        if key in f['bag'] and not loose_copy:
+            print(CONTENT.text('run_print_41', item=(SHOP.get(key) or JEWEL.get(key) or {}).get('name', key)));return True
         if key in JEWEL and key in f['found']:
             f['found'].remove(key);amount=JEWEL[key]['buyback']
         elif key in SHOP and f['goods'].get(key,0)>0 and key!='water':
             f['goods'][key]-=1;amount=SHOP[key]['buyback']
             if key == lighting.LANTERN:
                 s['lighting']['oil_minutes'] = 0
+        elif key == 'water' and s['wilderness']['water'] > 0:     # drinking water is owned but never bought back
+            print(CONTENT.text('sell_water_refused'));return True
         else:print(CONTENT.text('run_print_78'));return True
-        f['coins']+=amount;print(CONTENT.text('run_print_79_message', coin_label=coin_label(amount)));g.save();return True
+        purse.receive(f, amount)
+        if not echo.act(g, 'verkoop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='koopt_in',
+                        status='ontvangen', price=money_format.money(amount, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0):
+            print(CONTENT.text('run_print_79_message', coin_label=coin_label(amount)))
+        g.save();return True
     if raw in {'onderzoek rugzak','open rugzak','rugzak'}:
         if not f['has_bag']:print(CONTENT.text('run_print_43'));return True
         print(container_contents(s, CONTENT.text('run_print_44')))
@@ -521,6 +594,7 @@ def run(g, raw):
         if len(f['bag']) >= bag_limit:
             print(CONTENT.text('run_print_5', bag_limit=bag_limit))
             return True
+        record = echo.item_record(s, key, SHOP, JEWEL)
         if packable(s, key) and key in s['inventory']:
             s['inventory'].remove(key)
         elif key in JEWEL and key in f['found']:
@@ -532,7 +606,8 @@ def run(g, raw):
             return True
         f['bag'].append(key)
         g.save()
-        print(CONTENT.text('run_print_14'))
+        if not echo.act(g, 'in_rugzak', item=record):
+            print(CONTENT.text('run_print_14', item=record.get('nl') or record.get('name') or key))
         return True
     if raw.startswith('haal ') and raw.endswith(' uit rugzak'):
         matches = bag_key(s, raw[5:-11].strip(), f['bag'])
@@ -548,6 +623,7 @@ def run(g, raw):
             return True
         if not capacity.room_for(s):
             return True
+        record = echo.item_record(s, key, SHOP, JEWEL)
         f['bag'].remove(key)
         if key in JEWEL:
             f['found'].append(key)
@@ -556,7 +632,8 @@ def run(g, raw):
         else:
             s['inventory'].append(key)
         g.save()
-        print(CONTENT.text('run_print_15'))
+        if not echo.act(g, 'uit_rugzak', item=record):
+            print(CONTENT.text('run_print_15', item=record.get('nl') or record.get('name') or key))
         return True
     if raw in {'zoek','zoek waardevols'}:
         available = {key: setup for key, setup in FIND_ITEMS.items() if loc in setup['rooms']}
@@ -604,7 +681,7 @@ def run(g, raw):
                 g.save()
             print(CONTENT.text('run_print_107_message', value=CONTRACT['title'], offer_text=offer_text()));return True
         if f['quest_state']=='not_started':print(CONTENT.text('run_print_51'));return True
-        if f['quest_state']=='complete':print(CONTENT.text('run_print_6', value=CONTRACT['reward']));return True
+        if f['quest_state']=='complete':print(CONTENT.text('run_print_6', value=CONTRACT['reward_money']));return True
         if f['quest_state']=='delivery':
             if raw in {'opdracht','opdracht lees'}:
                 print(CONTENT.text('run_print_83'))
@@ -620,29 +697,35 @@ def run(g, raw):
                     return True
                 if not any(j['from']=='fd_wd_stop' and j['to']=='fd_nw_stop' and j['kind']=='gewone' and j.get('contract_delivery') for j in f['journeys']):
                     print(CONTENT.text('run_print_103'));return True
-                f['quest_state']='complete';f['coins']+=CONTRACT['reward']
+                f['quest_state']='complete';purse.receive(f, CONTRACT['reward_money'])
                 f['learning_evidence'].append({'task':CONTRACT['quest_id'],'skill':CONTENT.text('run_skill_2'),'result':CONTENT.feedback('run_result_2'),'attempts':f['quest_attempts']})
-                g.save();print(CONTENT.text('run_print_84'));return True
+                g.save()
+                reaction = CONTENT.text('reaction_parcel_handin')
+                echoed = echo.act(g, 'geef', item=echo.parcel_record(), person=g.room, event='bedankt',
+                                  quest_reaction=[reaction])
+                # With the echo on, the echo and the quest's own reaction already say the rest: the outcome line keeps
+                # the verdict and the reward. The full line stays for `uit`.
+                short = echoed and CONTENT.text('run_print_84_echo', reward=CONTRACT['reward_money'])
+                print(short or CONTENT.text('run_print_84', reward=CONTRACT['reward_money']));return True
             print(CONTENT.text('run_print_52'));return True
         if raw in {'opdracht','opdracht lees'}:print(offer_text());return True
         choice=raw[len('opdracht antwoord '):].strip()
+        slip = answer_fields.find_slip(_contract_reply(choice), CONTRACT_ANSWER_TEMPLATES, price=contract_fare())
+        if refusal := answer_fields.form_refusal(slip):
+            print(refusal);return True   # a form slip: no attempt counted
         f['quest_attempts']+=1
         # The first choice alone is not evidence of reading: require two independently
         # extracted facts. Format: opdracht antwoord gewone 40 2
-        tokens=choice.replace(',',' ').split()
-        if tokens and tokens[0] == 'de':
-            tokens = tokens[1:]
-        if len(tokens) > 1 and tokens[1] == 'karavaan':
-            tokens.pop(1)
-        tokens = [word for word in tokens if word not in {'koper', 'koperstukken', 'dagen'}]
-        if len(tokens) != 3 or tokens[0] != 'gewone' or tokens[1] not in {'40', 'veertig'} or tokens[2] not in {'2', 'twee'}:
+        if _contract_reply(choice) not in answer_fields.expand(CONTRACT_ANSWER_TEMPLATES, price=contract_fare()):
             print(CONTENT.text('run_print_53'))
             print(CONTENT.text('run_print_54'))
             print(CONTENT.text('run_print_55'))
+            if pointer := answer_fields.coin_pointer(slip):
+                print(pointer)
             g.save();return True
         f['quest_state']='delivery'
         f['quest_due'] = clock_minutes(s['worldClock']) + CONTRACT_WINDOW
-        g.save();print(CONTENT.text('run_print_16'))
+        g.save();print(CONTENT.text('run_print_16', price=ROUTES['gewone']['price'], reward=CONTRACT['reward_money']))
         return True
     if cmd=='routes' or (cmd=='reis' and len(bits)>=2 and (len(bits)<3 or bits[1]!='regio')):
         services = list(travel_services(loc, save=s))
@@ -683,7 +766,7 @@ def run(g, raw):
             print(CONTENT.text('run_print_59'))
             return True
         target, kind, medium, amount, hours = service
-        if f['coins']<amount:
+        if purse.purse_value(f)<amount:
             print(CONTENT.text('run_print_60'));return True
         scene = transit.scene_for(loc, target, medium) if explore else None
         if explore and scene is None:
@@ -695,13 +778,15 @@ def run(g, raw):
             'contract_delivery': f['quest_state'] == 'delivery' and loc == 'fd_wd_stop'
             and target == 'fd_nw_stop' and kind == 'gewone',
         }
-        f['coins'] -= amount
+        change = money_format.change_line(*purse.pay(f, amount))      # printed after the line that names the price
         if scene is None:
-            finish_journey(g, journey, hours * 60)
+            finish_journey(g, journey, hours * 60, change)
         else:
             transit.start(g, scene, journey)
             g.save()
             print(CONTENT.text('run_print_7', value=coin_label(amount)))
+            if change:
+                print(change)
             g.look(arriving=True)
         return True
     return False

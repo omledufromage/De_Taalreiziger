@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import sailmakers_trial as quest
 from game import terminal
 
@@ -35,7 +36,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_bg_stall_square'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest reeks ' + quest.TITLE, entry.TITLE)
@@ -108,7 +109,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'w', 'De verzendnis')
         run(game, 'bekijk het verzendregister', result)
         run(game, 'n', 'De nis van de letterschilder')
-        assert game.s['foundation']['coins'] == sum(step.reward for step in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(step.reward for step in quest.STAGES)
         assert len(game.s['foundation']['learning_evidence']) == 4
         assert not game.s['foundation']['journeys']
         print(f'PASS: {slot} trial, work limits, branch-specific source and saved reference')

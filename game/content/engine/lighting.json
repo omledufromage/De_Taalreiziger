@@ -21,7 +21,8 @@
     "handle_print_13": "Het licht van je staf dooft.",
     "handle_print_14": "Er zit nog olie in je lantaarn. Gebruik die eerst op.",
     "handle_print_15": "Je hebt lampolie nodig. Kijk bij de winkel op de markt.",
-    "handle_print_16": "Je vult je lantaarn met lampolie."
+    "handle_print_16": "Je vult je lantaarn met lampolie.",
+    "item_tag_magic": " (Magisch)"
   },
   "answers": {},
   "feedback": {}

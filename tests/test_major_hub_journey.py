@@ -9,6 +9,9 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse as purse_state
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game.engine import foundation
 from game.engine import journey_planner
 from game import terminal
@@ -35,7 +38,7 @@ def minutes(game):
 
 
 def purse(game):
-    return game.s['foundation']['coins']
+    return purse_state.purse_value(game.s['foundation'])
 
 
 def local_route(origin, targets):
@@ -58,7 +61,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     state = terminal.fresh()
     state['room'] = starting_port
-    state['foundation']['coins'] = 0
+    state['foundation']['purse'] = purse_state.from_legacy(0)
     terminal.persist('journey', state)
     game = terminal.Game('journey')
 

@@ -8,6 +8,9 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game.engine import campaign_rewards
 from game.quests import coastal_dispatch
 from game.engine import foundation
@@ -30,7 +33,7 @@ def command(game, text, *fragments):
 def start(slot, room, *earned, coins=300):
     data = terminal.fresh()
     data['room'] = room
-    data['foundation']['coins'] = coins
+    data['foundation']['purse'] = purse.from_legacy(coins)
     for key in earned:
         data['foundation'][key] = {'complete': True}
     terminal.persist(slot, data)
@@ -85,11 +88,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(g, 'reis neverwinter gewone verken', 'Betaald: 30 koperstukken')
     g = terminal.Game('pass')
     command(g, 'verder', 'Betaald: 30 koperstukken')
-    assert g.s['foundation']['coins'] == 30
+    assert purse.purse_value(g.s['foundation']) == 30
     assert clock_minutes(g.s['worldClock']) == before_clock + 48 * 60
     assert g.s['foundation']['journeys'][-1]['price'] == 30
     command(g, 'reis waterdeep gewone', 'Betaald: 30 koperstukken')
-    assert g.s['foundation']['coins'] == 0
+    assert purse.purse_value(g.s['foundation']) == 0
     assert all(
         price > 0
         for station in foundation.STOPS
@@ -99,18 +102,18 @@ with TemporaryDirectory() as tmp, patch.multiple(
     # Prices quoted match what is charged. Selling goods cannot mint copper.
     g = start('trade', 'fd_bg_r04', perks.SHOP_CARD)
     menu = command(g, 'prijzen', 'handelaarskaart')
-    assert 'het brood 6 koperstukken' in ' '.join(menu.split())
-    assert 'het zeildoek 10 koperstukken' in ' '.join(menu.split())
-    before = g.s['foundation']['coins']
+    assert 'het brood 6 ks' in ' '.join(menu.split())
+    assert 'het zeildoek 10 ks' in ' '.join(menu.split())
+    before = purse.purse_value(g.s['foundation'])
     command(g, 'koop brood', '6 koperstukken')
     command(g, 'verkoop brood', '3 koperstukken')
-    assert g.s['foundation']['coins'] == before - 3
+    assert purse.purse_value(g.s['foundation']) == before - 3
     for item in foundation.SHOP.values():
         assert item['buyback'] < perks.shop_price(g.s, item) < item['price']
     g.s['room'] = foundation.KITCHEN_COUNTER
     command(g, 'koop groentesoep', '3 koperstukken')
     normal_menu = command(start('ordinary', 'fd_bg_r04'), 'prijzen', 'op voorraad')
-    assert 'het brood 8 koperstukken' in ' '.join(normal_menu.split())
+    assert 'het brood 8 ks' in ' '.join(normal_menu.split())
 
     # The same boots calculate actual movement and the planner’s estimate, both ways.
     g = start('boots', 'fd_fe_stop', perks.MOUNTAIN_BOOTS, coins=0)
@@ -123,7 +126,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert clock_minutes(g.s['worldClock']) - before_clock == 66 * 60
     walk(g, 'fd_fe_stop')
     assert clock_minutes(g.s['worldClock']) - before_clock == 132 * 60
-    assert g.s['foundation']['coins'] == 0
+    assert purse.purse_value(g.s['foundation']) == 0
 
     # The existing quest still requires its original source facts, journey and recipient.
     for seal in (False, True):
@@ -144,10 +147,10 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(g, 'reis neverwinter gewone', 'Betaald: 40')
         walk(g, 'fd_nw_guild')
         if seal:
-            command(g, 'quest inleveren', 'Beloning: 110')
-            before = g.s['foundation']['coins']
+            command(g, 'quest inleveren', 'Beloning: 11 zilverstukken')
+            before = purse.purse_value(g.s['foundation'])
             command(g, 'quest inleveren', 'afgerond')
-            assert g.s['foundation']['coins'] == before
+            assert purse.purse_value(g.s['foundation']) == before
         else:
             command(g, 'quest inleveren', 'termijn is verstreken')
 

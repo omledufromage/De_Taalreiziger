@@ -57,7 +57,7 @@ def visibility(save, room):
 
 
 def item_tags(item, *, gives_light=False):
-    return (' (Magisch)' if item.get('kind') == 'magic' else '') + (CONTENT.text('item_tags_return') if gives_light else '')
+    return (CONTENT.text('item_tag_magic') if item.get('kind') == 'magic' else '') + (CONTENT.text('item_tags_return') if gives_light else '')
 
 
 def light_duration(item):

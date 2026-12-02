@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import coastal_dispatch as dispatch
 from game.engine import foundation
 from game import terminal
@@ -27,7 +28,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     base = terminal.fresh()
     base['room'] = dispatch.START
-    base['foundation']['coins'] = 38
+    base['foundation']['purse'] = purse.from_legacy(38)
     terminal.persist('coast', base)
     game = terminal.Game('coast')
 
@@ -52,12 +53,12 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'kustboot 38 koperstukken / 36 uur' in command('atlas')
     assert 'niet rechtstreeks' in command('reis silverymoon boot')
     assert 'niet rechtstreeks' in command('reis neverwinter gewone')
-    assert game.s['foundation']['coins'] == 38
+    assert purse.purse_value(game.s['foundation']) == 38
     before = dispatch.minutes(game.s['worldClock'])
     assert 'met de boot naar Neverwinter' in command('reis neverwinter boot')
     assert dispatch.minutes(game.s['worldClock']) - before == 36*60
     assert game.s['room'] == dispatch.LANDING
-    assert game.s['foundation']['coins'] == 0
+    assert purse.purse_value(game.s['foundation']) == 0
     before = dict(game.s['worldClock'])
     assert 'niet genoeg geld' in command('reis waterdeep boot')
     assert game.s['worldClock'] == before
@@ -79,19 +80,19 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'al vertrokken' in command('quest inleveren')
     terminal.persist('coast', successful)
     game = terminal.Game('coast')
-    expected = game.s['foundation']['coins'] + dispatch.BRIEFS['depot']['reward']
+    expected = purse.purse_value(game.s['foundation']) + dispatch.BRIEFS['depot']['reward']
     assert 'Beloning: 85' in command('quest inleveren')
-    assert game.s['foundation']['coins'] == expected
+    assert purse.purse_value(game.s['foundation']) == expected
     game = terminal.Game('coast')
     assert 'al bezorgd' in command('quest inleveren')
-    assert game.s['foundation']['coins'] == expected
+    assert purse.purse_value(game.s['foundation']) == expected
     for step in range(3):
         command('west')
     assert 'met de boot naar Waterdeep' in command('reis waterdeep boot')
     assert terminal.load('coast')['room'] == dispatch.PIER
-    assert game.s['foundation']['coins'] == expected - 38
+    assert purse.purse_value(game.s['foundation']) == expected - 38
 
-    base['foundation']['coins'] = 70
+    base['foundation']['purse'] = purse.from_legacy(70)
     terminal.persist('road', base)
     game = terminal.Game('road')
     command('quest neem ' + dispatch.TITLE)
@@ -104,7 +105,8 @@ with TemporaryDirectory() as tmp, patch.multiple(
     for step in ('oost', 'oost', 'zuid', 'oost', 'oost', 'oost', 'oost'):
         command(step)
     result = command('quest inleveren')
-    assert 'wegwijzers voor de omleiding' in result and 'Beloning: 120' in result
-    assert terminal.load('road')['foundation']['coins'] == 120
+    assert 'wegwijzers voor de omleiding' in result and 'Beloning: 12 zilverstukken' in result
+    assert purse.purse_value(terminal.load('road')['foundation']) == 120
+    assert terminal.load('road')['foundation']['purse'] == {'goud': 0, 'zilver': 12, 'koper': 0}      # paid as 12 silver coins
 
 print('PASS: coastal routes, travel hours and fare, comprehension, deadline, paid recovery, persistence and one-time payout')

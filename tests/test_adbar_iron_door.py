@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_iron_door as quest
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -112,7 +113,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         evidence = game.s['foundation']['learning_evidence']
         assert [entry['task'] for entry in evidence] == [stage.KEY for stage in quest.STAGES]
         assert [entry['attempts'] for entry in evidence] == [2, 2, 2, 3]
-        assert game.s['foundation']['coins'] == 300 - 78 + 18 + 26 + 28 + 32
+        assert purse.purse_value(game.s['foundation']) == 300 - 78 + 18 + 26 + 28 + 32
         assert all(quest_system.done(game.s, stage.KEY) for stage in quest.STAGES)
 
 print('PASS: Adbar evidence and privacy decisions, both posted branches, existing rooms, payment and reload.')

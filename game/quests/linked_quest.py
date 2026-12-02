@@ -9,8 +9,8 @@ import hashlib
 from typing import NamedTuple
 
 from game.language.answer_quality import strip_article
-from game.engine import foundation
-from game.data import DATA_DIR, objects
+from game.engine import answer_fields, foundation
+from game.data import DATA_DIR, objects, economy
 from game.terminal_colors import source_text
 
 
@@ -127,6 +127,15 @@ class WritingPractice:
         print(CONTENT.text('draft_print'))
 
 
+# Answers with amount fields (spec 03, 3.6), by stage key: (templates as in the content file, {field: amount}).
+# Kept outside the Stage dataclass so that the stage's fingerprint does not change; used only for the refusals.
+ANSWER_SLOTS = {}
+
+
+def register_answer_fields(key, templates, fields):
+    ANSWER_SLOTS[key] = (tuple(templates), dict(fields))
+
+
 @dataclass(frozen=True)
 class Stage:
     KEY: str
@@ -152,9 +161,14 @@ class Stage:
     vocabulary: tuple[tuple[str, str], ...] = ()
     choice_codes: tuple[str, ...] = ()
     required_action: RequiredAction | None = None
-
     def __post_init__(self):
         STAGES_BY_KEY.setdefault(self.KEY, self)
+
+    @property
+    def reward_money(self):
+        """The reward as a Money in the coin type of its registry entry (the stage key is the registry key);
+        `reward` stays the value in copper. A stage without a matching entry pays copper."""
+        return economy.reward_money(self.KEY, self.reward)
 
     @property
     def outcomes(self):
@@ -295,6 +309,11 @@ class Stage:
                 print(CONTENT.text('perform_print_4', needed=needed))
                 return True
             answer = action.removeprefix('antwoord ').rstrip('.!?')
+            templates, amounts = ANSWER_SLOTS.get(self.KEY, ((), {}))
+            slip = answer_fields.find_slip(answer, templates, **amounts) if templates else None
+            if refusal := answer_fields.form_refusal(slip):
+                print(refusal)   # a form slip, not a misreading: no attempt counted
+                return True
             task['attempts'] = task.get('attempts', 0) + 1
             options = ((self.answers, self.result), *self.alternatives)
             match = next(((index, outcome) for index, (answers, outcome) in enumerate(options)
@@ -313,6 +332,8 @@ class Stage:
                 self.writing_feedback()
             else:
                 print(self.feedback)
+                if pointer := answer_fields.coin_pointer(slip):
+                    print(pointer)
             game.save()
         elif action == 'inleveren':
             if not task.get('checked'):
@@ -332,9 +353,9 @@ class Stage:
                 evidence['hulpmiddelen'] = sorted(tools)
             if task.get('source_translation_help'):
                 evidence['source_translation_help'] = list(task['source_translation_help'])
-            foundation.finish_paid_quest(game.s, self.profession, self.reward, evidence)
+            foundation.finish_paid_quest(game.s, self.profession, self.reward_money, evidence)
             game.save()
-            print(CONTENT.text('perform_print_5', result=result, reward=self.reward, profession=self.profession))
+            print(CONTENT.text('perform_print_5', result=result, reward=self.reward_money, profession=self.profession))
             print(self.followup)
         else:
             print(CONTENT.text('perform_print_18'))

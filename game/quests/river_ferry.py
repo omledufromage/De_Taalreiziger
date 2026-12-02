@@ -1,4 +1,6 @@
 """The local, on-demand passenger ferry across Silverymoon's Rauvin."""
+from game.engine import purse
+from game.engine import money as money_format
 
 from game.content import load_content
 from game.data.economy import amount as economy_amount
@@ -47,10 +49,10 @@ def handle(game, command):
         print(CONTENT.text('handle_print_4', name=name, name_2=name))
         return True
     state = game.s['foundation']
-    if state['coins'] < fare:
+    if purse.purse_value(state) < fare:
         print(CONTENT.text('handle_print_7'))
         return True
-    state['coins'] -= fare
+    change = money_format.change_line(*purse.pay(state, fare))
     if fare == 0:
         state[VOUCHER_QUEST]['voucher_used'] = True
         print(CONTENT.text('handle_print_8'))
@@ -60,5 +62,7 @@ def handle(game, command):
         game.s['visited'].append(target)
     game.save()
     print(CONTENT.text('handle_print', minutes=minutes, name=name, fare=fare))
+    if change:
+        print(change)
     game.look(arriving=True)
     return True

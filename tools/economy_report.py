@@ -19,7 +19,7 @@ def report(economy):
                 if field in entry:
                     repeatable = 'Yes' if entry['repeatable'] else 'No'
                     flow = ('sink' if field == 'price' else 'source' if field == 'buyback' else entry['flow'])
-                    value = str(entry[field]) + ('%' if entry.get('unit') == 'percent' else ' kp')
+                    value = str(entry[field]) + ('%' if entry.get('unit') == 'percent' else ' ' + {'zilver': 'zs', 'goud': 'gs'}.get(entry.get('coin'), 'kp'))
                     print(f'| `{key}` ({field}) | {value} | {flow} | {repeatable} | '
                           f'{entry["used_in"]} | {entry.get("quest_stage", "—")} | {entry.get("note", "")} |')
 

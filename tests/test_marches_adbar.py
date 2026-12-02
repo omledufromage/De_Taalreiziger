@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_chain
 from game.engine import journey_planner
 from game.story import marches_adbar as adbar
@@ -47,7 +48,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = marches_siege.SUNDABAR
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         for old in silver_marches.STAGES[:9]:
             save['acceptedQuests'].append(old.KEY)
             save['foundation'][old.KEY] = {'complete': True, 'result': old.result}
@@ -78,10 +79,10 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'quest inleveren', '28 koperstukken')
         game = terminal.Game(contribution)
         act(game, 'kijk', result)
-        assert game.s['foundation']['coins'] == 52
+        assert purse.purse_value(game.s['foundation']) == 52
         assert quest_system.blocked_entry(game.s, adbar_chain.DISPATCH, adbar_chain.INSPECTION)
         assert all(not quest_system.done(game.s, stage.KEY) for stage in adbar_chain.STAGES)
         walk(game, 'fd_fe_stop')
-        assert game.s['foundation']['coins'] == 52
+        assert purse.purse_value(game.s['foundation']) == 52
 
 print('PASS: both actual Adbar contributions, scoped restrictions, persistent handoff and free Felbarr approach')

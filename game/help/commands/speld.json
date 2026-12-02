@@ -1,0 +1,34 @@
+{
+  "title": [
+    "DE SPELD VAN TWEE VAKKEN",
+    "THE PIN OF TWO TRADES"
+  ],
+  "entries": [
+    [
+      "speld",
+      "Bekijk je herdenkingsmunten en of je de speld al hebt.",
+      "See your memorial coins and whether you already have the pin."
+    ],
+    [
+      "speld <specialisatie>",
+      "Kies een tweede actieve specialisatie. Je eerste specialisatie blijft.",
+      "Choose a second active specialization. Your first specialization stays."
+    ],
+    [
+      "speld af",
+      "Doe de speld af. Je hebt dan geen tweede specialisatie meer.",
+      "Take off the pin. You then no longer have a second specialization."
+    ]
+  ],
+  "notes": [
+    [
+      "Je krijgt de speld als beloning voor een opdracht in de Grijze Haven van Baldur’s Gate. Met twee specialisaties toont klasse de acties van allebei. Een tweede specialisatie kiezen of wisselen met de speld is gratis. Je eerste specialisatie wisselen kost wel geld.",
+      "You get the pin as the reward for a quest in Gray Harbor, Baldur’s Gate. With two specializations, klasse shows the actions of both. Choosing or changing a second specialization with the pin is free. Changing your first specialization still costs money."
+    ]
+  ],
+  "related": [
+    "specialisatie",
+    "klasse",
+    "verzameling"
+  ]
+}

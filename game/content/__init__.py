@@ -65,6 +65,9 @@ class ModuleContent:
     def quest_reward(self):
         return economy.quest_reward(self.record['reward'])
 
+    def quest_reward_money(self):
+        return economy.quest_reward_money(self.record['reward'])
+
 
 def load_content(module):
     if module == 'game.terminal':

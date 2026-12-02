@@ -1,0 +1,34 @@
+{
+  "title": [
+    "VERZAMELING",
+    "COLLECTION"
+  ],
+  "entries": [
+    [
+      "verzameling",
+      "Bekijk je herdenkingsmunten, de Speld van Twee Vakken, je beloningen voor langere tochten en je magische voorwerpen.",
+      "See your memorial coins, the Pin of Two Trades, your rewards for longer journeys and your magical items."
+    ],
+    [
+      "verzameling <naam>",
+      "Bekijk een stuk dat je al verdiend hebt. De lijst toont de naam die je moet typen.",
+      "Look at a piece you have already earned. The list shows the name to type."
+    ],
+    [
+      "verzameling route <naam>",
+      "Plan de weg naar de plek waar dat stuk je helpt.",
+      "Plan the way to the place where that piece helps you."
+    ]
+  ],
+  "notes": [
+    [
+      "Voor stukken die je nog niet hebt, zegt de lijst waar je ze kunt verdienen. Met verzameling <specialisatie> of verzameling af gebruik je de speld: zie help speld.",
+      "For pieces you do not have yet, the list says where you can earn them. Verzameling <specialization> or verzameling af uses the pin: see help speld."
+    ]
+  ],
+  "related": [
+    "speld",
+    "specialisatie",
+    "klasse"
+  ]
+}

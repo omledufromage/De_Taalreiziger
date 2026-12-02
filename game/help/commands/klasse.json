@@ -1,0 +1,54 @@
+{
+  "title": [
+    "KLASSEACTIES",
+    "CLASS ACTIONS"
+  ],
+  "entries": [
+    [
+      "klasse",
+      "Bekijk welke klasseacties hier mogelijk zijn voor je actieve specialisaties en je aangenomen opdrachten.",
+      "See which class actions are available here for your active specializations and accepted quests."
+    ],
+    [
+      "klasse <naam>",
+      "Lees de twee bronnen en de vraag bij een klasseactie.",
+      "Read the two sources and the question for a class action."
+    ],
+    [
+      "klasse <naam> <keuze> | <onderbouwing>",
+      "Geef je keuze en je reden, met een verticale streep (|) ertussen. De uitkomst telt pas wanneer je de opdracht afrondt.",
+      "Give your choice and your reason, with a vertical bar (|) between them. The outcome only counts when you finish the quest."
+    ],
+    [
+      "klasse oefen <naam>",
+      "Een vrije schrijfoefening na een goede onderbouwing. Het spel kijkt je tekst niet na.",
+      "An optional free writing exercise after a correct justification. The game does not check it."
+    ],
+    [
+      "klasse voorbeeld <naam>",
+      "Lees een voorbeeldtekst om je eigen tekst mee te vergelijken.",
+      "Read a model text to compare your own text with."
+    ],
+    [
+      "klasse uitkomsten",
+      "Lees de uitkomsten van je afgeronde klasseacties.",
+      "Read the outcomes of your completed class actions."
+    ],
+    [
+      "klasse balans",
+      "Bekijk alle klasseacties per specialisatie, met hun opdracht en wat ze opleveren.",
+      "See all class actions per specialization, with their quest and what they yield."
+    ]
+  ],
+  "notes": [
+    [
+      "Een klasseactie hoort bij een opdracht die je al hebt aangenomen. Met de Speld van Twee Vakken zie je ook de acties van een tweede specialisatie.",
+      "A class action belongs to a quest you have already accepted. With the Pin of Two Trades you also see the actions of a second specialization."
+    ]
+  ],
+  "related": [
+    "specialisatie",
+    "speld",
+    "quest"
+  ]
+}

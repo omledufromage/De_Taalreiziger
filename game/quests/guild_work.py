@@ -11,6 +11,7 @@ from game.data import objects
 
 from game.language.answer_quality import strip_article
 from game.engine.careers import BONUS_XP, CHOICE_XP
+from game.engine.echo import capitalize_first
 from game.quests.linked_quest import Source, Stage, WritingPractice
 
 
@@ -273,10 +274,10 @@ def crafts(save):
 def inspect(game, command):
     verb, _, subject = command.partition(' ')
     if verb in {'onderzoek', 'bekijk'} and strip_article(subject) in {
-        craft.casefold() for craft in crafts(game.s)
+        strip_article(craft) for craft in crafts(game.s)
     }:
-        stage = next(stage for stage in TASKS.values() if stage.craft.casefold() == strip_article(subject))
-        print(CONTENT.text('inspect_print_2_message', craft=stage.craft, result=stage.result))
+        stage = next(stage for stage in TASKS.values() if stage.craft and strip_article(stage.craft) == strip_article(subject))
+        print(CONTENT.text('inspect_print_2_message', craft=capitalize_first(stage.craft), result=stage.result))
         print(CONTENT.text('inspect_print'))
         return True
     return False

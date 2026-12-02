@@ -8,6 +8,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from game.engine import purse
 from game import terminal
 from game.engine import capacity, doors
 from game.engine.careers import BONUS_XP
@@ -34,9 +35,9 @@ with TemporaryDirectory() as tmp:
         start = command('kijk')
         sections = (
             'Bij de fontein praten buren met elkaar.',
-            'Hier staat een wegwijzer. (typ onderzoek wegwijzer)',
+            'Hier staat een wegwijzer. (Typ onderzoek wegwijzer.)',
             '[Uitgangen: noord · zuid · oost]',
-            'Er ligt een notitieboekje op de grond. (typ neem notitieboekje)',
+            'Er ligt een notitieboekje op de grond. (Typ neem notitieboekje.)',
             'MEVROUW PEETERS:',
         )
         positions = [start.index(section) for section in sections]
@@ -46,15 +47,15 @@ with TemporaryDirectory() as tmp:
         assert start.count('neem notitieboekje') == 1
         assert 'Interactietips uit.' in command('newbie off')
         plain = command('kijk')
-        assert ' (typ ' not in plain
+        assert ' (Typ ' not in plain
         assert all(section in plain for section in (
             'Hier staat een wegwijzer.', 'Er ligt een notitieboekje op de grond.', 'MEVROUW PEETERS:',
         ))
         assert 'PLATTEGROND OP DE WEGWIJZER' in command('onderzoek wegwijzer')
         assert 'Interactietips aan.' in command('newbie on')
-        assert ' (typ neem notitieboekje)' in command('kijk')
+        assert ' (Typ neem notitieboekje.)' in command('kijk')
         command('neem notitieboekje')
-        assert 'Er ligt een notitieboekje op de grond. (typ neem notitieboekje)' not in command('kijk')
+        assert 'Er ligt een notitieboekje op de grond. (Typ neem notitieboekje.)' not in command('kijk')
         sign = command('onderzoek de wegwijzer')
         heading, diagram = sign.split('\n', 1)
         assert heading == 'PLATTEGROND OP DE WEGWIJZER'
@@ -80,7 +81,7 @@ with TemporaryDirectory() as tmp:
         assert game.s['room'] == 'fd_wd_modern_studio'
         map_text = command('kaart', colored=True)
         assert '\x1b[38;5;213mga leerwereld 2\x1b[0m' in map_text
-        assert ('\x1b[38;5;213mbenoemde uitgangen\x1b[0m (typ \x1b[3mkaart\x1b[0m)'
+        assert ('\x1b[38;5;213mbenoemde uitgangen\x1b[0m (Typ \x1b[3mkaart\x1b[0m.)'
                 in command('kijk', colored=True))
         assert '\x1b[' not in command('kaart')
         with patch.dict('os.environ', {'NO_COLOR': ''}), redirect_stdout(TTY()) as plain:
@@ -98,7 +99,7 @@ with TemporaryDirectory() as tmp:
         for _ in range(3):
             command('zuid')
         assert game.s['room'] == 'r0_1_0'
-        assert ' (typ open binnendeur)' in command('kijk')
+        assert ' (Typ open binnendeur.)' in command('kijk')
         assert 'Samira' not in command('kijk oost')
         assert 'binnendeur is dicht' in command('oost') and game.s['room'] == 'r0_1_0'
         assert 'Je opent de binnendeur' in command('open deur')
@@ -131,9 +132,9 @@ with TemporaryDirectory() as tmp:
         assert 'geeft je de blauwe sleutel' in command('quest inleveren')
         assert capacity.used(game.s) == capacity.LIMIT + 1
         assert doors.KEY_NAME in command('inventaris')
-        coins = game.s['foundation']['coins']
+        coins = purse.purse_value(game.s['foundation'])
         command('quest inleveren')
-        assert game.s['foundation']['coins'] == coins
+        assert purse.purse_value(game.s['foundation']) == coins
         for direction in ('oost', 'oost'):
             command(direction)
         assert 'Typ ontgrendel zijdeur' in command('open zijdeur')
@@ -166,7 +167,7 @@ with TemporaryDirectory() as tmp:
         assert game.s['newbie_retired'] and not game.wild['tips']
         assert 'Interactietips blijven uit.' in command('newbie on')
         assert 'Interactietips blijven uit.' in command('tips aan')
-        assert ' (typ ' not in command('kijk')
+        assert ' (Typ ' not in command('kijk')
 
         old_state = terminal.fresh()
         old_state['room'] = 'r0_1_3'

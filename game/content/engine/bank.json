@@ -1,0 +1,67 @@
+{
+  "module": "bank",
+  "texts": {
+    "outside": "Munten wisselen kan alleen bij het wisselkantoor in Waterdeep, in de handelswijk.",
+    "usage": "Wissel zo: wissel 1 goudstuk in zilverstukken.",
+    "unknown_coin": "Dat is geen munt van het spel. Kies uit koperstukken, zilverstukken en goudstukken.",
+    "same_coin": "Dat is dezelfde munt. Kies een andere munt.",
+    "zero": "Wissel minstens één munt.",
+    "target_plural": "Zet de munt die je wilt krijgen in het meervoud: in {noun}.",
+    "frame_order": "Bijna goed. Zet wisselen achteraan: Kunt u 1 goudstuk in zilverstukken wisselen?",
+    "frame_infinitive": "Na kunt u, kan ik, ik wil en ik zou komt het hele werkwoord: wisselen. Bijvoorbeeld: Kunt u 1 goudstuk in zilverstukken wisselen?",
+    "coin_alias": "Een {alias} is een goudstuk. Bij de wisselaar zeg je goudstuk: wissel 1 goudstuk in zilverstukken.",
+    "reaction": "Govert schuift de munten over de toonbank: “Alstublieft. Kijkt u het even na?”",
+    "not_whole": "De wisselaar geeft alleen hele {noun}. Wissel {lower:cijfer} of {upper:cijfer}.",
+    "not_whole_small": "De wisselaar geeft alleen hele {noun}. Wissel minstens {upper:cijfer}.",
+    "not_enough": "Zoveel heb je niet. Je hebt maar {have:cijfer}.",
+    "none_of_coin": "Je hebt geen {noun}.",
+    "echo": "Je wisselt {given:cijfer} in {got:cijfer}.",
+    "purse_after": "Je hebt nu {purse:cijfer}."
+  },
+  "answers": {
+    "commands": [
+      "wissel",
+      "wisselen",
+      "omwisselen"
+    ],
+    "frame_starts": [
+      "kunt u",
+      "kan ik",
+      "ik wil",
+      "ik zou",
+      "kan u",
+      "zou u",
+      "mag ik",
+      "kun je",
+      "kunnen jullie"
+    ],
+    "fillers": [
+      "graag",
+      "willen",
+      "even",
+      "eens",
+      "mij",
+      "me",
+      "alstublieft",
+      "alsjeblieft",
+      "kunnen",
+      "hier",
+      "voor",
+      "aub",
+      "a.u.b."
+    ],
+    "paired_fillers": ["bij", "u"],
+    "coin_aliases": ["draak", "draken"],
+    "prepositions": [
+      "in",
+      "voor",
+      "tegen"
+    ],
+    "infinitives": ["wisselen", "omwisselen"],
+    "polite_tail": ["alstublieft", "alsjeblieft", "aub", "a.u.b.", "a.u.b"],
+    "separable_particles": ["om"],
+    "voor_pronouns": ["mij", "me"],
+    "modal_verbs": ["wil", "willen"]
+  },
+  "feedback": {}
+}

@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import parcel_practice as parcel
 from game import terminal
 
@@ -23,7 +24,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     initial = terminal.fresh()
     initial['room'] = 'fd_wd_knowledge_court'
-    initial['foundation']['coins'] = 0
+    initial['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('learner', initial)
     game = terminal.Game('learner')
     assert 'aankomstuur' in command(game, 'z', 'quest neem')
@@ -58,7 +59,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'Zou ik mijn pakje woensdag mogen afhalen?' in command(game, 'quest vervolg voorbeeld')
     assert 'al geregistreerd' in command(game, 'quest vervolg antwoord 2 3')
     saved = terminal.load('learner')
-    assert saved['foundation']['coins'] == 0
+    assert purse.purse_value(saved['foundation']) == 0
     main, followup = saved['foundation']['learning_evidence']
     assert main['task'] == parcel.KEY and main['attempts'] == 3
     assert followup['task'] == parcel.KEY + ':gewijzigde-openingsuren'

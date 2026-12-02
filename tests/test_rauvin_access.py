@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner, lighting
 from game.quests import rauvin_access as quest
 from game import terminal
@@ -44,7 +45,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_ev_r00'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         choice, marker, notice = quest.STAGES
@@ -125,7 +126,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         else:
             run(game, 'onderzoek het routebord', 'beide paden komen uit bij de samenkomst')
             run(game, 'onderzoek routebrief', expected)
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in quest.STAGES)
         assert len(game.s['foundation']['learning_evidence']) == 3
         walk(game, 'fd_sm_r00')
         assert not game.s['foundation']['journeys']

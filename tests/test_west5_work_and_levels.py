@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import courier_round as courier
 from game.quests import museum_counts as research
 from game import terminal
@@ -54,7 +55,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert '1 beroepservaring als koerier' in command(game, 'quest inleveren')
         game = terminal.Game(item)
         assert 'al geregistreerd' in command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == 300 + courier.REWARD
+        assert purse.purse_value(game.s['foundation']) == 300 + courier.REWARD
         assert game.s['foundation']['profession_xp'] == {'koerier': 1}
         assert len(game.s['foundation']['learning_evidence']) == 1
 
@@ -77,7 +78,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert research.CHOICES[caption][1] in command(game, 'bekijk grafiek')
         game = terminal.Game(caption)
         command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == 300 + research.REWARD
+        assert purse.purse_value(game.s['foundation']) == 300 + research.REWARD
         assert game.s['foundation']['profession_xp'] == {'geleerde': 1}
 
     for room, target in (

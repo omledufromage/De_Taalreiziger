@@ -1,0 +1,472 @@
+{
+  "_comment": "Narrated echo (docs/design/02-narrated-echo.md): one Dutch sentence that tells the player's own action, then an optional reaction. Reading input, never graded. Fields: see game/engine/echo.py. Tags name the grammar point a variant models. Money only through {price}; address in reactions only through {p:je|u}.",
+  "person_titles": [
+    "archivaris",
+    "bakker",
+    "bewaker",
+    "bibliothecaris",
+    "boer",
+    "boerin",
+    "conservator",
+    "handelaar",
+    "handelaarster",
+    "koerier",
+    "koetsier",
+    "koopman",
+    "koopvrouw",
+    "mandendrager",
+    "marktkoopvrouw",
+    "marktopzichter",
+    "marktvrouw",
+    "metaalhandelaar",
+    "meneer",
+    "mevrouw",
+    "schipper",
+    "verkoper",
+    "verkoopster",
+    "vishandelaar"
+  ],
+  "echo": {
+    "neem": [
+      "Je neemt {item} mee.",
+      {
+        "text": "Je pakt {item} vast en neemt {it} mee.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Voorzichtig pak je {item} op.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je pakt {item_deze} op en neemt {it} mee.",
+        "tags": [
+          "aanwijzend",
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "{Item} {n:gaat|gaan} mee in je bagage.",
+        "tags": [
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je neemt {item} mee, omdat {it_subj} misschien van pas {n:komt|komen}.",
+        "tags": [
+          "bijzin",
+          "voornaamwoord",
+          "congruentie"
+        ]
+      }
+    ],
+    "koop": [
+      "Je koopt {item} voor {price}.",
+      {
+        "text": "Je koopt {item_een} en dat kost je {price}.",
+        "tags": [
+          "lidwoord"
+        ]
+      },
+      {
+        "text": "Voor {price} koop je {item_een}.",
+        "tags": [
+          "inversie",
+          "lidwoord"
+        ]
+      },
+      {
+        "text": "Je wijst {item_deze} aan en koopt {it} voor {price}.",
+        "tags": [
+          "aanwijzend",
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Je koopt {item_een} bij {person} en neemt {it} mee.",
+        "tags": [
+          "lidwoord",
+          "voornaamwoord",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Voor {price} krijg je {item} mee.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      }
+    ],
+    "verkoop": [
+      "Je verkoopt {item} voor {price}.",
+      {
+        "text": "Je verkoopt {item} en krijgt er {price} voor.",
+        "tags": [
+          "er"
+        ]
+      },
+      {
+        "text": "Voor {item} krijg je {price}.",
+        "tags": [
+          "inversie"
+        ]
+      },
+      {
+        "text": "Je verkoopt {item} aan {person}, die {it} meteen weglegt.",
+        "tags": [
+          "bijzin",
+          "voornaamwoord",
+          "scheidbaar"
+        ]
+      }
+    ],
+    "in_rugzak": [
+      "Je stopt {item} in je rugzak.",
+      {
+        "text": "Je maakt je rugzak open en stopt {item} erin.",
+        "tags": [
+          "scheidbaar",
+          "er"
+        ]
+      },
+      {
+        "text": "Voorzichtig leg je {item} onder in je rugzak.",
+        "tags": [
+          "inversie"
+        ]
+      },
+      {
+        "text": "{Item} {n:zit|zitten} nu veilig in je rugzak.",
+        "tags": [
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je stopt {item} in je rugzak, want je hebt {it} even niet nodig.",
+        "tags": [
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Je bergt {item} op in je rugzak, zodat je {it} onderweg niet verliest.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "voornaamwoord"
+        ]
+      }
+    ],
+    "uit_rugzak": [
+      "Je haalt {item} uit je rugzak.",
+      {
+        "text": "Je maakt je rugzak open en haalt {item} eruit.",
+        "tags": [
+          "scheidbaar",
+          "er"
+        ]
+      },
+      {
+        "text": "Uit je rugzak haal je {item} tevoorschijn.",
+        "tags": [
+          "inversie"
+        ]
+      },
+      {
+        "text": "Je haalt {item} uit je rugzak en houdt {it} bij de hand.",
+        "tags": [
+          "voornaamwoord"
+        ]
+      }
+    ],
+    "geef": [
+      "Je geeft {item} aan {person}.",
+      {
+        "text": "{Person} neemt {item} van je aan.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je geeft {person} {item}.",
+        "tags": [
+          "meewerkend_voorwerp"
+        ]
+      },
+      {
+        "text": "Met beide handen geef je {item} aan {person}.",
+        "tags": [
+          "inversie"
+        ]
+      },
+      {
+        "text": "Je geeft {item} af aan {person}, die {it} meteen nakijkt.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "{Person} steekt {p_poss} hand uit en je geeft {p_obj} {item}.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord",
+          "meewerkend_voorwerp"
+        ]
+      }
+    ],
+    "bied_aan": [
+      {
+        "text": "Je biedt {person} {item} aan.",
+        "tags": [
+          "scheidbaar",
+          "meewerkend_voorwerp"
+        ]
+      },
+      {
+        "text": "{Person} kijkt verrast op als je {item} aanbiedt.",
+        "tags": [
+          "scheidbaar",
+          "bijzin"
+        ]
+      },
+      {
+        "text": "Je wilt {person} {item} geven.",
+        "tags": [
+          "meewerkend_voorwerp"
+        ]
+      },
+      {
+        "text": "Je probeert {item} aan {person} te geven.",
+        "tags": [
+          "te_infinitief"
+        ]
+      },
+      {
+        "text": "{Person} ziet dat je {p_obj} {item} wilt geven.",
+        "tags": [
+          "bijzin",
+          "voornaamwoord"
+        ]
+      }
+    ]
+  },
+  "item": {
+    "groentesoep": {
+      "koop": [
+        "Je bestelt {item_een}.",
+        "Je krijgt {item_een} in een warme kom.",
+        {
+          "text": "Even later {n:staat|staan} {item_een} voor je klaar.",
+          "tags": [
+            "inversie",
+            "congruentie"
+          ]
+        }
+      ]
+    },
+    "gerstpap": {
+      "koop": [
+        "Je bestelt {item_een}.",
+        "Je krijgt {item_een} in een warme kom.",
+        {
+          "text": "Even later {n:staat|staan} {item_een} voor je klaar.",
+          "tags": [
+            "inversie",
+            "congruentie"
+          ]
+        }
+      ]
+    },
+    "water": {
+      "koop": [
+        "Je koopt {item_een}.",
+        "Je koopt {item_een} voor onderweg.",
+        {
+          "text": "Voor onderweg koop je {item_een}.",
+          "tags": [
+            "inversie"
+          ]
+        }
+      ]
+    },
+    "lampolie": {
+      "koop": [
+        "Je koopt {item_een}.",
+        "Je koopt {item_een} voor je lantaarn.",
+        {
+          "text": "Voor onderweg koop je {item_een}.",
+          "tags": [
+            "inversie"
+          ]
+        }
+      ],
+      "neem": [
+        "Je neemt {item_een} mee."
+      ]
+    }
+  },
+  "item_group": {
+    "wild": {
+      "items": [
+        "item_wild_0_0",
+        "item_wild_0_1",
+        "item_wild_0_2",
+        "item_wild_0_3",
+        "item_wild_0_4",
+        "item_wild_0_5",
+        "item_wild_0_6",
+        "item_wild_0_7",
+        "item_wild_4_0",
+        "item_wild_4_1",
+        "item_wild_4_2",
+        "item_wild_4_3",
+        "item_wild_4_4",
+        "item_wild_4_5",
+        "item_wild_4_6",
+        "item_wild_4_7"
+      ],
+      "neem": [
+        {
+          "text": "Je raapt {item} op.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je bukt en raapt {item} op.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Onderweg raap je {item} op.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je raapt {item} op en neemt {it} mee.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ]
+    }
+  },
+  "reaction": {
+    "bedankt": {
+      "vriendelijk": [
+        "{Person} glimlacht: “Wat fijn, hartelijk bedankt!”",
+        "{Person} bekijkt {it} en knikt tevreden: “Precies wat ik nodig had.”",
+        "{Person} straalt: “{p:Dank je wel|Dank u wel}!”",
+        "{Person} knikt blij: “Heel vriendelijk, bedankt.”"
+      ],
+      "formeel": [
+        "{Person} knikt: “Dat is in orde, bedankt.”",
+        "{Person} maakt een korte notitie: “Goed ontvangen, hartelijk dank.”",
+        "{Person} controleert {it} zorgvuldig en zegt: “Alles klopt.”",
+        "{Person} noteert de ontvangst in een register: “{p:Dank je|Dank u}.”"
+      ],
+      "druk": [
+        "{Person} knikt kort: “Bedankt.”",
+        "{Person} legt {it} meteen opzij: “Prima, bedankt.”",
+        "{Person} knikt zonder op te kijken: “Ja, ja, bedankt.”"
+      ],
+      "nors": [
+        "{Person} bromt: “Dat werd tijd.”",
+        "{Person} neemt {it} zonder een woord aan.",
+        "{Person} haalt de schouders op: “Bedankt, denk ik.”"
+      ]
+    },
+    "verkoopt": {
+      "vriendelijk": [
+        "{Person} glimlacht: “Veel plezier ermee!”",
+        "{Person} zegt vriendelijk: “{p:Alsjeblieft|Alstublieft}, nog een fijne dag!”",
+        "{Person} zwaait je na: “Goede reis, en tot de volgende keer!”",
+        "{Person} knikt tevreden: “Mag het nog iets zijn?”"
+      ],
+      "formeel": [
+        "{Person} telt het geld na: “Dat klopt precies.”",
+        "{Person} noteert de verkoop in een kasboek.",
+        "{Person} knikt: “{p:Dank je|Dank u} voor de aankoop.”"
+      ],
+      "druk": [
+        "{Person} knikt kort: “Volgende!”",
+        "{Person} stopt het geld weg en helpt meteen de volgende klant.",
+        "{Person} zegt snel: “{p:Alsjeblieft|Alstublieft}, nog iets?”"
+      ],
+      "nors": [
+        "{Person} bromt: “Hier.”",
+        "{Person} telt het geld twee keer na en zegt niets.",
+        "{Person} knikt alleen maar."
+      ]
+    },
+    "koopt_in": {
+      "vriendelijk": [
+        "{Person} bekijkt {it} en knikt: “Daar kan ik wel iets mee.”",
+        "{Person} glimlacht: “Aangenaam zaken met {p:je|u} te doen.”",
+        "{Person} telt het geld uit in je hand: “Dat is een eerlijke prijs.”"
+      ],
+      "formeel": [
+        "{Person} bekijkt {it} zorgvuldig: “Dat is in orde.”",
+        "{Person} noteert de aankoop in een kasboek.",
+        "{Person} telt het bedrag precies uit: “Dat is de prijs volgens de lijst.”"
+      ],
+      "druk": [
+        "{Person} zegt snel: “Akkoord, hier is het geld.”",
+        "{Person} legt {it} meteen bij de rest.",
+        "{Person} knikt kort en schuift het geld over de toonbank."
+      ],
+      "nors": [
+        "{Person} bromt: “Vooruit dan.”",
+        "{Person} bekijkt {it} wantrouwig en betaalt zonder iets te zeggen.",
+        "{Person} haalt de schouders op: “Meer is het niet waard.”"
+      ]
+    },
+    "weigert": {
+      "vriendelijk": [
+        "{Person} schudt glimlachend het hoofd: “Dat is vriendelijk, maar dat hoeft echt niet.”",
+        "{Person} lacht: “Bewaar dat maar voor {p:jezelf|uzelf}.”",
+        "{Person} wijst het vriendelijk af: “Nee, dank {p:je|u}, ik heb alles wat ik nodig heb.”",
+        "{Person} glimlacht: “Wat attent, maar dat kan ik niet aannemen.”"
+      ],
+      "formeel": [
+        "{Person} schudt het hoofd: “Dat kan ik helaas niet aannemen.”",
+        "{Person} wijst het beleefd af: “Dat is niet nodig, maar bedankt.”",
+        "{Person} heft een hand op: “Ik mag geen geschenken aannemen.”"
+      ],
+      "druk": [
+        "{Person} schudt kort het hoofd: “Nee, bedankt, ik heb geen tijd.”",
+        "{Person} wuift het weg: “Niet nu.”",
+        "{Person} kijkt nauwelijks op: “Hou het maar, ik ben bezig.”"
+      ],
+      "nors": [
+        "{Person} gromt: “Wat moet ik daarmee?”",
+        "{Person} schudt het hoofd en kijkt weg.",
+        "{Person} kijkt er niet eens naar: “Nee.”"
+      ]
+    }
+  },
+  "status": {
+    "betaald": "De prijs is {price}.",
+    "ontvangen": "Je ontvangt {price}.",
+    "over": "Je hebt nog {left}.",
+    "leeg": "Je hebt geen geld meer."
+  },
+  "messages": {
+    "status": "De vertelling staat op ‘{mode}’. Typ vertelling volledig, vertelling kort of vertelling uit om dat te veranderen.",
+    "set": "De vertelling staat nu op ‘{mode}’.",
+    "usage": "Kies volledig, kort of uit: typ bijvoorbeeld vertelling kort. Nu staat de vertelling op ‘{mode}’."
+  }
+}

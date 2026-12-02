@@ -5,6 +5,7 @@ from game.content import load_content
 CONTENT = load_content(__name__)
 
 import re
+from game.engine import purse
 
 from game.terminal_colors import spoken_line
 from game.engine import foundation
@@ -134,7 +135,7 @@ def perform(g, action):
             return True
         task['complete'] = True
         f = foundation.initialize(g.s)
-        f['coins'] += REWARD
+        purse.receive(f, REWARD)
         f['learning_evidence'].append({
             'task': KEY, 'outcome': task['plan'], 'attempts': task['attempts'],
             'result': CONTENT.feedback('perform_result'),

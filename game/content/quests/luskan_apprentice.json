@@ -43,7 +43,8 @@
     "writing_vocabulary_3_1": "iemand aanwijzen",
     "writing_vocabulary_3_2": "to single someone out",
     "observe_print_spoken_line": "Otte: “Ik kon het gezicht niet zien. Riske stond op de steiger bij Marit.”",
-    "observe_print_spoken_line_2": "Riske: “Ik draag morgen mijn eigen sjaal. Iedereen mag zien dat ik hier werk.”"
+    "observe_print_spoken_line_2": "Riske: “Ik draag morgen mijn eigen sjaal. Iedereen mag zien dat ik hier werk.”",
+    "type_hint": " Typ {command}."
   },
   "answers": {
     "stages_1_answers": [

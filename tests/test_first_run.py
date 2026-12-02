@@ -35,7 +35,7 @@ with TemporaryDirectory() as temp:
         ])
         assert f'Personage aangemaakt: {name}' in output
         assert 'Hedendaagse oefensituatie' in output
-        assert 'Hier staat een wegwijzer. (typ onderzoek wegwijzer)' in output
+        assert 'Hier staat een wegwijzer. (Typ onderzoek wegwijzer.)' in output
         assert 'Bewaker Joren: Joren is' in output
         assert 'Je bekijkt de wegwijzer' in output
         assert 'Kamers ' in output and 'Aangenomen ' in output

@@ -31,6 +31,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from game.engine import purse
 from game import terminal  # noqa: E402
 from game.quests import museum_visit as museum, quest_system  # noqa: E402
 
@@ -57,7 +58,8 @@ def old_save(slot, *commands):
     """Play `commands` with the old module from the museum hall and return the saved state."""
     state = terminal.fresh()
     state['room'] = museum.START
-    state['foundation']['coins'] = 0
+    state['foundation'].pop('purse', None)
+    state['foundation']['coins'] = 0     # the old save shape: converted on load
     terminal.persist(slot, state)
     with patch.dict(quest_system.LOCAL_QUESTS, {museum.KEY: original}):
         run(terminal.Game(slot), 'quest neem Een bezoek voor twee groepen', *commands)
@@ -88,7 +90,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         'assessment_limits': feedback('assessment_limits'), 'threshold_tested': True}]
     g = terminal.Game('draft')
     assert feedback('completed') in run(g, 'quest inleveren')
-    assert g.s['foundation']['coins'] == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
+    assert purse.purse_value(g.s['foundation']) == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
     assert run(g, 'onderzoek bezoekbord').strip() == text('planning_display', notice=museum.NOTICE, plan=S1_PLAN)
 
     # 1b. The same with the right answer on the first try.
@@ -102,14 +104,14 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     # 2. An old completed save.
     made = old_save('complete', *SOURCES, 'quest plan nee ja', 'quest inleveren')
     old_evidence = deepcopy(made['foundation']['learning_evidence'])
-    assert [entry['task'] for entry in old_evidence] == [museum.KEY] and made['foundation']['coins'] == 24
+    assert [entry['task'] for entry in old_evidence] == [museum.KEY] and purse.purse_value(made['foundation']) == 24
     g = terminal.Game('complete')
     assert run(g, 'onderzoek bezoekbord').strip() == text('planning_display', notice=museum.NOTICE, plan=S1_PLAN)
     assert run(g, 'quest inleveren').strip() == feedback('completed')
     assert run(g, 'quest plan zes 10 nee, vier 14 ja').strip() == feedback('completed')
     assert run(g, 'zuid', 'praat ivo over groepsbezoek').strip().endswith(text('request_done'))
     g = terminal.Game('complete')
-    assert g.s['foundation']['coins'] == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
+    assert purse.purse_value(g.s['foundation']) == 24 and g.s['foundation']['profession_xp']['geleerde'] == 1
     assert g.s['foundation']['learning_evidence'] == old_evidence
     assert quest_system.done(g.s, museum.KEY)
 
@@ -133,7 +135,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     run(g, *INTERVIEW_S1, 'quest inleveren')
     evidence = g.s['foundation']['learning_evidence'][-1]
     assert (evidence['scenario'], evidence['attempts'], evidence['first_try']) == ('s1', 2, False)
-    assert g.s['foundation']['coins'] == 24
+    assert purse.purse_value(g.s['foundation']) == 24
 
     # 5. An old save with only the board read has no scenario yet: it draws one like a new game.
     made = old_save('notice', 'onderzoek bezoekbord')
@@ -150,7 +152,8 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
                               ('r1_s4_reversed', 's4', [[5, 14, True], [7, 10, True]])):
         state = terminal.fresh()
         state['room'] = museum.START
-        state['foundation']['coins'] = 0
+        state['foundation'].pop('purse', None)
+        state['foundation']['coins'] = 0     # the old save shape: converted on load
         state['acceptedQuests'] = [museum.KEY]
         state['trackedQuest'] = museum.KEY
         state['foundation']['museum_visit'] = {'scenario': code, 'notice': True, 'request': True, 'draft': draft,
@@ -167,7 +170,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         # A free-text draft: the old evidence texts, no interview answer mode (CR-I1-1).
         assert (evidence['result'], evidence['assessment_limits']) == (
             feedback('result'), feedback('assessment_limits')) and 'answer_mode' not in evidence, slot
-        assert g.s['foundation']['coins'] == 24 and museum.state(g.s)['plan'] == draft
+        assert purse.purse_value(g.s['foundation']) == 24 and museum.state(g.s)['plan'] == draft
     # A round-1 save with a failed plan and old error codes keeps them; the board shows the failed plan.
     state = terminal.fresh()
     state['room'] = museum.START
@@ -188,7 +191,8 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     def round3(slot, **task):
         state = terminal.fresh()
         state['room'] = museum.START
-        state['foundation']['coins'] = 0
+        state['foundation'].pop('purse', None)
+        state['foundation']['coins'] = 0     # the old save shape: converted on load
         state['acceptedQuests'] = [museum.KEY]
         state['trackedQuest'] = museum.KEY
         state['foundation']['museum_visit'] = {'notice': True, 'request': True, **task}
@@ -208,8 +212,8 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         'task': museum.KEY, 'scenario': 's5', 'attempts': 1, 'first_try': True, 'errors': [], 'format_errors': 2,
         'verification': 'verified', 'result': feedback('result_first_try_exception'),
         'assessment_limits': feedback('assessment_limits'), 'threshold_tested': False}, evidence
-    assert museum.state(g.s)['plan'] == reversed_s5 and g.s['foundation']['coins'] == 24
-    assert terminal.Game('r3_draft').s['foundation']['coins'] == 24
+    assert museum.state(g.s)['plan'] == reversed_s5 and purse.purse_value(g.s['foundation']) == 24
+    assert purse.purse_value(terminal.Game('r3_draft').s['foundation']) == 24
     # ... a wrong one fails as before ...
     g = round3('r3_wrong', scenario='s2', draft=[[4, 14, True], [7, 10, False]], attempts=1, errors=['time'])
     out = run(g, 'quest inleveren')
@@ -236,7 +240,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     # A save without a scenario and without a draft defaults to s1 too (it has a source read).
     g = round3('r3_no_scenario')
     run(g, *INTERVIEW_S1, 'quest inleveren')
-    assert g.s['foundation']['learning_evidence'][-1]['scenario'] == 's1' and g.s['foundation']['coins'] == 24
+    assert g.s['foundation']['learning_evidence'][-1]['scenario'] == 's1' and purse.purse_value(g.s['foundation']) == 24
 
     # 8. A half-finished interview survives save and reload and continues at the same question.
     g = round3('half', scenario='s7')

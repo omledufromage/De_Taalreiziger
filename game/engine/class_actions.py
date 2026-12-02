@@ -1,4 +1,5 @@
 """Optional, fact-checked class actions attached to existing quests."""
+from game.engine import purse
 from game.data.economy import amount as economy_amount
 from game.content import load_content
 
@@ -20,7 +21,17 @@ ALIASES = {'geleerde': 'onderzoeker', 'handelaar': 'onderhandelaar'}
 # stay in code as IDs; the player sees the content label from STATUS_LABELS.
 OLD_PREPARATION_READ = 'oude voorbereiding gelezen'
 SOURCES_READ = 'bronnen gelezen'
-STATUS_LABELS = {OLD_PREPARATION_READ: CONTENT.text('handle'), SOURCES_READ: CONTENT.text('handle_2')}
+COMPARED = 'vergeleken'
+PERFORMED = 'uitgevoerd'
+PREPARED = 'voorbereid'
+# The three IDs above are the status words saves hold; the player sees the content label.
+STATUS_LABELS = {
+    OLD_PREPARATION_READ: CONTENT.text('handle'),
+    SOURCES_READ: CONTENT.text('handle_2'),
+    COMPARED: CONTENT.text('status_compared'),
+    PERFORMED: CONTENT.text('status_performed'),
+    PREPARED: CONTENT.text('status_prepared'),
+}
 CONTEXT_HINTS = {
     'onderzoeker': 'research:waterdeep_counts',
     'bemiddelaar': 'work:waterdeep_courier',
@@ -165,11 +176,11 @@ def finish(save):
     records = save.get('class_actions', {})
     messages = []
     for action in ACTIONS:
-        if records.get(action.key) not in {'voorbereid', 'oude voorbereiding gelezen', 'vergeleken'} or not done(save, action.quest):
+        if records.get(action.key) not in {PREPARED, 'oude voorbereiding gelezen', COMPARED} or not done(save, action.quest):
             continue
-        compared = records[action.key] == 'vergeleken'
-        records[action.key] = 'uitgevoerd'
-        save['foundation']['coins'] += action.reward
+        compared = records[action.key] == COMPARED
+        records[action.key] = PERFORMED
+        purse.receive(save['foundation'], action.reward)
         save['foundation']['learning_evidence'].append({
             'task': 'klasse:' + action.key, 'related_quest': action.quest,
             'result': (CONTENT.feedback('finish_result') if compared
@@ -197,15 +208,15 @@ def handle(game, command, roles, lookup):
                 print(CONTENT.text('handle_print_8', value=title(CONTEXT_HINTS[role], lookup)))
         return True
     if args == 'uitkomsten':
-        completed = [a.result for a in ACTIONS if records.get(a.key) == 'uitgevoerd']
+        completed = [a.result for a in ACTIONS if records.get(a.key) == PERFORMED]
         print(CONTENT.text('handle_print_19').join(completed) if completed else CONTENT.text('handle_print_12'))
         return True
     choices = available(game.s, roles)
     mode, _, practice_key = args.partition(' ')
     if mode in {'oefen', 'voorbeeld'}:
         practice = next((a for a in ACTIONS if a.key == practice_key
-                         and (a in choices or records.get(a.key) == 'uitgevoerd')), None)
-        if practice is None or records.get(practice_key) not in {'vergeleken', 'uitgevoerd'}:
+                         and (a in choices or records.get(a.key) == PERFORMED)), None)
+        if practice is None or records.get(practice_key) not in {COMPARED, PERFORMED}:
             print(CONTENT.text('handle_print_13'))
         elif mode == 'oefen':
             print(practice.writing)
@@ -226,16 +237,16 @@ def handle(game, command, roles, lookup):
         print(CONTENT.text('handle_print_11'))
         return True
     if not answer:
-        if records.get(key) not in {'vergeleken', 'bronnen gelezen', 'oude voorbereiding gelezen'}:
+        if records.get(key) not in {COMPARED, 'bronnen gelezen', 'oude voorbereiding gelezen'}:
             game.s.setdefault('class_actions', {})[key] = (
-                OLD_PREPARATION_READ if records.get(key) == 'voorbereid' else SOURCES_READ
+                OLD_PREPARATION_READ if records.get(key) == PREPARED else SOURCES_READ
             )
             game.save()
         for index, source in enumerate(action.sources, 1):
             print(CONTENT.text('handle_print_4', index=index, source=source))
         print(action.question + CONTENT.text('handle_print_5', key=key))
         return True
-    if records.get(key) not in {'bronnen gelezen', 'vergeleken', 'oude voorbereiding gelezen'}:
+    if records.get(key) not in {'bronnen gelezen', COMPARED, 'oude voorbereiding gelezen'}:
         print(CONTENT.text('handle_print_17_message', key=key))
         return True
     parts = answer.split('|')
@@ -243,7 +254,7 @@ def handle(game, command, roles, lookup):
         print(CONTENT.text('handle_print', key=key))
     elif all(normalize(part) in {normalize(text) for text in variants}
              for part, variants in zip(parts, action.answers)):
-        game.s['class_actions'][key] = 'vergeleken'
+        game.s['class_actions'][key] = COMPARED
         game.save()
         print(CONTENT.text('handle_print_16'))
         print(CONTENT.text('handle_print_6', key=key))
@@ -267,7 +278,7 @@ def observe(game, command):
         ('fd_nw_ext08', 'portaal'): 'toegang',
     }
     key = fixtures.get((game.s['room'], target))
-    if records.get(key) != 'uitgevoerd':
+    if records.get(key) != PERFORMED:
         return False
     if key == 'wachttijd':
         from game.quests import dock_cart

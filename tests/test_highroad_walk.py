@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.engine import geography, lighting
 from game.quests import highroad_chain
@@ -50,7 +51,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = WATERDEEP
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('walk', save)
     game = terminal.Game('walk')
     assert 'ga hoge weg naar leilon' in command(game, 'reisplan Neverwinter')
@@ -63,7 +64,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('walk')
     assert walk_to(game, LEILON) == 64 * 60
     assert walk_to(game, WATERDEEP) == 60 * 60
-    assert game.s['foundation']['coins'] == 0
+    assert purse.purse_value(game.s['foundation']) == 0
     assert not game.s['foundation']['journeys']
 
     for start, extra, target, minutes_extra in (
@@ -94,7 +95,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert stage.TITLE in command(game, 'quest neem')
         assert 'Lees eerst' in command(game, 'quest antwoord ' + right)
         assert 'Geef eerst' in command(game, 'quest inleveren')
-        before = game.s['foundation']['coins']
+        before = purse.purse_value(game.s['foundation'])
         for source in stage.sources:
             walk_to(game, source.room or stage.START)
             while not lighting.visibility(game.s, game.room):
@@ -103,7 +104,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game = terminal.Game('walk')
         walk_to(game, stage.START)
         assert stage.feedback in command(game, 'quest antwoord ' + wrong)
-        assert game.s['foundation']['coins'] == before
+        assert purse.purse_value(game.s['foundation']) == before
         assert stage.result in command(game, 'quest antwoord ' + right)
         assert 'koperstukken' in command(game, 'quest inleveren')
         while not lighting.visibility(game.s, game.room):
@@ -112,13 +113,13 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert quest_system.done(game.s, stage.KEY)
         game = terminal.Game('walk')
         assert stage.result in command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == before + stage.reward
+        assert purse.purse_value(game.s['foundation']) == before + stage.reward
         print(stage.TITLE + ' [' + stage.LEVEL + ']')
         print(stage.result)
     assert len(game.s['foundation']['learning_evidence']) == 4
     assert all(entry['attempts'] == 2 for entry in game.s['foundation']['learning_evidence'])
     walk_to(game, NEVERWINTER)
-    assert game.s['foundation']['coins'] == sum(stage.reward for stage in highroad_chain.STAGES)
+    assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in highroad_chain.STAGES)
 
     game = terminal.Game('walk')
     routes = {}
@@ -140,7 +141,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             walking_rooms.update(step.destination for step in route if step.destination.startswith('walk_'))
     assert len(walking_rooms) == 66  # the two detours are tested above
     assert not game.s['foundation']['journeys']
-    assert game.s['foundation']['coins'] == sum(stage.reward for stage in highroad_chain.STAGES)
+    assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in highroad_chain.STAGES)
 
 
 world = terminal.ROOMS

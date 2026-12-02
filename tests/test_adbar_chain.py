@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_chain as adbar
 from game import terminal
 
@@ -42,7 +43,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'Citadel Adbar' in command(game, 'quest reeks')
     assert 'naar Citadel Adbar' in command(game, 'reis citadel adbar gewone')
     assert game.s['room'] == gate
-    arrival_coins = game.s['foundation']['coins']
+    arrival_coins = purse.purse_value(game.s['foundation'])
     command(game, 'west')
 
     paths = (
@@ -89,7 +90,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'zuid', 'west')
     assert 'Zelfcheck' in command(game, 'onderzoek leesblad')
     assert new_rooms <= set(game.s['visited'])
-    assert game.s['foundation']['coins'] == arrival_coins + sum(s.reward for s in adbar.STAGES)
+    assert purse.purse_value(game.s['foundation']) == arrival_coins + sum(s.reward for s in adbar.STAGES)
     assert [e['task'] for e in game.s['foundation']['learning_evidence']] == [s.KEY for s in adbar.STAGES]
     assert all(e['attempts'] == 2 for e in game.s['foundation']['learning_evidence'])
     command(game, *(['oost'] * 6))

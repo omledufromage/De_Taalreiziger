@@ -140,7 +140,7 @@ def local_scene(room, state):
     if room == MARA_PATH:
         task = state.get(CLOSURE, {})
         if task.get('complete'):
-            return chosen(task, CLOSURE, LISTEN) + ' Typ ' + MARA_FOLLOWUP + '.'
+            return chosen(task, CLOSURE, LISTEN) + CONTENT.text('type_hint', command=MARA_FOLLOWUP)
     if room == COURT:
         task = state.get(TERMS, {})
         if task.get('complete'):

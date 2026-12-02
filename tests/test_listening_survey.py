@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import listening_survey as quest
 from game import terminal
 
@@ -33,7 +34,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_sm_public_reading'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest reeks silverymoon', quest.TITLE)
@@ -64,7 +65,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'w', 'Het enquêteloket')
         run(game, 'quest antwoord 7 op 18', count.feedback)
         run(game, 'quest inleveren', 'Geef eerst een antwoord')
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         assert not game.s['foundation']['learning_evidence']
         run(game, 'quest antwoord 7 op 12', count.result)
         run(game, 'quest inleveren', count.result)
@@ -104,6 +105,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         publication = run(game, 'bekijk enquêtebord', ending)
         assert (quest.HOLD if ending == quest.BULLETIN else quest.BULLETIN) not in publication
         assert len(game.s['foundation']['learning_evidence']) == 3
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in quest.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in quest.STAGES)
         assert not game.s['foundation']['journeys']
         print(f'PASS: {slot}, survey denominator, causal inference, matching report and persistent public notice')

@@ -2,7 +2,7 @@
 
 ## Scope and IP
 
-Primary future cartographic reference: an edition-specific **official Faerûn map**, such as the D&D Beyond Map of Faerûn (`https://www.dndbeyond.com/resources/1782-map-of-faerun`). The current small pilot adopts only the widely known city-level relation that Waterdeep and Neverwinter are settlements on the Sword Coast. Exact roads, travel times, coordinates, distances and era-sensitive details are **not verified or claimed canonical** here. The pilot caravan takes 48 hours in game as a balancing approximation. Written Dutch room descriptions are original, and the game does not reproduce map artwork or source text. Third-party IP/licensing requires review before public distribution.
+Primary future cartographic reference: an edition-specific **official Faerûn map**, such as the D&D Beyond Map of Faerûn (`https://www.dndbeyond.com/resources/1782-map-of-faerun`). The current small pilot adopts only the widely known city-level relation that Waterdeep and Neverwinter are settlements on the Sword Coast. Exact roads, travel times, coordinates, distances and era-sensitive details are **not verified or claimed canonical** here. The pilot caravan takes 48 hours in game as a balancing approximation. Written Dutch room descriptions are original, and the game does not reproduce map artwork or source text. Third-party IP and licensing were reviewed before public distribution (2026-12-01): the project owner accepted the remaining risk for this small fan project, links to unofficial full copies of commercial books were replaced by plain citations or official pages, and the README carries the Wizards of the Coast fan-content notice.
 
 ## Current physical sites
 

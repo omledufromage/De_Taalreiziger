@@ -14,6 +14,7 @@ from game.quests import felbarr_memorial
 from game.quests import housing_quest
 from game.quests import routebook_quest
 from game.engine import reward_perks
+from game.engine.echo import capitalize_first
 from game.quests import witness_quest
 from game.story import silver_marches
 from game.story import marches_council
@@ -83,7 +84,7 @@ def show_list(save):
     for code, reward in REWARDS.items():
         if owned(save, reward):
             item, benefit = reward_perks.PERKS[reward.quest]
-            print(CONTENT.text('show_list_print', item=item, benefit=benefit, code=code))
+            print(CONTENT.text('show_list_print', item=capitalize_first(item), benefit=benefit, code=code))
         else:
             print(CONTENT.text('show_list_print_2', TITLE=reward.chain.TITLE))
     print(CONTENT.text('show_list_print_4'))
@@ -146,8 +147,8 @@ def read(game, action):
         game.plan_route(destination, avoid_stairs=code == 'opvangkaart')
         return True
     item, benefit = reward_perks.PERKS[reward.quest]
-    print(CONTENT.text('read_print', item=item, benefit=benefit))
-    print(reward.title)
+    print(CONTENT.text('read_print', item=capitalize_first(item), benefit=benefit))
+    print(capitalize_first(reward.title))
     print(reward.use)
     print(archive_text(game.s, code, reward))
     if reward.topic:

@@ -237,7 +237,7 @@
       },
       "item": "item_fd_nw_market",
       "npc": "Handelaarster Noor",
-      "intro": "Op deze markt kun je voedsel en een rugzak kopen. Een handelaar noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
+      "intro": "Op deze markt kun je voedsel en een rugzak kopen. Handelaarster Noor noemt de prijs en vraagt of je nog iets nodig hebt. Aan de zijkant van de kramen hangt de stuklijst voor het buurtatelier.",
       "focus": [
         {
           "nl": "de prijs",

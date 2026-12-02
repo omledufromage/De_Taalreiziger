@@ -137,7 +137,8 @@ for stage, branch, code in ((permit, 1, 'alternative'), (council, 2, 'local'), (
     assert stage.outcome_id(task) == code
 
 # 6. Class-action status IDs: stored words stay in code, the label comes from the content file.
-assert class_actions.STATUS_LABELS.keys() == {'oude voorbereiding gelezen', 'bronnen gelezen'}
+assert class_actions.STATUS_LABELS.keys() == {'oude voorbereiding gelezen', 'bronnen gelezen',
+                                              'vergeleken', 'uitgevoerd', 'voorbereid'}   # every stored status has a label
 action = class_actions.ACTIONS[0]
 for before, stored in (('voorbereid', 'oude voorbereiding gelezen'), (None, 'bronnen gelezen')):
     save = terminal.fresh()

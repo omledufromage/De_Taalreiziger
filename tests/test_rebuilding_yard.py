@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game.quests.joiners_passage import EXIT as RESIDENT_GATE
 from game.quests import rebuilding_yard as yard
@@ -35,7 +36,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     for option, answer, remaining in [('trap', 'trap drie toegang', 0), ('luik', 'luik twee voorraad', 1)]:
         save = terminal.fresh()
         save['room'] = 'fd_nw_ext03'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(option, save)
         game = terminal.Game(option)
         command(game, 'zuid')
@@ -61,11 +62,11 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert not quest_system.done(game.s, yard.KEY)
         assert yard.state(game.s)['draft'] == option
         assert 'nog geen bevestigde' in command(game, 'onderzoek de werkbon')
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         command(game, 'quest inleveren', 'quest inleveren')
         game = terminal.Game(option)
         assert quest_system.done(game.s, yard.KEY)
-        assert game.s['foundation']['coins'] == 25
+        assert purse.purse_value(game.s['foundation']) == 25
         assert yard.PLANS[option][2] in command(game, 'onderzoek de werkbon')
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['uitkomst'] == option and evidence['attempts'] == 2

@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import dock_neighbourhood as dock
 from game.quests import quest_system
 from game import terminal
@@ -34,7 +35,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     for variant, answer in (('openbaar', 'openbaar een sjaal'), ('gesloten', 'gesloten via de huisbewaarder')):
         save = terminal.fresh()
         save['room'] = warehouse
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(variant, save)
         game = terminal.Game(variant)
         command(game, 'zuid')
@@ -64,14 +65,14 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
         assert 'genoeg' in command(game, 'quest herken donkerblauw met een gele steek')
         assert 'Lees de huisregel' in command(game, 'quest kies openbaar gele steek')
         assert 'Voorstel:' in command(game, 'quest kies ' + answer)
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         game = terminal.Game(variant)
         assert not quest_system.done(game.s, dock.KEY)
         command(game, 'quest inleveren', 'quest inleveren')
         game = terminal.Game(variant)
         assert quest_system.done(game.s, dock.KEY)
         assert 'De eigenaar is verwittigd' in command(game, 'onderzoek het ontvangstboek')
-        assert game.s['foundation']['coins'] == 24
+        assert purse.purse_value(game.s['foundation']) == 24
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['uitkomst'] == variant and evidence['attempts'] == 4
         assert rooms <= set(game.s['visited'])

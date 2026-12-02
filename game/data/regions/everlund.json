@@ -146,10 +146,13 @@
         "zuid": "music_meeting_ev_options"
       },
       "quests": [],
-      "dialogue": "Welke voorraad heb je voor je reis nodig?",
+      "dialogue": "Welke voorraad hebt u voor uw reis nodig?",
       "feature": null,
       "npc_description": "Ria is een halfling. Onder haar gebonden sjaal piept een lok haar uit. Ze zet het brood en de flessen apart op de toonbank zodat reizigers kunnen zien wat ze meenemen.",
-      "npc_ancestry": "halfling"
+      "npc_ancestry": "halfling",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Ria",
+      "npc_register": "u"
     },
     {
       "id": "fd_ev_r02",

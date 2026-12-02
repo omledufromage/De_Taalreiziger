@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_tool_loan as loan
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -43,7 +44,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_ca_r07'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('visitor', save)
     game = terminal.Game('visitor')
     run(game, 'ga uitleenbank bij de werkplaatsen', 'uitleenbord')
@@ -62,8 +63,8 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert game.s['room'] == loan.MODEL_BAY
     run(game, loan.MODEL_COMMAND, 'vallen in de schaduw')
     run(game, 'oost')
-    run(game, 'leen de inspectielamp', '12 koperstukken waarborg')
-    assert game.s['foundation']['coins'] == 17 - loan.DEPOSIT
+    run(game, 'leen de inspectielamp', 'houdt 12 koperstukken als waarborg')
+    assert purse.purse_value(game.s['foundation']) == 17 - loan.DEPOSIT
     game = terminal.Game('visitor')
     run(game, 'inventaris', 'Geleend: de inspectielamp')
     run(game, 'leen inspectielamp', 'hebt al')
@@ -85,7 +86,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert not loan.held(game.s)
     walk(game, loan.FOUNDRY)
     run(game, 'quest inleveren', '28 koperstukken')
-    assert game.s['foundation']['coins'] == sum(stage.reward for stage in loan.STAGES)
+    assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in loan.STAGES)
     run(game, 'onderzoek het afgewerkt retourblad', returning.result)
     assert quest_system.done(game.s, returning.KEY)
 

@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_echoes
 from game.quests import local_approaches
 from game.engine import journey_planner
@@ -57,7 +58,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert 'praat naima over haar hond' in next(line for line in summary.splitlines() if '[genoteerd]' in line)
     act(game, 'quest route bron 1', 'Deze aanwijzing staat al genoteerd')
     act(game, 'quest antwoord afdak witte linkervoorpoot', 'Lees eerst beide bronnen')
-    assert game.s['foundation']['coins'] == initial['foundation']['coins']
+    assert purse.purse_value(game.s['foundation']) == purse.purse_value(initial['foundation'])
     assert not game.s['foundation']['learning_evidence']
     act(game, 'quest vertaal bron 1', 'EN — Naima’s dog is missing')
     game = terminal.Game('glossary')
@@ -80,7 +81,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     act(game, stage.sources[1].command, 'witte achterpoten')
     walk(stage.START)
     act(game, 'quest antwoord afdak witte linkervoorpoot', stage.result)
-    act(game, 'quest inleveren', '10 koperstukken')
+    act(game, 'quest inleveren', '1 zilverstuk')
     before = deepcopy(game.s)
     act(game, 'quest vertaal bron 2', 'two white hind paws')
     assert game.s == before

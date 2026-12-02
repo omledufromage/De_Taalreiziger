@@ -1,4 +1,5 @@
 """A Silverymoon editorial task about attributing a historical claim."""
+from game.engine import purse
 
 from game.content import load_content
 
@@ -25,7 +26,8 @@ EDITIONS = {
     'catalogus': ('plan', 'juni',
                   CONTENT.text('editions_catalogus_3')),
 }
-REWARD = CONTENT.quest_reward()
+REWARD = CONTENT.quest_reward()   # the value in copper
+REWARD_MONEY = CONTENT.quest_reward_money()   # the same reward in its registry coin
 
 
 def state(s):
@@ -110,14 +112,14 @@ def perform(g, action):
         task['published'] = task['edition']
         task['complete'] = True
         f = foundation.initialize(g.s)
-        f['coins'] += REWARD
+        purse.receive(f, REWARD_MONEY)
         f['learning_evidence'].append({
             'task': KEY, 'edition': task['published'], 'attempts': task['attempts'],
             'result': CONTENT.feedback('perform_result'),
             'assessment_limits': CONTENT.text('perform_assessment_limits'),
         })
         g.save()
-        print(CONTENT.text('perform_print', REWARD=REWARD))
+        print(CONTENT.text('perform_print', REWARD=REWARD_MONEY))
         return True
     print(CONTENT.text('perform_print_2'))
     return True

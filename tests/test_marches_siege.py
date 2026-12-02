@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_inland
 from game.story import marches_siege as siege
@@ -46,7 +47,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = marches_inland.REFUGE
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         for old in silver_marches.STAGES[:7]:
             save['acceptedQuests'].append(old.KEY)
             save['foundation'][old.KEY] = {'complete': True, 'result': old.result}
@@ -81,7 +82,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'kijk', scene)
         walk(game, 'fd_av_stop')
         walk(game, 'fd_sm_r00')
-        assert game.s['foundation']['coins'] == 54
+        assert purse.purse_value(game.s['foundation']) == 54
         assert len(game.s['foundation']['learning_evidence']) == 2
 
 print('PASS: both credible war perspectives, accessible surface visit, saved arrival branches, free return')

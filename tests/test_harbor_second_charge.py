@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import harbor_second_charge as charge
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -103,6 +104,6 @@ with TemporaryDirectory() as temp, patch.multiple(
         evidence = game.s['foundation']['learning_evidence']
         assert [entry['task'] for entry in evidence] == [stage.KEY for stage in charge.STAGES]
         assert [entry['attempts'] for entry in evidence] == [2, 2, 2]
-        assert game.s['foundation']['coins'] == 300 - 90 + 18 + 26 + 36
+        assert purse.purse_value(game.s['foundation']) == 300 - 90 + 18 + 26 + 36
 
 print('PASS: both Baldur’s Gate dispositions, authoritative evidence, access, writing and reload.')

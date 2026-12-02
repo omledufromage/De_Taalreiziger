@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import repair_coordination as repair
 from game import terminal
 
@@ -27,7 +28,7 @@ for plan, response, appointment in (
     ):
         initial = terminal.fresh()
         initial['room'] = 'fd_wd_ext00'
-        initial['foundation']['coins'] = 38
+        initial['foundation']['purse'] = purse.from_legacy(38)
         terminal.persist('renovatie', initial)
         game = terminal.Game('renovatie')
         assert 'met de boot naar Neverwinter' in command(game, 'reis neverwinter boot')
@@ -40,7 +41,7 @@ for plan, response, appointment in (
         assert 'Opdracht aanvaard' in opening and 'tijdelijke woning' in opening
         assert 'Lees eerst' in command(game, 'quest plan ' + response)
         assert 'Bevestig eerst' in command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
 
         for _ in range(4):
             command(game, 'oost')
@@ -77,13 +78,13 @@ for plan, response, appointment in (
         assert repair.OUTCOMES[plan] in command(game, 'quest inleveren')
 
         game = terminal.Game('renovatie')
-        assert game.s['foundation']['coins'] == repair.REWARD
+        assert purse.purse_value(game.s['foundation']) == repair.REWARD
         assert repair.state(game.s)['complete']
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['outcome'] == plan and evidence['attempts'] == 3
         assert 'geen vrije tekst' in evidence['assessment_limits']
         command(game, 'quest inleveren')
-        assert game.s['foundation']['coins'] == repair.REWARD
+        assert purse.purse_value(game.s['foundation']) == repair.REWARD
         for _ in range(5):
             command(game, 'oost')
         assert repair.OUTCOMES[plan] in command(game, 'praat noor')

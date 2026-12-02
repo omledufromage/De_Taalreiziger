@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game import terminal
@@ -36,7 +37,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     for route in ('public', 'private'):
         save = terminal.fresh()
         save['room'] = 'fd_wd_gate'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(route, save)
         game = terminal.Game(route)
         command(game, 'quest reeks', TITLE)
@@ -86,13 +87,13 @@ with TemporaryDirectory() as tmp, patch.multiple(
             command(game, f'quest {verb} {answer}', expected)
             paid_out = command(game, 'quest inleveren', expected)
             if stage is STAGES[-1]:
-                assert 'Bijzondere beloning: Het griffierszegel' in paid_out
+                assert 'bijzondere beloning: het griffierszegel' in paid_out.lower() and '\nBijzondere beloning: ' in '\n' + paid_out
             expected_money += stage.reward
-            assert game.s['foundation']['coins'] == expected_money
+            assert purse.purse_value(game.s['foundation']) == expected_money
             game = terminal.Game(route)
             command(game, 'quest inleveren', expected)
             command(game, 'onderzoek ' + stage.outcome_fixture, expected)
-            assert game.s['foundation']['coins'] == expected_money
+            assert purse.purse_value(game.s['foundation']) == expected_money
 
         command(game, 'verzameling griffiersbewijs',
                 'Het openbare bericht is anoniem' if route == 'public' else 'Het onjuiste bord is weggehaald')

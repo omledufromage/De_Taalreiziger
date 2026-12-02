@@ -125,8 +125,11 @@
         "oost": "fd_ls_guild"
       },
       "quests": [],
-      "dialogue": "De prijzen staan op het bord. Je kunt hier ook een rugzak kopen.",
-      "npc_description": "Elin draagt een wollen muts en een blauw schort. Ze weegt appels zorgvuldig en legt de prijzen in grote letters neer."
+      "dialogue": "De prijzen staan op het bord. U kunt hier ook een rugzak kopen.",
+      "npc_description": "Elin draagt een wollen muts en een blauw schort. Ze weegt appels zorgvuldig en legt de prijzen in grote letters neer.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Elin",
+      "npc_register": "u"
     },
     {
       "id": "fd_ls_guild",

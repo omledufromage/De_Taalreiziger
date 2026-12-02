@@ -64,7 +64,8 @@
     "3_writing_vocabulary_1": "eraan toe zijn",
     "writing_vocabulary_1_2_3": "be ready for it",
     "writing_vocabulary_2_1_3": "in contact brengen met",
-    "3_writing_vocabulary_2": "put in touch with"
+    "3_writing_vocabulary_2": "put in touch with",
+    "type_hint": " Typ {command}."
   },
   "answers": {
     "stages_return_1_7_answers": [

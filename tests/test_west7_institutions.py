@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import library_recommendation as library
 from game.quests import museum_visit as museum
 from game import terminal
@@ -26,7 +27,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_wd_gate'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('learning', save)
     g = terminal.Game('learning')
 
@@ -55,7 +56,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
                             'quest antwoord nee')
     handed_in = command(g, 'quest inleveren')
     assert feedback('handin_wrong') in handed_in and feedback('need_request') in handed_in
-    assert g.s['foundation']['coins'] == 0
+    assert purse.purse_value(g.s['foundation']) == 0
     assert 'request' not in museum.state(g.s) and wrong in command(g, 'onderzoek bezoekbord')
     command(g, 'zuid', 'praat ivo over groepsbezoek', 'noord')
     assert plan in command(g, 'quest plan', 'quest antwoord 6', 'quest antwoord nee', 'quest antwoord 4',
@@ -81,7 +82,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     for answer in ('3 sluiting', '1 sluiting'):
         assert 'hoe het verhaal uiteindelijk afloopt' in command(g, 'quest raad ' + answer)
     assert 'eerst een passend advies' in command(g, 'quest inleveren')
-    assert g.s['foundation']['coins'] == museum.REWARD
+    assert purse.purse_value(g.s['foundation']) == museum.REWARD
     assert library.MODEL in command(g, 'quest raad licht op de trap herstel')
     assert library.MODEL not in command(g, 'onderzoek leesadvies')
     g = terminal.Game('learning')
@@ -89,7 +90,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     g = terminal.Game('learning')
     command(g, 'quest inleveren')
     assert library.MODEL in command(g, 'onderzoek leesadvies')
-    assert g.s['foundation']['coins'] == museum.REWARD + library.REWARD
+    assert purse.purse_value(g.s['foundation']) == museum.REWARD + library.REWARD
     assert g.s['foundation']['profession_xp']['geleerde'] == 2
     assert [(e['task'], e['attempts']) for e in g.s['foundation']['learning_evidence']] == [
         (museum.KEY, 2), (library.KEY, 3),

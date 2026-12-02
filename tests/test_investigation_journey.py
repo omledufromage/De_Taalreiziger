@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game import terminal
 from game.engine.magic_items import CHIME
@@ -65,7 +66,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game = terminal.Game(choice)
         command(game, 'onderzoek het vervolgbericht', expected)
         command(game, 'quest vervolg familie', 'al geregistreerd')
-        assert game.s['foundation']['coins'] == 342
+        assert purse.purse_value(game.s['foundation']) == 342
         assert game.s['foundation']['learning_evidence'][0]['uitkomst'] == choice
         assert quest_system.done(game.s, 'case:verdwijning')
 
@@ -98,6 +99,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('wachtpost')
     assert quest_system.done(game.s, 'case:vrijspraak')
     assert quest_system.done(game.s, 'case:verdwijning')
-    assert game.s['foundation']['coins'] == 300 + 42 - 38 - 44 + 46
+    assert purse.purse_value(game.s['foundation']) == 300 + 42 - 38 - 44 + 46
 
 print('PASS: two cases by two coastal legs, correctly awarded ring, both kinds of testimony, and one payout')

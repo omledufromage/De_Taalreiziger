@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import joiners_passage
 from game.quests import quest_system
@@ -83,7 +84,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'onderzoek de afspraak met mara', saved_result)
         act(game, 'kijk', 'bergt haar familiebrief op')
         act(game, 'quest inleveren', saved_result)
-        assert game.s['foundation']['coins'] == 327
+        assert purse.purse_value(game.s['foundation']) == 327
         assert len(game.s['foundation']['learning_evidence']) == 2
         assert 'Mijn eigen conceptvraag' not in str(game.s)
         assert not quest_system.done(game.s, joiners_passage.OPENING)

@@ -1,0 +1,15 @@
+{
+  "units": ["nul", "een", "twee", "drie", "vier", "vijf", "zes", "zeven", "acht", "negen", "tien", "elf", "twaalf", "dertien", "veertien", "vijftien", "zestien", "zeventien", "achttien", "negentien"],
+  "tens": ["", "", "twintig", "dertig", "veertig", "vijftig", "zestig", "zeventig", "tachtig", "negentig"],
+  "one_alone": "één",
+  "one_alone_capital": "Eén",
+  "and": "en",
+  "and_after_trema_units": "ën",
+  "trema_units": ["twee", "drie"],
+  "hundred": "honderd",
+  "thousand": "duizend",
+  "one_alone_slips": ["eén"],
+  "hundred_plural": "honderden",
+  "million": "miljoen",
+  "billion": "miljard"
+}

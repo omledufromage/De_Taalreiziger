@@ -7,6 +7,9 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game.quests import awning_market as market
 from game.engine import foundation
 from game.engine import journey_planner
@@ -39,7 +42,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         slot = 'cotton' if cotton else 'canvas'
         save = terminal.fresh()
         save['room'] = 'fd_bg_r02'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         if cotton:
             save['foundation']['silverymoon_archive'] = {'complete': True}
         terminal.persist(slot, save)
@@ -66,7 +69,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
             walk(game, stage.START)
             run(game, 'quest antwoord allebei 90', stage.feedback)
             run(game, 'quest antwoord ' + response, 'Gebruik quest inleveren')
-            run(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+            run(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
             if stage is market.STAGES[1] and cotton:
                 assert game.s['foundation']['learning_evidence'][-1]['hulpmiddelen'] == ['lens']
             game = terminal.Game(slot)
@@ -76,16 +79,16 @@ with TemporaryDirectory() as tmp, patch.multiple(
         price = foundation.SHOP[ware]['price']
         buyback = foundation.SHOP[ware]['buyback']
         walk(game, market.STALL)
-        assert alternative not in run(game, 'prijzen', ware, str(price) + ' koperstukken', 'op voorraad')
+        assert alternative not in run(game, 'prijzen', ware, str(price) + '\xa0ks', 'op voorraad')
         run(game, 'koop ' + alternative, 'staat niet op de prijslijst')
-        before = game.s['foundation']['coins']
+        before = purse.purse_value(game.s['foundation'])
         available = foundation.SHOP[ware]['stock']
         for _ in range(available):
-            run(game, 'koop ' + ware, 'Je betaalt ' + str(price))
+            run(game, 'koop ' + ware, 'voor ' + str(price) + ' koperstukken')
         run(game, 'koop ' + ware, 'Uitverkocht voor vandaag')
         game = terminal.Game(slot)
         run(game, 'koop ' + ware, 'Uitverkocht voor vandaag')
-        assert game.s['foundation']['coins'] == before - available * price
+        assert purse.purse_value(game.s['foundation']) == before - available * price
         run(game, 'verkoop ' + ware, 'Je ontvangt ' + str(buyback))
         run(game, 'koop ' + ware, 'Uitverkocht voor vandaag')
         walk(game, foundation.HARBOR_MARKET)

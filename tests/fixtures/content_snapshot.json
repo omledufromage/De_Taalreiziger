@@ -261,6 +261,8 @@
           "het is de groep van {n}",
           "de groep van {n} personen",
           "een groep van {n} personen",
+          "de groep van {n} mensen",
+          "een groep van {n} mensen",
           "het zijn er {n}",
           "dat zijn er {n}",
           "het zijn {n} personen",
@@ -279,7 +281,8 @@
           "hoor",
           "dat moet",
           "dat is nodig",
-          "met reservatie"
+          "met reservatie",
+          "zeker"
         ],
         "interview_no_tails": [
           "hoor",
@@ -332,12 +335,12 @@
         "wrong_answer": "Lees op het bord nog eens wanneer een groep moet reserveren, en vraag Ivo wanneer elke groep komt.",
         "interview_plan_text_ignored": "Ada stelt nu zelf de vragen. Antwoord telkens kort met quest antwoord.",
         "interview_restart": "Ada legt het oude blad weg en begint opnieuw.",
-        "interview_invalid_size": "Ada wil alleen het aantal personen weten. Typ bijvoorbeeld quest antwoord vijf.",
+        "interview_invalid_size": "Ada wil alleen het aantal personen weten. Typ bijvoorbeeld quest antwoord drie.",
         "interview_invalid_booking": "Ada wil alleen ja of nee horen.",
         "interview_hour_as_size": "Let op: om {hour} uur is er een rondleiding. Ada wil weten hoeveel personen er in de groep zijn.",
         "interview_size_out_of_range": "Ada kijkt verbaasd: “Een groep van {number}? Dat lijkt me niet juist. Vraag het nog eens aan Ivo.”",
         "interview_same_group": "Ada: “De groep van {size} komt al om {other_hour} uur. Welke andere groep komt om {hour} uur?”",
-        "interview_not_started": "Ada stelt haar vragen pas als je quest plan typt. Typ eerst quest plan.",
+        "interview_not_started": "Ada stelt haar vragen pas als je quest plan typt.",
         "interview_already_done": "Ada heeft al je antwoorden. Typ quest inleveren, of typ quest plan om opnieuw te beginnen.",
         "interview_handin_early": "Je plan is nog niet klaar. Ada heeft nog vragen voor je.",
         "interview_need_plan": "Ada heeft nog geen plan. Typ quest plan: dan stelt ze je de vragen.",
@@ -917,7 +920,7 @@
       "texts": {
         "loan_service_print": "Lena neemt de lamp aan. Je krijgt de waarborg van {DEPOSIT} koperstukken terug.",
         "loan_service_print_2": "De waarborg is {DEPOSIT} koperstukken. Vraag bij een werkpost naar betaald werk.",
-        "loan_service_print_3": "Lena geeft je een inspectielamp. Je betaalt {DEPOSIT} koperstukken waarborg.",
+        "loan_service_print_3": "Lena geeft je een inspectielamp en houdt {DEPOSIT} koperstukken als waarborg.",
         "city": "Citadel Adbar",
         "stages_1_title": "Een lamp voor beide handen",
         "stages_1_goal": "Sinds de oorlog delen de ploegen hun lampen. Lena houdt bij wie er een leent. Welke lamp kun je gebruiken terwijl je de plaat vasthoudt en schrijft?",
@@ -936,7 +939,7 @@
         "stages_3_location": "Het dienstloket bij de gieterij",
         "loan_service_print_4": "Leen of breng de lamp terug bij de uitleenbank naast de trap naar de werkplaatsen.",
         "observe_print": "Je ziet de kaart onder de lage plaat, maar de letters vallen in de schaduw. Leen aan de balie een inspectielamp.",
-        "stages_sources_1_text": "De inspectielamp hangt aan een draagriem. De handlamp moet je de hele tijd vasthouden. De waarborg voor de inspectielamp bedraagt twaalf koperstukken. Als je de lamp terugbrengt, krijg je je waarborg terug.",
+        "stages_sources_1_text": "De inspectielamp hangt aan een draagriem. De handlamp moet je de hele tijd vasthouden. De waarborg voor de inspectielamp bedraagt {DEPOSIT} koperstukken. Als je de lamp terugbrengt, krijg je je waarborg terug.",
         "1_sources_2_text": "Bekijk de lage plaat van het oefenmodel. Je moet met één hand de plaat vasthouden en met de andere schrijven. Je mag alleen de publieke oefennis gebruiken.",
         "1_sources_2_location": "de werkpost voor herstel, naast de trap",
         "stages_1_writing_prompt": "Vraag aan de uitleenbank om een lamp.",
@@ -970,9 +973,7 @@
       },
       "answers": {
         "stages_1_answers": [
-          "inspectielamp 12",
-          "inspectielamp twaalf",
-          "inspectielamp 12 koperstukken"
+          "inspectielamp {deposit}"
         ],
         "stages_2_answers": [
           "18 links",
@@ -987,7 +988,7 @@
       },
       "feedback": {
         "stages_1_feedback": "Met welke lamp zijn je handen allebei vrij? Lees apart hoeveel de waarborg bedraagt.",
-        "stages_1_result": "Lena noteert dat je een inspectielamp met draagriem mag lenen. De waarborg bedraagt twaalf koperstukken.",
+        "stages_1_result": "Lena noteert dat je een inspectielamp met draagriem mag lenen. De waarborg bedraagt {DEPOSIT} koperstukken.",
         "stages_2_feedback": "Welke maat hoort bij de losse plaat? Aan welke kant staat haar teken?",
         "stages_2_result": "Lena legt vast dat de losse plaat 18 cm meet. Het bijbehorende teken staat links van de naad.",
         "stages_3_feedback": "Controleer of er nieuwe schade werd gemeld en wat de richtlijn zegt over een oude aantekening.",
@@ -1007,7 +1008,7 @@
       "level": "B1",
       "texts": {
         "progress_return": "[{value}/2 bronnen gelezen]",
-        "perform_print": "Bijschrift gepubliceerd. Ada betaalt je {REWARD} koperstukken.",
+        "perform_print": "Bijschrift gepubliceerd. Ada betaalt je {REWARD:cijfer}.",
         "sources_2": "de routewijziging",
         "sources_3": "Werkplan van Rana, 12 mei: “We willen de peilschaal in juni naar de zuidelijke oever verplaatsen. De datum hangt af van de waterstand.”",
         "sources_2_2": "de aankondiging",
@@ -1351,7 +1352,7 @@
         "read_notice_print_2": "Bericht van loketbediende Nele: “{value} Bezorg dit bericht binnen {value_2} uur bij depotbeheerder Ilyas. Het vervoer mag maximaal {value_3} koperstukken kosten.”",
         "read_notice_label": "{kind} karavaan",
         "read_notice_print_3": "  {label}: {fare} koperstukken, {hours} uur onderweg.",
-        "perform_print": "Ilyas geeft het bericht door. {value} Beloning: {value_2} koperstukken.",
+        "perform_print": "Ilyas geeft het bericht door. {value} Beloning: {value_2:cijfer}.",
         "perform_print_2": "Controleer beide voorwaarden. Het vervoer mag hoogstens {value} koperstukken kosten en moet binnen {value_2} uur passen. Geef ook de prijs en het aantal uren.",
         "perform_print_3": "Dat past binnen de termijn en het budget. Nele geeft je het bericht mee. Ga naar de {departure}, typ reis neverwinter {kind} en bezorg het bericht bij Ilyas. Je kunt bij Nele opnieuw beginnen als de termijn verstrijkt.",
         "briefs_depot_need": "De herstelploeg heeft een laadplaats bij het depot nodig.",
@@ -1677,7 +1678,7 @@
       "title": "Een naam in de kantlijn",
       "level": "B2",
       "texts": {
-        "perform_print": "Sela zet de melding recht. Je krijgt {REWARD} koperstukken en 1 beroepservaring als geleerde.",
+        "perform_print": "Sela zet de melding recht. Je krijgt {REWARD:cijfer} en 1 beroepservaring als geleerde.",
         "report": "Melding: “Kist H17 is verdwenen. Volgens Roel nam koerier Merel ze mee.”",
         "account": "Roel: “Ik zag Merel met een lege handkar vertrekken. Pas daarna hoorde ik van iemand op de binnenplaats dat er een kist weg was. Ik heb Merel geen kist zien meenemen.”",
         "register": "Ontvangstregister\nH71 — Werkplaats — Nog niet afgeleverd.\nH17 — Werkplaats — Ontvangen door Linde vóór de middag.\nH19 — Werkplaats — Geweigerd wegens een gebroken deksel.",
@@ -1741,12 +1742,15 @@
       "quest_id": "dock_cart:dispatch",
       "title": "Een kar binnen het budget",
       "level": "B1",
+      "literal_numbers": {
+        "12": "inleveruur (hour), not money"
+      },
       "texts": {
         "progress_return": "[{value}/2 bronnen]",
         "perform_print": "Je krijgt {REWARD} koperstukken en 1 beroepservaring als handelaar.",
         "city": "Waterdeep",
-        "texts_2": "Werkbrief: “Breng de lege kisten vóór 12 uur naar de loods. Voor de kar hebben we hoogstens achttien koperstukken. Rik kan om 10 uur een kar ophalen. Hij kan de kisten vóór 11.30 uur bij de loods lossen. Om 12 uur kan hij de kar weer inleveren.”",
-        "texts_2_2": "Afhalen om 10 uur kost twaalf koperstukken. Lever de kar uiterlijk om 12 uur in. Een kar met bezorger kost zeventien koperstukken. De bezorger brengt de kisten om 11.30 uur naar de loods en neemt de kar weer mee. De haastdienst komt om 11 uur aan en kost eenentwintig koperstukken.",
+        "texts_2": "Werkbrief: “Breng de lege kisten vóór 12 uur naar de loods. Voor de kar hebben we hoogstens {budget:woord}. Rik kan om 10 uur een kar ophalen. Hij kan de kisten vóór 11.30 uur bij de loods lossen. Om 12 uur kan hij de kar weer inleveren.”",
+        "texts_2_2": "Afhalen om 10 uur kost {price_afhalen:woord}. Lever de kar uiterlijk om 12 uur in. Een kar met bezorger kost {price_bezorgen:woord}. De bezorger brengt de kisten om 11.30 uur naar de loods en neemt de kar weer mee. De haastdienst komt om 11 uur aan en kost {price_haast:woord}.",
         "plans_afhalen_3": "Rik haalt de kar om 10 uur op. Hij brengt de kisten naar de loods en levert de kar uiterlijk om 12 uur in. Er blijven zes koperstukken over.",
         "plans_bezorgen_3": "De bezorger brengt de kisten om 11.30 uur naar de loods. Rik blijft bij de loods. Er blijft één koperstuk over.",
         "progress_return_2": "[voorstel klaar]",
@@ -1766,15 +1770,43 @@
       },
       "answers": {
         "main": [
-          "afhalen 12 12",
-          "afhalen twaalf 12",
-          "afhalen 12 12 uur",
-          "afhalen 12 12.00",
-          "bezorgen 17 11 30",
-          "bezorger 17 11 30",
-          "bezorgen zeventien 11 30",
-          "bezorgen 17 11 30 uur",
-          "bezorgen 17 half twaalf"
+          "afhalen {price_afhalen} 12",
+          "afhalen {price_afhalen} 12.00",
+          "afhalen {price_afhalen} 12 uur",
+          "afhalen {price_afhalen} 12u",
+          "afhalen {price_afhalen} 12.00u",
+          "afhalen {price_afhalen} 12.00 uur",
+          "afhalen {price_afhalen} twaalf",
+          "afhalen {price_afhalen} twaalf uur",
+          "afhalen {price_afhalen} om 12 uur",
+          "afhalen {price_afhalen} om twaalf uur",
+          "afhalen {price_afhalen} om 12u",
+          "afhalen {price_afhalen} om 12",
+          "afhalen {price_afhalen} 12 u.",
+          "afhalen {price_afhalen} 12.00 u.",
+          "afhalen {price_afhalen} om 12 u.",
+          "bezorgen {price_bezorgen} 11.30",
+          "bezorgen {price_bezorgen} 11.30 uur",
+          "bezorgen {price_bezorgen} 11.30u",
+          "bezorgen {price_bezorgen} 11u30",
+          "bezorgen {price_bezorgen} half twaalf",
+          "bezorgen {price_bezorgen} om 11.30 uur",
+          "bezorgen {price_bezorgen} om 11u30",
+          "bezorgen {price_bezorgen} om half twaalf",
+          "bezorgen {price_bezorgen} om 11.30",
+          "bezorgen {price_bezorgen} 11.30 u.",
+          "bezorgen {price_bezorgen} om 11.30 u.",
+          "bezorger {price_bezorgen} 11.30",
+          "bezorger {price_bezorgen} 11.30 uur",
+          "bezorger {price_bezorgen} 11.30u",
+          "bezorger {price_bezorgen} 11u30",
+          "bezorger {price_bezorgen} half twaalf",
+          "bezorger {price_bezorgen} om 11.30 uur",
+          "bezorger {price_bezorgen} om 11u30",
+          "bezorger {price_bezorgen} om half twaalf",
+          "bezorger {price_bezorgen} om 11.30",
+          "bezorger {price_bezorgen} 11.30 u.",
+          "bezorger {price_bezorgen} om 11.30 u."
         ]
       },
       "feedback": {
@@ -3543,7 +3575,7 @@
         "perform_print_2": "{location} — {command}.",
         "perform_print_3": " — {location}",
         "perform_print_4": "Lees eerst {needed}. Typ quest lees voor de vindplaatsen.",
-        "perform_print_5": "{result} Je krijgt {reward} koperstukken en 1 beroepservaring als {profession}.",
+        "perform_print_5": "{result} Je krijgt {reward:cijfer} en 1 beroepservaring als {profession}.",
         "perform_print_6": "{location} — {command}.",
         "perform_print_7": "Voer eerst de afgesproken handeling uit. {location} — {command}.",
         "remember_alternative_print": "Bron genoteerd. Lees ook de overige stukken en geef je eigen antwoord.",
@@ -3880,7 +3912,8 @@
         "writing_vocabulary_3_1": "iemand aanwijzen",
         "writing_vocabulary_3_2": "to single someone out",
         "observe_print_spoken_line": "Otte: “Ik kon het gezicht niet zien. Riske stond op de steiger bij Marit.”",
-        "observe_print_spoken_line_2": "Riske: “Ik draag morgen mijn eigen sjaal. Iedereen mag zien dat ik hier werk.”"
+        "observe_print_spoken_line_2": "Riske: “Ik draag morgen mijn eigen sjaal. Iedereen mag zien dat ik hier werk.”",
+        "type_hint": " Typ {command}."
       },
       "answers": {
         "stages_1_answers": [
@@ -5006,7 +5039,7 @@
         "handle_print_5": "Je koopt een paard voor {BUY_PRICE} koperstukken. Het staat in de stal in {value}.",
         "handle_print_6": "Je hebt {STABLE_FEE} koperstukken stalgeld nodig. Typ werk nood of ga te voet.",
         "handle_print_7": "Je hebt {FEED_PRICE} koperstukken nodig voor voer. Typ werk nood voor hulp met reiskosten.",
-        "handle_print_8": "Je paard krijgt voer. Je betaalt {FEED_PRICE} koperstukken.",
+        "handle_print_8": "Je paard krijgt voer voor {FEED_PRICE} koperstukken.",
         "show_routes_print_6": "Je hebt nog geen eigen paard. Typ paard prijzen bij een verhuurstal.",
         "show_routes_print_7": "Je hebt één voerbon. De stal gebruikt die voor je volgende voerbeurt.",
         "handle_print_9": "Gebruik paard prijzen, paard koop, paard voer, paard routes, paard reis <plaats> of paard verkoop.",
@@ -5025,7 +5058,9 @@
         "handle_2_1": "een paard verkopen",
         "handle_2_3": " · je ontvangt dit bedrag",
         "handle_4_3": " per rit",
-        "handle_print_17": "Je paard krijgt voer. De stalhouder gebruikt je voerbon. Je betaalt niets."
+        "handle_print_17": "Je paard krijgt voer. De stalhouder gebruikt je voerbon. Je betaalt niets.",
+        "prices_feed": "paardenvoer",
+        "prices_stable_fee": "stalgeld"
       },
       "answers": {},
       "feedback": {}
@@ -6460,7 +6495,7 @@
       "module": "stable_hire",
       "title": "Een paard voor één traject",
       "texts": {
-        "stages_1_result": "De bode krijgt het aanbod voor het huurpaard: {RIDE_HOURS} uur en {RIDE_FARE} koperstukken.",
+        "stages_1_result": "De bode krijgt het aanbod voor het huurpaard: de rit duurt {RIDE_HOURS} uur en kost {RIDE_FARE} koperstukken.",
         "stages_answers_1": "paard {RIDE_FARE} {RIDE_HOURS}",
         "stages_1_answers_2": "huurpaard {RIDE_FARE} {RIDE_HOURS}",
         "1_sources_2_text": "Van Waterdeep naar Leilon: begeleid paard, {RIDE_FARE} koperstukken en {RIDE_HOURS} uur. Snelle karavaan, {value} koperstukken en {value_4} uur. Reistijd vanaf elk vertrekpunt. De wandelroute is gratis maar duurt langer dan dertien uur.",
@@ -7239,7 +7274,8 @@
         "private_visit_print_spoken_line_6": "Mara: “Dan ga ik er zelf heen. Ik neem twee kopjes mee. Dank je dat je de rest aan ons laat.”",
         "private_visit_print_spoken_line_7": "Mara: “Ik ga er zelf heen zodra ik een rustig moment heb. Jij hoeft het gesprek niet voor ons te voeren.”",
         "private_visit_print_spoken_line_8": "Mara: “We hebben bij het raam gezeten toen het stil was. Dat hielp me.”",
-        "everlund_pending": "Het gesprek in Everlund moet nog plaatsvinden."
+        "everlund_pending": "Het gesprek in Everlund moet nog plaatsvinden.",
+        "type_hint": " Typ {command}."
       },
       "answers": {},
       "feedback": {}
@@ -7258,7 +7294,8 @@
         "observe_print_spoken_line_2": "”",
         "local_scene_return": "Methrammar houdt tijd vrij voor vragen. Typ ",
         "observe_print_spoken_line_3": "Methrammar: “",
-        "gate_witness_request": "Ik wil van de mensen aan de poort horen wat ze zelf hebben meegemaakt. De wacht kan alvast een vrij pad aanwijzen."
+        "gate_witness_request": "Ik wil van de mensen aan de poort horen wat ze zelf hebben meegemaakt. De wacht kan alvast een vrij pad aanwijzen.",
+        "local_scene_choice": "{road} of {taern}."
       },
       "answers": {},
       "feedback": {}
@@ -7492,7 +7529,8 @@
         "3_writing_vocabulary_1": "eraan toe zijn",
         "writing_vocabulary_1_2_3": "be ready for it",
         "writing_vocabulary_2_1_3": "in contact brengen met",
-        "3_writing_vocabulary_2": "put in touch with"
+        "3_writing_vocabulary_2": "put in touch with",
+        "type_hint": " Typ {command}."
       },
       "answers": {
         "stages_return_1_7_answers": [
@@ -8359,10 +8397,11 @@
     "content": {
       "module": "advancement",
       "texts": {
-        "specialization_print": "De eerste herkeuze is gratis. Daarna kost specialisatie wissel <naam> {SWITCH_FEE} koperstukken.",
+        "specialization_print": "Je mag één keer gratis van specialisatie wisselen. Daarna kost het {SWITCH_FEE} koperstukken per keer. Typ specialisatie wissel <naam>.",
+        "specialization_print_paid": "Je hebt je gratis keer al gebruikt. Wisselen van specialisatie kost nu {SWITCH_FEE} koperstukken. Typ specialisatie wissel <naam>.",
         "collection_print": "Herdenkingsmunten: {count}/{value}.",
         "specialization_print_2": "  {value}: {count} afgeronde klasseacties.",
-        "specialization_print_3": "De wissel kost {SWITCH_FEE} koperstukken. Bevestig met specialisatie wissel {choice}.",
+        "specialization_print_3": "Wisselen kost {SWITCH_FEE} koperstukken. Bevestig met specialisatie wissel {choice}.",
         "specialization_print_4": "Je hebt {SWITCH_FEE} koperstukken nodig om te wisselen.",
         "collection_print_2": "  {value} — {clue}",
         "coins_case_verdwijning_2": "Waterdeep · vermiste kaartenmaker",
@@ -8583,7 +8622,6 @@
         "inspect_print_3": "Engels: {description}.",
         "inspect_print_4": "bekijk {i}. {label}",
         "show_inventory_print_3": "Geld:",
-        "show_inventory_print_4": "koperstukken",
         "show_inventory_print_5": "  Je draagt geen voorwerpen.",
         "inspect_print_5": "Typ bekijk <naam> of bekijk <nummer>.",
         "entries": "brandende fakkel",
@@ -8718,7 +8756,10 @@
         "available": "beschikbaar",
         "handle_print_17_message": "Lees eerst beide bronnen met klasse {key}.",
         "handle_print_21_message": "{hint} Lees beide bronnen met klasse {key}.",
-        "handle_print_20_message": "Voorbeeld voor zelfcontrole: {model}"
+        "handle_print_20_message": "Voorbeeld voor zelfcontrole: {model}",
+        "status_compared": "vergeleken",
+        "status_performed": "uitgevoerd",
+        "status_prepared": "voorbereid"
       },
       "answers": {
         "actions_1": [
@@ -8862,7 +8903,7 @@
         "run_print_3": "Doof eerst je {key}.",
         "run_print_4": "Doe dit kledingstuk eerst uit met doe {key} uit.",
         "run_print_5": "De rugzak is vol ({bag_limit} plaatsen).",
-        "run_print_6": "Deze opdracht is afgerond. Beloning: {value} koperstukken.",
+        "run_print_6": "Deze opdracht is afgerond. Beloning: {value:cijfer}.",
         "run_print_7": "Betaald: {value}. Typ verder om de reis af te maken.",
         "run_print_8": "  {value}: {kind} — {amount} koper / {hours} uur.",
         "keyring_action_print": "Je hangt {label} aan je sleutelring.",
@@ -8878,13 +8919,13 @@
         "jobs_3_text": "Een bezoeker zegt: “Ik zoek de halte, niet de haven.” Waar wil de bezoeker naartoe?",
         "jobs_3_skill": "richting begrijpen",
         "jobs_4_text": "De koerier zegt: “Lever het pakket morgen af, niet vandaag.” Wanneer lever je het pakket af?",
-        "routes_gewone_description": "Gewone karavaan: 40 koperstukken, twee dagen reistijd.",
-        "routes_snelle_description": "Snelle karavaan: 70 koperstukken, één dag reistijd.",
+        "routes_gewone_description": "Gewone karavaan: {price} koperstukken, twee dagen reistijd.",
+        "routes_snelle_description": "Snelle karavaan: {price} koperstukken, één dag reistijd.",
         "contract_language_objectives_1": "prijzen vergelijken",
         "contract_language_objectives_2": "reistijden begrijpen",
         "contract_language_objectives_3": "voorwaarden lezen",
-        "contract_input_evidence_1": "De gewone karavaan kost 40 koperstukken en duurt twee dagen.",
-        "contract_input_evidence_2": "De snelle karavaan kost 70 koperstukken en duurt één dag.",
+        "contract_input_evidence_1": "De gewone karavaan kost {price} koperstukken en duurt twee dagen.",
+        "contract_input_evidence_2": "De snelle karavaan kost {price} koperstukken en duurt één dag.",
         "contract_input_evidence_3": "Het pakket moet binnen drie dagen aankomen.",
         "contract_skill_tags_4": "ontvanger herkennen",
         "contract_educational_checks_1": "Q1",
@@ -8898,21 +8939,21 @@
         "offer_text_return": "\nDe ontvanger is bibliothecaris Fien, bij de noordelijke werkpost in Neverwinter.\nWelke karavaan voldoet aan beide voorwaarden? Noem ook de prijs en de reistijd in dagen.\nAntwoord: opdracht antwoord <gewone/snelle> <prijs> <dagen>.",
         "run_exhibit": "BRON A — Dagboek, 17 juni 1917: “Ik zag mensen op het plein wachten. Ik hoorde de klok luiden en schreef het meteen op.”\nBRON B — Brief, 12 oktober 1944: “Mijn broer vertelde dat de trein gisteren niet reed. Zelf was ik niet op het station.”\nVRAAG: Welk document hoort bij de Eerste Wereldoorlog? Wat is het jaartal en is de waarneming van de auteur zelf?\nGeef eerst: dossier antwoord a <jaar> <zelf/horen>.",
         "keyring_action_print_3": "Je hebt geen sleutelring. Kijk bij de winkel op de markt.",
-        "offer_text_return_2": "De koopvrouw zegt: “Het pakket moet binnen drie dagen in Neverwinter aankomen. Ik wil zo weinig mogelijk betalen. Ik betaal 110 koperstukken na levering.”\n",
+        "offer_text_return_2": "De koopvrouw zegt: “Het pakket moet binnen drie dagen in Neverwinter aankomen. Ik wil zo weinig mogelijk betalen. Ik betaal {reward:woord} na levering.”\n",
         "finish_journey_print_2": "Je eigen paard staat nu in de stal op de bestemming. Typ paard routes.",
         "run_print_9": "Gebruik dossier start, dossier lees, dossier antwoord <bron> <jaar> <zelf/horen> of dossier inleveren.",
         "run_print_10": "Je eet het brood. Je hebt minder honger.",
         "run_print_11": "Je eet de appel.",
         "run_print_12": "De kraam wacht op een toewijzing. Vraag bij het loket onder de luifel naar Een kraam onder de luifel.",
         "run_print_13": "Gebruik koop <voorwerp>, verkoop <voorwerp>, of onderzoek rugzak.",
-        "run_print_14": "Je stopt het voorwerp in de rugzak.",
-        "run_print_15": "Je haalt het voorwerp uit de rugzak.",
-        "run_print_16": "Goed gekozen: 40 koperstukken, binnen twee dagen. De koopvrouw geeft je het pakket. Neem de gewone karavaan naar Neverwinter en bezorg het bij bibliothecaris Fien (noordelijke werkpost). Je ontvangt 110 koperstukken na aflevering. Lever binnen drie dagen na deze bevestiging.",
+        "run_print_14": "Je stopt {item} in de rugzak.",
+        "run_print_15": "Je haalt {item} uit de rugzak.",
+        "run_print_16": "Goed gekozen: de gewone karavaan kost {price} koperstukken en is twee dagen onderweg. De koopvrouw geeft je het pakket. Neem die karavaan naar Neverwinter en breng het pakket binnen drie dagen naar bibliothecaris Fien (noordelijke werkpost). Typ daar geef pakket aan fien. Dan krijg je {reward:cijfer}.",
         "keyring_action_print_4": "Je kunt alleen een losse sleutel aan de ring hangen.",
         "keyring_action_print_5": "Die sleutel hangt niet aan je sleutelring.",
         "finish_journey_print_3": "De stalhouder neemt het huurpaard over.",
         "run_print_17": "Je bent niet onderweg.",
-        "run_print_18": "Ada controleert de catalogusfiches: beide perioden en soorten informatie zijn correct geordend. Beloning: 30 koperstukken. Dit controleert bronnenbegrip, niet je volledige grammatica.",
+        "run_print_18": "Ada controleert de catalogusfiches: beide perioden en soorten informatie zijn correct geordend. Beloning: {reward:cijfer}. Dit controleert bronnenbegrip, niet je volledige grammatica.",
         "run_print_19": "Je hebt geen brood bij je. Koop het op de markt of zoek ander eten.",
         "run_print_20": "Je hebt geen gekochte appel bij je.",
         "run_return": "paard prijzen",
@@ -8934,7 +8975,12 @@
         "run_print_38": "Een rugzak met mogelijke inhoud verkoop je niet automatisch.",
         "run_print_39": "Doof eerst je lantaarn.",
         "run_print_40": "Haal eerst de sleutels van je sleutelring.",
-        "run_print_41": "Het voorwerp zit in je rugzak. Gebruik haal <voorwerp> uit rugzak.",
+        "run_print_41": "Je moet {item} eerst uit je rugzak halen. Typ haal {item} uit rugzak.",
+        "buy_usage": "Wat wil je kopen? Typ koop <ding>. Typ prijzen om te zien wat hier te koop is.",
+        "sell_usage": "Wat wil je verkopen? Typ verkoop <ding>. Je kunt alleen op een markt verkopen.",
+        "sell_water_refused": "Drinkwater koopt de handelaar niet terug. Drink het zelf of bewaar het voor onderweg.",
+        "sell_parcel_refused": "Het pakket is niet van jou, dus je kunt het niet verkopen. {receiver} wacht erop.",
+        "status_delivery": "Pakket naar Fien",
         "run_print_43": "Je hebt geen rugzak. Op de markt kun je er een kopen.",
         "run_print_44": "rugzak",
         "run_print_45": "Je hebt geen rugzak.",
@@ -8945,7 +8991,7 @@
         "run_print_50": "Deze opdracht begint bij de karavaanhalte in Waterdeep.",
         "run_print_51": "Typ opdracht start bij de halte in Waterdeep.",
         "run_print_52": "De route is gekozen. Lever het pakket af in Neverwinter. Typ opdracht voor de instructie.",
-        "run_print_53": "Gebruik: opdracht antwoord <karavaan> <prijs in koper> <reistijd in dagen>.",
+        "run_print_53": "Gebruik: opdracht antwoord <karavaan> <prijs in koperstukken> <reistijd in dagen>.",
         "run_print_54": "Herlees de offertes: welke dienst is het goedkoopst én voldoet aan de termijn?",
         "run_print_55": "Je antwoord moet zowel de prijs als het aantal reisdagen noemen. Typ opdracht lees om opnieuw te lezen.",
         "run_print_56": "Ga naar een karavaanhalte, aanlegsteiger of verhuurstal om te reizen.",
@@ -8972,8 +9018,8 @@
         "run_assessment_limits": "factual comprehension only",
         "run_print_78": "Dit mag je niet verkopen: je bezit het niet, of het is beschermd.",
         "run_print_82": "De koopvrouw wacht bij de halte in Waterdeep.",
-        "run_print_83": "Je hebt de gewone karavaan gekozen. Breng het pakket naar bibliothecaris Fien bij de noordelijke werkpost in Neverwinter. Typ daar opdracht afleveren fien.",
-        "run_print_84": "Bibliothecaris Fien neemt het pakket aan. Je hebt de juiste route en ontvanger gekozen. Beloning: 110 koperstukken.",
+        "run_print_83": "Je hebt de gewone karavaan gekozen. Breng het pakket naar bibliothecaris Fien bij de noordelijke werkpost in Neverwinter. Typ daar geef pakket aan fien of opdracht afleveren fien.",
+        "run_print_84": "Bibliothecaris Fien neemt het pakket aan. Je hebt de juiste route en ontvanger gekozen. Beloning: {reward:cijfer}.",
         "run_print_86": "Je korting met de karavaanpas is inbegrepen bij gewone karavanen.",
         "run_print_87": "Een begeleider rijdt mee. De stal op de bestemming neemt het huurpaard over.",
         "run_print_88": "Typ paard prijzen voor koop en verzorging, of paard routes voor een eigen paard.",
@@ -8990,8 +9036,8 @@
         "keyring_action_print_9": ", ",
         "run_print_108": ", ",
         "run_print_109": ", ",
-        "run_print_77_message": "Je hebt {coin_label}. (100 koperstukken = 1 goudstuk.)",
-        "run_print_106_message": "Gekocht: {value}. Je betaalt {coin_label}.",
+        "run_print_77_message": "Je hebt {purse:cijfer}.",
+        "run_print_106_message": "Gekocht: {value} voor {coin_label}.",
         "run_print_79_message": "Verkocht. Je ontvangt {coin_label}.",
         "keyring_action_print_8_message": "Welke sleutel bedoel je? {value}.",
         "run_print_64_message": "Conservator Ada vraagt je twee historische bronnen correct te ordenen.\n{exhibit}",
@@ -9000,7 +9046,11 @@
         "run_print_98_message": "Welk exemplaar bedoel je? {value}.",
         "run_print_107_message": "Opdracht: {value}.\n{offer_text}",
         "run_print_104_message": "ROUTES VANUIT {value} (spelprijzen en reistijden):",
-        "run_print_105_message": "Je hebt geen {name} bij je."
+        "run_print_105_message": "Je hebt geen {name} bij je.",
+        "container_empty": "leeg",
+        "coin_label_one": "{n} koperstuk",
+        "reaction_parcel_handin": "{Person} leest het adres op het pakket en knikt: “Dat is voor mij. Bedankt voor de levering.”",
+        "run_print_84_echo": "Je hebt de juiste route en de juiste ontvanger gekozen. Beloning: {reward:cijfer}."
       },
       "answers": {
         "jobs_1_answers": [
@@ -9167,7 +9217,8 @@
         "handle_print_13": "Het licht van je staf dooft.",
         "handle_print_14": "Er zit nog olie in je lantaarn. Gebruik die eerst op.",
         "handle_print_15": "Je hebt lampolie nodig. Kijk bij de winkel op de markt.",
-        "handle_print_16": "Je vult je lantaarn met lampolie."
+        "handle_print_16": "Je vult je lantaarn met lampolie.",
+        "item_tag_magic": " (Magisch)"
       },
       "answers": {},
       "feedback": {}
@@ -9199,7 +9250,7 @@
         "collection_print_2": "Typ verzameling route {code} voor de route naar de plek waar dit voorwerp helpt.",
         "presence_dialogue_print": "{title} is onderweg. ",
         "local_hint_print": "{title} kan hier van pas komen.",
-        "handle_print": "Het amulet wordt warm. Er is iemand vlakbij, {direction}. Ga {direction_2} en typ {command}.",
+        "handle_print": "De amulet wordt warm. Er is iemand vlakbij, {direction}. Ga {direction_2} en typ {command}.",
         "local_hint_print_2": "gebruik {code}",
         "chime": "♪ Een dunne toon klinkt naast de stem.",
         "cloak_end": "Je stapt terug naar de binnenplaats. De mantel laat je weer zichtbaar worden.",
@@ -9216,7 +9267,7 @@
         "cloak_sites_fd_bg_r09_2": "Je trekt de mantel om en glipt langs het personeelshek. Achter de rieten wand hoor je Liv en een klerk.",
         "cloak_sites_fd_bg_r09_3": "Je stapt terug op het openbare deel van de kade. De mantel laat je weer zichtbaar worden.",
         "presence_sites": "Gerte",
-        "presence_sites_2": "Op het bordes kun je het amulet gebruiken. Gerte wacht buiten het zicht.",
+        "presence_sites_2": "Op het bordes kun je de amulet gebruiken. Gerte wacht buiten het zicht.",
         "presence_sites_fd_ca_r10": "De bode",
         "presence_sites_fd_ca_r10_2": "Ga eerst naar de eetzaal. De bode wacht even buiten het zicht.",
         "presence_sites_fd_nw_ext06": "Saar",
@@ -9238,7 +9289,7 @@
         "collection_print_3_message": "{title}. {hint}",
         "local_hint_print_3_message": "Je kunt Aaf naar de aankomst vragen.{value}",
         "local_hint_print_4_message": "Je kunt Fer naar de kade vragen.{value}",
-        "handle_print_5_message": "Het amulet blijft koud. {hours_text}",
+        "handle_print_5_message": "De amulet blijft koud. {hours_text}",
         "local_hint_print_5_message": "De vertegenwoordiger is er.{value}"
       },
       "answers": {},
@@ -9445,7 +9496,7 @@
         "show_delivery_due_print_2": "Je kunt eenmaal {EXTENSION_HOURS} uur uitstel vragen met quest verleng.",
         "extend_delivery_print": "Je griffierszegel geeft je {EXTENSION_HOURS} uur extra. Je hebt nog {hours} uur en {minutes} minuten.",
         "perks_marches_decision_2": "Vul je fles bij een onthaalpunt en reis soms kosteloos mee. Typ verzameling opvangkaart.",
-        "perks_2_5": "Je krijgt blijvend korting bij markten en eetloketten. Brood kost bijvoorbeeld 6 in plaats van 8 koperstukken. Typ prijzen voor jouw prijs.",
+        "perks_2_5": "Je krijgt blijvend korting bij markten en eetloketten. Brood kost bijvoorbeeld {discounted} in plaats van {price} koperstukken. Typ prijzen voor jouw prijs.",
         "show_delivery_due_print_3": "Je bezorgtermijn is verstreken.",
         "extend_delivery_print_2": "Voor dit uitstel heb je het griffierszegel nodig.",
         "extend_delivery_print_3": "Je kunt alleen uitstel vragen zolang de bevestigde bezorgtermijn nog loopt.",
@@ -9483,7 +9534,7 @@
       "module": "shop_display",
       "texts": {
         "show_prices_print": "PRIJSLIJST — {seller}",
-        "show_prices_print_2": "  {name}  {price} koperstukken{note}"
+        "show_prices_print_2": "  {name}  {price:kort}{note}"
       },
       "answers": {},
       "feedback": {}
@@ -9907,7 +9958,7 @@
         "run_print_30": "· Honger:",
         "run_print_31": "· Dorst:",
         "run_print_32": "Geld:",
-        "run_print_33": "koperstukken; geregistreerde taalopdrachten:",
+        "run_print_33": " · Geregistreerde taalopdrachten:",
         "run_print_34": "Ras:",
         "run_print_35": "· Specialisatie:",
         "run_print_36": "· Beroep:",
@@ -9971,7 +10022,9 @@
         "run_print_23_message": "Omgeving: {value}",
         "run_print_42_message": "Je draagt {value}",
         "run_print_44_message": "Die persoon is hier niet. Je kunt hier praten met {names}.",
-        "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten."
+        "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten.",
+        "interaction_hint": " (Typ {commands}.)",
+        "profession_none": "nog niet gekozen"
       },
       "answers": {
         "quiz_answers": [
@@ -9980,6 +10033,33 @@
         ]
       },
       "feedback": {}
+    },
+    "constants": {}
+  },
+  "game.engine.money": {
+    "content": {
+      "module": "money",
+      "texts": {
+        "coin_koper_one": "koperstuk",
+        "coin_koper_many": "koperstukken",
+        "coin_zilver_one": "zilverstuk",
+        "coin_zilver_many": "zilverstukken",
+        "coin_goud_one": "goudstuk",
+        "coin_goud_many": "goudstukken",
+        "symbol_koper": "ks",
+        "symbol_zilver": "zs",
+        "symbol_goud": "gs",
+        "list_and": " en ",
+        "list_comma": ", ",
+        "purse_empty": "Je hebt geen geld.",
+        "purse_none_short": "geen",
+        "change_line": "Je geeft {handed:cijfer}. Je krijgt {change:cijfer} terug."
+      },
+      "answers": {},
+      "feedback": {
+        "wrong_noun_number": "Het bedrag klopt, maar na {n} schrijf je “{noun}”.",
+        "wrong_coin": "Let op de munt: in de tekst staat {amount}. Antwoord met dezelfde munt."
+      }
     },
     "constants": {}
   }

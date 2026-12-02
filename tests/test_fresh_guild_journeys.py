@@ -7,6 +7,9 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
+from game.engine import echo  # noqa: E402
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game.quests import archive_editing
 from game.quests import courier_round
 from game.quests import exhibition_loan
@@ -165,7 +168,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game = terminal.Game(role)
         act(game, 'loopbaan vakwerk', commission.TITLE + ' — afgerond')
         assert len(game.s['foundation']['journeys']) == 0
-        assert game.s['foundation']['coins'] >= 300
+        assert purse.purse_value(game.s['foundation']) >= 300
         walk(game, 'fd_wd_guild')
         act(game, 'werk kies ' + advanced['id'], '30 koperstukken')
         act(game, 'werk antwoord ' + advanced['answers'][0], '30 koperstukken')

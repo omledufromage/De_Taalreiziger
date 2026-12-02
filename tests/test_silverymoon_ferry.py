@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game.quests import river_ferry as ferry
@@ -46,7 +47,7 @@ def complete(game, stage, invalid):
     walk(game, stage.START)
     run(game, 'quest antwoord ' + invalid, stage.feedback)
     run(game, 'quest antwoord ' + stage.answers[-1], 'Gebruik quest inleveren')
-    run(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+    run(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
 
 
 with TemporaryDirectory() as tmp, patch.multiple(
@@ -54,7 +55,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_sm_r01'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('crossing', save)
     game = terminal.Game('crossing')
     run(game, 'vaar zuidoever', 'Ga naar een veersteiger')
@@ -75,16 +76,16 @@ with TemporaryDirectory() as tmp, patch.multiple(
     starting = clock_minutes(game.s['worldClock'])
     run(game, 'vaar de zuidoever', 'Betaald: 4 koperstukken')
     assert clock_minutes(game.s['worldClock']) == starting + ferry.MINUTES
-    assert game.s['foundation']['coins'] == first.reward - ferry.FARE
+    assert purse.purse_value(game.s['foundation']) == first.reward - ferry.FARE
     game = terminal.Game('crossing')
     assert game.s['room'] == ferry.SOUTH
     complete(game, second, 'kar boot 4 koper')
     run(game, 'onderzoek het bericht voor boot en brug', 'gratis brugroute')
     starting = clock_minutes(game.s['worldClock'])
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     run(game, 'routes', '0 koperstukken')
     run(game, 'vaar noordoever', 'neemt je veerbon aan', 'Betaald: 0 koperstukken')
-    assert game.s['foundation']['coins'] == before
+    assert purse.purse_value(game.s['foundation']) == before
     assert clock_minutes(game.s['worldClock']) == starting + ferry.MINUTES
     game = terminal.Game('crossing')
     assert game.s['room'] == ferry.NORTH

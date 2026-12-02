@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_adbar
 from game.story import marches_felbarr as felbarr
@@ -47,7 +48,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = marches_adbar.AWNING
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         for old in silver_marches.STAGES[:11]:
             save['acceptedQuests'].append(old.KEY)
             save['foundation'][old.KEY] = {'complete': True, 'result': old.result}
@@ -69,7 +70,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             walk(game, stage.START)
             act(game, 'quest antwoord ' + wrong, stage.feedback)
             act(game, 'quest antwoord ' + answer, 'Gebruik quest inleveren')
-            act(game, 'quest inleveren', str(stage.reward) + ' koperstukken')
+            act(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
         game = terminal.Game(choice)
         act(game, 'kijk', final)
         expected = felbarr.TRIAL if permission == 'proef' else felbarr.LOCAL
@@ -80,6 +81,6 @@ with TemporaryDirectory() as folder, patch.multiple(
         walk(game, felbarr.COURT)
         public = act(game, 'kijk', expected)
         assert 'Jelle' not in public and 'stierf' not in public
-        assert game.s['foundation']['coins'] == 76
+        assert purse.purse_value(game.s['foundation']) == 76
 
 print('PASS: two rulers and both real offers, three separate family branches and privacy after reload')

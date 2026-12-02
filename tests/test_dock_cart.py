@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import dock_cart as cart
 from game.quests import quest_system
 from game import terminal
@@ -39,7 +40,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     ):
         save = terminal.fresh()
         save['room'] = 'fd_wd_quay'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(name, save)
         game = terminal.Game(name)
         command(game, 'zuid', room='fd_wd_ext00')
@@ -60,13 +61,13 @@ with TemporaryDirectory() as folder, patch.multiple(
         game = terminal.Game(name)
         command(game, 'onderzoek de verhuurbon', 'nog geen gekozen dienst')
         assert not quest_system.done(game.s, cart.KEY)
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         command(game, 'quest inleveren', remaining)
         command(game, 'quest inleveren')
         game = terminal.Game(name)
         command(game, 'onderzoek de verhuurbon', remaining)
         assert quest_system.done(game.s, cart.KEY)
-        assert game.s['foundation']['coins'] == cart.REWARD
+        assert purse.purse_value(game.s['foundation']) == cart.REWARD
         assert game.s['foundation']['profession_xp'] == {'handelaar': 1}
         evidence, = game.s['foundation']['learning_evidence']
         assert evidence['uitkomst'] == name and evidence['attempts'] == 3

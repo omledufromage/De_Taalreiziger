@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game import terminal
 
@@ -41,7 +42,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     save['room'] = 'fd_wd_gate'
     terminal.persist('institutions', save)
     game = terminal.Game('institutions')
-    first_balance = game.s['foundation']['coins']
+    first_balance = purse.purse_value(game.s['foundation'])
     command(game, 'zuid', room='fd_wd_knowledge_court')
     command(game, 'zuid', 'Het Huis van de Taal', 'fd_wd_language_hall')
     command(game, 'zuid', 'hedendaags Belgisch Nederlands', 'fd_wd_modern_studio')
@@ -58,11 +59,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('institutions')
     command(game, 'quest neem', 'Ga naar de schoolbalie')
     command(game, 'quest lees', 'schrijf')
-    assert game.s['foundation']['coins'] == first_balance
+    assert purse.purse_value(game.s['foundation']) == first_balance
     command(game, 'west', room='fd_wd_school_desk')
     command(game, 'quest inleveren', 'de melding is geregistreerd')
     command(game, 'quest inleveren', 'geen tweede betaling')
-    assert game.s['foundation']['coins'] == first_balance + 25
+    assert purse.purse_value(game.s['foundation']) == first_balance + 25
     assert quest_system.done(game.s, 'lesson:schoolbericht')
 
     command(game, 'noord', room='fd_wd_modern_studio')
@@ -87,7 +88,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('institutions')
     assert game.s['room'] == 'fd_wd_gate'
     assert not game.s['foundation']['journeys']
-    assert game.s['foundation']['coins'] == first_balance + 25
+    assert purse.purse_value(game.s['foundation']) == first_balance + 25
     assert quest_system.done(game.s, 'lesson:schoolbericht')
     evidence, = game.s['foundation']['learning_evidence']
     assert evidence['task'] == 'school_notice_absence' and evidence['attempts'] == 4

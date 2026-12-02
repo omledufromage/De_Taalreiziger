@@ -48,7 +48,7 @@ The *960 new rooms* number remains a **long-term ceiling-like planning ambition*
 - Connectivity: every room reachable through real walking + priced travel; no transport stop without local paying work and market to avoid money softlocks.
 - Text: original natural Dutch at stated approximate CEFR, distinct scene, named inspectable object, honest setting colour, truthful NPC examination; independent editorial review **PENDING** until actually done.
 - Quests: 7/7 documented Q1–Q7 educational gates **with working negative tests**, source comprehension and real-world skill transfer; no NPC conversation or money reward accepted as language assessment by itself.
-- Reports: `python3 quality/audit.py` gives JSON and Markdown; tests must cover multiword place names (e.g. **Baldur's Gate**, **Citadel Adbar**), difficult spelling, and every new travel edge.
+- Reports: the project's quality audit (kept in the private repository; not part of the public copy) gives JSON and Markdown; tests must cover multiword place names (e.g. **Baldur's Gate**, **Citadel Adbar**), difficult spelling, and every new travel edge.
 
 ## Current implementation, counts and unresolved issues
 

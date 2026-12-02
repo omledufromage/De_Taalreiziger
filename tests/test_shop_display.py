@@ -8,6 +8,8 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import echo
+import echo_switch; echo_switch.apply(echo)  # these checks read the terse lines (default `uit`); TAALREIZIGER_TEST_ECHO=volledig runs them with the echo on, see tests/echo_switch.py
 from game import terminal
 from game.engine import foundation
 from game.quests import owned_mount
@@ -35,19 +37,19 @@ with TemporaryDirectory() as folder:
         command('oost')
         arrival = command('oost')
         assert 'KOOPVROUW LINDE:' in arrival and '“Goedendag!' in arrival
-        assert '(typ prijzen · praat koopvrouw linde)' in arrival
+        assert '(Typ prijzen · praat koopvrouw linde.)' in arrival
         assert command('prijzen') == command('winkel')
         price_list = command('prijzen')
         assert 'PRIJSLIJST — Koopvrouw Linde' in price_list
-        goods = [line for line in price_list.splitlines() if 'koperstukken' in line]
-        assert len({line.index('koperstukken') for line in goods}) == 1
-        assert re.search(r'het brood +8 koperstukken', price_list)
-        assert re.search(r'de rugzak +80 koperstukken', price_list)
-        assert 'Je betaalt 8 koperstukken' in command('koop brood')
-        assert re.search(r'de bruine reismantel +36 koperstukken', price_list)
+        goods = [line for line in price_list.splitlines() if '\xa0ks' in line]
+        assert len({line.index('\xa0ks') for line in goods}) == 1
+        assert re.search(r'het brood +8\xa0ks', price_list)
+        assert re.search(r'de rugzak +80\xa0ks', price_list)
+        assert 'voor 8 koperstukken' in command('koop brood')
+        assert re.search(r'de bruine reismantel +36\xa0ks', price_list)
         assert 'koeriersinsigne' not in price_list
         assert 'staat niet op de prijslijst' in command('koop koeriersinsigne')
-        assert 'Je betaalt 36 koperstukken' in command('koop de bruine reismantel')
+        assert 'voor 36 koperstukken' in command('koop de bruine reismantel')
         assert 'bruine reismantel' in command('kleding')
         assert 'bruine mantel met een kap' in command('bekijk reismantel')
         command('draag reismantel')
@@ -76,12 +78,12 @@ with TemporaryDirectory() as folder:
         assert command('prijzen') == command('paard prijzen')
         assert 'PRIJSLIJST — Liesbeth' in command('prijzen')
         game.s['foundation'][owned_mount.VOUCHER_QUEST] = {'complete': True}
-        assert re.search(r'paardenvoer +0 koperstukken · met je voerbon', command('prijzen'))
+        assert re.search(r'paardenvoer +0\xa0ks · met je voerbon', command('prijzen'))
         assert '“Welkom!' not in command('kijk')
         command('newbie off')
         with redirect_stdout(StringIO()) as out:
             game.look(arriving=True)
-        assert '“Welkom!' in out.getvalue() and 'typ prijzen' not in out.getvalue()
+        assert '“Welkom!' in out.getvalue() and 'Typ prijzen' not in out.getvalue()
         assert 'PRIJSLIJST' in command('prijzen')
 
 print('PASS: sellers at shops and stables, entry greetings, aligned live prices, and help toggle')

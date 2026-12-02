@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game.quests import riverward_water as water
@@ -41,7 +42,7 @@ def stage(game, chapter, response, wrong, rejection):
     walk(game, chapter.START)
     run(game, 'quest antwoord ' + wrong, rejection)
     run(game, 'quest antwoord ' + response, 'Gebruik quest inleveren')
-    run(game, 'quest inleveren', str(chapter.reward) + ' koperstukken')
+    run(game, 'quest inleveren', format(chapter.reward_money, 'cijfer'))
     return terminal.Game(game.slot)
 
 
@@ -52,7 +53,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         slot = 'morning' if morning else 'afternoon'
         save = terminal.fresh()
         save['room'] = 'fd_nw_ext05'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'oost', 'tuinhek')
@@ -83,7 +84,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game.s['worldClock']['minute'] = start
         run(game, 'vul de fles', 'Je betaalt niets')
         game = terminal.Game(slot)
-        assert game.s['foundation']['coins'] == sum(chapter.reward for chapter in water.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(chapter.reward for chapter in water.STAGES)
         assert game.s['wilderness']['water'] == 1
         run(game, 'vul fles', 'bevat nog water')
         run(game, 'noord')

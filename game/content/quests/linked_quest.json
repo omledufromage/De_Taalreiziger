@@ -6,7 +6,7 @@
     "perform_print_2": "{location} — {command}.",
     "perform_print_3": " — {location}",
     "perform_print_4": "Lees eerst {needed}. Typ quest lees voor de vindplaatsen.",
-    "perform_print_5": "{result} Je krijgt {reward} koperstukken en 1 beroepservaring als {profession}.",
+    "perform_print_5": "{result} Je krijgt {reward:cijfer} en 1 beroepservaring als {profession}.",
     "perform_print_6": "{location} — {command}.",
     "perform_print_7": "Voer eerst de afgesproken handeling uit. {location} — {command}.",
     "remember_alternative_print": "Bron genoteerd. Lees ook de overige stukken en geef je eigen antwoord.",

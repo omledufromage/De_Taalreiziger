@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import advancement
 from game import terminal
 
@@ -36,11 +37,11 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert 'nog niet' in command(game, 'speld bemiddelaar')
     assert '0/4' in command(game, 'verzameling')
     assert 'onderzoeker' in command(game, 'specialisatie geleerde')
-    assert game.s['foundation']['coins'] == 300
+    assert purse.purse_value(game.s['foundation']) == 300
     assert '75 koperstukken' in command(game, 'specialisatie handelaar')
-    assert game.s['foundation']['coins'] == 300
+    assert purse.purse_value(game.s['foundation']) == 300
     command(game, 'specialisatie wissel bemiddelaar')
-    assert game.s['foundation']['coins'] == 225
+    assert purse.purse_value(game.s['foundation']) == 225
     game = terminal.Game('career')
     from game.quests.quest_system import LOCAL_QUESTS
     # Stage completion itself is exercised through hand-in in test_gray_harbor_chain.
@@ -55,7 +56,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert '30 koperstukken' in command(game, 'werk kies k2')
     assert '30 koperstukken' in command(game, 'werk')
     assert 'niet de gezochte' in command(game, 'werk antwoord morgen')
-    assert game.s['foundation']['coins'] == 225
+    assert purse.purse_value(game.s['foundation']) == 225
     assert '30 koperstukken' in command(game, 'werk antwoord 16.00')
     assert 'vakkracht' in command(game, 'beroep')
     assert 'weer van beroep wisselen' in command(game, 'beroep wissel geleerde')
@@ -67,7 +68,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert 'klasse balans' in command(game, 'specialisatie premie')
     game = terminal.Game('career')
     assert 'klasse balans' in command(game, 'specialisatie premie')
-    assert game.s['foundation']['coins'] == 225 + 30
+    assert purse.purse_value(game.s['foundation']) == 225 + 30
     assert game.s['foundation']['profession_xp'] == {'koerier': 9}
     command(game, 'speld af')
     assert advancement.active_classes(game.s) == ['bemiddelaar']
@@ -77,14 +78,14 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert game.s['foundation']['quest_state'] == 'delivery'
     command(game, *(['wacht 12'] * 3), 'reis neverwinter gewone', 'oost', 'oost')
     assert 'verstreken' in command(game, 'quest inleveren')
-    assert game.s['foundation']['coins'] == 260
+    assert purse.purse_value(game.s['foundation']) == 260
     command(game, 'west', 'west', 'reis waterdeep gewone', 'quest neem ' + terminal.quest_system.CONTRACT_ID, 'quest antwoord gewone 40 2')
     assert game.s['foundation']['quest_state'] == 'delivery'
     command(game, 'reis neverwinter gewone', 'oost', 'oost')
-    assert '110 koperstukken' in command(game, 'quest inleveren')
-    assert game.s['foundation']['coins'] == 290
+    assert '11 zilverstukken' in command(game, 'quest inleveren')
+    assert purse.purse_value(game.s['foundation']) == 290
     command(game, 'quest inleveren')
-    assert game.s['foundation']['coins'] == 290
+    assert purse.purse_value(game.s['foundation']) == 290
 
     game = start('geography', 'fd_ll_guild')
     command(game, 'zuid', 'noord')
@@ -101,7 +102,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert 'welke plek al open' in command(game, 'quest antwoord infobalie')
     command(game, 'quest antwoord in de wachtruimte', 'quest inleveren')
     assert 'vanaf acht uur' in command(game, 'onderzoek het routekaartje')
-    assert game.s['foundation']['coins'] == 314
+    assert purse.purse_value(game.s['foundation']) == 314
 
     game = start('advanced', 'fd_bg_r07')
     assert 'Wat mag in het openbare verslag? [B2]' in command(game, 'quest neem wat mag in het openbare verslag')
@@ -113,6 +114,6 @@ with TemporaryDirectory() as folder, patch.multiple(
     command(game, 'quest inleveren')
     game = terminal.Game('advanced')
     assert 'aantal blijft intern' in command(game, 'onderzoek het openbare verslag')
-    assert game.s['foundation']['coins'] == 336
+    assert purse.purse_value(game.s['foundation']) == 336
 
 print('PASS: career ranks, both active classes after reload, rare rewards, deadline retry, directions and NPC greeting')

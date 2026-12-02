@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import joiners_passage as passage
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -60,7 +61,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     act(game, repair.sources[1].command, repair.sources[1].text)
     act(game, 'west')
     act(game, 'quest antwoord c 100 droog', repair.feedback)
-    assert game.s['foundation']['coins'] == 300
+    assert purse.purse_value(game.s['foundation']) == 300
     act(game, 'quest antwoord ' + repair.answers[0], 'Gebruik quest inleveren')
     act(game, 'quest inleveren', '18 koperstukken')
     act(game, cross, 'op slot')
@@ -89,7 +90,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     assert clock_minutes(game.s['worldClock']) - before == 20
     game = terminal.Game('mare')
     act(game, 'quest inleveren', notice.result)
-    assert game.s['foundation']['coins'] == 345
+    assert purse.purse_value(game.s['foundation']) == 345
     act(game, cross, 'De bank van de schrijnwerker')
     act(game, 'zuid')
     act(game, 'oost')

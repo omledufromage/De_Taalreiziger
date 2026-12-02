@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game.quests import rebuilding_yard
 from game import terminal
@@ -27,7 +28,7 @@ def command(game, action, phrase=None, room=None):
 
 
 def coins(game):
-    return game.s['foundation']['coins']
+    return purse.purse_value(game.s['foundation'])
 
 
 with TemporaryDirectory() as tmp, patch.multiple(

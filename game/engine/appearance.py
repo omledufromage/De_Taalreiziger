@@ -5,6 +5,7 @@ CONTENT = load_content(__name__)
 
 from game.data import objects
 from game.engine import capacity, careers, magic_items, reward_perks
+from game.engine.echo import capitalize_first
 from game.language.answer_quality import normalize, strip_article
 
 
@@ -186,7 +187,7 @@ def handle(game, command):
     item = available[key]
     slot = item['slot']
     if verb == 'bekijk':
-        print(CONTENT.text('handle_print_6_message', value=item['nl'].capitalize()))
+        print(CONTENT.text('handle_print_6_message', value=capitalize_first(item['nl'])))
         if description := item.get('description'):
             print(description)
         if game.s['wear'].get(slot) == key:

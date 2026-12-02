@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game import terminal
 
 
@@ -22,7 +23,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
 ):
     initial = terminal.fresh()
     initial['room'] = 'fd_wd_school_desk'
-    initial['foundation']['coins'] = 0
+    initial['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('parent', initial)
     game = terminal.Game('parent')
 
@@ -63,14 +64,14 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'Oefentekst' not in repr(saved)
     assert saved['foundation']['institution_tasks']['schoolbericht']['writing_attempts'] == 1
     assert saved['foundation']['learning_evidence'] == []
-    assert saved['foundation']['coins'] == 0
+    assert purse.purse_value(saved['foundation']) == 0
 
     game = terminal.Game('parent')
     assert 'de melding is geregistreerd' in command(game, 'quest inleveren')
     assert 'geen tweede betaling' in command(game, 'quest inleveren')
     assert 'Zelfcheck' in command(game, 'quest voorbeeld')
     evidence, = game.s['foundation']['learning_evidence']
-    assert evidence['attempts'] == 5 and game.s['foundation']['coins'] == 25
+    assert evidence['attempts'] == 5 and purse.purse_value(game.s['foundation']) == 25
     assert game.s['foundation']['institution_tasks']['schoolbericht']['writing_attempts'] == 1
 
     role_plays = (

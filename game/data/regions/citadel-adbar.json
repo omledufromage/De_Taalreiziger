@@ -406,7 +406,7 @@
         "participle": "gevraagd"
       },
       "item": "item_fd_ca_r05",
-      "npc": "Handelaar Nori",
+      "npc": "Handelaarster Nori",
       "intro": "In de overdekte markt worden brood, water en werkhandschoenen verkocht. Twee handelaren leggen uit waarom sommige producten hier meer kosten dan in het dal.",
       "focus": [
         {
@@ -421,9 +421,16 @@
         "zuid": "fd_ca_r09"
       },
       "quests": [],
-      "dialogue": "Wat wil je kopen voor de volgende reis?",
+      "dialogue": "Wat wilt u kopen voor de volgende reis?",
       "feature": null,
-      "npc_description": "Nori draagt een donkere schort en houdt een overzicht van de voorraden bij. Ze geeft klanten rustig uitleg over de prijzen."
+      "npc_description": "Nori draagt een donkere schort en houdt een overzicht van de voorraden bij. Ze geeft klanten rustig uitleg over de prijzen.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Nori",
+      "npc_register": "u",
+      "npc_aliases": [
+        "handelaar",
+        "Handelaar Nori"
+      ]
     },
     {
       "id": "fd_ca_r06",

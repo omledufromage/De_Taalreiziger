@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import foundation
 from game.engine import journey_planner
 from game.quests import stable_hire as quest
@@ -55,7 +56,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     for slot, funds in (('walk', 0), ('ride', foundation.RIDE_FARE)):
         save = terminal.fresh()
         save['room'] = 'fd_wd_stop'
-        save['foundation']['coins'] = funds
+        save['foundation']['purse'] = purse.from_legacy(funds)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'atlas', 'Waterdeep')
@@ -115,6 +116,6 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game = terminal.Game(slot)
         run(game, 'quest inleveren', terms.result)
         walk(game, quest.WATERDEEP)
-        assert game.s['foundation']['coins'] == offer.reward + terms.reward
+        assert purse.purse_value(game.s['foundation']) == offer.reward + terms.reward
         assert len(game.s['foundation']['learning_evidence']) == 2
         print(f'PASS: {slot} outward, free return, factual comparison and hire terms')

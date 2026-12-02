@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import luskan_apprentice as story
 from game.engine import magic_items
@@ -83,6 +84,6 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, story.RISKE_REPLY, 'eigen sjaal')
         assert all(quest_system.done(game.s, stage.KEY) for stage in story.STAGES)
         assert not any(quest_system.done(game.s, stage.KEY) for stage in silver_marches.STAGES)
-        assert game.s['foundation']['coins'] == 300 + sum(stage.reward for stage in story.STAGES)
+        assert purse.purse_value(game.s['foundation']) == 300 + sum(stage.reward for stage in story.STAGES)
 
 print('PASS: Luskan ordinary or ring hearing, both corrections, unchanged coastal paths and persisted outcomes')

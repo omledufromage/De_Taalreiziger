@@ -1,6 +1,6 @@
 # Quality Assurance — binding execution guide (V10.0 alpha7)
 
-**Authority:** The root `LANGUAGE_LEARNING_CHARTER.md` overrides this guide. An AI agent must read it in full and then this guide **before editing game content**. The QA command is `python3 quality/audit.py` from the project root; generated reports go to `quality/reports/latest.json` and `latest.md`. Do not edit the generated report by hand.
+**Authority:** The root `LANGUAGE_LEARNING_CHARTER.md` overrides this guide. An AI agent must read it in full and then this guide **before editing game content**. The QA command is the project's quality audit (kept in the private repository; not part of the public copy), run from the project root; it writes a JSON and a Markdown report. Do not edit the generated report by hand. In the public copy, run the fast tests, `python3 tools/run_tests.py`.
 
 ## Release stages and interpretation
 
@@ -53,11 +53,9 @@ Each Q1–Q7 records an assessment **and evidence**, not only a checkbox. Test a
 
 ### Always-run command
 
-```bash
-python3 quality/audit.py
-```
+Run the project's quality audit (kept in the private repository; not part of the public copy) from the project root. In the public copy, run `python3 tools/run_tests.py` instead.
 
-The runner executes key regression suites and its additional checks, then writes a machine-readable report with statuses `PASS`, `FAIL`, `NOT_ASSESSED`. A `PASS` reports what the **automated test** checked, not a blanket educational guarantee. A `NOT_ASSESSED` is an explicit blocker for asserting independent linguistic certification; it is allowed in an honestly labelled alpha checkpoint. Nonzero exit on mechanical failure.
+The audit executes key regression suites and its additional checks, then writes a machine-readable report with statuses `PASS`, `FAIL`, `NOT_ASSESSED`. A `PASS` reports what the **automated test** checked, not a blanket educational guarantee. A `NOT_ASSESSED` is an explicit blocker for asserting independent linguistic certification; it is allowed in an honestly labelled alpha checkpoint. Nonzero exit on mechanical failure.
 
 ### Reviewer workflow and code changes
 
@@ -89,7 +87,7 @@ The runner executes key regression suites and its additional checks, then writes
 4. The protected-plant case requires a permitted cultivated cutting and prohibits collecting protected wild plants. The cutting is tracked as protected quest state, not a merchant-saleable good.
 5. Tests must exercise real terminal movement along at least one entire office–clue–office path, not merely set internal room IDs.
 6. All 33 archive gateways remain reciprocal; the 2,112 archived thematic rooms and 64 original wilderness rooms remain accessible and **not linguistically certified**.
-7. Run `tests/test_alpha6_narrative_cases.py` and `python3 quality/audit.py`. Never equate 7/7 preliminary agent checkmarks with independent native-speaker language certification.
+7. Run `tests/test_alpha6_narrative_cases.py` and the project's quality audit. Never equate 7/7 preliminary agent checkmarks with independent native-speaker language certification.
 
 ## Alpha 7 additional binding checks
 
@@ -108,7 +106,7 @@ The runner executes key regression suites and its additional checks, then writes
 - **Quest integrity**: Four new cases use **quest only**, actual documents/witnesses in town, three comprehension facts, cited conclusion and in-person report. Wrong answers/unsupported conclusions grant no money, and completed tasks cannot pay twice after save/reload. Formal Q1–Q7 design evidence in `quality/reviews.json`; neither agent-authored checks nor unit tests certify native-quality Dutch.
 - **Economy**: All ten towns have markets and paid workposts. All caravan fares can be recovered locally by a zero-currency character over up to three verified distinct paid jobs. The working system permits waiting another in-game day when needed; no cash softlocks.
 - **Real counts**: Current world 2,351 rooms / 44 regions / 151 subregions; 2,196 walking-reachable from old start, 2,351 with paid travel; 25 provisional language-task records (21 pre-Alpha8 + 4 new). All 2,176 old rooms accessible but 0 individually editorially recertified. Retain PENDING manual reviews for all 104 new rooms; automated structural checks are **not** quality scores.
-- **Release verification**: `python3 quality/audit.py` includes all prior suites and Alpha8's new regression test; doc/checkpoint versions and the packaged ZIP's source must agree. Independent Dutch editor/CEFR review and novel transfer tests remain `NOT_ASSESSED`.
+- **Release verification**: the project's quality audit includes all prior suites and Alpha8's new regression test; doc/checkpoint versions and the packaged ZIP's source must agree. Independent Dutch editor/CEFR review and novel transfer tests remain `NOT_ASSESSED`.
 
 
 ## Alpha9 mandatory city-first lore verification and regression gates
@@ -118,4 +116,4 @@ The runner executes key regression suites and its additional checks, then writes
 - Total 2,418 active rooms/48 regions/158 subregions; 2,176 accessible legacy rooms unchanged and **zero** individually recertified. Alpha8's 104 rooms continue under their historical regression slice; don't weaken old negative/quest tests to achieve release PASS.
 - 14 market, guild and caravan services in the actual live graph. Tests must cover multiword destinations and preventing unhandled `reis gewone` at newly introduced stops; multi-day road services may abstract intermediate points but not pretend a single footstep.
 - Two new civic cases must satisfy the charter's seven mandatory gates: inspect original Dutch sources in two physical rooms; talk to two witnesses with distinct topics; identify three independently supported facts; give a cited conclusion; submit to the proper NPC. Test wrong guesses, no early payout, repeat completion, and save/reload. Automated fact matching does **not** assess unrestricted Dutch reasoning, legal findings or grammar.
-- Run `tests/test_alpha9_major_cities_and_lore.py` and `python3 quality/audit.py`. File and heading versions must agree. Audit output must mark independent editorial validation and transfer evidence `NOT_ASSESSED`.
+- Run `tests/test_alpha9_major_cities_and_lore.py` and the project's quality audit. File and heading versions must agree. Audit output must mark independent editorial validation and transfer evidence `NOT_ASSESSED`.

@@ -123,8 +123,11 @@
         "oost": "fd_df_guild"
       },
       "quests": [],
-      "dialogue": "Je kunt hier brood en water kopen. Vraag naar de prijs als je wilt vergelijken.",
-      "npc_description": "Timo heeft grijs haar, draagt een wit schort en klopt het meel van zijn handen. Hij controleert de broden op de houten toonbank."
+      "dialogue": "U kunt hier brood en water kopen. Vraag naar de prijs als u wilt vergelijken.",
+      "npc_description": "Timo heeft grijs haar, draagt een wit schort en klopt het meel van zijn handen. Hij controleert de broden op de houten toonbank.",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Timo",
+      "npc_register": "u"
     },
     {
       "id": "fd_df_guild",

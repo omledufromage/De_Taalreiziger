@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import northern_everyday
 from game.quests import quest_system
@@ -41,7 +42,7 @@ with TemporaryDirectory() as temp, patch.multiple(
 ):
     save = terminal.fresh()
     save['room'] = 'fd_sm_r00'
-    save['foundation']['coins'] = 0
+    save['foundation']['purse'] = purse.from_legacy(0)
     terminal.persist('northern', save)
     game = terminal.Game('northern')
     for stage, (wrong, right, model) in zip(northern_everyday.STAGES, answers, strict=True):
@@ -61,13 +62,13 @@ with TemporaryDirectory() as temp, patch.multiple(
         run(game, 'quest antwoord ' + right, stage.result)
         with patch('builtins.input', return_value='Mijn korte eigen zin'):
             run(game, 'quest schrijf', model, 'Je tekst blijft buiten je opgeslagen spel')
-        run(game, 'quest inleveren', f'{stage.reward} koperstukken')
+        run(game, 'quest inleveren', format(stage.reward_money, 'cijfer'))
         run(game, 'quest inleveren')
         game = terminal.Game('northern')
         run(game, 'bekijk ' + stage.outcome_fixture, stage.result)
     assert 'Mijn korte eigen zin' not in str(game.s)
     assert not game.s['foundation']['journeys']
-    assert game.s['foundation']['coins'] == 28
+    assert purse.purse_value(game.s['foundation']) == 28
     evidence = game.s['foundation']['learning_evidence']
     assert [entry['task'] for entry in evidence] == [stage.KEY for stage in northern_everyday.STAGES]
     assert all(entry['attempts'] == 2 for entry in evidence)

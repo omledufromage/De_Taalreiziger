@@ -1,4 +1,6 @@
 """Career benefits and quest mementos in existing rooms."""
+from game.engine import purse
+from game.engine import money as money_format
 
 from game.content import load_content
 from game.data.economy import amount as economy_amount
@@ -6,6 +8,7 @@ from game.data.economy import amount as economy_amount
 CONTENT = load_content(__name__)
 
 from game.data import objects
+from game.engine.echo import capitalize_first
 from game.terminal_colors import dialogue
 from game.engine.class_actions import ACTIONS, ALIASES, LABELS
 from game.engine.professions import SPECIALISATIONS
@@ -56,7 +59,10 @@ def specialization(game, action):
             count = sum(a.role == role and save.get('class_actions', {}).get(a.key) == 'uitgevoerd' for a in ACTIONS)
             print(CONTENT.text('specialization_print_2', value=LABELS[role], count=count))
         print(CONTENT.text('specialization_print_5'))
-        print(CONTENT.text('specialization_print', SWITCH_FEE=SWITCH_FEE))
+        if p.get('specialisation_changed'):
+            print(CONTENT.text('specialization_print_paid', SWITCH_FEE=SWITCH_FEE))
+        else:
+            print(CONTENT.text('specialization_print', SWITCH_FEE=SWITCH_FEE))
         return True
     if action == 'premie':
         print(CONTENT.text('specialization_print_6'))
@@ -74,10 +80,10 @@ def specialization(game, action):
         if not confirmed:
             print(CONTENT.text('specialization_print_3', SWITCH_FEE=SWITCH_FEE, choice=choice))
             return True
-        if f['coins'] < SWITCH_FEE:
+        if purse.purse_value(f) < SWITCH_FEE:
             print(CONTENT.text('specialization_print_4', SWITCH_FEE=SWITCH_FEE))
             return True
-        f['coins'] -= SWITCH_FEE
+        money_format.announce_change(purse.pay(f, SWITCH_FEE))
     p['specialisation_changed'] = True
     p['specialisation'] = choice
     if ALIASES.get(p.get('secondary_specialisation'), p.get('secondary_specialisation')) == choice:
@@ -94,8 +100,8 @@ def collection(game, action):
         count = sum(has_reward(save, quest) for quest in COINS)
         print(CONTENT.text('collection_print', count=count, value=len(COINS)))
         for quest, (name, clue) in COINS.items():
-            print(CONTENT.text('collection_print_2', value=name if has_reward(save, quest) else CONTENT.text('reward_not_found'), clue=clue))
-        print(CONTENT.text('collection_print_7_message', value=objects.item('two_trades_pin')['nl'], value_2=CONTENT.text('collection_print_8') if owned else CONTENT.text('collection_print_9')))
+            print(CONTENT.text('collection_print_2', value=capitalize_first(name) if has_reward(save, quest) else CONTENT.text('reward_not_found'), clue=clue))
+        print(CONTENT.text('collection_print_7_message', value=capitalize_first(objects.item('two_trades_pin')['nl']), value_2=CONTENT.text('collection_print_8') if owned else CONTENT.text('collection_print_9')))
         return True
     if not owned:
         print(CONTENT.text('collection_print_3'))

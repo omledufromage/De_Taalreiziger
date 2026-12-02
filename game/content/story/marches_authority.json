@@ -9,7 +9,8 @@
     "observe_print_spoken_line_2": "”",
     "local_scene_return": "Methrammar houdt tijd vrij voor vragen. Typ ",
     "observe_print_spoken_line_3": "Methrammar: “",
-    "gate_witness_request": "Ik wil van de mensen aan de poort horen wat ze zelf hebben meegemaakt. De wacht kan alvast een vrij pad aanwijzen."
+    "gate_witness_request": "Ik wil van de mensen aan de poort horen wat ze zelf hebben meegemaakt. De wacht kan alvast een vrij pad aanwijzen.",
+    "local_scene_choice": "{road} of {taern}."
   },
   "answers": {},
   "feedback": {}

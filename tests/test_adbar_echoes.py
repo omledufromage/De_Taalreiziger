@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import adbar_echoes as story
 from game.engine import journey_planner
 from game.engine import magic_items
@@ -44,7 +45,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     for gear in (False, True):
         name = 'amulet' if gear else 'foot'
         save = terminal.fresh()
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         if gear:
             save['foundation'].setdefault('narrative_cases', {})['karavaan'] = {'complete': True}
         terminal.persist(name, save)
@@ -58,7 +59,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             walk(game, story.LANDING)
             current = clean_clock(game.s['worldClock'])['minute']
             advance_clock(game.s, (14 * 60 - current) % 1440)
-            act(game, 'gebruik amulet', 'Het amulet blijft koud')
+            act(game, 'gebruik amulet', 'De amulet blijft koud')
             advance_clock(game.s, 2 * 60)
             act(game, 'gebruik amulet', 'ten westen')
             act(game, 'west')
@@ -87,7 +88,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'quest inleveren', story.REUNION)
         act(game, 'kijk', 'kleine deur blijft dicht')
         act(game, 'quest inleveren', story.REUNION)
-        assert game.s['foundation']['coins'] == sum(stage.reward for stage in story.STAGES)
+        assert purse.purse_value(game.s['foundation']) == sum(stage.reward for stage in story.STAGES)
         walk(game, story.NOTICE)
         act(game, story.COMFORT, 'naast Elsa zitten')
         act(game, 'bekijk jaar', 'een dwergenkind')

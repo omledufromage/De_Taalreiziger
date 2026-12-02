@@ -2,7 +2,7 @@
   "module": "stable_hire",
   "title": "Een paard voor één traject",
   "texts": {
-    "stages_1_result": "De bode krijgt het aanbod voor het huurpaard: {RIDE_HOURS} uur en {RIDE_FARE} koperstukken.",
+    "stages_1_result": "De bode krijgt het aanbod voor het huurpaard: de rit duurt {RIDE_HOURS} uur en kost {RIDE_FARE} koperstukken.",
     "stages_answers_1": "paard {RIDE_FARE} {RIDE_HOURS}",
     "stages_1_answers_2": "huurpaard {RIDE_FARE} {RIDE_HOURS}",
     "1_sources_2_text": "Van Waterdeep naar Leilon: begeleid paard, {RIDE_FARE} koperstukken en {RIDE_HOURS} uur. Snelle karavaan, {value} koperstukken en {value_4} uur. Reistijd vanaf elk vertrekpunt. De wandelroute is gratis maar duurt langer dan dertien uur.",

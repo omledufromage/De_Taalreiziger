@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import quest_system
 from game.quests import silverymoon_music as music
 from game import terminal
@@ -87,7 +88,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     game = terminal.Game('music')
     command(game, 'onderzoek de terugbrengkaart', repair.result)
     assert all(quest_system.done(game.s, stage.KEY) for stage in music.STAGES)
-    assert game.s['foundation']['coins'] == 300 - 36 + 16 + 29
+    assert purse.purse_value(game.s['foundation']) == 300 - 36 + 16 + 29
     assert [e['attempts'] for e in game.s['foundation']['learning_evidence']] == [3, 3]
 
     command(game, 'oost', room=music.COATS)

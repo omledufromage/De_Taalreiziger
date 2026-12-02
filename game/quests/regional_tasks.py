@@ -4,6 +4,7 @@ Never grade free-form Dutch grammar; wrong choices retain the source and support
 """
 from game.content import load_content
 from game.data.economy import amount as economy_amount
+from game.engine import purse
 
 CONTENT = load_content(__name__)
 
@@ -81,7 +82,7 @@ def handle(g,raw):
             print(CONTENT.text('handle_print_10'));return True
         if state['stage']<=len(task['questions']):
             print(CONTENT.text('handle_print_11'));return True
-        state['complete']=True;f['coins']+=task['reward']
+        state['complete']=True;purse.receive(f, task['reward'])
         f['learning_evidence'].append({'task':task['id'],'skill':CONTENT.text('handle_skill'),
             'result':CONTENT.feedback('handle_result'),'attempts':state['attempts'],
             'assessment_limits':CONTENT.text('handle_assessment_limits')})

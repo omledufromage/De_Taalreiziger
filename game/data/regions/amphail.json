@@ -144,9 +144,12 @@
         "oost": "fd_am_guild"
       },
       "quests": [],
-      "dialogue": "Voor de reis kun je brood kopen. Paardenvoer wordt apart verkocht.",
+      "dialogue": "Voor de reis kunt u brood kopen. Paardenvoer wordt apart verkocht.",
       "npc_description": "Wout draagt een groene pet en een schort met veel zakken. Hij zet duidelijke prijsbordjes voor de producten.",
-      "feature": null
+      "feature": null,
+      "npc_pronoun": "hij",
+      "npc_short_name": "Wout",
+      "npc_register": "u"
     },
     {
       "id": "fd_am_stop",

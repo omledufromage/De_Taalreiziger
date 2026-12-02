@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import gray_harbor_chain as harbor
 from game.quests import quest_system
 from game import terminal
@@ -42,7 +43,7 @@ with TemporaryDirectory() as temp, patch.multiple(
     assert harbor.TITLE in command(game, 'quest reeks')
     command(game, "reis baldur's gate gewone")
     assert game.s['room'] == GATE
-    balance = game.s['foundation']['coins']
+    balance = purse.purse_value(game.s['foundation'])
     command(game, 'zuid', 'zuid', 'oost', 'zuid', 'zuid')
     assert game.s['room'] == harbor.START
     command(game, 'west', 'west')
@@ -91,7 +92,7 @@ with TemporaryDirectory() as temp, patch.multiple(
     assert game.s['room'] == BENCH
     assert 'Controleur Yara' in command(game, 'bekijk yara')
     assert new_rooms <= set(game.s['visited'])
-    assert game.s['foundation']['coins'] == balance + sum(stage.reward for stage in harbor.STAGES)
+    assert purse.purse_value(game.s['foundation']) == balance + sum(stage.reward for stage in harbor.STAGES)
     assert [entry['task'] for entry in game.s['foundation']['learning_evidence']] == [stage.KEY for stage in harbor.STAGES]
     command(game, 'oost', 'noord', 'noord', 'noord', 'west', 'noord', 'noord')
     assert game.s['room'] == GATE

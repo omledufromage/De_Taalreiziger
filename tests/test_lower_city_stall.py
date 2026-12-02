@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import lower_city_stall as stall
 from game.quests import quest_system
 from game import terminal
@@ -37,7 +38,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     state['room'] = 'fd_df_stop'
     terminal.persist('stall', state)
     game = terminal.Game('stall')
-    balance = game.s['foundation']['coins']
+    balance = purse.purse_value(game.s['foundation'])
     command(game, "reis Baldur's Gate gewone", '90 koperstukken', 'fd_bg_r00')
     command(game, 'quest reeks', stall.TITLE)
     for _ in range(2):
@@ -72,11 +73,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'zuid', room=stall.NOTICE)
     command(game, 'quest antwoord zijstraat verhuist', 'Gaat de wijziging over de kar')
     command(game, 'quest antwoord zijstraat blijft', 'Zelfcheck')
-    command(game, 'quest inleveren', '30 koperstukken')
+    command(game, 'quest inleveren', '3 zilverstukken')
     command(game, 'quest inleveren')
     game = terminal.Game('stall')
     command(game, 'onderzoek het buurtbericht', 'Tafel B blijft op haar vergunde plek')
-    assert game.s['foundation']['coins'] == balance - 90 + 16 + 30
+    assert purse.purse_value(game.s['foundation']) == balance - 90 + 16 + 30
     assert all(quest_system.done(game.s, stage.KEY) for stage in stall.STAGES)
     assert [e['attempts'] for e in game.s['foundation']['learning_evidence']] == [2, 2]
     command(game, 'oost', room=stall.ALCOVE)

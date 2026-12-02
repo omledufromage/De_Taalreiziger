@@ -459,7 +459,10 @@
       "dialogue": "Vraag gerust hoe oud de vangst is en hoeveel een portie kost.",
       "feature": null,
       "npc_description": "Merel is een mens uit Yartar. Op haar blauwe schort zitten druppels. Ze legt de vis van vandaag in een ondiepe bak dicht bij het bord met de vangstdatum.",
-      "npc_ancestry": "mens"
+      "npc_ancestry": "mens",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Merel",
+      "npc_register": "u"
     },
     {
       "id": "fd_yt_r08",

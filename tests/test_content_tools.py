@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT))
 
 import game.content  # noqa: E402
 from game.content import ContentError, load_content, read_content  # noqa: E402
-from tools.validate_content import RETIRED_KEYS, validate  # noqa: E402
+from tools.validate_content import RETIRED_KEYS, validate, validate_economy  # noqa: E402
 
 
 def rejects(root, message):
@@ -138,5 +138,32 @@ with TemporaryDirectory() as folder:
 # The real content files all load.
 for path in sorted((ROOT / 'game/content').rglob('*.json')):
     assert isinstance(read_content(path), dict), path
+
+# Economy checks (CR-E-4): rates, dock_cart quotes and the coin field.
+import copy  # noqa: E402
+real_economy = json.loads((ROOT / 'game/data/economy.json').read_text(encoding='utf-8'))
+validate_economy(real_economy)
+
+
+def bad_economy(change, message):
+    economy = copy.deepcopy(real_economy)
+    change(economy)
+    try:
+        validate_economy(economy)
+    except ValueError as error:
+        assert message in str(error), (message, error)
+    else:
+        raise AssertionError(f'economy accepted: {message}')
+
+
+bad_economy(lambda e: e['other']['coins.zilverstuk'].update(amount=0), 'coins.zilverstuk must be a positive integer')
+bad_economy(lambda e: e['other']['coins.goudstuk'].update(amount=-5), 'invalid or missing amount')
+bad_economy(lambda e: e['other']['coins.goudstuk'].update(amount=2.5), 'invalid or missing amount')
+bad_economy(lambda e: e['other']['coins.goudstuk'].update(amount=10), 'zilverstuk must be below coins.goudstuk')
+bad_economy(lambda e: e['other']['coins.goudstuk'].update(amount=5), 'zilverstuk must be below coins.goudstuk')
+bad_economy(lambda e: e['other'].pop('dock_cart.quote.haast'), "missing ['dock_cart.quote.haast']")
+bad_economy(lambda e: e['other']['dock_cart.quote.afhalen'].update(coin='zilver'), 'are copper')
+bad_economy(lambda e: e['other']['dock_cart.budget'].update(coin='goud'), 'are copper')
+bad_economy(lambda e: e['other']['reward_perks.shop_discount'].update(coin='zilver'), 'a percent entry has no coin type')
 
 print('PASS: validator accepts format specs, catches inline Dutch and checks retired keys; loader names broken content files')

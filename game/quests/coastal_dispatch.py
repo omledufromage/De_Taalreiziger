@@ -1,10 +1,11 @@
 """A time-sensitive dispatch using the live Waterdeep–Neverwinter services."""
 from game.content import load_content
-from game.data.economy import amount as economy_amount
+from game.data.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
 import re
+from game.engine import purse
 
 from game.engine import foundation
 from game.engine import reward_perks
@@ -18,10 +19,10 @@ PIER = 'fd_wd_ext00'
 LANDING = 'fd_nw_ext01'
 SUBMIT = 'fd_nw_ext04'
 BRIEFS = {
-    'depot': {'hours': 40, 'budget': economy_amount('other', 'coastal_dispatch.depot.budget', 'amount'), 'reward': economy_amount('quests', 'coastal_dispatch.depot.reward', 'reward'),
+    'depot': {'hours': 40, 'budget': economy_amount('other', 'coastal_dispatch.depot.budget', 'amount'), 'reward': economy_amount('quests', 'coastal_dispatch.depot.reward', 'reward'), 'reward_money': economy_money('quests', 'coastal_dispatch.depot.reward', 'reward'),
               'need': CONTENT.text('briefs_depot_need'),
               'outcome': CONTENT.text('briefs_depot_outcome')},
-    'omleiding': {'hours': 30, 'budget': economy_amount('other', 'coastal_dispatch.omleiding.budget', 'amount'), 'reward': economy_amount('quests', 'coastal_dispatch.omleiding.reward', 'reward'),
+    'omleiding': {'hours': 30, 'budget': economy_amount('other', 'coastal_dispatch.omleiding.budget', 'amount'), 'reward': economy_amount('quests', 'coastal_dispatch.omleiding.reward', 'reward'), 'reward_money': economy_money('quests', 'coastal_dispatch.omleiding.reward', 'reward'),
                   'need': CONTENT.text('briefs_omleiding_need'),
                   'outcome': CONTENT.text('briefs_omleiding_outcome')},
 }
@@ -137,14 +138,14 @@ def perform(g, action):
             print(CONTENT.text('perform_print_12'))
             return True
         task['complete'] = True
-        f['coins'] += brief['reward']
+        purse.receive(f, brief['reward_money'])
         f['learning_evidence'].append({
             'task': KEY, 'brief': task.get('brief', 'depot'), 'skill': CONTENT.text('perform_skill'),
             'result': CONTENT.feedback('perform_result'), 'attempts': task['attempts'],
             'assessment_limits': CONTENT.text('perform_assessment_limits'),
         })
         g.save()
-        print(CONTENT.text('perform_print', value=brief['outcome'], value_2=brief['reward']))
+        print(CONTENT.text('perform_print', value=brief['outcome'], value_2=brief['reward_money']))
         return True
     print(CONTENT.text('perform_print_4'))
     return True

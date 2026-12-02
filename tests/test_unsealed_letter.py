@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game import terminal
@@ -52,7 +53,7 @@ with TemporaryDirectory() as temp, patch.multiple(
     for publication in ('board', 'workshops'):
         save = terminal.fresh()
         save['room'] = 'fd_sm_r00'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(publication, save)
         game = terminal.Game(publication)
         run(game, 'quest route een brief zonder zegel', 'De toegang tot het studiehuis')
@@ -105,7 +106,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         run(game, 'praat runa over de verspreiding', 'Op het programmabord' if publication == 'board'
             else 'De werkplaatsen hebben onze brief gekregen')
         assert not game.s['foundation']['journeys']
-        assert game.s['foundation']['coins'] == 19 + 22 + 29 + 38
+        assert purse.purse_value(game.s['foundation']) == 19 + 22 + 29 + 38
         assert 'Zelf opgestelde begeleidende zinnen' not in str(game.s)
         assert [entry['task'] for entry in game.s['foundation']['learning_evidence']] == [stage.KEY for stage in letter.STAGES]
         assert all(entry['attempts'] == 2 for entry in game.s['foundation']['learning_evidence'])

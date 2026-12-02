@@ -130,6 +130,11 @@
           "Give your answer in the requested form."
         ],
         [
+          "quest keuzes",
+          "Toon de antwoordopties bij de huidige vraag, in opdrachten met keuzes.",
+          "Show the answer options for the current question, in quests with choices."
+        ],
+        [
           "quest conclusie <keuze> <bron>",
           "Kies in een onderzoek een conclusie en de bron die ze ondersteunt.",
           "In an investigation, choose a conclusion and its supporting source."
@@ -143,6 +148,11 @@
           "quest inleveren",
           "Meld je bij de opdrachtgever om verslag uit te brengen, werk af te geven of een levering te voltooien.",
           "Report to the quest giver to give an account, submit work, or complete a delivery."
+        ],
+        [
+          "quest vervolg [keuze]",
+          "Sommige opdrachten hebben een vervolg: een keuze voordat je de opdracht inlevert, of een extra oefening daarna. De opdracht zegt wanneer en in welke vorm.",
+          "Some quests have a follow-up: a choice before you hand in, or an extra exercise afterwards. The quest says when and in which form."
         ]
       ]
     },

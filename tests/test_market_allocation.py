@@ -9,6 +9,7 @@ from time import perf_counter
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import market_allocation as quest
 from game import terminal
 
@@ -32,7 +33,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         started = perf_counter()
         save = terminal.fresh()
         save['room'] = 'fd_wd_ext01'
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         terminal.persist(slot, save)
         game = terminal.Game(slot)
         run(game, 'quest reeks waterdeep', quest.TITLE)
@@ -56,7 +57,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'w', 'Het ontvangstloket voor papier')
         run(game, 'quest antwoord 12 0', receipt.feedback)
         run(game, 'quest inleveren', 'Geef eerst een antwoord')
-        assert game.s['foundation']['coins'] == 0
+        assert purse.purse_value(game.s['foundation']) == 0
         assert not game.s['foundation']['learning_evidence']
         run(game, 'quest antwoord 8 naar de markt 4 apart', receipt.result)
         run(game, 'quest inleveren', receipt.result)
@@ -90,7 +91,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'o', 'De binnenplaats van de rijhuizen')
         run(game, 'onderzoek het marktbericht', allocation)
         assert (quest.SPLIT if allocation == quest.SCHOOL else quest.SCHOOL) not in announcement
-        assert game.s['foundation']['coins'] == receipt.reward + plan.reward
+        assert purse.purse_value(game.s['foundation']) == receipt.reward + plan.reward
         assert len(game.s['foundation']['learning_evidence']) == 2
         assert not game.s['foundation']['journeys']
         print(f'PASS: {slot} allocation, source gates, writing and persisted board ({perf_counter() - started:.2f} s scripted)')

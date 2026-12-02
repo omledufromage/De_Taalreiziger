@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import dock_permit as permit
 from game.engine import journey_planner
 from game.quests import quest_system
@@ -110,7 +111,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         run(game, 'praat jasmin over het vervolg', 'waarvoor ik getekend heb' if branch == 'register'
             else 'Tot het overleg lossen wij verder')
         assert 'Eigen bericht voor de gebruikers' not in str(game.s)
-        assert game.s['foundation']['coins'] == 300 + 19 + 25 + 31 + 39
+        assert purse.purse_value(game.s['foundation']) == 300 + 19 + 25 + 31 + 39
         evidence = game.s['foundation']['learning_evidence']
         assert [entry['task'] for entry in evidence] == [stage.KEY for stage in permit.STAGES]
         assert all(entry['attempts'] == 2 for entry in evidence)

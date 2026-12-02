@@ -19,13 +19,13 @@ import sys
 
 from game.content import load_content
 from game.data import objects
-from game.engine import carried_items, foundation
+from game.engine import carried_items, echo, foundation
 from game.language.answer_quality import normalize, strip_article
 from game.quests.discovery import NAME_PARTICLES, name_forms
 
 CONTENT = load_content(__name__)
 TALK_VERBS = ('praat', 'spreek')
-PARCEL_NAMES = frozenset({'pakket'})  # the delivery parcel has no inventory entry; this is the word the game uses
+PARCEL_NAMES = frozenset({'pakket'})  # the delivery parcel is listed by carried_items while the contract holds it; this is the word the game uses
 CONTRACT_RECEIVERS = foundation.CONTRACT_RECEIVERS
 ARTICLES = frozenset({'de', 'het', 'een'})
 
@@ -222,9 +222,29 @@ def talk(game, verb, rest, probe):
                 if probe(f'{command} {form}' + (f' {link} {topic_text}' if topic_text else '')):
                     return True
     if topic:
+        if offered_action(game, person, topic, probe):
+            return True
         print(CONTENT.text('talk_nothing_about', name=person['npc'], topic=topic))
         return True
     return probe('praat ' + normalize(person['npc']), generic=True)
+
+
+# A topic that is the command for what the room's own person offers (`vraag linde naar prijzen` runs `prijzen`, `vraag
+# bas naar werk` runs `werk`) instead of "nothing to tell". Only the command words themselves: synonyms are Dutch text.
+OFFERS = {
+    'prijzen': lambda room: room in foundation.SHOP_ROOMS or room in foundation.RIDE_STABLES,
+    'werk': lambda room: room in foundation.GUILDS,
+}
+
+
+def offered_action(game, person, topic, probe):
+    """Run the action the room offers when `topic` is its command word and `person` is the room's own person."""
+    if person['npc'] != game.room.get('npc'):
+        return False
+    words = [word for word in normalize(topic).split() if word not in ARTICLES]
+    if len(words) == 1 and words[0] in OFFERS and OFFERS[words[0]](game.room['id']):
+        return probe(words[0])
+    return False
 
 
 def say_ask_who(game, probe):
@@ -249,16 +269,40 @@ def carried_entries(game):
     return [*carried_items.entries(game.s), *carried_items.stored_entries(game.s)]
 
 
+# A typed word counts as the end of a longer word of the name (a compound) only when it has at least five letters
+# and what stands in front of it is at least four letters: `omslag` in `verzendomslag`, but not `raam` in `kraam`,
+# `lage` in `etalage`, `tekening` in `aantekening` or `vraag` in `aanvraag` (a prefix such as `aan` is short).
+COMPOUND_MIN, HEAD_MIN = 5, 4
+
+
+def compound_end(typed, word):
+    """Whether `typed` is the last part of the compound `word`."""
+    return len(typed) >= COMPOUND_MIN and word.endswith(typed) and len(word) - len(typed) >= HEAD_MIN
+
+
 def word_run(name, label):
     """Whether the words of `name` are a run of consecutive words of `label` (`bericht` in `het bericht uit triboar`).
-    A word may also be the end of a compound word of the label (`omslag` in `verzendomslag`, at least four letters)."""
+    A word may also be the end of a compound word of the label (`omslag` in `verzendomslag`), see `compound_end`."""
     words, wanted = strip_article(label).split(), name.split()
 
     def same(typed, word):
-        return typed == word or (len(typed) >= 4 and word.endswith(typed))
+        return typed == word or compound_end(typed, word)
 
     return bool(wanted) and any(all(same(typed, word) for typed, word in zip(wanted, words[at:at + len(wanted)]))
                                 for at in range(len(words) - len(wanted) + 1))
+
+
+def ending_candidates(game, name):
+    """The labels (with article) of the objects here or carried that have a word ending in the typed `name`
+    (`boek` in `het ontvangstboek`), which `word_run` does not accept as a short compound ending."""
+    if len(name) < ENDING_MIN or ' ' in name:
+        return []
+    labels = [label for _, label in room_things(game)] + [entry.label for entry in carried_entries(game)]
+    return list(dict.fromkeys(label for label in labels
+                              if any(word != name and word.endswith(name) for word in strip_article(label).split())))
+
+
+ENDING_MIN = 3
 
 
 def room_things(game):
@@ -306,6 +350,11 @@ def read(game, rest, probe, verb='lees'):
         print(CONTENT.text('read_what'))
         return True
     options = resolve_object(game, subject)
+    if not options and not find_people(game, name):
+        guess = ending_candidates(game, name)
+        if len(guess) == 1:  # no automatic action: the player types the full name
+            print(CONTENT.text('did_you_mean', object=guess[0]))
+            return True
     if verb != 'lees' and not options:
         return False
     if len(options) > 1:
@@ -346,10 +395,22 @@ def split_give(game, words):
     return [], words, []  # `geef <ding>` without a person
 
 
+def unfinished_quest(game):
+    """Whether an accepted quest is not finished (`acceptedQuests` never shrinks, so finished ones are skipped)."""
+    from game.quests import quest_system  # late: the quests import the engine
+    return any(not quest_system.done(game.s, qid) for qid in game.s.get('acceptedQuests', ()))
+
+
+def say_give_usage():
+    """Bare `geef`: ask what and to whom."""
+    print(CONTENT.text('give_usage'))
+    return True
+
+
 def give(game, rest, probe):
     words = normalize(rest).split()
     if not words:
-        return False  # `geef .`: today's hint
+        return say_give_usage()  # `geef .`
     person_words, item_words, matches = split_give(game, words)
     item_text = ' '.join(item_words)
     if not matches:
@@ -363,7 +424,7 @@ def give(game, rest, probe):
         elif item_text:
             print(CONTENT.text('give_who', item=item_text))
         else:
-            return False
+            return say_give_usage()  # `geef aan`, `geef de`: nothing left, the same question as bare `geef`
         return True
     if len(matches) > 1:
         print(CONTENT.text('ask_person', names=names_of(matches, True)))
@@ -372,21 +433,28 @@ def give(game, rest, probe):
     if not item_text:
         print(CONTENT.text('give_what', name=person['npc']))
         return True
-    if strip_article(item_text) in PARCEL_NAMES and game.s['foundation']['quest_state'] == 'delivery':
+    if strip_article(item_text) in PARCEL_NAMES and foundation.parcel_held(game.s):
         if CONTRACT_RECEIVERS & name_forms(person):
             return probe('opdracht afleveren fien', generic=True)
         receiver = display(game, max(CONTRACT_RECEIVERS, key=len))
         print(CONTENT.text('give_not_receiver', name=person['npc'], receiver=receiver))
         return True
     held = carried_matches(game, item_text)
+    if not held and strip_article(item_text) in PARCEL_NAMES and foundation.parcel_handed_in(game.s):
+        # the parcel is gone, handed in: say so
+        receiver = display(game, max(CONTRACT_RECEIVERS, key=len))
+        print(CONTENT.text('give_parcel_delivered', item=echo.parcel_record()['nl'], receiver=receiver))
+        return True
     if not held:
         print(CONTENT.text('give_no_item', item=item_text))
         return True
     if len({entry.label for entry in held}) > 1:
         print(CONTENT.text('ask_object', names=join_names([entry.label for entry in held], True)))
         return True
-    print(CONTENT.text('give_refused', name=person['npc'], item=held[0].label))
-    if game.s.get('acceptedQuests'):  # the way to hand in a quest item stays visible
+    record = {**objects.catalogs()['items'].get(held[0].reference, {'nl': held[0].label}), 'id': held[0].reference}
+    if not echo.offer_refused(game, item=record, person=person):
+        print(CONTENT.text('give_refused', name=person['npc'], item=held[0].label))
+    if unfinished_quest(game):  # the way to hand in a quest item stays visible while there is something to hand in
         probe('geef', generic=True)
     return True
 
@@ -406,12 +474,17 @@ def route(game, command, dispatch):
         return bool(dispatch(text) if generic else dispatch(text, probe=True))
 
     if not rest:
-        if verb == 'lees':
+        if verb in ('lees', 'onderzoek'):  # bare `bekijk` stays the inventory shortcut
             print(CONTENT.text('read_what'))
             return True
         if verb == 'vraag':
             return say_ask_who(game, probe)
+        if verb == 'geef':
+            return say_give_usage()
         return False
+    if verb in ('onderzoek', 'bekijk') and not normalize(rest):
+        print(CONTENT.text('read_what'))  # `onderzoek .`: no object, the same hint as `lees .`
+        return True
     if verb == 'lees':
         return probe(command) or read(game, rest, probe)
     if verb in ('onderzoek', 'bekijk'):

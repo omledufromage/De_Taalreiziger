@@ -319,7 +319,7 @@
     "run_print_30": "· Honger:",
     "run_print_31": "· Dorst:",
     "run_print_32": "Geld:",
-    "run_print_33": "koperstukken; geregistreerde taalopdrachten:",
+    "run_print_33": " · Geregistreerde taalopdrachten:",
     "run_print_34": "Ras:",
     "run_print_35": "· Specialisatie:",
     "run_print_36": "· Beroep:",
@@ -383,7 +383,9 @@
     "run_print_23_message": "Omgeving: {value}",
     "run_print_42_message": "Je draagt {value}",
     "run_print_44_message": "Die persoon is hier niet. Je kunt hier praten met {names}.",
-    "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten."
+    "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten.",
+    "interaction_hint": " (Typ {commands}.)",
+    "profession_none": "nog niet gekozen"
   },
   "answers": {
     "quiz_answers": [

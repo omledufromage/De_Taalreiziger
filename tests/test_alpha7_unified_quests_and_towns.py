@@ -2,6 +2,7 @@
 import sys, io, tempfile, contextlib, json
 from pathlib import Path
 p=Path(__file__).resolve().parents[1];sys.path.insert(0,str(p))
+from game.engine import purse
 from game import terminal
 from game.engine import foundation
 from game.quests import narrative_cases, quest_system
@@ -30,9 +31,9 @@ with tempfile.TemporaryDirectory() as tmp:
   return out.getvalue()
  # All six towns use actual travel; each has jobs and markets. No fake walking shortcut.
  assert 'Leilon' in cmd('routes') and 'Amphail' in cmd('routes')
- initial=g.s['foundation']['coins']
+ initial=purse.purse_value(g.s['foundation'])
  assert 'Leilon' in cmd('reis leilon gewone')
- assert g.s['room']=='fd_ll_stop' and g.s['foundation']['coins']==initial-25
+ assert g.s['room']=='fd_ll_stop' and purse.purse_value(g.s['foundation'])==initial-25
  assert 'Neverwinter' in cmd('routes')
  assert 'Neverwinter' in cmd('reis neverwinter gewone')
  assert 'Luskan' in cmd('reis luskan gewone')
@@ -40,7 +41,7 @@ with tempfile.TemporaryDirectory() as tmp:
  assert 'Waterdeep' in cmd('reis waterdeep gewone')
  # Amphail is a side-branch off the Long Road, not a shortcut from Neverwinter.
  assert 'niet rechtstreeks' in cmd('reis amphail gewone') if g.s['room']=='fd_nw_stop' else True
- g.s['room']='fd_wd_stop';g.s['foundation']['coins']=300;g.save()
+ g.s['room']='fd_wd_stop';g.s['foundation']['purse'] = purse.from_legacy(300);g.save()
  assert 'Amphail' in cmd('reis amphail gewone')
  assert g.s['room']=='fd_am_stop'
  g.s['room']='fd_am_market';g.save()
@@ -65,7 +66,7 @@ with tempfile.TemporaryDirectory() as tmp:
  assert 'vervallen' in cmd('zaak verdwijning start')
  assert 'vervallen' in cmd('zaken')
  for key,task in narrative_cases.CASES.items():
-  g.s['room']=task['start'];g.save();base=g.s['foundation']['coins']
+  g.s['room']=task['start'];g.save();base=purse.purse_value(g.s['foundation'])
   out=cmd('quest neem')
   assert task['title'] in out,(key,out)
   assert g.s['trackedQuest']=='case:'+key
@@ -89,7 +90,7 @@ with tempfile.TemporaryDirectory() as tmp:
    assert 'klopt' in cmd('quest antwoord '+answers[0]) or st['step']==3
   assert st['step']==3
   assert 'klopt nog niet' in cmd('quest conclusie fout fout')
-  assert g.s['foundation']['coins']==base
+  assert purse.purse_value(g.s['foundation'])==base
   assert 'Onderbouwde keuze' in cmd('quest conclusie '+task['conclusion']['choice']+' '+task['conclusion']['source'])
   if key=='kruid':
    g.s['room']=task['start'];g.save()
@@ -100,10 +101,10 @@ with tempfile.TemporaryDirectory() as tmp:
   g.s['room']=task['start'];g.save()
   output = cmd('quest inleveren')
   assert 'Beloning:' in output,key
-  if key=='karavaan': assert 'Magische beloning: Het nabijheidsamulet' in output
-  assert g.s['foundation']['coins']==base+task['reward']
+  if key=='karavaan': assert 'magische beloning: de nabijheidsamulet' in output.lower() and '\nMagische beloning: ' in '\n' + output
+  assert purse.purse_value(g.s['foundation'])==base+task['reward']
   assert 'al uitbetaald' in cmd('quest inleveren')
-  assert g.s['foundation']['coins']==base+task['reward']
+  assert purse.purse_value(g.s['foundation'])==base+task['reward']
   assert terminal.load('testalpha7')['foundation']['narrative_cases'][key]['complete']
   assert '✓' in cmd('quest lijst')
  assert len([e for e in g.s['foundation']['learning_evidence'] if e['task'].startswith('case_')])==12

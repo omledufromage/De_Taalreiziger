@@ -62,7 +62,7 @@ with TemporaryDirectory() as folder:
                    input='\n'.join(commands) + '\n', capture_output=True,
                    check=True, text=True).stdout
 
-    output = play(['nieuw', 'Catalogusproef', '', '', '', 'neem', 'onderzoek oefenkaart',
+    output = play(['nieuw', 'Catalogusproef', '', '', '', 'vertelling uit', 'neem', 'onderzoek oefenkaart',
                    'neem oefenkaart', 'zuid', 'neem oefenkaart', 'inventaris', 'stop', ''])
     assert 'Welk voorwerp wil je meenemen?' in output
     assert 'Je bekijkt de oefenkaart. Op de kaart staat een plattegrond.' in output

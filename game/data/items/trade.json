@@ -126,6 +126,7 @@
     "description": "Met een flesje vul je een lege lantaarn.",
     "number": "sg",
     "countable": false,
-    "pronoun": "ze"
+    "pronoun": "ze",
+    "indef": "een flesje lampolie"
   }
 }

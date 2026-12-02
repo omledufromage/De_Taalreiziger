@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_coast
 from game.story import marches_inland as inland
@@ -48,7 +49,7 @@ with TemporaryDirectory() as folder, patch.multiple(
     for place, outcome in (('kachel', inland.FAMILY_WARM), ('tafel', inland.FAMILY_TOGETHER)):
         save = terminal.fresh()
         save['room'] = marches_coast.LUSKAN
-        save['foundation']['coins'] = 0
+        save['foundation']['purse'] = purse.from_legacy(0)
         for old in silver_marches.STAGES[:4]:
             save['acceptedQuests'].append(old.KEY)
             save['foundation'][old.KEY] = {'complete': True, 'result': old.result}
@@ -95,7 +96,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'quest inleveren', outcome)
         walk(game, 'fd_ev_r00', step_free=True)
         walk(game, 'fd_sm_r00', step_free=True)
-        assert game.s['foundation']['coins'] == 64
+        assert purse.purse_value(game.s['foundation']) == 64
         assert len(game.s['foundation']['learning_evidence']) == 3
 
 print('PASS: Mirabar reconciliation, a walkable accessible route, both refuge outcomes, and free returns')

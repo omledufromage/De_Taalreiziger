@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import quest_system
 from game.quests import reopening_residents as reopening
@@ -79,7 +80,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         sources(game, proof)
         run(game, 'quest antwoord aankoopbon sleutel toegekend', 'werkelijk op het adres woonde')
         run(game, 'quest antwoord verklaring van een buur nog geen sleutel', proof.result)
-        run(game, 'quest inleveren', '30 koperstukken')
+        run(game, 'quest inleveren', '3 zilverstukken')
         run(game, 'praat noor over de volgende stap', 'niet wanneer ik weer iets hoor')
 
         walk(game, reopening.DESK)
@@ -103,7 +104,7 @@ with TemporaryDirectory() as temp, patch.multiple(
         run(game, 'praat noor over de volgende stap', 'mijn afspraak' if branch == 'private'
             else 'Mijn verklaring toon ik apart')
         assert 'Mijn bericht voor de bewoners' not in str(game.s)
-        assert game.s['foundation']['coins'] == 300 - 40 + 17 + 25 + 30 + 35
+        assert purse.purse_value(game.s['foundation']) == 300 - 40 + 17 + 25 + 30 + 35
         assert [entry['task'] for entry in game.s['foundation']['learning_evidence']] == [stage.KEY for stage in reopening.STAGES]
         assert all(entry['attempts'] == 2 for entry in game.s['foundation']['learning_evidence'])
 

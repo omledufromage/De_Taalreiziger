@@ -6,8 +6,8 @@
   "entries": [
     [
       "prijzen",
-      "Bekijk de artikelen en prijzen in koperstukken bij de verkoper in deze ruimte.",
-      "See the goods and prices in copper at the seller’s location."
+      "Bekijk de artikelen en hun prijzen bij de verkoper in deze ruimte. Winkels nemen alle munten aan.",
+      "See the goods and their prices at the seller in this place. Shops accept all coins."
     ],
     [
       "winkel",
@@ -24,11 +24,16 @@
     [
       "Bij een stal werkt ook paard prijzen. Gebruik paard koop om een paard te kopen.",
       "At a stable, paard prijzen also works. Use paard koop to buy a horse."
+    ],
+    [
+      "In de prijslijst staan de prijzen in ks, zs en gs (koperstukken, zilverstukken, goudstukken). Typ help getallen voor de uitleg.",
+      "The price list gives prices in ks, zs and gs (copper, silver and gold pieces). Type help getallen for the explanation."
     ]
   ],
   "related": [
     "koop",
     "geld",
+    "getallen",
     "inventaris",
     "paard",
     "sleutelring"

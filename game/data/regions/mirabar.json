@@ -441,9 +441,12 @@
         "oost": "fd_mi_r08"
       },
       "quests": [],
-      "dialogue": "Op het bord vind je de prijs per stuk. Hoeveel heb je nodig?",
+      "dialogue": "Op het bord vindt u de prijs per stuk. Hoeveel hebt u nodig?",
       "feature": null,
-      "npc_description": "Froukje heeft korte rossige haren en draagt een leren schort. Ze weegt kleine bestellingen zorgvuldig af voordat ze de prijs bevestigt."
+      "npc_description": "Froukje heeft korte rossige haren en draagt een leren schort. Ze weegt kleine bestellingen zorgvuldig af voordat ze de prijs bevestigt.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Froukje",
+      "npc_register": "u"
     },
     {
       "id": "fd_mi_r08",

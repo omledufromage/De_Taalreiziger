@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.quests import coastal_handoff as coast
 from game.engine import foundation
 from game.engine import journey_planner
@@ -43,7 +44,7 @@ def stage(game, chapter, wrong):
     walk(game, chapter.START)
     act(game, 'quest antwoord ' + wrong, chapter.feedback)
     act(game, 'quest antwoord ' + chapter.answers[-1], 'Gebruik quest inleveren')
-    act(game, 'quest inleveren', str(chapter.reward) + ' koperstukken')
+    act(game, 'quest inleveren', format(chapter.reward_money, 'cijfer'))
 
 
 with TemporaryDirectory() as temp, patch.multiple(
@@ -59,23 +60,23 @@ with TemporaryDirectory() as temp, patch.multiple(
     act(game, 'reis silverymoon boot', 'niet rechtstreeks bereikbaar')
     first, second = coast.STAGES
     stage(game, first, 'snelle 60 18')
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     now = clock_minutes(game.s['worldClock'])
     act(game, 'reis luskan boot', '26 uur met de boot naar Luskan', 'Betaald: 44')
     assert game.s['room'] == coast.LUSKAN
-    assert before - game.s['foundation']['coins'] == 44
+    assert before - purse.purse_value(game.s['foundation']) == 44
     assert clock_minutes(game.s['worldClock']) - now == 26 * 60
     game = terminal.Game('sail')
     act(game, 'bekijk marit', 'ontvangstboek')
     stage(game, second, 'vrachtloket schipper')
     act(game, 'reis neverwinter boot', '26 uur met de boot naar Neverwinter', 'Betaald: 44')
     assert game.s['room'] == coast.NEVERWINTER
-    assert game.s['foundation']['coins'] == 300 + first.reward + second.reward - 88
-    game.s['foundation']['coins'] = 0
+    assert purse.purse_value(game.s['foundation']) == 300 + first.reward + second.reward - 88
+    game.s['foundation']['purse'] = purse.from_legacy(0)
     act(game, 'reis luskan boot', 'niet genoeg geld')
     walk(game, coast.LUSKAN)
     walk(game, coast.NEVERWINTER)
-    assert game.s['foundation']['coins'] == 0
+    assert purse.purse_value(game.s['foundation']) == 0
     assert len(game.s['foundation']['journeys']) == 2
 
 print('PASS: two coastal destinations from Neverwinter, fares, supported docks, free fallback and letter handover')

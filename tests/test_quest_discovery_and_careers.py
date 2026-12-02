@@ -8,7 +8,9 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import campaign_rewards
+from game.engine.echo import capitalize_first
 from game.quests import coastal_dispatch
 from game.engine import journey_planner
 from game.engine import journey_progress
@@ -131,8 +133,8 @@ with TemporaryDirectory() as tmp, patch.multiple(
         game = terminal.Game(profession)
         run(game, 'personage', 'erkend ' + profession)
         run(game, 'loopbaan route', 'Je bent erkend ' + profession)
-        run(game, 'verzameling ' + code, reward.title)
-        assert game.s['foundation']['coins'] == 300
+        run(game, 'verzameling ' + code, capitalize_first(reward.title))
+        assert purse.purse_value(game.s['foundation']) == 300
         assert not game.s['foundation']['profession_xp']
 
 print('PASS: first quest from the starting portal, multiple offers, independent career goals and retroactive rewards')

@@ -233,6 +233,11 @@ def show_source_route(game, selection):
         game.plan_route(destination)
 
 
+def standalone_ids():
+    """The quests that are not local stages: narrative cases, lessons, the caravan contract, the coastal dispatch."""
+    return ['case:' + key for key in narrative_cases.CASES] + ['lesson:' + key for key in LESSONS] + [CONTRACT_ID, coastal_dispatch.KEY]
+
+
 def show_quest_route(game, lookup, query):
     if query == 'bron' or query.startswith('bron '):
         show_source_route(game, query.partition(' ')[2])
@@ -241,13 +246,15 @@ def show_quest_route(game, lookup, query):
     qid = save.get('trackedQuest')
     if query:
         matches = chain_matches(query)
+        # Standalone quests by their exact title: local quests, and the narrative cases, lessons and contracts.
         standalone = next((
-            key for key in LOCAL_QUESTS
+            key for key in (*LOCAL_QUESTS, *standalone_ids())
             if key not in CHAPTER_IDS and normalize(query) == normalize(title(key, lookup))
         ), None)
         if standalone is not None and not any(normalize(query) == normalize(c.TITLE) for c in matches):
             qid, chain = standalone, None
-            print(getattr(LOCAL_QUESTS[qid], CONTENT.text('show_quest_route_print_10'), game.room_name(LOCAL_QUESTS[qid].START)))
+            if qid in LOCAL_QUESTS:
+                print(getattr(LOCAL_QUESTS[qid], CONTENT.text('show_quest_route_print_10'), game.room_name(LOCAL_QUESTS[qid].START)))
         elif len(matches) != 1:
             print(CONTENT.text('show_quest_route_print_13') if not matches else CONTENT.text('show_quest_route_print_14'))
             for chain in matches:

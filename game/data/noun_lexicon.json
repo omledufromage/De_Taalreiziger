@@ -2139,6 +2139,12 @@
     "en": "curtain",
     "source": "vocabulary"
   },
+  "goudstuk": {
+    "article": "het",
+    "en": "gold coin",
+    "source": "supplement",
+    "plural": "goudstukken"
+  },
   "gouw": {
     "article": "de",
     "en": "Shire",
@@ -3049,6 +3055,12 @@
     "article": "de",
     "en": "fever",
     "source": "vocabulary"
+  },
+  "koperstuk": {
+    "article": "het",
+    "en": "copper coin",
+    "source": "supplement",
+    "plural": "koperstukken"
   },
   "korst": {
     "article": "de",
@@ -7166,6 +7178,17 @@
     "en": "",
     "source": "supplement"
   },
+  "wisselgeld": {
+    "article": "het",
+    "en": "change (money)",
+    "source": "supplement"
+  },
+  "wisselkantoor": {
+    "article": "het",
+    "en": "exchange office",
+    "source": "supplement",
+    "plural": "wisselkantoren"
+  },
   "woestijn": {
     "article": "de",
     "en": "desert",
@@ -7311,6 +7334,12 @@
     "article": "het",
     "en": "feature of this location",
     "source": "vocabulary"
+  },
+  "zilverstuk": {
+    "article": "het",
+    "en": "silver coin",
+    "source": "supplement",
+    "plural": "zilverstukken"
   },
   "zin": {
     "article": "de",

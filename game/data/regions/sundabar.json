@@ -254,14 +254,17 @@
       "item": "item_fd_su_provisions",
       "npc": "Verkoper Loek",
       "npc_description": "Loek is een dwerg. Vanachter zijn rek kan hij de wagens buiten niet zien. Hij weet wanneer ze aankomen doordat hij hun wielen over de vrijgemaakte strook hoort rijden.",
-      "dialogue": "Brood en water staan vooraan. Zeg maar wat je nodig hebt.",
+      "dialogue": "Brood en water staan vooraan. Zeg maar wat u nodig hebt.",
       "intro": "Bij de deur staan een broodmand en twee waterkannen. Achter het rek loopt een doorgang naar het personeel. Voor klanten is alleen de ruimte bij de plank vrij.",
       "exits": {
         "west": "fd_su_exchange"
       },
       "quests": [],
       "feature": null,
-      "npc_ancestry": "dwerg"
+      "npc_ancestry": "dwerg",
+      "npc_pronoun": "hij",
+      "npc_short_name": "Loek",
+      "npc_register": "u"
     },
     {
       "id": "marches_sundabar_hearth",

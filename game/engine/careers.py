@@ -1,4 +1,5 @@
 """Profession enrolment, supervised placements and pay for verified work."""
+from game.engine import purse
 
 from game.content import load_content
 from game.data.economy import amount as economy_amount
@@ -145,7 +146,7 @@ def profession_command(game, raw, at_workpost):
 
 def repeat_pay(save, maximum):
     f = save['foundation']
-    return min(maximum, max(0, TRAVEL_FUND - f['coins'])) if now(save) >= f['career']['repeat_at'] else 0
+    return min(maximum, max(0, TRAVEL_FUND - purse.purse_value(f))) if now(save) >= f['career']['repeat_at'] else 0
 
 
 def board_jobs(foundation):
@@ -171,7 +172,7 @@ def work_rate(save, job, selected=False):
 
 def show_recovery_limit(save):
     f = save['foundation']
-    if f['coins'] >= TRAVEL_FUND:
+    if purse.purse_value(f) >= TRAVEL_FUND:
         print(CONTENT.text('show_recovery_limit_print', TRAVEL_FUND=TRAVEL_FUND))
     else:
         print(CONTENT.text('show_recovery_limit_print_2', value=remaining(f['career']['repeat_at'], now(save))))
@@ -241,7 +242,7 @@ def accept_answer(game, answer, at_workpost, at_recovery_site):
         f['learning_evidence'].append({'task': task, 'profession': profession,
                                        'skill': job['skill'], 'result': CONTENT.feedback('accept_answer_result'),
                                        'mode': mode})
-    f['coins'] += pay
+    purse.receive(f, pay)
     clear_job(f)
     advance_clock(save, SHIFT_HOURS * 60)
     check_qualification(game)

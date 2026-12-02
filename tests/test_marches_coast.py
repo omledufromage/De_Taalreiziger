@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.story import marches_coast as coast
 from game.quests import quest_system
@@ -45,7 +46,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         save['acceptedQuests'] = [marches.SHELTER, marches.LEAD]
         save['foundation'][marches.SHELTER] = {'complete': True}
         save['foundation'][marches.LEAD] = {'complete': True, 'result': result}
-        save['foundation']['coins'] = money
+        save['foundation']['purse'] = purse.from_legacy(money)
         terminal.persist(scope, save)
         game = terminal.Game(scope)
         if money:
@@ -96,10 +97,10 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'kijk', 'Laat iets weten als je hen vindt')
         if money:
             act(game, 'reis neverwinter boot', 'Betaald: 44')
-            assert game.s['foundation']['coins'] == 300 + 46 - 164
+            assert purse.purse_value(game.s['foundation']) == 300 + 46 - 164
         else:
             walk(game, marches.PATH)
-            assert game.s['foundation']['coins'] == 46
+            assert purse.purse_value(game.s['foundation']) == 46
         assert len(game.s['foundation']['learning_evidence']) == 2
         wanted = ['havenwerker'] if scope == 'havenwerker' else None
         assert game.s['foundation']['learning_evidence'][0].get('hulpmiddelen') == wanted

@@ -7,6 +7,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import journey_planner
 from game.quests import music_and_markets as stories
 from game.quests import quest_system
@@ -42,13 +43,13 @@ def play(game, stage, wrong, answer, outcome):
         walk(game, source.room or stage.START)
         act(game, source.command, source.text)
     walk(game, stage.START)
-    before = game.s['foundation']['coins']
+    before = purse.purse_value(game.s['foundation'])
     act(game, 'quest antwoord ' + wrong, stage.feedback)
     act(game, 'quest antwoord ' + answer, outcome)
     act(game, 'quest inleveren', outcome)
-    assert game.s['foundation']['coins'] == before + stage.reward
+    assert purse.purse_value(game.s['foundation']) == before + stage.reward
     act(game, 'quest inleveren', outcome)
-    assert game.s['foundation']['coins'] == before + stage.reward
+    assert purse.purse_value(game.s['foundation']) == before + stage.reward
 
 
 with TemporaryDirectory() as folder, patch.multiple(

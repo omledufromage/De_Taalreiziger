@@ -8,6 +8,7 @@ from unittest.mock import patch
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from game.engine import purse
 from game.engine import careers
 from game import terminal
 from game.engine.professions import JOBS
@@ -27,7 +28,7 @@ def submit(game, profession, job, *, paid=0):
     assert game.s == before
     task = next(task for task in JOBS[profession] if task['id'] == job)
     run(game, 'werk antwoord ' + task['answers'][0], expect='Correct begrepen')
-    assert game.s['foundation']['coins'] == before['foundation']['coins'] + paid
+    assert purse.purse_value(game.s['foundation']) == purse.purse_value(before['foundation']) + paid
     assert clock_minutes(game.s['worldClock']) == clock_minutes(before['worldClock']) + 120
 
 
@@ -99,7 +100,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         run(game, 'werk', expect=job['text'])
         submit(game, 'koerier', job['id'], paid=25)
     f = game.s['foundation']
-    assert len(set(f['career']['paid_jobs'])) == 9 and f['coins'] == 300 + 9 * 25
+    assert len(set(f['career']['paid_jobs'])) == 9 and purse.purse_value(f) == 300 + 9 * 25
     assert f['profession_xp'] == {'handelaar': 3, 'geleerde': 3, 'koerier': 3}
     assert len(f['learning_evidence']) == 9
     wait(game, 24)
@@ -110,7 +111,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     records = deepcopy(f['learning_evidence'])
 
     # One cooldown covers both types of repeat work, across different posts and roles.
-    f['coins'] = 0
+    f['purse'] = purse.from_legacy(0)
     run(game, 'werk', expect='12 koperstukken')
     submit(game, 'handelaar', 'h1', paid=12)
     game.s['room'] = 'fd_wd_stop'
@@ -123,7 +124,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert f['career']['recovery_count'] == 1
     game.s['room'] = 'fd_wd_guild'
     run(game, 'werk', expect='Nieuw betaald herhaal- of noodwerk over')
-    f['coins'] = 87
+    f['purse'] = purse.from_legacy(87)
     wait(game, 24)
     run(game, 'werk nood', expect='Beloning: 3 koperstukken')
     submit(game, 'koerier', 'k2', paid=3)
@@ -135,13 +136,13 @@ with TemporaryDirectory() as tmp, patch.multiple(
     state = terminal.fresh()
     state['room'] = 'fd_wd_guild'
     f = state['foundation']
-    del f['career']
+    del f['career'], f['purse']
     f.update(coins=800, profession='geleerde', profession_xp={'geleerde': 9},
              job_days={'0': ['g1', 'g2']}, learning_evidence=[{'task': 'job:g3'}])
     terminal.persist('old', state)
     game = terminal.Game('old')
     f = game.s['foundation']
-    assert f['coins'] == 800 and f['profession_xp'] == {'geleerde': 9}
+    assert purse.purse_value(f) == 800 and f['profession_xp'] == {'geleerde': 9}
     assert f['career']['qualified'] == ['geleerde'] and f['career']['paid_jobs'] == ['g1', 'g2', 'g3']
     run(game, 'werk', expect='De reiskas vult alleen aan')
     run(game, 'beroep wissel handelaar', expect='een onbetaalde opleiding')

@@ -246,6 +246,8 @@
       "het is de groep van {n}",
       "de groep van {n} personen",
       "een groep van {n} personen",
+      "de groep van {n} mensen",
+      "een groep van {n} mensen",
       "het zijn er {n}",
       "dat zijn er {n}",
       "het zijn {n} personen",
@@ -264,7 +266,8 @@
       "hoor",
       "dat moet",
       "dat is nodig",
-      "met reservatie"
+      "met reservatie",
+      "zeker"
     ],
     "interview_no_tails": [
       "hoor",
@@ -317,12 +320,12 @@
     "wrong_answer": "Lees op het bord nog eens wanneer een groep moet reserveren, en vraag Ivo wanneer elke groep komt.",
     "interview_plan_text_ignored": "Ada stelt nu zelf de vragen. Antwoord telkens kort met quest antwoord.",
     "interview_restart": "Ada legt het oude blad weg en begint opnieuw.",
-    "interview_invalid_size": "Ada wil alleen het aantal personen weten. Typ bijvoorbeeld quest antwoord vijf.",
+    "interview_invalid_size": "Ada wil alleen het aantal personen weten. Typ bijvoorbeeld quest antwoord drie.",
     "interview_invalid_booking": "Ada wil alleen ja of nee horen.",
     "interview_hour_as_size": "Let op: om {hour} uur is er een rondleiding. Ada wil weten hoeveel personen er in de groep zijn.",
     "interview_size_out_of_range": "Ada kijkt verbaasd: “Een groep van {number}? Dat lijkt me niet juist. Vraag het nog eens aan Ivo.”",
     "interview_same_group": "Ada: “De groep van {size} komt al om {other_hour} uur. Welke andere groep komt om {hour} uur?”",
-    "interview_not_started": "Ada stelt haar vragen pas als je quest plan typt. Typ eerst quest plan.",
+    "interview_not_started": "Ada stelt haar vragen pas als je quest plan typt.",
     "interview_already_done": "Ada heeft al je antwoorden. Typ quest inleveren, of typ quest plan om opnieuw te beginnen.",
     "interview_handin_early": "Je plan is nog niet klaar. Ada heeft nog vragen voor je.",
     "interview_need_plan": "Ada heeft nog geen plan. Typ quest plan: dan stelt ze je de vragen.",

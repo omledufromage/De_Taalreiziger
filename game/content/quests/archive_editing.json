@@ -5,7 +5,7 @@
   "level": "B1",
   "texts": {
     "progress_return": "[{value}/2 bronnen gelezen]",
-    "perform_print": "Bijschrift gepubliceerd. Ada betaalt je {REWARD} koperstukken.",
+    "perform_print": "Bijschrift gepubliceerd. Ada betaalt je {REWARD:cijfer}.",
     "sources_2": "de routewijziging",
     "sources_3": "Werkplan van Rana, 12 mei: “We willen de peilschaal in juni naar de zuidelijke oever verplaatsen. De datum hangt af van de waterstand.”",
     "sources_2_2": "de aankondiging",
