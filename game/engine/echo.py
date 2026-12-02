@@ -27,6 +27,7 @@ import re
 
 from game.data import DATA_DIR
 from game.engine.money import _Value, money, purse
+from game.language import person_names
 from game.terminal_colors import spoken_line
 
 CONTENT_FILE = Path(__file__).resolve().parents[1] / 'content' / 'engine' / 'echo.json'
@@ -240,6 +241,11 @@ class Item:
         return ('dit ' if self.article == 'het' and self.number == 'sg' else 'deze ') + self.bare
 
 
+def person_title_words():
+    """The lower-case title words of echo.json (`person_titles`), as a set."""
+    return frozenset(str(title).casefold() for title in (_section('person_titles') or ()) if isinstance(title, str))
+
+
 class Person:
     def __init__(self, record):
         record = record or {}
@@ -260,15 +266,7 @@ class Person:
         """[R4] Never title + name as the raw `npc` value mid-sentence."""
         if self.npc is None:
             return None
-        if self.short:
-            return self.short
-        words = self.npc.split()
-        if len(words) == 1:
-            return self.npc
-        titles = {str(title).casefold() for title in (_section('person_titles') or ()) if isinstance(title, str)}
-        if words[0].casefold() in titles:
-            return words[0].lower() + self.npc[len(words[0]):]
-        return None
+        return person_names.lower_title(self.npc, person_title_words(), self.short)
 
     def Person(self):
         known = self.person()

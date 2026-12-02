@@ -87054,7 +87054,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Meteoroloog Eva",
+      "npc": "Meteorologe Eva",
       "intro": "Onder donkere wolken trekt de wind door de straat. Een smal pad verdwijnt tussen het groen.",
       "focus": [
         {
@@ -88644,7 +88644,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Meteoroloog Eva",
+      "npc": "Meteorologe Eva",
       "intro": "Op een warme zomerdag zoeken mensen schaduw bij de bomen. Een smal pad verdwijnt tussen het groen.",
       "focus": [
         {
@@ -90232,7 +90232,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Meteoroloog Eva",
+      "npc": "Meteorologe Eva",
       "intro": "In de winter ligt er rijm op het gras en is de lucht koud. Een smal pad verdwijnt tussen het groen.",
       "focus": [
         {
@@ -91820,7 +91820,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Meteoroloog Eva",
+      "npc": "Meteorologe Eva",
       "intro": "In het weerstation volgen medewerkers de voorspellingen op een scherm. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -131525,7 +131525,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het onderzoekslaboratorium staat een proefopstelling klaar. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -133115,7 +133115,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het energielab vergelijken onderzoekers verschillende energiebronnen. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -134703,7 +134703,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het ecologisch onderzoeksgebied worden planten en bodemstalen bestudeerd. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -136291,7 +136291,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In de technische werkplaats worden onderdelen gemeten en getest. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -201472,7 +201472,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In het wiskundelokaal staan vectoren en matrices op het bord. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -203063,7 +203063,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In de kansrekeningzaal vergelijken studenten verschillende verdelingen. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -204651,7 +204651,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "Tijdens het regressieseminar worden schatters en modelaannames besproken. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -206239,7 +206239,7 @@
         "slot": "voorwerp",
         "collectible": true
       },
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In de onderzoekskamer gaat het over extreme waarden en zware staarten. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -219746,7 +219746,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Verteller Mira",
+      "npc": "Vertelster Mira",
       "intro": "De zaal bevat vier leesnissen. Een sterrenkaart, een getekende toverschool, een neonverlichte stadsfoto en een kaart uit een oud fantasyverhaal zijn duidelijk gemarkeerd als fictie. Bij elke nis staat een korte leesopdracht.",
       "focus": [],
       "exits": {
@@ -219797,7 +219797,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Onderzoeker Esra",
+      "npc": "Onderzoekster Esra",
       "intro": "Op werktafels liggen grafieken, rekenvoorbeelden en boeken over natuurwetenschappen. De onderzoekers vergelijken gegevens en bespreken hoe je conclusies zorgvuldig formuleert. De meetlijst met de wachttijden van het infoloket hangt bij het verslagrek.",
       "focus": [],
       "exits": {
@@ -219997,7 +219997,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Leesbegeleider Lotte",
+      "npc": "Leesbegeleidster Lotte",
       "intro": "Naast het raam staat een ronde tafel met leenvoorwaarden in grote letters. Er liggen eenvoudige boeken klaar om in te kijken. Wie een boek wil lenen, gaat terug naar de bibliothecaris.",
       "focus": [],
       "exits": {
@@ -220043,8 +220043,8 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Bewaker Hanne",
-      "intro": "Bij de stadspoort komt een karavaan vanaf de Handelsweg aan. Een bewaker controleert de bestemming van elke wagen.",
+      "npc": "Bewaakster Hanne",
+      "intro": "Bij de stadspoort komt een karavaan vanaf de Handelsweg aan. Een bewaakster controleert de bestemming van elke wagen.",
       "focus": [],
       "exits": {
         "noord": "fd_df_market",
@@ -220188,7 +220188,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Loketmedewerker Roos",
+      "npc": "Loketmedewerkster Roos",
       "intro": "Een bericht vermeldt een gewijzigde afhaalplaats en twee tijdstippen. Wie alleen het eerste uur onthoudt, mist de nieuwe afspraak.",
       "focus": [],
       "exits": {
@@ -220644,7 +220644,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Wachter Ilse",
+      "npc": "Wachtster Ilse",
       "intro": "Vanaf de toren zie je schepen langs de kade. Een wachtverslag ligt op een houten lessenaar.",
       "focus": [],
       "exits": {
@@ -221530,7 +221530,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Dorpsbewoner Silke",
+      "npc": "Dorpsbewoonster Silke",
       "intro": "Op het plein staan een drinkbak en een stenen fontein. Een knecht leidt een paard langzaam tussen de bezoekers door.",
       "focus": [],
       "exits": {
@@ -229977,7 +229977,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Loketmedewerker Lotte",
+      "npc": "Loketmedewerkster Lotte",
       "intro": "Lotte draait het bord met de openingstijden naar de straat. Op de balie liggen kaarten voor bezoekers die van de haven naar de handelswijk willen. Aan het uiteinde van de balie liggen het openbare kaderegister en een notitie van Jalester Silvermane.",
       "focus": [
         {
@@ -230633,7 +230633,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Bewoner Noor",
+      "npc": "Bewoonster Noor",
       "intro": "Noor staat aan het loket met een ingevuld aanvraagformulier. Met haar vinger houdt ze de plaats vrij waar het uur van de afspraak moet komen. Noor heeft ook een bon en een aantekening met haar oude adres bij zich.",
       "focus": [
         {
@@ -230777,7 +230777,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Buurtbewoner Nadia",
+      "npc": "Buurtbewoonster Nadia",
       "intro": "Aan de muur hangt een bewonersbrief. Nadia houdt de deur open voor iemand met een mand. Naast de drempel is weinig plaats om iets neer te zetten. Naast de rij huizen is een lage bank vrijgehouden.",
       "focus": [],
       "exits": {
@@ -230953,7 +230953,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Uitleenmedewerker Elin",
+      "npc": "Uitleenmedewerkster Elin",
       "intro": "Op een lage plank staan hamers met houten handvatten. Naast de plank hangt de leenlijst.",
       "focus": [],
       "exits": {
@@ -231041,7 +231041,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Werkplaatsbeheerder Aïda",
+      "npc": "Werkplaatsbeheerster Aïda",
       "intro": "De werkbanken staan aan weerszijden van een brede doorgang. Aan werkbank A hangt een briefje met het nummer van de controle.",
       "focus": [],
       "exits": {
@@ -232873,7 +232873,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Medewerker Liese",
+      "npc": "Medewerkster Liese",
       "intro": "Twee lage stoelen staan onder het raam, naast een bakje voor bewonersbrieven. Liese bewaart de afspraken apart van haar vergaderblad. De kleine bewonerspoort zit vlak naast het loket.",
       "focus": [],
       "exits": {
@@ -233045,7 +233045,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Ontvangstmedewerker Mette",
+      "npc": "Ontvangstmedewerkster Mette",
       "intro": "Naast de ingang staan een lege tafel en een rek. Een ontvangstkaart hangt aan de zijkant van het rek.",
       "focus": [],
       "exits": {
@@ -233127,7 +233127,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Bewoner Elsa",
+      "npc": "Bewoonster Elsa",
       "intro": "Elsa leest een aantekening van Drorn Waranvil. Onder het blad heeft ze plaats vrijgelaten voor een nieuw bewonersbericht.",
       "focus": [],
       "exits": {
@@ -238595,7 +238595,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Baliemedewerker Lina",
+      "npc": "Baliemedewerkster Lina",
       "npc_description": "Lina draait het scherm iets naar je toe zodat je alle beschikbare uren kunt lezen.",
       "dialogue": "Lees de mail en vergelijk de tijden met je agenda. Daarna kun je ons antwoorden.",
       "intro": "Een scherm toont een oefenmail van een buurthuis. In de hoek staat duidelijk dat deze afspraak alleen deel uitmaakt van de oefening.",
@@ -239575,7 +239575,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Archiefmedewerker Zora",
+      "npc": "Archiefmedewerkster Zora",
       "npc_description": "Zora heeft de stijve kaft van het reglement opengelegd. De bladwijzer zit bij de bevoegdheden van de raad.",
       "dialogue": "Lees de bevoegdheden en controleer het register bij de tafel. De griffier heeft een afzonderlijk bericht achtergelaten.",
       "intro": "Op de toonbank liggen houten kaartjes om verschillende soorten stukken te markeren. Het gebruikersreglement ligt bij het eerste kaartje.",
@@ -239900,7 +239900,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Kassier Aya",
+      "npc": "Kassierster Aya",
       "npc_description": "Aya draait de kassa van zich weg voordat ze naar je voorstel luistert.",
       "dialogue": "Lees de regels bij de kassa en doe dan een voorstel.",
       "intro": "Bij het lage loket staat een afgesloten geldkist. Aya heeft naast de kist ruimte gelaten voor een schriftelijk bezwaar.",
@@ -241196,7 +241196,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Oefenmedewerker Selin",
+      "npc": "Oefenmedewerkster Selin",
       "npc_description": "Selin wijst op de plaats waar een melding begint. Ze wacht tot je de aantekening van de bewoner hebt bekeken.",
       "dialogue": "Vraag me gerust wat er op het formulier moet. De aantekening ligt aan de documententafel.",
       "intro": "Een kapstok met lege haken hangt bij de meldbalie. Het oefenformulier ligt op een blad met een duidelijke vermelding dat het om een fictief gebouw gaat.",
@@ -241448,7 +241448,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Oefenbegeleider Nora",
+      "npc": "Oefenbegeleidster Nora",
       "npc_description": "Nora houdt het toegangsbericht vlak en schuift een tweede vraag naar je toe.",
       "dialogue": "Lees wat de bewoner heeft afgesproken voordat je de hersteller antwoordt.",
       "intro": "Bij de toegangstafel staat een kleine tekening van een deur. Onder de tekening ligt het schriftelijke toegangsbericht.",
@@ -242793,7 +242793,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Beheerder Els",
+      "npc": "Beheerster Els",
       "npc_description": "Els hangt haar sleutelbos aan een haak onder het raam. Ze vouwt de leesbril dicht wanneer je binnenkomt.",
       "dialogue": "Vraag me wie de sleutel heeft. De instructies voor het wijkbord staan in het werkrooster in de postnis.",
       "intro": "Door het lage raam ziet Els wie de binnenplaats op loopt. Aan haar muur hangt het wijkbord. Op de tafel liggen de verzendkaart en een map voor de opdrachtbrief.",
@@ -247819,10 +247819,10 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Schrijver Lise",
+      "npc": "Schrijfster Lise",
       "npc_description": "Lise houdt bij welke stukken klaar zijn voor inzage en schuift ieder nummer terug zodra het stuk is ingeleverd.",
       "dialogue": "Welk nummer zoek je? Het poortverslag ligt al open in de zaal hiernaast.",
-      "intro": "Voor het loket liggen smalle stroken met een nummer. In het achterste vak bewaart de schrijver stukken die klaar zijn voor inzage. Boven het glas zit een koperen spreekopening.",
+      "intro": "Voor het loket liggen smalle stroken met een nummer. In het achterste vak bewaart de schrijfster stukken die klaar zijn voor inzage. Boven het glas zit een koperen spreekopening.",
       "exits": {
         "west": "fd_fe_archive",
         "noord": "fd_fe_audience"
@@ -248078,7 +248078,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Uitleenmedewerker Lena",
+      "npc": "Uitleenmedewerkster Lena",
       "npc_description": "Lena controleert of de riemen stevig zitten. Op haar tafel legt ze de bonnen op volgorde van uitlening.",
       "dialogue": "Lees het bord. Als je toestemming hebt, typ je leen inspectielamp. Terugbrengen doe je met geef inspectielamp terug.",
       "intro": "Een lage tafel staat dwars op een zijgang van de trap. Aan houten haken hangen twee soorten lampen. De ruimte links van de tafel is vrij voor wie het oefenmodel wil bekijken.",
@@ -248200,7 +248200,7 @@
         "slot": "voorwerp",
         "collectible": false
       },
-      "npc": "Loketmedewerker Hanne",
+      "npc": "Loketmedewerkster Hanne",
       "npc_description": "Hanne houdt de hoek van een formulier onder een gladde steen. Ze wijst de volgende bezoeker naar de tweede bank.",
       "dialogue": "Met een kraambon meld je je bij mij. Kijk eerst op het kaartje hoe laat je aan de beurt bent.",
       "intro": "De bestaande doorgang loopt achter je naar de straat. Voor de balie staan twee lage banken. De luifel houdt de wachtenden droog.",
@@ -248808,7 +248808,7 @@
         "collectible": false,
         "description": "Aan de kant van de muur kan iemand leunen. Naast de bank staat een lage tafel."
       },
-      "npc": "Buurtbewoner Sanne",
+      "npc": "Buurtbewoonster Sanne",
       "intro": "Onder het raam staat een bank die niet hoger komt dan je knie. Uit een open deur ruik je thee. Aan de andere kant hoor je iemand afwassen.",
       "focus": [],
       "exits": {

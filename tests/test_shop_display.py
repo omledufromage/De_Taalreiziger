@@ -37,7 +37,7 @@ with TemporaryDirectory() as folder:
         command('oost')
         arrival = command('oost')
         assert 'KOOPVROUW LINDE:' in arrival and '“Goedendag!' in arrival
-        assert '(Typ prijzen · praat koopvrouw linde.)' in arrival
+        assert '(Typ prijzen · praat koopvrouw Linde.)' in arrival
         assert command('prijzen') == command('winkel')
         price_list = command('prijzen')
         assert 'PRIJSLIJST — Koopvrouw Linde' in price_list

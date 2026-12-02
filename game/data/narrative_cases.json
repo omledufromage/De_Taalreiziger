@@ -32,7 +32,7 @@
         "name": "De oude uitkijktoren",
         "kind": "urban",
         "feature": "het wachtverslag",
-        "npc": "Wachter Ilse",
+        "npc": "Wachtster Ilse",
         "desc": "Ilse heeft een regenjas en een korte vlecht. Ze houdt bij wie de toren betreedt en verlaat.",
         "intro": "Vanaf de toren zie je schepen langs de kade. Een wachtverslag ligt op een houten lessenaar.",
         "text": "WACHTVERSLAG — Vrijdag, 09.10 uur: Elian is bij de toren aangekomen. Vrijdag, 10.30 uur: hij vertrok met een gids richting de noordelijke wandelroute. De gids meldde later dat ze allebei veilig bij de volgende halte zijn aangekomen.",

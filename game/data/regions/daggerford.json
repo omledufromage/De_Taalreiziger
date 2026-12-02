@@ -73,8 +73,8 @@
         "participle": "gevraagd"
       },
       "item": "object_fd_df_gate",
-      "npc": "Bewaker Hanne",
-      "intro": "Bij de stadspoort komt een karavaan vanaf de Handelsweg aan. Een bewaker controleert de bestemming van elke wagen.",
+      "npc": "Bewaakster Hanne",
+      "intro": "Bij de stadspoort komt een karavaan vanaf de Handelsweg aan. Een bewaakster controleert de bestemming van elke wagen.",
       "focus": [],
       "exits": {
         "noord": "fd_df_market",
@@ -200,7 +200,7 @@
         "participle": "gevraagd"
       },
       "item": "object_fd_df_notice",
-      "npc": "Loketmedewerker Roos",
+      "npc": "Loketmedewerkster Roos",
       "intro": "Een bericht vermeldt een gewijzigde afhaalplaats en twee tijdstippen. Wie alleen het eerste uur onthoudt, mist de nieuwe afspraak.",
       "focus": [],
       "exits": {

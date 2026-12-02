@@ -989,10 +989,10 @@ check(state['quest_state'] == 'complete')
 check('pakket' not in say(game, 'inventaris'))
 text = say(game, 'geef pakket aan fien')                                 # the writer's give_parcel_delivered text
 check('Fien' in text and 'het pakket' in text and 'niet bij je' not in text, text)
-check(text.strip() == natural_commands.CONTENT.text('give_parcel_delivered', receiver='Bibliothecaris Fien', item='het pakket'), text)
-with patch.dict(natural_commands.CONTENT.record['texts'], {'give_parcel_delivered': '{receiver}: {item} is al afgegeven.'}):
+check(text.strip() == natural_commands.CONTENT.text('give_parcel_delivered', receiver='bibliothecaris Fien', item='het pakket'), text)
+with patch.dict(natural_commands.CONTENT.record['texts'], {'give_parcel_delivered': 'Dat heb je al aan {receiver} gegeven: {item}.'}):
     text = say(game, 'geef pakket aan fien')
-    check(text.startswith('Bibliothecaris Fien: het pakket is al afgegeven.'), text)
+    check(text.startswith('Dat heb je al aan bibliothecaris Fien gegeven: het pakket.'), text)   # title + name mid-sentence
     check('niet bij je' not in text)
     check('niet bij je' in say(game, 'geef zwaard aan fien'))             # another thing that is not carried: the old line
 game = new_game('parcel-never')

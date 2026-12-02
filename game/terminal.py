@@ -27,6 +27,7 @@ from game.engine.harptos import date_on
 from game.engine.world_clock import advance_clock, clean_clock, daylight_text, is_night, weather_info
 from game.language.answer_quality import grade, normalize, strip_article
 from game.quests.discovery import person_names
+from game.language import person_names as person_names_text
 from game.engine import advancement
 from game.engine import reward_perks
 from game.engine import campaign_rewards
@@ -455,9 +456,9 @@ class Game:
             print(CONTENT.text('look_print_15_message', animal=animal))
         for person in self.moving_people(r):
             name = person['npc']
-            print(CONTENT.text('look_print_3', name=name) + self.interaction_hint('praat ' + name.lower()))
+            print(CONTENT.text('look_print_3', name=name) + self.interaction_hint('praat ' + person_names_text.mid_sentence(name)))
         if r.get('npc'):
-            commands = ['praat ' + r['npc'].lower()]
+            commands = ['praat ' + person_names_text.mid_sentence(r['npc'])]
             words = r['dialogue']
             if r['id'] in foundation.SHOP_ROOMS or r['id'] in foundation.RIDE_STABLES:
                 commands.insert(0, 'prijzen')

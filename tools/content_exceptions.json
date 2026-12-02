@@ -3548,6 +3548,12 @@
       "present"
     ]
   },
+  "language/person_names": {
+    "Dictionary keys of the NPC record (no player-facing text)": [
+      "npc",
+      "npc_short_name"
+    ]
+  },
   "language/numbers": {
     "Regex and text-normalisation fragments for number parsing, and dictionary keys of numbers_words.json (language data, no content file)": [
       "(0|[1-9][0-9]*)",

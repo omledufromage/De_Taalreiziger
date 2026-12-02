@@ -393,9 +393,10 @@ def validate_echo_content(data, catalog, errors, reports):
     if unknown:
         errors.append(f'echo.json: unknown sections {sorted(unknown)}')
     titles = data.get('person_titles', [])
-    if not (isinstance(titles, list) and all(isinstance(t, str) and t and t == t.lower() and ' ' not in t
+    if not (isinstance(titles, list) and all(isinstance(t, str) and t and t == t.lower() and t.count(' ') <= 1
+                                              and all(t.split(' '))
                                               for t in titles)):
-        errors.append('echo.json: person_titles must be a list of lower-case single words')
+        errors.append('echo.json: person_titles must be a list of lower-case words or word pairs (one or two words, one space)')
     sections = {name: data.get(name, {}) for name in ('echo', 'item', 'item_group', 'reaction', 'status', 'messages')}
     for name, node in sections.items():
         if not isinstance(node, dict):
@@ -1079,6 +1080,102 @@ def money_form_verdict(errors, reports):
             + (f'\n  ... and {len(problems) - 40} more' if len(problems) > 40 else ''))
 
 
+# --- person titles in running text (TODO 19, option C): report-only worklists for the writer ------------------------
+TITLE_BOUNDARY = '.!?:;…\n'                  # a capital here is a sentence start (or a label): fine
+TITLE_OPENERS = '«“"„‘\'(-–—•·*'              # opening quotes, brackets and list marks: a start as well
+TITLE_CLOSERS = '»”"’\')'
+TITLE_PAIR = re.compile(r"(?=\b([A-ZÀ-ÝÄËÏÖÜ][\w'’-]*) ([A-ZÀ-ÝÄËÏÖÜ]\w*))")
+TITLE_RUN = re.compile(r"([A-ZÀ-ÝÄËÏÖÜ][\w'’-]*(?: [A-ZÀ-ÝÄËÏÖÜ][\w'’-]*)+)")
+NAME_SKIP_KEYS = {'npc', 'npc_aliases', 'npc_short_name', 'name', 'title', 'id', 'nl'}
+
+
+def title_starts_sentence(text, start):
+    before = text[:start].rstrip(' ')
+    if not before:
+        return True
+    before = before.rstrip(TITLE_CLOSERS + ' ')
+    return not before or before[-1] in TITLE_BOUNDARY or before[-1] in TITLE_OPENERS
+
+
+def capitalised_titles_mid_sentence(text, titles):
+    """[(title + name)] where a capitalised known title and a capitalised word stand in the middle of a sentence."""
+    found = []
+    for match in TITLE_PAIR.finditer(text):
+        pair = f'{match.group(1)} {match.group(2)}'.casefold()
+        if (match.group(1).casefold() in titles or pair in titles) and not title_starts_sentence(text, match.start(1)):
+            whole = TITLE_RUN.match(text, match.start(1))
+            run = whole.group(1) if whole else f'{match.group(1)} {match.group(2)}'
+            if match.group(1).casefold() not in titles and len(run.split(' ')) < 3:
+                continue  # a two-word title with no name after it (`de Hoge Maarschalk`) is not title + name
+            found.append(run)
+    return found
+
+
+def json_strings(node, path='', skip=NAME_SKIP_KEYS):
+    if isinstance(node, str):
+        yield path, node
+    elif isinstance(node, dict):
+        for key, value in node.items():
+            if key not in skip:
+                yield from json_strings(value, f'{path}.{key}' if path else str(key), skip)
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from json_strings(value, f'{path}[{index}]', skip)
+
+
+def title_reports(root=ROOT):
+    """(leading, typed): report lines. `leading`: multi-word NPC names whose first word is not in person_titles, with
+    counts (the writer decides: a title to add, or a first name). `typed`: content and room/NPC text in which a
+    capitalised known title + name stands mid-sentence (the worklist for the lower-casing by hand)."""
+    data = root / 'game/data'
+    echo_file = root / 'game/content/engine/echo.json'
+    titles = set()
+    if echo_file.is_file():
+        titles = {str(t).casefold() for t in json.loads(echo_file.read_text(encoding='utf-8')).get('person_titles', ())
+                  if isinstance(t, str)}
+    people = {}
+    if (data / 'world_export.json').is_file():
+        world = read_records(data / 'world_export.json')
+        people.update({r['id']: r for r in world.get('rooms', ()) if r.get('npc')})
+    for path in sorted((data / 'npcs').glob('*.json')) if (data / 'npcs').is_dir() else ():
+        people.update({f'npcs/{key}': record for key, record in read_records(path).items() if isinstance(record, dict)})
+    unknown, short = {}, 0
+    for record in people.values():
+        words = str(record['npc']).split()
+        if len(words) < 2 or words[0].casefold() in titles or (len(words) > 2 and ' '.join(words[:2]).casefold() in titles):
+            continue
+        if record.get('npc_short_name'):
+            short += 1
+            continue
+        unknown.setdefault(words[0], []).append(record['npc'])
+    total = sum(len(names) for names in unknown.values())
+    leading = [f'multi-word NPC names whose first word is not in person_titles (and without npc_short_name): {total} '
+               f'name(s), {len(unknown)} distinct first word(s); writer: add as title, or leave as first name '
+               f'({short} more have npc_short_name)']
+    for word, names in sorted(unknown.items(), key=lambda pair: (-len(pair[1]), pair[0])):
+        leading.append(f'  {word}: {len(names)} (e.g. {names[0]})')
+    typed, per_file = [], {}
+    sources = []
+    for path in sorted((root / 'game/content').rglob('*.json')):
+        try:
+            sources.append((str(path.relative_to(root)), json.loads(path.read_text(encoding='utf-8'))))
+        except (OSError, ValueError):
+            continue
+    if (data / 'world_export.json').is_file():
+        sources.append(('game/data/world_export.json', read_records(data / 'world_export.json')))
+    for path in sorted((data / 'npcs').glob('*.json')) if (data / 'npcs').is_dir() else ():  # NPC and roaming-person texts
+        sources.append((str(path.relative_to(root)), read_records(path)))
+    for name, node in sources:
+        for where, text in json_strings(node):
+            for found in capitalised_titles_mid_sentence(text, titles):
+                typed.append(f'{name}: {where}: "{found}" -> lower-case the title')
+                per_file[name] = per_file.get(name, 0) + 1
+    summary = [f'capitalised title + full name mid-sentence in game/content/**/*.json, world_export.json (room texts) and '
+               f'game/data/npcs/*.json (NPC and roaming-person texts); not Python string literals: {len(typed)} in {len(per_file)} file(s)']
+    summary += [f'  {name}: {count}' for name, count in sorted(per_file.items(), key=lambda pair: -pair[1])[:15]]
+    return leading, summary + typed
+
+
 def validate(root=ROOT):
     game = root / 'game'
     content = game / 'content'
@@ -1116,6 +1213,7 @@ def validate(root=ROOT):
     validate.money_reports = form_reports
     errors, reports = validate_echo(root)
     validate.reports = reports
+    validate.title_reports = title_reports(root)
     require(not errors, f'narrated echo: {len(errors)} problem(s):\n  ' + '\n  '.join(errors[:40])
             + (f'\n  ... and {len(errors) - 40} more' if len(errors) > 40 else ''))
     return len(expected)
@@ -1141,3 +1239,12 @@ if __name__ == '__main__':
         print(f'Reports (not errors, narrated echo): {len(reports)}' + ('' if shown is reports else ' (--reports shows all)'))
         for line in shown:
             print('  ' + line)
+    for label, lines in zip(('Person-title report A (TODO 19, report only)', 'Person-title report B (TODO 19, report only)'),
+                            getattr(validate, 'title_reports', ((), ()))):
+        if lines:
+            shown = list(lines) if '--reports' in sys.argv else list(lines[:3])
+            print(f'{label}: ' + shown[0])
+            for line in shown[1:]:
+                print('  ' + line)
+            if len(shown) < len(lines):
+                print(f'  ... (--reports shows all {len(lines) - 1} lines)')

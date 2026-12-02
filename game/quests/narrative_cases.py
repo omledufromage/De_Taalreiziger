@@ -11,6 +11,7 @@ from game.engine import purse
 from game.terminal_colors import dialogue, italic
 from game.data import DATA_DIR
 from game.data.economy import resolve
+from game.language import person_names
 from game.language.answer_quality import normalize, strip_article
 from game.quests.discovery import name_forms
 
@@ -43,11 +44,11 @@ def info(g,key):
     if st['complete']:
         print(CONTENT.text('info_print_4'));return
     if not st['started']:
-        print(CONTENT.text('info_print_12_message', value=t['npc']));return
+        print(CONTENT.text('info_print_12_message', value=person_names.mid_sentence(t['npc'])));return
     if len(st['evidence'])<2 or len(st['interviews'])<2:
         print(CONTENT.text('info_print_5'))
         for c in t['clues']:
-            print(CONTENT.text('info_print_25_message', value=c['name'], value_2=c['feature'], value_3=c['npc'], value_4=c['topic']))
+            print(CONTENT.text('info_print_25_message', value=c['name'], value_2=c['feature'], value_3=person_names.mid_sentence(c['npc']), value_4=c['topic']))
     elif st['step']<3:
         print(CONTENT.text('info_print_22_message', str=str(st['step'] + 1), value=t['questions'][st['step']][0]))
     elif not st.get('conclusion'):
@@ -58,7 +59,7 @@ def info(g,key):
     else:
         if t.get('followup'):
             print(t['followup']['prompt'])
-        print(CONTENT.text('info_print_23_message', value=t['npc']))
+        print(CONTENT.text('info_print_23_message', value=person_names.mid_sentence(t['npc'])))
 
 def observe(g,raw):
     """Only a real local examination of the named document records a clue."""
@@ -96,7 +97,7 @@ def interview(g,raw):
     if not matches:return False
     key,c=matches[0];st=get_state(g,key)
     if target not in name_forms({'npc':c['npc']}):
-        print(CONTENT.text('interview_print_3_message', value=c['npc']));return True
+        print(CONTENT.text('interview_print_3_message', value=person_names.mid_sentence(c['npc'])));return True
     if not st['started']:
         print(dialogue(c['npc'], CONTENT.text('interview_print_dialogue_2')));return True
     if topic!=normalize(c['topic']):
@@ -123,11 +124,11 @@ def perform(g,key,action):
     if action in {'','lees','herlees'}:info(g,key);return True
     if action in {'start','neem','aanvaard'}:
         if loc!=t['start']:
-            print(CONTENT.text('perform_print_33_message', value=t['npc'], value_2=t['start_name']));return True
+            print(CONTENT.text('perform_print_33_message', value=person_names.mid_sentence(t['npc']), value_2=t['start_name']));return True
         if st['complete']:print(CONTENT.text('perform_print_2'));return True
         st['started']=True;g.save();info(g,key);return True
     if not st['started']:
-        print(CONTENT.text('perform_print_17_message', value=t['npc']));return True
+        print(CONTENT.text('perform_print_17_message', value=person_names.mid_sentence(t['npc'])));return True
     if action=='bewijs':
         return observe(g,'onderzoek '+next((c['feature'] for c in t['clues'] if c['id']==loc),'bewijs'))
     if action.startswith('antwoord '):
@@ -157,7 +158,7 @@ def perform(g,key,action):
         else:
             if t.get('followup'):
                 print(t['followup']['prompt'])
-            print(CONTENT.text('perform_print_25_message', value=t['npc']))
+            print(CONTENT.text('perform_print_25_message', value=person_names.mid_sentence(t['npc'])))
         return True
     followup = t.get('followup')
     if followup and action.startswith('vervolg '):
@@ -166,7 +167,7 @@ def perform(g,key,action):
         elif not st['conclusion']:
             print(CONTENT.text('perform_print_21'))
         elif loc != t['start']:
-            print(CONTENT.text('perform_print_34_message', value=t['npc']))
+            print(CONTENT.text('perform_print_34_message', value=person_names.mid_sentence(t['npc'])))
         else:
             choice = normalize(action.removeprefix('vervolg '))
             if choice in followup['options']:
@@ -179,7 +180,7 @@ def perform(g,key,action):
         return True
     if action in {'inleveren','meld'}:
         if loc!=t['start']:
-            print(CONTENT.text('perform_print_36_message', value=t['npc'], value_2=t['start_name']));return True
+            print(CONTENT.text('perform_print_36_message', value=person_names.mid_sentence(t['npc']), value_2=t['start_name']));return True
         if st['complete']:print(CONTENT.text('perform_print_14'));return True
         if len(st['evidence'])!=2 or len(st['interviews'])!=2 or st['step']!=3 or not st['conclusion'] or (key=='kruid' and not st.get('sample')):
             print(CONTENT.text('perform_print_23_message', value=CONTENT.text('perform_print_26') if key == 'kruid' else CONTENT.text('perform_print_27')));return True

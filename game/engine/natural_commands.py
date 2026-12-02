@@ -20,6 +20,7 @@ import sys
 from game.content import load_content
 from game.data import objects
 from game.engine import carried_items, echo, foundation
+from game.language import person_names
 from game.language.answer_quality import normalize, strip_article
 from game.quests.discovery import NAME_PARTICLES, name_forms
 
@@ -43,7 +44,14 @@ def join_names(names, choice=False):
 
 
 def names_of(people, choice=False):
-    return join_names([person['npc'] for person in people], choice)
+    """The names of `people`, as in `join_names`, with a title in lower case (`mevrouw Peeters`): the list stands inside
+    a sentence or after a colon (`Wie bedoel je: bakker Jan of bakker Piet?`)."""
+    return join_names([person_names.mid_sentence(person['npc']) for person in people], choice)
+
+
+def receiver_text(game):
+    """The contract receiver in running text: the displayed name, title in lower case."""
+    return person_names.mid_sentence(display(game, max(CONTRACT_RECEIVERS, key=len)))
 
 
 def sentence_case(text):
@@ -186,7 +194,7 @@ def talk(game, verb, rest, probe):
             print(CONTENT.text('ask_person', names=names_of(matches, True)))
             return True
         if matches:  # `vraag <persoon>` without a topic
-            print(CONTENT.text('ask_topic', name=matches[0]['npc']))
+            print(CONTENT.text('ask_topic', name=person_names.mid_sentence(matches[0]['npc'])))
             return True
         return False  # `vraag <iets>` keeps its existing meaning
     if not is_name(person_text):
@@ -431,18 +439,18 @@ def give(game, rest, probe):
         return True
     person = matches[0]
     if not item_text:
-        print(CONTENT.text('give_what', name=person['npc']))
+        print(CONTENT.text('give_what', name=person_names.mid_sentence(person['npc'])))
         return True
     if strip_article(item_text) in PARCEL_NAMES and foundation.parcel_held(game.s):
         if CONTRACT_RECEIVERS & name_forms(person):
             return probe('opdracht afleveren fien', generic=True)
-        receiver = display(game, max(CONTRACT_RECEIVERS, key=len))
+        receiver = receiver_text(game)
         print(CONTENT.text('give_not_receiver', name=person['npc'], receiver=receiver))
         return True
     held = carried_matches(game, item_text)
     if not held and strip_article(item_text) in PARCEL_NAMES and foundation.parcel_handed_in(game.s):
         # the parcel is gone, handed in: say so
-        receiver = display(game, max(CONTRACT_RECEIVERS, key=len))
+        receiver = receiver_text(game)
         print(CONTENT.text('give_parcel_delivered', item=echo.parcel_record()['nl'], receiver=receiver))
         return True
     if not held:

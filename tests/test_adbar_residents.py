@@ -73,7 +73,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     command(game, 'onderzoek de routekaart', 'brede deur als ingang')
     command(game, 'west', room=halls.ROUTE)
     command(game, 'zuid', room=halls.RECEIVING)
-    command(game, 'bekijk mette', 'Ontvangstmedewerker Mette')
+    command(game, 'bekijk mette', 'Ontvangstmedewerkster Mette')
 
     command(game, 'quest neem Waar wachten de dozen?', 'Waar wachten de dozen? [A2]')
     command(game, 'onderzoek de ontvangstkaart', 'tot samen vijftien kilo')
@@ -86,7 +86,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     game = terminal.Game('adbar')
     command(game, 'onderzoek het ontvangstboek', 'Samen wegen ze twaalf kilo')
     command(game, 'oost', room=halls.NOTICE)
-    command(game, 'bekijk elsa', 'Bewoner Elsa')
+    command(game, 'bekijk elsa', 'Bewoonster Elsa')
 
     command(game, 'quest neem Een doorgang die vrij blijft', 'Een doorgang die vrij blijft [B1]')
     command(game, 'onderzoek de aantekening', 'Drorn Waranvil')

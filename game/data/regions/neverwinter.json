@@ -781,7 +781,7 @@
         "participle": "gevraagd"
       },
       "item": "item_fd_nw_ext08",
-      "npc": "Bewoner Noor",
+      "npc": "Bewoonster Noor",
       "intro": "Noor staat aan het loket met een ingevuld aanvraagformulier. Met haar vinger houdt ze de plaats vrij waar het uur van de afspraak moet komen. Noor heeft ook een bon en een aantekening met haar oude adres bij zich.",
       "focus": [
         {
@@ -867,7 +867,7 @@
         "participle": "geleend"
       },
       "item": "item_fd_nw_loan_counter",
-      "npc": "Uitleenmedewerker Elin",
+      "npc": "Uitleenmedewerkster Elin",
       "intro": "Op een lage plank staan hamers met houten handvatten. Naast de plank hangt de leenlijst.",
       "focus": [],
       "exits": {
@@ -943,7 +943,7 @@
         "participle": "gewiebeld"
       },
       "item": "item_fd_nw_loan_workroom",
-      "npc": "Werkplaatsbeheerder Aïda",
+      "npc": "Werkplaatsbeheerster Aïda",
       "intro": "De werkbanken staan aan weerszijden van een brede doorgang. Aan werkbank A hangt een briefje met het nummer van de controle.",
       "focus": [],
       "exits": {
@@ -1186,7 +1186,7 @@
         "participle": "hersteld"
       },
       "item": "item_fd_nw_residents_desk",
-      "npc": "Medewerker Liese",
+      "npc": "Medewerkster Liese",
       "intro": "Twee lage stoelen staan onder het raam, naast een bakje voor bewonersbrieven. Liese bewaart de afspraken apart van haar vergaderblad. De kleine bewonerspoort zit vlak naast het loket.",
       "focus": [],
       "exits": {
@@ -1567,7 +1567,7 @@
         "participle": "gemeld"
       },
       "item": "item_repair_record_manager",
-      "npc": "Beheerder Els",
+      "npc": "Beheerster Els",
       "npc_description": "Els hangt haar sleutelbos aan een haak onder het raam. Ze vouwt de leesbril dicht wanneer je binnenkomt.",
       "dialogue": "Vraag me wie de sleutel heeft. De instructies voor het wijkbord staan in het werkrooster in de postnis.",
       "intro": "Door het lage raam ziet Els wie de binnenplaats op loopt. Aan haar muur hangt het wijkbord. Op de tafel liggen de verzendkaart en een map voor de opdrachtbrief.",

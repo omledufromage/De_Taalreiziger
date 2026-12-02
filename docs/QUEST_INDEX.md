@@ -24,14 +24,14 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 | *De ingang zonder trap* | A1 | single | De ontvangstbalie bij het ambachtsplein | Mila | `quest neem De ingang zonder trap` |
 | *De kist die verder reisde* | A2–B2 | 3 stages | Het dossierloket bij de pakhuizen | Loketbediende Roos | `quest neem Een nieuw nummer voor dezelfde kist` |
 | *De verdwenen kaartenmaker* | B1 | case | Het bureau voor vermiste reizigers | Havenmeester Nola | `quest neem De verdwenen kaartenmaker` |
-| *Een afspraak verplaatsen* | A2 | single | Het oefenloket voor afspraken | Baliemedewerker Lina | `quest neem Een afspraak verplaatsen` |
+| *Een afspraak verplaatsen* | A2 | single | Het oefenloket voor afspraken | Baliemedewerkster Lina | `quest neem Een afspraak verplaatsen` |
 | *Een afwezigheid correct melden* | B1 | lesson | Het schoolbericht | Leerkracht Ines | `quest neem Een afwezigheid correct melden` |
 | *Een bezoek voor twee groepen* | A2 | single | Het Museum van Herinneringen | Conservator Ada | `quest neem Een bezoek voor twee groepen` |
 | *Een boek voor de leeskring* | B1 | single | De Verhalenbibliotheek | Bibliothecaris Noor | `quest neem Een boek voor de leeskring` |
 | *Een geschikt boek kiezen* | A2 | lesson | De boekencatalogus | Catalogusmedewerker Ravi | `quest neem Een geschikt boek kiezen` |
-| *Een herstelling in het gebouw* | A2–B1 | 5 stages | De oefenmeldbalie voor het gebouw | Oefenmedewerker Selin | `quest neem Een melding voor de beheerder` |
+| *Een herstelling in het gebouw* | A2–B1 | 5 stages | De oefenmeldbalie voor het gebouw | Oefenmedewerkster Selin | `quest neem Een melding voor de beheerder` |
 | *Een kar binnen het budget* | B1 | single | Het karrenloket in het Dokkwartier | Loketbediende Arne | `quest neem Een kar binnen het budget` |
-| *Een kopje voor twee* | A2–B1 | 2 stages | De lage bank aan de rijhuizen | Buurtbewoner Sanne | `quest neem Waarom kwam Nadia niet?` |
+| *Een kopje voor twee* | A2–B1 | 2 stages | De lage bank aan de rijhuizen | Buurtbewoonster Sanne | `quest neem Waarom kwam Nadia niet?` |
 | *Een naam in de kantlijn* | B2 | single | De wachtpost bij het magazijn | Wachtklerk Sela | `quest neem Een naam in de kantlijn` |
 | *Een paard voor één traject* | A2–B1 | 2 stages | De verhuurstal aan de Hoge Weg | Liesbeth | `quest neem Welke rit past bij beide grenzen?` |
 | *Een pakje afhalen* | A2–B1 | single | Het Huis van de Taal | Taalcoach Lien | `quest neem Een pakje afhalen` |
@@ -43,11 +43,11 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 | *Kan iemand de lessen overnemen?* | A2–B2 | 3 stages | De oefenbalie voor lesvervanging | Coördinator Leen | `quest neem Welke lesdag moet iemand overnemen?` |
 | *Kies een passende karavaan* | A2 | single | De karavaanhalte | Handelaarster Ilse | `quest neem Kies een passende karavaan` |
 | *Koerierswerk aan de Hoge Weg* (needs the koerier profession at 3 XP) | B1–B2 | 3 stages | De werkpost | Koerier Bas | `quest neem Wie mag voor het pakket tekenen?` |
-| *Meer bezoeken of meer bezoekers?* | B1 | single | Het Onderzoeksatelier | Onderzoeker Esra | `quest neem Meer bezoeken of meer bezoekers?` |
+| *Meer bezoeken of meer bezoekers?* | B1 | single | Het Onderzoeksatelier | Onderzoekster Esra | `quest neem Meer bezoeken of meer bezoekers?` |
 | *Ruimte voor de buren* | B1 | single | De binnenplaats van de rijhuizen | Buurtbeheerder Oskar | `quest neem Ruimte voor de buren` |
 | *Twee bronnen, twee verhalen* | B1 | lesson | De Zaal van Getuigenissen | Archivaris Ivo | `quest neem Twee bronnen, twee verhalen` |
 | *Vijf minuten of acht?* | A2–C1 | 4 stages | Het onderzoeksontvangstpunt | Imel | `quest neem Wat betekent elk getal?` |
-| *Waar kan ik wachten?* | A1 | single | De openbare informatiebalie | Loketmedewerker Lotte | `quest neem Waar kan ik wachten?` |
+| *Waar kan ik wachten?* | A1 | single | De openbare informatiebalie | Loketmedewerkster Lotte | `quest neem Waar kan ik wachten?` |
 | *Wie tekende voor de kade?* | B1–C1 | 4 stages | Het kantoor voor zeetransport | Loketbediende Nele | `quest neem Een handtekening met twee lezingen` |
 
 ## Neverwinter
@@ -65,7 +65,7 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 | *Een tas aan de verkeerde bank* | A2 | single | Het tuinloket langs de rivier | Naima | `quest neem Een tas aan de verkeerde bank` |
 | *Eén ploeg, twee klussen* | B1 | single | Het werfkantoor | Werfleider Ine | `quest neem Eén ploeg, twee klussen` |
 | *Herstel na de storm* | B1 | case | Het coördinatiepunt voor noodhulp | Coördinator Evi | `quest neem Herstel na de storm` |
-| *Samen aan de werkbank* | A1–B1 | 3 stages | De uitleenbalie bij het materiaaldepot | Uitleenmedewerker Elin | `quest neem Een hamer lenen` |
+| *Samen aan de werkbank* | A1–B1 | 3 stages | De uitleenbalie bij het materiaaldepot | Uitleenmedewerkster Elin | `quest neem Een hamer lenen` |
 | *Van werkplaats naar tentoonstelling* | B1–C1 | 6 stages | Het tentoonstellingsloket bij de markt | Jonas | `quest neem Wat blijft van de maker?` |
 | *Voor het eerst naar de buurtles* | A1–B1 | 4 stages | Het onthaal voor buurtlessen | Mila | `quest neem Waar wacht de begeleider?` |
 | *Water voor de Achterstraat* | A2–B2 | 3 stages | De tuin van de rivierwijk | notice: `onderzoek het briefje aan het tuinhek` | `quest neem Voor welke straat is de kraan dicht?` |
@@ -89,7 +89,7 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 | *De tweede heffing* | B1–B2 | 3 stages | De wachtruimte bij de tol | notice: `onderzoek het losse heffingsbriefje` | `quest neem Wie mag dit bedrag innen?` |
 | *Een bestelling voor de kade* | A2–B1 | single | De werkplaats van de zeilmaker | Zeilmaker Remy | `quest neem Een bestelling voor de kade` |
 | *Een kraam aan de kade* | A2–B1 | 2 stages | Het loket voor tijdelijke kramen | Bakker Lina | `quest neem Een plek voor de kraam` |
-| *Een kraam onder de luifel* | A2–B2 | 3 stages | Het loket onder de luifel | Loketmedewerker Hanne | `quest neem Aan welk loket hoort deze bon?` |
+| *Een kraam onder de luifel* | A2–B2 | 3 stages | Het loket onder de luifel | Loketmedewerkster Hanne | `quest neem Aan welk loket hoort deze bon?` |
 | *Een levering in twee delen* | A2–B2 | 3 stages | Het loket voor goederenontvangst | Loketbediende Mina | `quest neem Wat is er aangekomen?` |
 | *Een proefdag bij de zeilmakers* | A1–B2 | 4 stages | Het aanmeldloket van de zeilmakers | Elin | `quest neem Waar meld je je?` |
 | *Een regel op de rekening* | A2 | single | De betaalbalie aan de markt | Verkoper Bora | `quest neem Een regel op de rekening` |
@@ -101,7 +101,7 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 
 | Quest | Level | Type | Starts at | Given by | Take it with |
 | --- | --- | --- | --- | --- | --- |
-| *Een gewijzigde afhaalafspraak* | A2 | lesson | Het afhaalbericht | Loketmedewerker Roos | `quest neem Een gewijzigde afhaalafspraak` |
+| *Een gewijzigde afhaalafspraak* | A2 | lesson | Het afhaalbericht | Loketmedewerkster Roos | `quest neem Een gewijzigde afhaalafspraak` |
 | *Een zeldzame plant voor de genezer* | A2 | case | De spreekkamer van de genezer | Genezer Lotte | `quest neem Een zeldzame plant voor de genezer` |
 
 ## Leilon
@@ -181,10 +181,10 @@ Not listed: the short room exercises of the legacy theme worlds, which belong to
 | Quest | Level | Type | Starts at | Given by | Take it with |
 | --- | --- | --- | --- | --- | --- |
 | *Bericht voor de bewoners* | B1 | single | Het bordes van de bewonersbalie | Huismeester Ravi | `quest neem Bericht voor de bewoners` |
-| *De stem naast de deur* | A2–B1 | 2 stages | Het bord van de woonhal | Bewoner Elsa | `quest neem Een stem achter je of naast je` |
+| *De stem naast de deur* | A2–B1 | 2 stages | Het bord van de woonhal | Bewoonster Elsa | `quest neem Een stem achter je of naast je` |
 | *Een kar voor de woonhal* | A1–B1 | 3 stages | Het dienstloket bij de gieterij | Leverancier Elke | `quest neem De deur voor de kar` |
 | *Een kom voor de late ploeg* | A2–B1 | 3 stages | Het maaltijdenloket bij het eetzaalbordes | Drika | `quest neem Voor wie zijn de kommen?` |
-| *Licht lenen bij de werkplaatsen* | A2–B1 | 3 stages | De uitleenbank bij de werkplaatsen | Uitleenmedewerker Lena | `quest neem Een lamp voor beide handen` |
+| *Licht lenen bij de werkplaatsen* | A2–B1 | 3 stages | De uitleenbank bij de werkplaatsen | Uitleenmedewerkster Lena | `quest neem Een lamp voor beide handen` |
 | *Van poort tot leeszaal* | A1–B1 | 3 stages | Het ontvangstloket bij de Karavaanpoort | Loketbediende Brina | `quest neem Een ingang voor bezoekers` |
 | *Wat er achter de ijzeren deur bleef* | B1–B2 | 4 stages | Het dienstloket bij de gieterij | Leverancier Elke | `quest neem De lege regel in het register` |
 

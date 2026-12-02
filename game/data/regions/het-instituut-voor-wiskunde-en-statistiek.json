@@ -244,7 +244,7 @@
         "participle": "vergeleken"
       },
       "item": "item_r31_0_0",
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In het wiskundelokaal staan vectoren en matrices op het bord. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -1739,7 +1739,7 @@
         "participle": "ontwikkeld"
       },
       "item": "item_r31_1_0",
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In de kansrekeningzaal vergelijken studenten verschillende verdelingen. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -3231,7 +3231,7 @@
         "participle": "gemaximaliseerd"
       },
       "item": "item_r31_2_0",
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "Tijdens het regressieseminar worden schatters en modelaannames besproken. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -4723,7 +4723,7 @@
         "participle": "onderzocht"
       },
       "item": "item_r31_3_0",
-      "npc": "Onderzoeker Noor",
+      "npc": "Onderzoekster Noor",
       "intro": "In de onderzoekskamer gaat het over extreme waarden en zware staarten. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {

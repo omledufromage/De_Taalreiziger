@@ -152,7 +152,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
                     'praat met Ivo over de telling'):
         text = run(game, command)
         assert text.strip() == message('talk_absent_company', name='Ivo' if 'archivaris' not in command else 'Archivaris Ivo',
-                                       names='Mevrouw Peeters'), (command, text)
+                                       names='mevrouw Peeters'), (command, text)
         assert ABSENT not in text and UNKNOWN not in text
     # Nobody is here at all.
     empty = next(key for key, room in terminal.ROOMS.items() if not room['npc'] and key.startswith('fd_wd_'))
@@ -163,7 +163,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     at(game, SQUARE)
     twins = [{'npc': 'Bakker Jan'}, {'npc': 'Bakker Piet', 'dialogue': 'Brood!'}]
     with patch.object(terminal.Game, 'people', lambda self, room: twins):
-        ask = message('ask_person', names=message('names_or', first='Bakker Jan', last='Bakker Piet'))
+        ask = message('ask_person', names=message('names_or', first='bakker Jan', last='bakker Piet'))
         for command in ('praat met bakker', 'praat met de bakker over brood', 'vraag bakker naar brood', 'geef brood aan bakker'):
             assert run(game, command).strip() == ask, command
         # A full name is not ambiguous.
@@ -207,7 +207,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     assert run(game, 'geef brood aan peeters').strip() == message('give_no_item', item='brood')
     assert run(game, 'geef peeters brood').strip() == message('give_no_item', item='brood')
     assert run(game, 'geef notitieboekje aan ivo').strip() == message(
-        'talk_absent_company', name='Ivo', names='Mevrouw Peeters')
+        'talk_absent_company', name='Ivo', names='mevrouw Peeters')
     hint = run(game, 'geef')
     assert hint.strip() and 'TEXT NEEDED' not in hint
     assert run(game, 'geef notitieboekje').strip() == message('give_who', item='notitieboekje')  # a thing, no person
@@ -236,7 +236,7 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     assert run(other, 'opdracht afleveren fien') == run(delivery('hand_same', FIEN), 'geef pakket aan fien')
     # Not at the receiver: no action at a distance; the person is named.
     far = delivery('hand_far', SQUARE)
-    assert run(far, 'geef pakket aan fien').strip() == message('talk_absent_company', name='Fien', names='Mevrouw Peeters')
+    assert run(far, 'geef pakket aan fien').strip() == message('talk_absent_company', name='Fien', names='mevrouw Peeters')
     assert far.s['foundation']['quest_state'] == 'delivery'
     # Without a pending delivery the parcel is just something the player does not carry.
     idle = game_at('hand_idle', FIEN)
@@ -255,14 +255,14 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
              {'npc': 'Bakker Jan', 'dialogue': 'Brood.'}]
     game = game_at('r1', SQUARE)
     with patch.object(terminal.Game, 'people', lambda self, room: crowd):
-        two = message('names_and', first='Bewaker Joren, Mandendrager Marrit', last='Bakker Jan')
+        two = message('names_and', first='bewaker Joren, mandendrager Marrit', last='bakker Jan')
         assert run(game, 'praat met ivo').strip() == message('talk_absent_company', name='Ivo', names=two)
         assert run(game, 'praat over de telling').strip() == message('talk_who', names=two)
         assert run(game, 'praat met').strip() == message('talk_who', names=two)           # CR1-3, PT1-2
         assert run(game, 'vraag').strip() == message('ask_who', names=two)
-        assert run(game, 'vraag joren').strip() == message('ask_topic', name='Bewaker Joren')
-        assert run(game, 'vraag de bakker').strip() == message('ask_topic', name='Bakker Jan')
-        assert run(game, 'Vraag marrit?').strip() == message('ask_topic', name='Mandendrager Marrit')
+        assert run(game, 'vraag joren').strip() == message('ask_topic', name='bewaker Joren')
+        assert run(game, 'vraag de bakker').strip() == message('ask_topic', name='bakker Jan')
+        assert run(game, 'Vraag marrit?').strip() == message('ask_topic', name='mandendrager Marrit')
         for command in ('praat met de', 'praat met niemand', 'praat met een', 'praat met aan', 'spreek met het'):
             assert run(game, command).strip() == message('talk_who', names=two), command
         assert run(game, 'praat met joren en marrit').strip() == message('talk_one_at_a_time')
@@ -272,9 +272,9 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
             assert run(game, command).strip() == message('give_who', item=command.removeprefix('geef ')), command
         assert run(game, 'geef notitieboekje aan').strip() == message('give_who', item='notitieboekje')
         assert run(game, 'geef notitieboekje aan de').strip() == message('give_who', item='notitieboekje')
-        assert run(game, 'geef aan joren').strip() == message('give_what', name='Bewaker Joren')
-        assert run(game, 'geef joren').strip() == message('give_what', name='Bewaker Joren')
-        assert run(game, 'geef joren de').strip() == message('give_what', name='Bewaker Joren')
+        assert run(game, 'geef aan joren').strip() == message('give_what', name='bewaker Joren')
+        assert run(game, 'geef joren').strip() == message('give_what', name='bewaker Joren')
+        assert run(game, 'geef joren de').strip() == message('give_what', name='bewaker Joren')
         assert run(game, 'geef aan ivo').strip() == message('talk_absent_company', name='Ivo', names=two)
         assert run(game, 'geef ivo pen').strip() == message('talk_absent_company', name='Ivo', names=two)
         assert run(game, 'geef aan') == run(game, 'geef')  # nothing at all: the same question as bare geef
@@ -284,19 +284,19 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     other = {'npc': 'Handelaarster Ilse', 'dialogue': 'Hallo.'}
     game = delivery('r1_parcel', FIEN)
     fien = next(p for p in natural.present_people(game) if 'Fien' in p['npc'])
-    receiver = fien['npc']
+    receiver = natural.person_names.mid_sentence(fien['npc'])
     with patch.object(terminal.Game, 'people', lambda self, room: [fien, other]):
         for command in ('geef pakket aan ilse', 'geef het pakket aan handelaarster ilse', 'geef ilse het pakket'):
             assert run(game, command).strip() == message('give_not_receiver', name='Handelaarster Ilse', receiver=receiver), command
             assert game.s['foundation']['quest_state'] == 'delivery'
     with patch.object(terminal.Game, 'people', lambda self, room: [other]):  # the receiver is not here
-        assert run(game, 'geef pakket aan fien').strip() == message('talk_absent_company', name=receiver if False else 'Fien', names='Handelaarster Ilse')
+        assert run(game, 'geef pakket aan fien').strip() == message('talk_absent_company', name=receiver if False else 'Fien', names='handelaarster Ilse')
     # TAAL1-3/PT1-5: how a person who is not here is written back.
     game = game_at('r1_names', SQUARE)
     def absent(command):
         return run(game, command).strip()
     def shows(name):
-        return message('talk_absent_company', name=name, names='Mevrouw Peeters')
+        return message('talk_absent_company', name=name, names='mevrouw Peeters')
     assert absent('praat met de bakker') == shows('De bakker')
     assert absent('praat met thomas de smet') == shows('Thomas De Smet')
     assert absent('praat met Thomas De Smet.') == shows('Thomas De Smet')
@@ -321,10 +321,10 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     for command in ('praat met coordinator evi'.replace('coordinator', 'coördinator'), 'praat met Evi', 'praat met de coördinator'):
         assert run(game, command) == spoken, command
     assert ABSENT not in spoken and UNKNOWN not in spoken and spoken.strip()
-    aida = next(r for r in terminal.ROOMS.values() if r['npc'] == 'Werkplaatsbeheerder Aïda')['id']
+    aida = next(r for r in terminal.ROOMS.values() if r['npc'] == 'Werkplaatsbeheerster Aïda')['id']
     at(game, aida)
     assert ABSENT not in run(game, 'praat met aïda') and run(game, 'praat met aïda') == run(game, 'praat aïda')
-    assert run(game, 'vraag aïda').strip() == message('ask_topic', name='Werkplaatsbeheerder Aïda')
+    assert run(game, 'vraag aïda').strip() == message('ask_topic', name='werkplaatsbeheerster Aïda')
     # CR1-1: a quest is under way: the refusal is followed by the old hint about handing in.
     game = game_at('r1_quest', SQUARE, acceptedQuests=[museum.KEY], trackedQuest=museum.KEY)
     run(game, 'neem notitieboekje')

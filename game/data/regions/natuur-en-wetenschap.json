@@ -244,7 +244,7 @@
         "participle": "onderzocht"
       },
       "item": "item_r20_0_0",
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het onderzoekslaboratorium staat een proefopstelling klaar. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -1738,7 +1738,7 @@
         "participle": "verminderd"
       },
       "item": "item_r20_1_0",
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het energielab vergelijken onderzoekers verschillende energiebronnen. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -3230,7 +3230,7 @@
         "participle": "beschermd"
       },
       "item": "item_r20_2_0",
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In het ecologisch onderzoeksgebied worden planten en bodemstalen bestudeerd. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {
@@ -4722,7 +4722,7 @@
         "participle": "hersteld"
       },
       "item": "item_r20_3_0",
-      "npc": "Bioloog Lotte",
+      "npc": "Biologe Lotte",
       "intro": "In de technische werkplaats worden onderdelen gemeten en getest. In de hal hangt een overzicht van de lopende projecten.",
       "focus": [
         {

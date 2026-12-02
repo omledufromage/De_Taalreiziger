@@ -102,13 +102,13 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     with patch.object(foundation, 'parcel_held', return_value=False), patch.object(foundation, 'parcel_handed_in', return_value=True):
         with patch.dict(natural.CONTENT.record['texts'], {'give_parcel_delivered': 'R={receiver} I={item}'}):
             text = run(game, 'geef pakket aan fien').strip()
-            assert text.startswith('R=Bibliothecaris Fien I=') and 'pakket' in text, text
+            assert text.startswith('R=bibliothecaris Fien I=') and 'pakket' in text, text
             people = [p for p in natural.find_people(game, 'fien')]
             assert people
         game2 = new_game('parcel2', 'fd_wd_guild')
         with patch.dict(natural.CONTENT.record['texts'], {'give_parcel_delivered': 'R={receiver}'}):
             text = run(game2, 'geef pakket aan bas').strip()
-            assert text == 'R=Bibliothecaris Fien', text
+            assert text == 'R=bibliothecaris Fien', text
 
     # Item 4: the end of a compound asks a question, with exactly one candidate; no automatic action.
     asked = lambda obj: natural.CONTENT.text('did_you_mean', object=obj)

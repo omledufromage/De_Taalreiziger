@@ -14,6 +14,7 @@ from itertools import islice
 from game.data import DATA_DIR, objects
 from game.terminal_colors import bold, source_text
 from game.quests.discovery import Opening
+from game.language import person_names
 from game.language.answer_quality import normalize, strip_article
 from game.quests.linked_quest import Stage, alternate_source
 from game.quests import adbar_chain, delivery_correction, dock_neighbourhood, gray_harbor_chain, silverymoon_study, library_recommendation, museum_visit, workshop_chain
@@ -665,7 +666,7 @@ def resume_destination(save, key, lookup):
             if clue['id'] not in state.get('evidence', ()):
                 return clue['id'], 'onderzoek ' + clue['feature']
             if clue['id'] not in state.get('interviews', ()):
-                return clue['id'], CONTENT.text('resume_destination_return_2', value=clue['npc'], value_2=clue['topic'])
+                return clue['id'], CONTENT.text('resume_destination_return_2', value=person_names.mid_sentence(clue['npc']), value_2=clue['topic'])
         if not state.get('conclusion'):
             return None, command
         if case == 'kruid' and not state.get('sample'):

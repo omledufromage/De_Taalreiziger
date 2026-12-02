@@ -1202,7 +1202,7 @@
         "participle": "uitgeladen"
       },
       "item": "item_fd_ca_hall_receiving",
-      "npc": "Ontvangstmedewerker Mette",
+      "npc": "Ontvangstmedewerkster Mette",
       "intro": "Naast de ingang staan een lege tafel en een rek. Een ontvangstkaart hangt aan de zijkant van het rek.",
       "focus": [],
       "exits": {
@@ -1270,7 +1270,7 @@
         "participle": "uitgeladen"
       },
       "item": "item_fd_ca_hall_notice",
-      "npc": "Bewoner Elsa",
+      "npc": "Bewoonster Elsa",
       "intro": "Elsa leest een aantekening van Drorn Waranvil. Onder het blad heeft ze plaats vrijgelaten voor een nieuw bewonersbericht.",
       "focus": [],
       "exits": {
@@ -1477,7 +1477,7 @@
         "participle": "verklaard"
       },
       "item": "item_witness_ca_desk",
-      "npc": "Archiefmedewerker Zora",
+      "npc": "Archiefmedewerkster Zora",
       "npc_description": "Zora heeft de stijve kaft van het reglement opengelegd. De bladwijzer zit bij de bevoegdheden van de raad.",
       "dialogue": "Lees de bevoegdheden en controleer het register bij de tafel. De griffier heeft een afzonderlijk bericht achtergelaten.",
       "intro": "Op de toonbank liggen houten kaartjes om verschillende soorten stukken te markeren. Het gebruikersreglement ligt bij het eerste kaartje.",
@@ -2257,7 +2257,7 @@
         "participle": "geleend"
       },
       "item": "item_fd_ca_lamp_counter",
-      "npc": "Uitleenmedewerker Lena",
+      "npc": "Uitleenmedewerkster Lena",
       "npc_description": "Lena controleert of de riemen stevig zitten. Op haar tafel legt ze de bonnen op volgorde van uitlening.",
       "dialogue": "Lees het bord. Als je toestemming hebt, typ je leen inspectielamp. Terugbrengen doe je met geef inspectielamp terug.",
       "intro": "Een lage tafel staat dwars op een zijgang van de trap. Aan houten haken hangen twee soorten lampen. De ruimte links van de tafel is vrij voor wie het oefenmodel wil bekijken.",

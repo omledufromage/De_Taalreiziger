@@ -832,7 +832,7 @@
         "participle": "betaald"
       },
       "item": "object_fd_wd_fiction_gallery",
-      "npc": "Verteller Mira",
+      "npc": "Vertelster Mira",
       "intro": "De zaal bevat vier leesnissen. Een sterrenkaart, een getekende toverschool, een neonverlichte stadsfoto en een kaart uit een oud fantasyverhaal zijn duidelijk gemarkeerd als fictie. Bij elke nis staat een korte leesopdracht.",
       "focus": [],
       "exits": {
@@ -877,7 +877,7 @@
         "participle": "betaald"
       },
       "item": "object_fd_wd_study",
-      "npc": "Onderzoeker Esra",
+      "npc": "Onderzoekster Esra",
       "intro": "Op werktafels liggen grafieken, rekenvoorbeelden en boeken over natuurwetenschappen. De onderzoekers vergelijken gegevens en bespreken hoe je conclusies zorgvuldig formuleert. De meetlijst met de wachttijden van het infoloket hangt bij het verslagrek.",
       "focus": [],
       "exits": {
@@ -1053,7 +1053,7 @@
         "participle": "gelezen"
       },
       "item": "object_fd_wd_reading_nook",
-      "npc": "Leesbegeleider Lotte",
+      "npc": "Leesbegeleidster Lotte",
       "intro": "Naast het raam staat een ronde tafel met leenvoorwaarden in grote letters. Er liggen eenvoudige boeken klaar om in te kijken. Wie een boek wil lenen, gaat terug naar de bibliothecaris.",
       "focus": [],
       "exits": {
@@ -1108,7 +1108,7 @@
         "participle": "betaald"
       },
       "item": "fixture_fd_case_wd_watch",
-      "npc": "Wachter Ilse",
+      "npc": "Wachtster Ilse",
       "intro": "Vanaf de toren zie je schepen langs de kade. Een wachtverslag ligt op een houten lessenaar.",
       "focus": [],
       "exits": {
@@ -1394,7 +1394,7 @@
         "participle": "gevraagd"
       },
       "item": "item_fd_wd_ext05",
-      "npc": "Loketmedewerker Lotte",
+      "npc": "Loketmedewerkster Lotte",
       "intro": "Lotte draait het bord met de openingstijden naar de straat. Op de balie liggen kaarten voor bezoekers die van de haven naar de handelswijk willen. Aan het uiteinde van de balie liggen het openbare kaderegister en een notitie van Jalester Silvermane.",
       "focus": [
         {
@@ -1707,7 +1707,7 @@
         "participle": "gelost"
       },
       "item": "item_fd_wd_civic_entry",
-      "npc": "Buurtbewoner Nadia",
+      "npc": "Buurtbewoonster Nadia",
       "intro": "Aan de muur hangt een bewonersbrief. Nadia houdt de deur open voor iemand met een mand. Naast de drempel is weinig plaats om iets neer te zetten. Naast de rij huizen is een lage bank vrijgehouden.",
       "focus": [],
       "exits": {
@@ -2472,7 +2472,7 @@
         "participle": "gevraagd"
       },
       "item": "item_everyday_be_desk",
-      "npc": "Baliemedewerker Lina",
+      "npc": "Baliemedewerkster Lina",
       "npc_description": "Lina draait het scherm iets naar je toe zodat je alle beschikbare uren kunt lezen.",
       "dialogue": "Lees de mail en vergelijk de tijden met je agenda. Daarna kun je ons antwoorden.",
       "intro": "Een scherm toont een oefenmail van een buurthuis. In de hoek staat duidelijk dat deze afspraak alleen deel uitmaakt van de oefening.",
@@ -2643,7 +2643,7 @@
         "participle": "bevestigd"
       },
       "item": "item_housing_report",
-      "npc": "Oefenmedewerker Selin",
+      "npc": "Oefenmedewerkster Selin",
       "npc_description": "Selin wijst op de plaats waar een melding begint. Ze wacht tot je de aantekening van de bewoner hebt bekeken.",
       "dialogue": "Vraag me gerust wat er op het formulier moet. De aantekening ligt aan de documententafel.",
       "intro": "Een kapstok met lege haken hangt bij de meldbalie. Het oefenformulier ligt op een blad met een duidelijke vermelding dat het om een fictief gebouw gaat.",
@@ -2853,7 +2853,7 @@
         "participle": "bevestigd"
       },
       "item": "item_housing_access",
-      "npc": "Oefenbegeleider Nora",
+      "npc": "Oefenbegeleidster Nora",
       "npc_description": "Nora houdt het toegangsbericht vlak en schuift een tweede vraag naar je toe.",
       "dialogue": "Lees wat de bewoner heeft afgesproken voordat je de hersteller antwoordt.",
       "intro": "Bij de toegangstafel staat een kleine tekening van een deur. Onder de tekening ligt het schriftelijke toegangsbericht.",
@@ -4230,7 +4230,7 @@
         "participle": "gelost"
       },
       "item": "item_ordinary_waterdeep_shared_bench",
-      "npc": "Buurtbewoner Sanne",
+      "npc": "Buurtbewoonster Sanne",
       "intro": "Onder het raam staat een bank die niet hoger komt dan je knie. Uit een open deur ruik je thee. Aan de andere kant hoor je iemand afwassen.",
       "focus": [],
       "exits": {

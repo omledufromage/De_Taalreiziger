@@ -448,10 +448,10 @@
         "participle": "bewaard"
       },
       "item": "item_fd_fe_registry",
-      "npc": "Schrijver Lise",
+      "npc": "Schrijfster Lise",
       "npc_description": "Lise houdt bij welke stukken klaar zijn voor inzage en schuift ieder nummer terug zodra het stuk is ingeleverd.",
       "dialogue": "Welk nummer zoek je? Het poortverslag ligt al open in de zaal hiernaast.",
-      "intro": "Voor het loket liggen smalle stroken met een nummer. In het achterste vak bewaart de schrijver stukken die klaar zijn voor inzage. Boven het glas zit een koperen spreekopening.",
+      "intro": "Voor het loket liggen smalle stroken met een nummer. In het achterste vak bewaart de schrijfster stukken die klaar zijn voor inzage. Boven het glas zit een koperen spreekopening.",
       "exits": {
         "west": "fd_fe_archive",
         "noord": "fd_fe_audience"

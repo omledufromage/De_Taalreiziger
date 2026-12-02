@@ -1513,7 +1513,7 @@
         "participle": "gemeld"
       },
       "item": "item_medium_billing_terms",
-      "npc": "Kassier Aya",
+      "npc": "Kassierster Aya",
       "npc_description": "Aya draait de kassa van zich weg voordat ze naar je voorstel luistert.",
       "dialogue": "Lees de regels bij de kassa en doe dan een voorstel.",
       "intro": "Bij het lage loket staat een afgesloten geldkist. Aya heeft naast de kist ruimte gelaten voor een schriftelijk bezwaar.",
@@ -2023,7 +2023,7 @@
         "participle": "aangevraagd"
       },
       "item": "item_fd_bg_awning_desk",
-      "npc": "Loketmedewerker Hanne",
+      "npc": "Loketmedewerkster Hanne",
       "npc_description": "Hanne houdt de hoek van een formulier onder een gladde steen. Ze wijst de volgende bezoeker naar de tweede bank.",
       "dialogue": "Met een kraambon meld je je bij mij. Kijk eerst op het kaartje hoe laat je aan de beurt bent.",
       "intro": "De bestaande doorgang loopt achter je naar de straat. Voor de balie staan twee lage banken. De luifel houdt de wachtenden droog.",
