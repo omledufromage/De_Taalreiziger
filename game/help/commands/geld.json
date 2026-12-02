@@ -1,0 +1,33 @@
+{
+  "title": [
+    "GELD",
+    "MONEY"
+  ],
+  "entries": [
+    [
+      "geld",
+      "Bekijk welke munten je bij je hebt. Je ziet eerst de goudstukken, dan de zilverstukken en dan de koperstukken. Bijvoorbeeld: Je hebt 3 goudstukken, 7 zilverstukken en 12 koperstukken.",
+      "See which coins you are carrying. You see the gold pieces first, then the silver pieces, then the copper pieces. Example: Je hebt 3 goudstukken, 7 zilverstukken en 12 koperstukken. (You have 3 gold pieces, 7 silver pieces and 12 copper pieces.)"
+    ]
+  ],
+  "notes": [
+    [
+      "Heb je geen munten? Dan zie je: Je hebt geen geld.",
+      "Do you have no coins? Then you see: Je hebt geen geld. (You have no money.)"
+    ],
+    [
+      "In het overzicht van `personage` en `inventaris` staat het korter: Geld: 3 gs 7 zs 12 ks (of: Geld: geen).",
+      "`personage` and `inventaris` show it shorter: Geld: 3 gs 7 zs 12 ks (or: Geld: geen)."
+    ],
+    [
+      "Typ help getallen voor de afkortingen gs, zs en ks en voor het lezen van bedragen. Typ help wissel om munten in andere munten te wisselen.",
+      "Type help getallen for the abbreviations gs, zs and ks and for reading amounts. Type help wissel to exchange coins for other coins."
+    ]
+  ],
+  "related": [
+    "getallen",
+    "wissel",
+    "prijzen",
+    "inventaris"
+  ]
+}

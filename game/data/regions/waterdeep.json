@@ -1528,7 +1528,7 @@
       },
       "item": "item_fd_wd_ext08",
       "npc": "",
-      "intro": "Een richtingbord wijst naar de markt en naar het havengebied. Wie een levering verwacht, moet de juiste ingang op het formulier vermelden.",
+      "intro": "Een richtingbord wijst naar de markt, naar het havengebied en naar het wisselkantoor. Voor het wisselkantoor ga je eerst naar het oosten, naar de koerierstuin, en dan naar het zuiden. Wie een levering verwacht, moet de juiste ingang op het formulier vermelden.",
       "focus": [
         {
           "nl": "de wegwijzer",

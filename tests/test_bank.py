@@ -253,4 +253,27 @@ with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACK
     assert 'hele goudstukken' in run(game, 'wissel 3 zilverstukken in goudstukken')
     assert 'in zilverstukken.' in run(game, 'wissel 10 koperstukken in zilverstuk')
 
+# Symbols (ks/zs/gs) are accepted on both sides; they carry no number, the target side counts as plural
+from game.engine import money as _money
+_ks, _zs, _gs = (_money.symbol(c) for c in ('koper', 'zilver', 'goud'))
+assert bank.parse(f'wissel 1 {_gs} in zilverstukken') == ('ok', 1, 'goud', 'zilver')
+assert bank.parse(f'wissel 10 {_ks} in {_zs}') == ('ok', 10, 'koper', 'zilver')
+assert bank.parse(f'wissel 2 {_zs} in {_gs}') == ('ok', 2, 'zilver', 'goud')
+assert bank.parse(f'wissel 1 {_zs} in koperstukken') == ('ok', 1, 'zilver', 'koper')
+assert bank.parse(f'wissel 10 koperstukken in {_zs}') == ('ok', 10, 'koper', 'zilver')
+assert bank.parse(f'wissel 10 {_ks} in {_ks}') == ('same_coin',)
+assert bank.parse(f'wissel 0 {_ks} in {_zs}') == ('zero',)
+assert bank.parse(f'wissel 1 {_ks} in zilverstuk') == ('target_plural', 'zilverstukken')
+assert bank.parse('wissel 3 koperstuk in zilverstukken')[0] == 'noun_number'   # a word still has its number rule
+assert bank.parse(f'wissel 10 {_ks} in xx')[0] == 'unknown_coin'
+assert bank.names_coin_or_is_bare(bank.tokens_of(f'wissel 10 {_ks} in {_zs}'))
+with TemporaryDirectory() as tmp, patch.multiple(terminal, SAVES=Path(tmp), BACKUPS=Path(tmp) / 'backups'), \
+        patch.dict(terminal.ROOMS, {BANK: fixture}):
+    game = new_game('symbols', counts(1, 5, 20), room=BANK)
+    before = purse.value_of(game.s['foundation']['purse'])
+    run(game, f'wissel 1 {_gs} in zilverstukken')
+    run(game, f'wissel 10 {_ks} in {_zs}')
+    assert purse.value_of(game.s['foundation']['purse']) == before
+    assert game.s['foundation']['purse']['goud'] == 0 and game.s['foundation']['purse']['koper'] == 10
+
 print('test_bank: ok')

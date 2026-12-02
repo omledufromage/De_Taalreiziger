@@ -45,6 +45,7 @@ def _coin_words():
     for coin in purse.KINDS:
         table[noun(coin, 1)] = (coin, False)
         table[noun(coin, 2)] = (coin, True)
+        table[money_format.symbol(coin)] = (coin, None)  # a symbol carries no number
     return table
 
 
@@ -170,9 +171,9 @@ def parse(text):
         return ('same_coin',)
     if n == 0:
         return ('zero',)
-    if source_plural != (n != 1):
+    if source_plural is not None and source_plural != (n != 1):
         return ('noun_number', n, noun(source, n))
-    if not target_plural:
+    if target_plural is False:
         return ('target_plural', noun(target, 2))
     return ('ok', n, source, target)
 
