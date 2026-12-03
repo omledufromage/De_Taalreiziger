@@ -11,6 +11,7 @@
     "handle_print_3": "Je paard staat in {site} en {fed}. Typ paard routes.",
     "handle_print_4": "Je hebt {BUY_PRICE} koperstukken nodig. Een huurpaard blijft beschikbaar per rit.",
     "handle_print_5": "Je koopt een paard voor {BUY_PRICE} koperstukken. Het staat in de stal in {value}.",
+    "handle_print_5_echo": "Je paard staat nu in de stal in {value}.",
     "handle_print_6": "Je hebt {STABLE_FEE} koperstukken stalgeld nodig. Typ werk nood of ga te voet.",
     "handle_print_7": "Je hebt {FEED_PRICE} koperstukken nodig voor voer. Typ werk nood voor hulp met reiskosten.",
     "handle_print_8": "Je paard krijgt voer voor {FEED_PRICE} koperstukken.",
@@ -32,7 +33,8 @@
     "handle_2_1": "een paard verkopen",
     "handle_2_3": " · je ontvangt dit bedrag",
     "handle_4_3": " per rit",
-    "handle_print_17": "Je paard krijgt voer. De stalhouder gebruikt je voerbon. Je betaalt niets.",
+    "handle_print_17": "Je paard krijgt voer. Je levert je voerbon in. Je betaalt niets.",
+    "handle_print_17_echo": "Je levert je voerbon in. Je betaalt niets.",
     "prices_feed": "paardenvoer",
     "prices_stable_fee": "stalgeld"
   },

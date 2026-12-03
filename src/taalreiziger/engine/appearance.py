@@ -5,6 +5,7 @@ CONTENT = load_content(__name__)
 
 from taalreiziger.records import objects
 from taalreiziger.engine import capacity, careers, magic_items, reward_perks
+from taalreiziger.engine import echo, class_actions
 from taalreiziger.engine.echo import capitalize_first
 from taalreiziger.language.answer_quality import normalize, strip_article
 
@@ -156,6 +157,64 @@ def edit(game):
     print(CONTENT.text('edit_print_6'))
 
 
+POSSESSIVES = {'je', 'jouw', 'mijn'}
+ARTICLES = frozenset({'de', 'het', 'een'})      # the articles `strip_article` removes
+MIN_NOUN = 4        # a bare noun shorter than this never names a garment by its ending
+
+
+def bare_noun(text):
+    """The noun phrase without article or possessive: `de sjaal`, `je sjaal`, `mijn wollen sjaal`."""
+    words = strip_article(text).split()
+    return ' '.join(words[1:] if len(words) > 1 and words[0] in POSSESSIVES else words)
+
+
+BARE_WEAR_VERBS = frozenset({'trek', 'doe'})
+WEAR_VERBS = frozenset({'doe', 'trek', 'zet', 'gesp', 'speld'})
+WEAR_PARTICLES = frozenset({'aan', 'om', 'op', 'uit', 'af', 'los'})
+
+
+def article_only(text):
+    """True when `text` has words and every word is an article or possessive (`het`, `de`, `je de`)."""
+    words = text.split()
+    return bool(words) and all(word in POSSESSIVES or word in ARTICLES for word in words)
+
+
+def names_garment(game, verb, target):
+    """[R35] True when `target` is the name or key of a garment, or the head noun of one."""
+    if not target or article_only(target):
+        return False
+    known = clothing() | {'mountain_boots': objects.item('mountain_boots')}
+    if any(target in (code, strip_article(item['nl'])) for code, item in known.items()):
+        return True
+    return bool(head_noun_matches(game, verb, target, known))      # any known garment, owned or not: the usage line helps either way
+
+
+def head_noun_matches(game, verb, target, available):
+    """The owned garments a bare noun names: `insigne` for `koeriersinsigne`, `sjaal` for `wollen sjaal` (the noun is the
+    ending of the name). Clash rules: a noun that is a magic item the player owns (`mantel`, `ring`, ...) belongs to that item,
+    and `speld <klasse> op` belongs to the advancement pin; in both cases there is no match and the command falls through."""
+    short = len(target) < MIN_NOUN
+    if short and (verb not in WEAR_VERBS or ' ' in target):      # CR1-3: a short noun (`jas`) only as the end of the last word of a name (`koeriersjas`), after a wear verb
+        return []
+    if target in magic_items.ITEMS and magic_items.owned(game.s, magic_items.ITEMS[target]):
+        return []
+    if verb == 'speld' and (target in class_actions.LABELS or target in class_actions.ALIASES):
+        return []
+    if short:
+        return [code for code, item in available.items() if strip_article(item['nl']).split()[-1].endswith(target)]
+    return [code for code, item in available.items() if strip_article(item['nl']).endswith(target)]
+
+
+def wear_usage():
+    """`draag`, `trek aan`, `zet op` ... without a garment (PT1-4): say what to type."""
+    print(CONTENT.text('wear_usage'))
+
+
+def wear_refused(thing):
+    """`draag <thing>` that names no garment and nothing the player owns (PT1-4)."""
+    print(CONTENT.text('wear_not_clothing', thing=thing))
+
+
 def handle(game, command):
     verb, _, subject = command.partition(' ')
     if command in {'beschrijf jezelf', 'beschrijf mij'}:
@@ -167,13 +226,45 @@ def handle(game, command):
             wearing = CONTENT.text('handle_wearing') if key in equipped else ''
             print(CONTENT.text('handle_print_3', value=item['nl'], wearing=wearing, key=key))
         return True
-    removing = verb == 'doe' and subject.endswith(' uit')
-    if not subject or not (removing or verb in {'draag', 'bekijk'}):
+    # Put on: `trek/doe <kleding> aan`, `doe/gesp <kleding> om`, `zet/speld <kleding> op` = `draag <kleding>`.
+    # Take off: `trek/doe <kleding> uit`, `doe/zet/haal <kleding> af`, `gesp/maak/speld <kleding> los` (any verb for any
+    # garment; unknown items fall through). The noun may carry `de/het`, `je`, `jouw` or `mijn`.
+    particle = subject.rpartition(' ')[2]
+    removing = (verb, particle) in {('doe', 'uit'), ('trek', 'uit'), ('doe', 'af'), ('zet', 'af'), ('haal', 'af'),
+                                    ('gesp', 'los'), ('maak', 'los'), ('speld', 'los')}
+    putting_on = (verb, particle) in {('trek', 'aan'), ('doe', 'aan'), ('doe', 'om'), ('gesp', 'om'), ('zet', 'op'), ('speld', 'op')}
+    if command in BARE_WEAR_VERBS:       # [R35] bare `trek`, bare `doe`
+        wear_usage()
+        return True
+    if not subject:
         return False
-    target = strip_article(subject.removesuffix(' uit') if removing else subject)
+    if not (removing or putting_on or verb in {'draag', 'bekijk'}):
+        if verb in WEAR_VERBS and particle not in WEAR_PARTICLES and names_garment(game, verb, bare_noun(subject)):
+            wear_usage()         # [R35] `doe muts`: a garment without its particle
+            return True
+        return False
+    if verb == 'draag' and article_only(subject):
+        wear_usage()             # [R35] `draag het`: only an article or possessive
+        return True
+    target = bare_noun(subject.rpartition(' ')[0] if removing or putting_on else subject)
+    if (not target or article_only(target)) and (removing or putting_on):
+        wear_usage()
+        return True
     available = wardrobe(game.s)
     known = clothing() | {'mountain_boots': objects.item('mountain_boots')}
     key = next((code for code, item in known.items() if target in (code, strip_article(item['nl']))), None)
+    if key is None and verb != 'bekijk':
+        matches = head_noun_matches(game, verb, target, available)
+        if removing and len(matches) > 1:       # TAAL3-8: taking off can only mean a worn item
+            worn = [code for code in matches if game.s['wear'].get(available[code]['slot']) == code]
+            matches = worn or matches
+        if len(matches) > 1:
+            names = [available[code]['nl'] for code in matches]      # with the article: de/het is modelled
+            joiner = CONTENT.text('handle_which_or')      # the writer's word before the last option
+            options = CONTENT.text('show_worn_print_6').join(names[:-1]) + joiner + names[-1]          # a, b of c
+            print(CONTENT.text('handle_which', options=options))
+            return True
+        key = matches[0] if matches else None
     if key is None:
         return False
     if key not in available:
@@ -200,13 +291,22 @@ def handle(game, command):
         if item.get('price') and not capacity.room_for(game.s):
             return True
         del game.s['wear'][slot]
-        print(CONTENT.text('handle_print', value=item['nl']))
+        game.save()
+        if not echo.act(game, 'trek_uit', item={**item, 'id': key}):
+            print(CONTENT.text('handle_print', value=item['nl']))
+        return True
     else:
         previous = game.s['wear'].get(slot)
         if previous and previous != key and available.get(previous, {}).get('price') and not item.get('price'):
             if not capacity.room_for(game.s):
                 return True
+        if previous == key:       # already worn: a refusal, no echo
+            print(CONTENT.text('handle_already_worn', value=item['nl']))
+            return True
         game.s['wear'][slot] = key
-        print(CONTENT.text('handle_print_2', value=item['nl']))
+        game.save()
+        if not echo.act(game, 'draag', item={**item, 'id': key}):
+            print(CONTENT.text('handle_print_2', value=item['nl']))
+        return True
     game.save()
     return True

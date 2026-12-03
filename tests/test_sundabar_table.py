@@ -60,7 +60,7 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, 'quest antwoord kleine tafel oude oven', first.feedback)
         answer = first.alternatives[0][0][0] if choice else first.answers[0]
         act(game, 'quest antwoord ' + answer, 'Na het inleveren')
-        act(game, 'quest inleveren', '13 koperstukken')
+        act(game, 'quest inleveren', '16 koperstukken')
         act(game, 'quest neem ' + second.TITLE, story.CARRY)
         for source in second.sources:
             walk(game, source.room or second.START)
@@ -71,7 +71,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             invalid, answer = answer, invalid
         act(game, 'quest antwoord ' + invalid, second.feedback)
         act(game, 'quest antwoord ' + answer, meal)
-        assert purse.purse_value(game.s['foundation']) == 13
+        assert purse.purse_value(game.s['foundation']) == 16
         act(game, 'quest inleveren', 'Zet de broodmand eerst')
         walk(game, destination)
         act(game, story.SET_DOWN, 'Haal de broodmand bij Loek op')
@@ -92,6 +92,6 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, story.SET_DOWN, 'staat al op de afgesproken tafel')
         assert not game.s['foundation']['journeys']
         assert not any(quest_system.done(game.s, stage.KEY) for stage in silver_marches.STAGES)
-        assert purse.purse_value(game.s['foundation']) == 32
+        assert purse.purse_value(game.s['foundation']) == 35
 
 print('PASS: both Sundabar tables, actual protected delivery after a reload, visible gathering and free access')

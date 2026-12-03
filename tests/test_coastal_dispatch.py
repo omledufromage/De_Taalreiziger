@@ -68,7 +68,12 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert 'WERK' in command('werk')
     job = next(j for j in foundation.PROFESSION_JOBS['koerier']
                if j['id'] == game.s['foundation']['job_info'])
-    assert 'Correct begrepen' in command('werk antwoord '+job['answers'][0])
+    pending, evidence, paid = (game.s['foundation']['job_pending'], len(game.s['foundation']['learning_evidence']),
+                               len(game.s['foundation']['career']['paid_jobs']))
+    assert pending
+    command('werk antwoord '+job['answers'][0])
+    assert not game.s['foundation']['job_pending']      # the answer was accepted: the job is done and paid, whatever the echo says
+    assert len(game.s['foundation']['career']['paid_jobs']) == paid + 1 and len(game.s['foundation']['learning_evidence']) == evidence + 1
     command('zuid')
     for step in range(4):
         command('oost')

@@ -1,5 +1,6 @@
 """Doors on room-to-room edges, with persistent unlocking and opening."""
 from taalreiziger.content_loader import load_content
+from taalreiziger.engine import echo
 
 CONTENT = load_content(__name__)
 
@@ -61,6 +62,28 @@ def move_hint(save, origin, target):
     return CONTENT.text('move_hint_return', name=door.name, key_hint=door.key_hint)
 
 
+def phrase(command):
+    """`doe/maak <deur> open` = `open <deur>`, `doe <deur> van het slot` = `ontgrendel <deur>` (the verbs the echo teaches);
+    None when the command has another shape."""
+    verb, _, rest = command.partition(' ')
+    if verb == 'doe' and rest.endswith(' van het slot'):
+        return 'ontgrendel ' + rest.removesuffix(' van het slot')
+    if verb in ('doe', 'maak') and rest.endswith(' open'):
+        return 'open ' + rest.removesuffix(' open')
+    return None
+
+
+def handle_phrase(game, command):
+    """The `doe`/`maak` forms, only when the object is a door of this room; anything else falls through unchanged."""
+    plain = phrase(command)
+    if plain is None:
+        return False
+    target = strip_article(plain.partition(' ')[2])
+    if not any(game.s['room'] in door.rooms and target in ('deur', door.name, door.id) for door in DOORS):
+        return False
+    return handle(game, plain)
+
+
 def handle(game, command):
     verb, _, target = command.partition(' ')
     if verb not in ('open', 'ontgrendel'):
@@ -84,11 +107,18 @@ def handle(game, command):
     elif current == 'op slot' and verb == 'ontgrendel' and has_key(game.s, door.key):
         game.s['foundation'].setdefault('unlocked_doors', []).append(door.id)
         game.save()
-        print(CONTENT.text('handle_print_3', name=door.name, value=named_entrance('open ' + door.name)))
+        # Echo of the unlocking, then the remainder (the door is still closed: the `open` hint). When the echo cannot fill
+        # (no door data, no variant) the old line prints as it was.
+        remainder = CONTENT.text('handle_print_3_echo', value=named_entrance('open ' + door.name))
+        if remainder and echo.act(game, 'ontgrendel', item=echo.fixture_record(objects.placements('doors.json')[door.id]['fixture'])):
+            print(remainder)
+        else:
+            print(CONTENT.text('handle_print_3', name=door.name, value=named_entrance('open ' + door.name)))
     elif current == 'op slot' or verb == 'ontgrendel':
         print(move_hint(game.s, origin, destination))
     else:
         game.s['foundation'].setdefault('opened_doors', []).append(door.id)
         game.save()
-        print(CONTENT.text('handle_print_4', name=door.name))
+        if not echo.act(game, 'open', item=echo.fixture_record(objects.placements('doors.json')[door.id]['fixture'])):
+            print(CONTENT.text('handle_print_4', name=door.name))
     return True

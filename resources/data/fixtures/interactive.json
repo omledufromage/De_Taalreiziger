@@ -1,11 +1,17 @@
 {
   "community_interior_door": {
     "nl": "de binnendeur",
-    "kind": "door"
+    "kind": "door",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "community_side_door": {
     "nl": "de zijdeur",
-    "kind": "door"
+    "kind": "door",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "dorpsplein_wayfinding": {
     "nl": "de wegwijzer",

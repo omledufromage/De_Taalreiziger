@@ -311,7 +311,11 @@
       "npc_description": "Fien is een oudere vrouw met ronde glazen en een donker vest. Ze legt brieven en rekeningen op volgorde en onderstreept belangrijke datums met een potlood.",
       "npc_pronoun": "zij",
       "npc_short_name": "Fien",
-      "npc_manner": "formeel"
+      "npc_register": "u",
+      "npc_manner": "formeel",
+      "npc_known_after": [
+        "contract:caravan"
+      ]
     },
     {
       "id": "fd_case_nw_bridge",
@@ -2426,6 +2430,10 @@
       "item": "item_fd_nw_high_stable",
       "npc": "Stalhouder Maya",
       "npc_description": "Maya legt een schoon halster naast een stapel droge doeken. Ze houdt haar duim op de regel waar de volgende naam moet komen.",
+      "npc_pronoun": "zij",
+      "npc_short_name": "Maya",
+      "npc_register": "je",
+      "npc_manner": "formeel",
       "dialogue": "Meld je hier als je aankomt. Ik kan een rit naar Leilon boeken. Typ routes voor de prijzen.",
       "intro": "Onder het dak staan twee boxen bij een lage drinkbak. Op de drempel ligt een mat van gevlochten touw. Aan de muur hangt het formulier voor wie een paard brengt of komt ophalen.",
       "focus": [],

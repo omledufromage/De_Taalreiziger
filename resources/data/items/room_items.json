@@ -3,205 +3,307 @@
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r26_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r26_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_1_3": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r26_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_2_3": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r26_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r26_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r26_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r26_3_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r26_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r26_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r30_0_3": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r30_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_1_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r30_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r30_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_2_3": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r30_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r30_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_2_12": {
     "nl": "de lege drinkfles",
@@ -216,31 +318,46 @@
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r30_3_3": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r30_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r30_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r30_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_wild_0_0": {
     "nl": "het droge takje",
@@ -266,37 +383,55 @@
     "nl": "de dennenappel",
     "en": "pine cone",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_4_1": {
     "nl": "de dennenappel",
     "en": "pine cone",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_0_2": {
     "nl": "de kiezelsteen",
     "en": "pebble",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_4_2": {
     "nl": "de kiezelsteen",
     "en": "pebble",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_0_3": {
     "nl": "het gevallen blad",
     "en": "fallen leaf",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_wild_4_3": {
     "nl": "het gevallen blad",
     "en": "fallen leaf",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_wild_0_4": {
     "nl": "het droge takje",
@@ -322,607 +457,910 @@
     "nl": "de dennenappel",
     "en": "pine cone",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_4_5": {
     "nl": "de dennenappel",
     "en": "pine cone",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_0_6": {
     "nl": "de kiezelsteen",
     "en": "pebble",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_4_6": {
     "nl": "de kiezelsteen",
     "en": "pebble",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_wild_0_7": {
     "nl": "het gevallen blad",
     "en": "fallen leaf",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_wild_4_7": {
     "nl": "het gevallen blad",
     "en": "fallen leaf",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_0_3": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r1_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r1_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r1_1_6": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r1_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_2_9": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r1_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r1_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r3_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r3_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r3_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r3_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r3_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r9_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r9_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r9_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r9_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r9_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r9_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r14_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r14_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r14_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r14_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r14_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r14_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r14_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r10_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r10_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r10_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r10_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r10_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r10_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r10_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r10_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r10_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r10_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r10_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r28_0_0": {
     "nl": "het notitieboekje",
@@ -973,7 +1411,10 @@
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_1_3": {
     "nl": "het kaartje",
@@ -988,13 +1429,19 @@
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r28_1_12": {
     "nl": "de ansichtkaart",
@@ -1009,7 +1456,10 @@
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_2_3": {
     "nl": "de verzegelde envelop",
@@ -1024,43 +1474,64 @@
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r28_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r28_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r28_3_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r28_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r28_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r28_3_12": {
     "nl": "de kleine tekening",
@@ -1120,25 +1591,37 @@
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r29_1_3": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r29_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r29_1_12": {
     "nl": "het informatieblad",
@@ -1153,55 +1636,82 @@
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r29_2_3": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r29_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r29_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r29_3_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r29_3_12": {
     "nl": "de brief",
@@ -1216,229 +1726,343 @@
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r11_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r11_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r11_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r11_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r11_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r11_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r11_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r19_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r19_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r19_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r19_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r19_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r19_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r19_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_0_0": {
     "nl": "het notitieboekje",
@@ -1453,7 +2077,10 @@
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_0_4": {
     "nl": "de papieren plattegrond",
@@ -1477,2509 +2104,3763 @@
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_1_6": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r24_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r24_2_9": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r24_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r24_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r24_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r4_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r4_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r4_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r4_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r4_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r4_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r0_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
     "collectible": true,
-    "presence": "Er ligt een notitieboekje op de grond."
+    "presence": "Er ligt een notitieboekje op de grond.",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_0_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_1_6": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r0_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r0_2_9": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r0_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r0_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r0_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_0_3": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_1_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_2_3": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r31_3_3": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r31_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r31_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r18_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r18_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r18_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r18_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r18_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r18_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r18_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r18_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r18_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r18_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r18_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r17_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r17_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r17_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r17_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r17_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r17_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_0_3": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_1_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r32_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_2_3": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r32_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r32_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r32_3_3": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r32_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r32_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r32_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r7_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r7_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r7_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r7_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r7_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r7_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_1_6": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r20_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r20_2_9": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r20_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r20_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r20_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r27_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r27_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_1_3": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r27_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r27_2_3": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_3_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r27_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r27_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r22_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r22_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_1_6": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r22_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r22_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_2_9": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r22_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r22_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r22_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r22_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r22_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r21_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r21_1_6": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r21_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_2_9": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r21_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r21_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r21_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r15_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r15_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r15_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r15_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r15_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r15_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r15_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r8_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r8_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r8_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r8_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r8_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r5_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r5_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r5_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r5_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r5_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r5_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r12_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r12_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r12_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r12_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r12_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r12_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r12_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r12_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r12_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r12_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r12_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r25_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_1_3": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r25_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r25_2_3": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r25_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r25_3_3": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r25_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_0_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_0_3": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_0_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_0_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r23_0_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_1_0": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_1_4": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r23_1_6": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_1_8": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_1_12": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_2_0": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r23_2_4": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_2_8": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_2_9": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_2_12": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_3_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r23_3_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_3_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r23_3_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r2_0_3": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r2_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r2_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_1_6": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r2_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r2_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r2_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_2_9": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r2_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r2_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r2_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r2_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r2_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_0_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r13_0_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_0_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r13_0_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_1_0": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_1_4": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r13_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_1_8": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_1_12": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_2_0": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r13_2_4": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_2_8": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_2_12": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_3_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r13_3_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_3_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r13_3_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_0_0": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r6_0_3": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_0_4": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_0_8": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_0_12": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_1_0": {
     "nl": "het informatieblad",
     "en": "information sheet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_1_4": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_1_6": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_1_8": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_1_12": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_2_0": {
     "nl": "het boodschappenlijstje",
     "en": "shopping list",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_2_4": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_2_8": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_2_9": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_2_12": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r6_3_0": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r6_3_4": {
     "nl": "het kaartje",
     "en": "card",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r6_3_8": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r6_3_12": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_0_0": {
     "nl": "het notitieboekje",
     "en": "notebook",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_0_3": {
     "nl": "de brief",
     "en": "letter",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_0_4": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_0_8": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_0_12": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_1_0": {
     "nl": "de papieren plattegrond",
     "en": "paper map",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_1_4": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_1_6": {
     "nl": "de lege drinkfles",
     "en": "empty water bottle",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r16_1_8": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_1_12": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r16_2_0": {
     "nl": "de folder",
     "en": "leaflet",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_2_4": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_2_8": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r16_2_9": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r16_2_12": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_3_0": {
     "nl": "het potlood",
     "en": "pencil",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "item_r16_3_4": {
     "nl": "de ansichtkaart",
     "en": "postcard",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "item_r16_3_8": {
     "nl": "de verzegelde envelop",
     "en": "sealed envelope",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "item_r16_3_12": {
     "nl": "de kleine tekening",
     "en": "small drawing",
     "slot": "voorwerp",
-    "collectible": true
+    "collectible": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   }
 }

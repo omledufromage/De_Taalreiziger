@@ -88,7 +88,8 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert game.s['wilderness']['water'] == 1
         run(game, 'vul fles', 'bevat nog water')
         run(game, 'noord')
-        run(game, 'drink water', 'Je drinkt')
+        game.s['wilderness']['thirst'] = 40      # PT1-6: drinking at 0% is refused, nothing is used up
+        run(game, 'drink water', 'dorst')
         run(game, 'zuid')
         game.s['worldClock']['minute'] = end
         run(game, 'vul fles', 'nu gesloten')

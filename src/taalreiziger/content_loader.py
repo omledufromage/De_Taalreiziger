@@ -56,6 +56,12 @@ class ModuleContent:
     def feedback(self, key, /, **fields):
         return self._render('feedback', key, fields)
 
+    def variants(self, key, /):
+        """[R22] The variant list of `echoes.<key>` (`echo_<name>` an answer echo, `reaction_<name>` a quest reaction):
+        entries in the shape of `echo.json` (a string, or {"text": ..., "tags": [...]}), to be filled by
+        `taalreiziger.engine.echo`. A key the content does not have raises KeyError, like the other groups."""
+        return tuple(self.record['echoes'][key])
+
     def _render(self, group, key, fields):
         entry = self.record[group][key]
         text = entry['text'] if isinstance(entry, dict) else entry

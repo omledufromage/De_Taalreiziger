@@ -220,14 +220,18 @@ def talk(game, verb, rest, probe):
         print(CONTENT.text('ask_person', names=names_of(matches, True)))
         return True
     person = matches[0]
+    if topic:
+        echo.mark_talked(game, person)      # [R31] a topic conversation counts as contact: no greeting after it
     # The command as typed (without `met`) first, so that an existing exact command keeps its handler.
     if probe(f"{'praat' if verb == 'vraag' else verb} {person_text}" + (f' over {topic}' if topic else '')):
+        echo.mark_talked(game, person)      # CR1-4: a module answered (quest scene, guild): no greeting at a later plain `praat`
         return True
     links = [('praat', 'over')] + ([(verb, 'over')] if verb == 'spreek' else [('vraag', 'naar')] if verb == 'vraag' else [])
     for form in forms(person):
         for topic_text in (topic_variants(topic) if topic else ['']):
             for command, link in links:
                 if probe(f'{command} {form}' + (f' {link} {topic_text}' if topic_text else '')):
+                    echo.mark_talked(game, person)
                     return True
     if topic:
         if offered_action(game, person, topic, probe):

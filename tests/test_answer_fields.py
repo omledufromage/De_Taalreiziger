@@ -86,7 +86,7 @@ templates = ('afhalen {price_afhalen} 12', 'afhalen {price_afhalen} 12.00', 'bez
 def cart_game(read=True):
     save = terminal.fresh()
     save['room'] = cart.START
-    game = SimpleNamespace(s=save, save=lambda: None)
+    game = SimpleNamespace(s=save, save=lambda: None, room={})
     if read:
         cart.state(save)['read'] = list(cart.TEXTS)
     return game
@@ -133,7 +133,7 @@ assert {'inspectielamp 12', 'inspectielamp twaalf', 'inspectielamp 12 koperstukk
 def stage_game():
     save = terminal.fresh()
     save['room'] = stage.START
-    game = SimpleNamespace(s=save, save=lambda: None)
+    game = SimpleNamespace(s=save, save=lambda: None, room={})
     fielded.state(save)['sources'] = list(range(len(stage.sources)))
     return game
 
@@ -159,7 +159,7 @@ def contract(reply, messages=None):
     save = terminal.fresh()
     save['room'] = 'fd_wd_stop'
     save['foundation']['quest_state'] = 'active'
-    game = SimpleNamespace(s=save, save=lambda: None)
+    game = SimpleNamespace(s=save, save=lambda: None, room={})
     with patch.dict(af.money_format.CONTENT.record, {'feedback': dict(messages or {})}):   # no messages: the keys are absent
         text = said(foundation.run, game, 'opdracht antwoord ' + reply)
     return save['foundation'], text

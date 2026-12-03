@@ -1,6 +1,6 @@
 """Compare real High Road fares and clarify a one-way riding agreement."""
 from taalreiziger.content_loader import load_content
-from taalreiziger.records.economy import amount as economy_amount
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
@@ -13,6 +13,7 @@ WATERDEEP = 'fd_wd_hire_stable'
 LEILON = 'fd_ll_hire_stable'
 OFFERS = 'fd_wd_hire_offers'
 RETURN_TERMS = 'fd_ll_hire_terms'
+BUDGET = economy_money('other', 'stable_hire.budget', 'amount')
 FAST_CARAVAN = next((price, hours) for target, kind, _, price, hours in travel_services('fd_wd_stop')
                      if target == 'fd_ll_stop' and kind == 'snelle')
 
@@ -21,7 +22,7 @@ STAGES = (
         'stable_hire:offer', CONTENT.text('stages_1_title'), 'A2', WATERDEEP,
         (
             Source('praat liesbeth over de reis',
-                   CONTENT.text('stages_sources_1_text')),
+                   CONTENT.text('stages_sources_1_text', BUDGET=BUDGET)),
             Source('onderzoek de ritprijzen',
                    CONTENT.text('1_sources_2_text', RIDE_FARE=RIDE_FARE, RIDE_HOURS=RIDE_HOURS, value=FAST_CARAVAN[0], value_4=FAST_CARAVAN[1]),
                    OFFERS, CONTENT.text('1_sources_2_location')),

@@ -1,6 +1,8 @@
 {
   "module": "appearance",
   "texts": {
+    "wear_usage": "Wat wil je aandoen of uitdoen? Typ draag <kledingstuk> of trek <kledingstuk> uit. Typ kleding om je kleren te zien.",
+    "wear_not_clothing": "Je kunt ‘{thing}’ niet dragen. Typ kleding om te zien wat je kunt dragen.",
     "example": "Ik ben {build} gebouwd.",
     "edit_print": "De rondleiding is beschikbaar vanaf {CHOICE_XP} XP in één beroep.",
     "edit": " Druk op Enter om {choice} te gebruiken.",
@@ -47,7 +49,10 @@
     "show_worn_print_5": "",
     "show_worn_print_6": ", ",
     "show_worn_print_3_message": "Je draagt {value}{value_2}{value_3}.",
-    "handle_print_6_message": "{value}."
+    "handle_print_6_message": "{value}.",
+    "handle_already_worn": "Je draagt {value} al.",
+    "handle_which": "Wat bedoel je: {options}? Typ het hele commando opnieuw met de volledige naam.",
+    "handle_which_or": " of "
   },
   "answers": {},
   "feedback": {}

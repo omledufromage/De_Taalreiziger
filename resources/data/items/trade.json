@@ -25,7 +25,8 @@
     "number": "sg",
     "countable": false,
     "pronoun": "het",
-    "indef": "een portie drinkwater"
+    "indef": "een portie drinkwater",
+    "plural": "porties drinkwater"
   },
   "rugzak": {
     "nl": "de rugzak",
@@ -44,7 +45,8 @@
     "buyback": "economy:katoenen doek",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "katoenen doeken"
   },
   "zeildoek": {
     "nl": "het zeildoek",
@@ -52,7 +54,8 @@
     "buyback": "economy:zeildoek",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "plural": "zeildoeken"
   },
   "groentesoep": {
     "nl": "de groentesoep",
@@ -63,7 +66,8 @@
     "number": "sg",
     "countable": false,
     "pronoun": "ze",
-    "indef": "een portie groentesoep"
+    "indef": "een portie groentesoep",
+    "plural": "porties groentesoep"
   },
   "gerstpap": {
     "nl": "de gerstpap",
@@ -74,14 +78,16 @@
     "number": "sg",
     "countable": false,
     "pronoun": "ze",
-    "indef": "een portie gerstpap"
+    "indef": "een portie gerstpap",
+    "plural": "porties gerstpap"
   },
   "oude_munt": {
     "nl": "de oude munt",
     "buyback": "economy:oude_munt",
     "number": "sg",
     "countable": true,
-    "pronoun": "ze"
+    "pronoun": "ze",
+    "plural": "oude munten"
   },
   "sleutelring": {
     "nl": "de sleutelring",
@@ -94,7 +100,8 @@
     "accepts": "key",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "sleutelringen"
   },
   "fakkel": {
     "nl": "de fakkel",
@@ -105,7 +112,8 @@
     "light_minutes": 360,
     "number": "sg",
     "countable": true,
-    "pronoun": "ze"
+    "pronoun": "ze",
+    "plural": "fakkels"
   },
   "lantaarn": {
     "nl": "de lantaarn",
@@ -116,7 +124,8 @@
     "light_minutes": 2880,
     "number": "sg",
     "countable": true,
-    "pronoun": "ze"
+    "pronoun": "ze",
+    "plural": "lantaarns"
   },
   "lampolie": {
     "nl": "de lampolie",
@@ -127,6 +136,7 @@
     "number": "sg",
     "countable": false,
     "pronoun": "ze",
-    "indef": "een flesje lampolie"
+    "indef": "een flesje lampolie",
+    "plural": "flesjes lampolie"
   }
 }

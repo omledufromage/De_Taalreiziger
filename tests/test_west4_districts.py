@@ -48,7 +48,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
         assert 'waterdicht' in command(game, 'onderzoek het bestelbriefje')
         command(game, 'n')
         assert 'WERK' in command(game, 'werk')
-        assert 'Correct begrepen' in command(game, 'werk antwoord bakker')
+        before = (len(game.s['foundation']['career']['paid_jobs']), purse.purse_value(game.s['foundation']))
+        assert game.s['foundation']['job_pending']
+        command(game, 'werk antwoord bakker')
+        assert not game.s['foundation']['job_pending']      # accepted: the job is done, paid and counted, whatever the echo says
+        assert len(game.s['foundation']['career']['paid_jobs']) == before[0] + 1 and purse.purse_value(game.s['foundation']) > before[1]
         command(game, 'w')
         assert 'op voorraad' in command(game, 'onderzoek de prijslijst')
         command(game, 'o', 'z', 'z')

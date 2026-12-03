@@ -1,7 +1,7 @@
 """The Neverwinter to Luskan service and its public shipping instructions."""
 
 from taalreiziger.content_loader import load_content
-from taalreiziger.records.economy import amount as economy_amount
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
@@ -14,6 +14,7 @@ NEVERWINTER = 'fd_nw_ext01'
 LUSKAN = 'fd_ls_coast_pier'
 boat = next(service for service in travel_services(NEVERWINTER) if service[0] == LUSKAN)
 FARE, HOURS = boat[3:]
+BUDGET = economy_money('other', 'coast_handoff.budget', 'amount')
 ordinary, fast = (service for service in travel_services('fd_nw_stop') if service[0] == 'fd_ls_stop')
 _, _, _, ORDINARY_FARE, ORDINARY_HOURS = ordinary
 _, _, _, FAST_FARE, FAST_HOURS = fast
@@ -24,7 +25,7 @@ STAGES = (
         (Source('onderzoek de kustdienst naar luskan',
                 CONTENT.text('stages_sources_1_text', FARE=FARE, HOURS=HOURS)),
          Source('onderzoek de reisaanvraag voor de handbrief',
-                CONTENT.text('1_sources_2_text', ORDINARY_FARE=ORDINARY_FARE, ORDINARY_HOURS=ORDINARY_HOURS, FAST_FARE=FAST_FARE, FAST_HOURS=FAST_HOURS)),
+                CONTENT.text('1_sources_2_text', BUDGET=BUDGET, ORDINARY_FARE=ORDINARY_FARE, ORDINARY_HOURS=ORDINARY_HOURS, FAST_FARE=FAST_FARE, FAST_HOURS=FAST_HOURS)),
          ),
         CONTENT.text('stages_1_goal'),
         CONTENT.text('stages_1_prompt'),

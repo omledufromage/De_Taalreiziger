@@ -1,6 +1,10 @@
 {
   "module": "foundation",
   "texts": {
+    "not_hungry": "Je hebt geen honger.",
+    "not_thirsty": "Je hebt geen dorst.",
+    "eat_usage": "Wat wil je eten? Typ eet <eten>, bijvoorbeeld eet brood of eet gekochte appel.",
+    "buy_count_missing": "Hoeveel wil je er kopen? Typ koop <aantal> <ding>, bijvoorbeeld koop 3 appels.",
     "coin_label_return": "{n} koperstukken",
     "container_contents_return": "{value} ({slots}/{capacity} plaatsen): ",
     "finish_journey_print": "Je reist {value} uur {mode} naar {value_3}. Betaald: {value_4}.",
@@ -57,6 +61,7 @@
     "run_print_14": "Je stopt {item} in de rugzak.",
     "run_print_15": "Je haalt {item} uit de rugzak.",
     "run_print_16": "Goed gekozen: de gewone karavaan kost {price} koperstukken en is twee dagen onderweg. De koopvrouw geeft je het pakket. Neem die karavaan naar Neverwinter en breng het pakket binnen drie dagen naar bibliothecaris Fien (noordelijke werkpost). Typ daar geef pakket aan fien. Dan krijg je {reward:cijfer}.",
+    "run_print_16_echo": "Je krijgt het pakket mee. Neem de gewone karavaan naar Neverwinter en breng het pakket binnen drie dagen naar bibliothecaris Fien (noordelijke werkpost). Typ daar geef pakket aan fien. Dan krijg je {reward:cijfer}.",
     "keyring_action_print_4": "Je kunt alleen een losse sleutel aan de ring hangen.",
     "keyring_action_print_5": "Die sleutel hangt niet aan je sleutelring.",
     "finish_journey_print_3": "De stalhouder neemt het huurpaard over.",
@@ -84,8 +89,27 @@
     "run_print_39": "Doof eerst je lantaarn.",
     "run_print_40": "Haal eerst de sleutels van je sleutelring.",
     "run_print_41": "Je moet {item} eerst uit je rugzak halen. Typ haal {item} uit rugzak.",
-    "buy_usage": "Wat wil je kopen? Typ koop <ding>. Typ prijzen om te zien wat hier te koop is.",
-    "sell_usage": "Wat wil je verkopen? Typ verkoop <ding>. Je kunt alleen op een markt verkopen.",
+    "buy_usage": "Wat wil je kopen? Typ koop <ding> of koop <aantal> <ding>, bijvoorbeeld koop 3 appels. Typ prijzen om te zien wat hier te koop is.",
+    "buy_count_invalid": "Je koopt niets: ‘{word}’ is geen getal. Typ koop <aantal> <ding>, bijvoorbeeld koop 3 appels of koop drie appels.",
+    "buy_count_range": "Je koopt niets: je kunt 1 tot en met 10 stuks tegelijk kopen.",
+    "buy_count_not_countable": "Je koopt niets: {item} koop je per stuk. Typ koop en de naam, zonder aantal.",
+    "buy_count_stock": "Je koopt niets: je wilt {items} kopen, maar de verkoper heeft er nog maar {left}.",
+    "buy_count_too_many": "Je koopt niets: met {items} erbij draag je meer dan het maximum van 999 stuks.",
+    "buy_count_money": "Je koopt niets: voor {items} betaal je samen {price}, en zoveel geld heb je niet.",
+    "buy_count_room": "Je koopt niets: voor {items} heb je geen plaats. Je hebt nog plaats voor {free}. Typ hulp inventaris.",
+    "buy_count_message": "Gekocht: {items} voor {price}.",
+    "buy_which": "Wat bedoel je: {options}? Typ koop, het aantal en de volledige naam.",
+    "buy_which_or": " of ",
+    "sell_usage": "Wat wil je verkopen? Typ verkoop <ding> of verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden. Je kunt alleen op een markt verkopen.",
+    "sell_count_missing": "Hoeveel wil je er verkopen? Typ verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden.",
+    "sell_count_invalid": "Je verkoopt niets: ‘{word}’ is geen getal. Typ verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden of verkoop drie broden.",
+    "sell_count_range": "Je verkoopt niets: je kunt 1 tot en met 10 stuks tegelijk verkopen.",
+    "sell_count_not_countable": "Je verkoopt niets: {item} verkoop je per stuk. Typ verkoop en de naam, zonder aantal.",
+    "sell_count_have": "Je verkoopt niets: je wilt {items} verkopen, maar je hebt er maar {have}.",
+    "sell_count_note": "Wat je draagt of in je rugzak bewaart, telt niet mee.",
+    "sell_count_message": "Verkocht: {items} voor {price}.",
+    "sell_which": "Wat bedoel je: {options}? Typ verkoop, het aantal en de volledige naam.",
+    "sell_none_owned": "Je verkoopt niets: je hebt geen {plural}.",
     "sell_water_refused": "Drinkwater koopt de handelaar niet terug. Drink het zelf of bewaar het voor onderweg.",
     "sell_parcel_refused": "Het pakket is niet van jou, dus je kunt het niet verkopen. {receiver} wacht erop.",
     "status_delivery": "Pakket naar Fien",
@@ -124,7 +148,7 @@
     "run_print_75": "Controleer eerst beide documenten in de Zaal van Getuigenissen.",
     "run_skill": "bron en datum vergelijken",
     "run_assessment_limits": "factual comprehension only",
-    "run_print_78": "Dit mag je niet verkopen: je bezit het niet, of het is beschermd.",
+    "run_print_78": "Je verkoopt niets: dat heb je niet bij je, of dat kun je hier niet verkopen.",
     "run_print_82": "De koopvrouw wacht bij de halte in Waterdeep.",
     "run_print_83": "Je hebt de gewone karavaan gekozen. Breng het pakket naar bibliothecaris Fien bij de noordelijke werkpost in Neverwinter. Typ daar geef pakket aan fien of opdracht afleveren fien.",
     "run_print_84": "Bibliothecaris Fien neemt het pakket aan. Je hebt de juiste route en ontvanger gekozen. Beloning: {reward:cijfer}.",
@@ -183,5 +207,20 @@
     "contract_feedback": "Bij fout: herlees prijs en bezorgtermijn, probeer opnieuw; ontvang de beloning pas na echte bezorging.",
     "run_result": "verified dates and first-hand versus reported evidence",
     "run_result_2": "verified factual choices and actual delivery"
+  },
+  "echoes": {
+    "echo_contract_choice": [
+      {"text": "Voor {price:cijfer} neem je de gewone karavaan, die er twee dagen over doet.", "tags": ["inversie", "bijzin", "er"]},
+      {"text": "Je kiest de gewone karavaan, die {price:cijfer} kost en twee dagen onderweg is.", "tags": ["bijzin"]},
+      {"text": "Je kiest de gewone karavaan van {price:cijfer}, omdat die goedkoper is en toch op tijd in Neverwinter aankomt.", "tags": ["bijzin", "scheidbaar"]}
+    ],
+    "reaction_contract_accepted": [
+      "{Person} geeft je het pakket: “Het adres staat al op het etiket.”",
+      {"text": "{Person} geeft je het pakket en kijkt alweer naar {p_poss} offertes: “Goede reis.”", "tags": ["voornaamwoord"]},
+      {"text": "{Person} overhandigt je het pakket en wijst naar de wagens: “Daar vertrekt {p:je|uw} karavaan.”", "tags": ["meewerkend_voorwerp", "inversie"]}
+    ]
+  },
+  "echo_fields": {
+    "echo_contract_choice": ["price"]
   }
 }

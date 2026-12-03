@@ -82,8 +82,8 @@
   }
  },
  "status": {
-  "betaald": "De prijs is {price}.",
-  "ontvangen": "Je ontvangt {price}."
+  "betaald": "De prijs is {price:cijfer}.",
+  "ontvangen": "Je ontvangt {price:cijfer}."
  },
  "messages": {
   "status": "Vertelling: {mode}.",
@@ -177,6 +177,28 @@
     "{Person} gromt: “Dat hoeft niet.”",
     "{Person} schudt het hoofd.",
     "{Person} duwt het terug."
+   ]
+  },
+  "begroet": {
+   "vriendelijk.bekend": [
+    "{Person} knikt: “Dag, fijn {p:je|u} weer te zien.”",
+    "{Person} kijkt op en glimlacht.",
+    "{Person} groet {p:je|u} kort."
+   ],
+   "formeel.bekend": [
+    "{Person} knikt: “Dag, fijn {p:je|u} weer te zien.”",
+    "{Person} kijkt op en glimlacht.",
+    "{Person} groet {p:je|u} kort."
+   ],
+   "druk.bekend": [
+    "{Person} knikt: “Dag, fijn {p:je|u} weer te zien.”",
+    "{Person} kijkt op en glimlacht.",
+    "{Person} groet {p:je|u} kort."
+   ],
+   "nors.bekend": [
+    "{Person} knikt: “Dag, fijn {p:je|u} weer te zien.”",
+    "{Person} kijkt op en glimlacht.",
+    "{Person} groet {p:je|u} kort."
    ]
   }
  }

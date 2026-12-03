@@ -63,7 +63,8 @@ RETIRED_KEYS = {
 }
 GROUPS = {'text': 'texts', 'feedback': 'feedback', 'answers': 'answers'}
 REQUIRED = {'module', *GROUPS.values()}
-OPTIONAL = {'quest_id', 'title', 'level', 'reward', 'literal_numbers'}   # literal_numbers: {"12": "reason"} (spec 03, 9.1)
+OPTIONAL = {'quest_id', 'title', 'level', 'reward', 'literal_numbers', 'echoes', 'echo_fields'}   # literal_numbers: {"12": "reason"} (spec 03, 9.1); echoes, echo_fields: spec 02 [R22]
+MODULE_OBJECTS = {'literal_numbers', 'echoes', 'echo_fields'}
 # One piece of a format spec such as '<', '>5', '02d' or '.2f'. Python 3.12 splits a nested spec
 # like f'{name:<{width}}' into constants '<' and '' around the nested field.
 FORMAT_SPEC_PART = re.compile(r'(?:.?[<>=^])?[+\- ]?z?#?0?\d*[_,]?(?:\.\d*)?[bcdeEfFgGnosxX%]?', re.DOTALL)
@@ -75,10 +76,22 @@ AMOUNT_FIELDS = {'items': ('price', 'buyback'), 'transport': ('fare',), 'quests'
 # once the key exists in the content file the validator asks for the entry to be removed here.
 # Code reads such a key with `optional_text(CONTENT, key, fallback, **fields)` (src/taalreiziger/engine/pending_content.py) and keeps
 # printing the old text meanwhile. One entry per key, removed (and the call replaced by CONTENT.text) when the key lands.
-PENDING_KEYS = set()  # (module, group, key); empty now: every key the writer was to add has landed
+# appearance.handle_already_worn: the refusal when the player re-wears what they already wear (spec 02, 10.1 B2); without it
+# the old re-wear line is printed. Remove the entry (and optional_text) when the writer has added it.
+# foundation.buy_which: the question when a counted plural noun of `koop <aantal> <ding>` names several goods; the writer adds it.
+# appearance.handle_which_or: the word before the last option of that question (" of "), the writer adds it.
+# foundation.buy_which_or: the word before the last option of that question (" of "), the writer adds it.
+# PT1 fix pass (the writer adds these refusals; English placeholders meanwhile):
+# foundation.not_hungry / not_thirsty: eating or drinking at 0% is refused without using the item up.
+# foundation.eat_usage: bare `eet`.
+# appearance.wear_usage: bare `draag`, `trek aan`, `zet op` ...; appearance.wear_not_clothing {thing}: `draag zwaard`.
+PENDING_KEYS = set()  # (module, group, key); remove each entry when the key is in the content
 # An existing text that the code already fills with a money amount (a template field) the text still has as a literal.
 # `CONTENT.text(key, field=amount)` prints the old text unchanged; the entry is removed when the text uses every field.
 PENDING_FIELDS = set()  # (module, group, key); empty now: every text uses the fields the code passes
+# Fields the code passes that a text may leave out (allowed, not required); none now: the five D1 purchase texts use
+# `{items}` and the code no longer passes `count` or `item` to them. Any field the code passes must be used.
+OPTIONAL_FIELDS = {}
 
 
 def require(condition, message):
@@ -97,7 +110,7 @@ def content_fields(entry):
     return fields
 
 
-def content_uses(tree, allowed, economy, used, optional=None, plain=None):
+def content_uses(tree, allowed, economy, used, optional=None, plain=None, variants=None):
     uses = {group: {} for group in GROUPS.values()}
     allowed_nodes = set()
     for node in ast.walk(tree):
@@ -127,6 +140,14 @@ def content_uses(tree, allowed, economy, used, optional=None, plain=None):
             group[args[1].value] = fields
             if optional is not None:
                 optional.add(args[1].value)
+            continue
+        if (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute) and node.func.attr == 'variants'
+                and isinstance(node.func.value, ast.Name) and node.func.value.id == 'CONTENT'):
+            require(len(node.args) == 1 and not node.keywords and isinstance(node.args[0], ast.Constant)
+                    and isinstance(node.args[0].value, str), f'line {node.lineno}: use a literal content key')
+            allowed_nodes.add(node.args[0])
+            if variants is not None:
+                variants.add(node.args[0].value)
             continue
         if not (isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute)
                 and isinstance(node.func.value, ast.Name) and node.func.value.id == 'CONTENT'
@@ -194,7 +215,7 @@ def validate_module(file, source, allowed, economy, used, retired=None):
         require(REQUIRED <= record.keys() <= REQUIRED | OPTIONAL,
                 f'unknown or missing metadata: {sorted((REQUIRED - record.keys()) | (record.keys() - REQUIRED - OPTIONAL))}')
         require(record['module'] == source.stem, 'module name does not match the Python file')
-        for key in (OPTIONAL - {'literal_numbers'}) & record.keys():
+        for key in (OPTIONAL - MODULE_OBJECTS) & record.keys():
             require(isinstance(record[key], str) and record[key], f'invalid {key}')
         if 'literal_numbers' in record:
             numbers = record['literal_numbers']
@@ -217,13 +238,24 @@ def validate_module(file, source, allowed, economy, used, retired=None):
         binding = name.lower() if name != 'REWARD' else 'quest_reward()'
         uses_entry = ast.unparse(assignments.get(name, ast.Constant(None))) == f'CONTENT.{binding}'
         require(uses_entry == (name.lower() in record), f'{name} content has a missing or unused binding')
-    optional, plain = set(), set()
-    uses = content_uses(tree, allowed, economy, used, optional, plain)
+    optional, plain, variants = set(), set(), set()
+    uses = content_uses(tree, allowed, economy, used, optional, plain, variants)
+    echoes, echo_fields = record.get('echoes', {}), record.get('echo_fields', {})
+    require(isinstance(echoes, dict) and isinstance(echo_fields, dict), 'echoes and echo_fields: expected objects')
+    pending_echoes = {key for module, group, key in PENDING_KEYS if module == source.stem and group == 'echoes'}
+    require(pending_echoes <= variants, f'echoes: stale entries in PENDING_KEYS {sorted(pending_echoes - variants)}')
+    require(not (variants ^ set(echoes)) - pending_echoes,
+            f'echoes: missing or unused keys {sorted((variants ^ set(echoes)) - pending_echoes)}')
+    require(all(key.startswith(ECHO_KEY_PREFIXES) for key in echoes),
+            f'echoes: keys start with echo_ or reaction_: {sorted(k for k in echoes if not k.startswith(ECHO_KEY_PREFIXES))}')
+    require(all(isinstance(names, list) and all(isinstance(n, str) and n.isidentifier() for n in names)
+                for names in echo_fields.values()) and set(echo_fields) <= set(echoes),
+            'echo_fields: expected {"<echoes key>": ["field", ...]} for keys of echoes')
     for key in sorted(optional):
         require((source.stem, 'texts', key) in PENDING_KEYS,
                 f'texts.{key}: optional_text is only for a key in PENDING_KEYS; the key is in the content file: use CONTENT.text')
     for module, group, key in sorted(PENDING_KEYS | PENDING_FIELDS):
-        require(module != source.stem or key in uses[group],
+        require(module != source.stem or group == 'echoes' or key in uses[group],
                 f'{group}.{key}: stale entry in PENDING_KEYS or PENDING_FIELDS: the code no longer uses the key')
     for group, entries in uses.items():
         data = record[group]
@@ -255,7 +287,9 @@ def validate_module(file, source, allowed, economy, used, retired=None):
                                 f'{sorted(fields)}: remove it from PENDING_FIELDS' if used_fields == fields
                                 else f'{group}.{key}: template field mismatch')
                     else:
-                        require(used_fields == fields, f'{group}.{key}: template field mismatch')
+                        optional = OPTIONAL_FIELDS.get((source.stem, group, key), set())
+                        require(used_fields <= fields and fields - used_fields <= optional,
+                                f'{group}.{key}: template field mismatch')
                 else:
                     require(isinstance(value, str) or isinstance(value, dict)
                             and value.keys() == {'text', 'register'} and isinstance(value['text'], str)
@@ -308,23 +342,39 @@ def validate_data_amounts(data, economy, used):
 # to False to see them as reports only; `--strict-names` forces it on).
 ECHO_NAMES_ARE_ERRORS = True
 ECHO_ITEM_FILES = ('trade.json', 'clothing.json', 'room_items.json', 'equipment.json')
+ECHO_FIXTURE_FILE = 'fixtures/interactive.json'      # [B4] the fixtures of kind `door` are echo items (`open`, `ontgrendel`)
+ECHO_FIXTURE_KINDS = ('door',)
 ECHO_SECTIONS = {'_comment', 'person_titles', 'echo', 'item', 'item_group', 'reaction', 'status', 'messages'}
 NUMBERS, PRONOUNS = ('sg', 'pl'), ('hem', 'ze', 'het')
 NPC_PRONOUNS, NPC_REGISTERS = ('zij', 'hij'), ('je', 'u')
-STATUS_KEYS = {'betaald': 'koop', 'ontvangen': 'verkoop'}
-OPTIONAL_STATUS = {'over': 'left', 'leeg': None}      # printed after koop and verkoop when present: the money left
+# The price-line status keys are the money column of the action table (echo.ACTIONS): key -> the action that prints it.
+STATUS_KEYS = {}
+for _action, _row in echo.ACTIONS.items():
+    if _row.money:
+        STATUS_KEYS.setdefault(_row.money, []).append(_action)
+# The need lines of `eet` and `drink` (no fields): `honger`/`dorst` while some remains, `verzadigd`/`gelest` at 0.
+NEED_STATUS = {key: action for action, row in echo.ACTIONS.items() if row.need
+               for key in (row.need, echo.NEEDS[row.need])}
+OPTIONAL_STATUS = {'over': 'left', 'leeg': None}      # printed after a payment or receipt when present: the money left
+# [spec 03 4.5] a typed field in `status.*` names its form (`{price:cijfer}`). The writer rewrites the three money
+# statuses; until then a bare field is a report. Set it to True when `status.betaald`, `.ontvangen`, `.over` are done.
+STATUS_FORMS_ARE_ERRORS = True
 MESSAGE_KEYS = ('status', 'set', 'usage')
 PERSON_PRONOUN_FIELDS = {'p_subj', 'P_subj', 'p_obj', 'p_poss'}
 # Address forms in what a person says: je-forms must come from `{p:...|...}`, never typed (R5).
 JE_FORMS = ('je', 'jij', 'jou', 'jouw', 'alsjeblieft')
 U_FORMS = ('u', 'uw', 'alstublieft')
+ECHO_KEY_PREFIXES = ('echo_', 'reaction_')       # keys of the `echoes` group of a module (spec 02 [R22])
 SPOKEN = re.compile(r'“[^”]*”')
 # Typed values in the echo: the field name -> sample (the same as tools/echo_samples.py) and kind (spec 03, 3.3).
-ECHO_TYPED = {'price': lambda: money(12, 'koper'), 'left': lambda: purse(0, 2, 15), 'count': lambda: number(2)}
-ECHO_KINDS = {'price': ('money', 12, 'koper'), 'left': ('purse', None, None), 'count': ('number', None, None)}
+ECHO_TYPED = {'price': lambda: money(12, 'koper'), 'left': lambda: purse(0, 2, 15), 'count': lambda: number(2),
+              'item_count': lambda: number(2)}
+ECHO_KINDS = {'price': ('money', 12, 'koper'), 'left': ('purse', None, None), 'count': ('number', None, None),
+              'item_count': ('number', None, None)}
 COIN_WORDS = re.compile(r'\b(?:koperstuk|koperstukken|goudstuk|goudstukken|zilverstuk|zilverstukken|koper|goud|zilver|euro)\b|\d\s*(?:k|g|z)p?\b', re.IGNORECASE)
 SENTENCE_BREAK = re.compile(r'[.!?][”"]?\s+\S')
 PREPOSITION_HEAD = echo.head_noun
+COUNT_SAMPLES = (1, 3, 12)
 
 
 def bare_forms(text, forms):
@@ -334,12 +384,16 @@ def bare_forms(text, forms):
     return sorted({word for word in words if word in forms})
 
 
-def check_template(where, template, allowed, errors):
-    """The field rules shared by every echo and reaction text; returns the set of field names used."""
+def check_template(where, template, allowed, errors, declared=frozenset()):
+    """The field rules shared by every echo and reaction text; returns the set of field names used. `declared` are the
+    plain-text fields a quest module passes in itself (`echo_fields`, spec 02 [R22])."""
     names = set()
     for name, argument in echo.parse_fields(template):
         names.add(name)
-        if name not in echo.FIELDS:
+        if name in declared and name not in echo.FIELDS:
+            if argument is not None:
+                errors.append(f'{where}: field {{{name}}} takes no argument')
+        elif name not in echo.FIELDS:
             errors.append(f'{where}: unknown field {{{name}}}')
         elif name not in allowed:
             errors.append(f'{where}: field {{{name}}} is not available here')
@@ -348,7 +402,9 @@ def check_template(where, template, allowed, errors):
         elif name in ECHO_TYPED and argument is not None:
             sample = ECHO_TYPED[name]()
             if '|' in argument:
-                if echo.pair(argument) is None:
+                if name == 'item_count':
+                    errors.append(f'{where}: {{item_count}} takes a form (cijfer, woord, beide), not an agreement pair')
+                elif echo.pair(argument) is None:
                     errors.append(f'{where}: {{{name}:...}} needs exactly two forms ({{{name}:one|two}})')
             elif argument not in FORM_SPECS:
                 errors.append(f'{where}: {{{name}:{argument}}}: unknown form (cijfer, woord, beide, kort or an agreement pair)')
@@ -373,23 +429,28 @@ def lines_of(node):
         yield position, echo.variant_text(entry), tags
 
 
-def sample_check(where, templates, with_people, limit, errors):
-    """No two variants identical after filling, and the length limit, over the sample set."""
+def sample_check(where, templates, with_people, limit, errors, counts=(None,), declared=()):
+    """No two variants identical after filling, and the length limit, over the sample set. `counts`: the counts an
+    action with a count column is filled with (1, 3 and 12: the singular, a plural and a two-digit number)."""
     from tools.echo_samples import SAMPLE_COUNT, SAMPLE_ITEMS, SAMPLE_LEFT, SAMPLE_PEOPLE, SAMPLE_PRICE
 
     for item_name, item in SAMPLE_ITEMS.items():
         for person_name, person in (SAMPLE_PEOPLE if with_people else {'-': None}).items():
-            seen = {}
-            for position, template in enumerate(templates, 1):
-                text = template and echo.fill(template, item, person, {'price': SAMPLE_PRICE, 'left': SAMPLE_LEFT, 'count': SAMPLE_COUNT})
-                if not text:
-                    continue
-                context = f'{where} #{position} ({item_name}{"/" + person_name if person else ""})'
-                if len(text) > limit:
-                    errors.append(f'{context}: {len(text)} characters after filling (limit {limit}): {text}')
-                if text in seen:
-                    errors.append(f'{context}: same text as #{seen[text]} after filling: {text}')
-                seen.setdefault(text, position)
+            for count in counts:
+                extra = {'price': SAMPLE_PRICE, 'left': SAMPLE_LEFT, 'count': SAMPLE_COUNT if count is None else number(count)}
+                extra.update({name: 'voorbeeld' for name in declared if name not in echo.EXTRA_FIELDS})
+                seen = {}
+                for position, template in enumerate(templates, 1):
+                    text = template and echo.fits_count(template, None if count is None else count) and echo.fill(template, item, person, extra)
+                    if not text:
+                        continue
+                    context = (f'{where} #{position} ({item_name}{"/" + person_name if person else ""}'
+                               f'{"" if count is None else f", count {count}"})')
+                    if len(text) > limit:
+                        errors.append(f'{context}: {len(text)} characters after filling (limit {limit}): {text}')
+                    if text in seen:
+                        errors.append(f'{context}: same text as #{seen[text]} after filling: {text}')
+                    seen.setdefault(text, position)
 
 
 def validate_echo_content(data, catalog, errors, reports):
@@ -409,22 +470,28 @@ def validate_echo_content(data, catalog, errors, reports):
     item_fields = echo.ITEM_FIELDS | {'n'}
 
     def action_fields(action):
-        person_action = echo.ACTIONS[action][1]
+        person_action = echo.ACTIONS[action].person
         allowed = set(item_fields)
-        if person_action or action in ('koop', 'verkoop'):
+        if person_action or echo.ACTIONS[action].money:
             allowed |= echo.PERSON_FIELDS | {'p'}
-        if action in ('koop', 'verkoop'):
+        if echo.ACTIONS[action].money:
             allowed.add('price')
+        if echo.ACTIONS[action].count:
+            allowed |= echo.COUNT_FIELDS      # [R20] only an action whose hook passes a count
         return allowed
 
     def check_action(where, action, node, minimum=0, need_safe=False):
         """The rules of one list of echo variants, the same for the generic action, an item's own variants and a
         group's. `minimum` and the safe variant are only asked of the generic list (the others fall back to it)."""
-        person_action = echo.ACTIONS[action][1]
+        person_action = echo.ACTIONS[action].person
         allowed = action_fields(action)
         entries = list(lines_of(node))
         if len(entries) < minimum:
             errors.append(f'{where}: {len(entries)} variants, at least {minimum} needed')
+        if echo.ACTIONS[action].count and where.startswith('echo.') and sum(
+                1 for _, t, _ in entries if t and echo.fits_count(t, 2)) < echo.COUNT_MINIMUM:
+            reports.append(f'{where}: fewer than {echo.COUNT_MINIMUM} variants with {{count}} or {{item_count}} '
+                           f'(a count above 1 only uses those; the generic list is the fall-back)')
         safe = False
         for position, template, tags in entries:
             if template is None:
@@ -439,17 +506,24 @@ def validate_echo_content(data, catalog, errors, reports):
                 errors.append(f'{where} #{position}: an echo ends with a period')
             if SENTENCE_BREAK.search(template):
                 errors.append(f'{where} #{position}: an echo is one sentence')
+        if action in echo.SOMETIMES_FREE and need_safe and entries and not any(
+                'price' not in {n for n, _ in echo.parse_fields(t)} for _, t, _ in entries if t):
+            errors.append(f'{where}: no variant without {{price}} (the feed voucher charges nothing)')
         if need_safe and entries and not safe:
             errors.append(f'{where}: no safe variant (only {{item}}, {{Item}}, {{price}}'
                           + (' and {Person}' if person_action else '') + ' as fields)')
-        sample_check(where, [t for _, t, _ in entries], person_action or action in ('koop', 'verkoop'),
-                     echo.MAX_ECHO_CHARS, errors)
+        sample_check(where, [t for _, t, _ in entries], person_action or bool(echo.ACTIONS[action].money),
+                     echo.MAX_ECHO_CHARS, errors, COUNT_SAMPLES if echo.ACTIONS[action].count else (None,))
 
     for action, node in sections['echo'].items():
         if action not in echo.ACTIONS:
             errors.append(f'echo.{action}: unknown action (known: {", ".join(echo.ACTIONS)})')
             continue
-        check_action(f'echo.{action}', action, node, echo.ACTIONS[action][0], True)
+        if echo.ACTIONS[action].items is not None:
+            errors.append(f'echo.{action}: {action} is item-only (no generic list); write item.<id>.{action} for '
+                          f'{", ".join(echo.ACTIONS[action].items)}')
+            continue
+        check_action(f'echo.{action}', action, node, echo.ACTIONS[action].minimum, True)
     for item_id, actions in sections['item'].items():
         if item_id not in catalog:
             errors.append(f'item.{item_id}: no such item')
@@ -457,7 +531,18 @@ def validate_echo_content(data, catalog, errors, reports):
             if action not in echo.ACTIONS:
                 errors.append(f'item.{item_id}.{action}: unknown action')
                 continue
-            check_action(f'item.{item_id}.{action}', action, node)
+            only = echo.ACTIONS[action].items
+            if only is not None and item_id not in only:
+                errors.append(f'item.{item_id}.{action}: {action} is item-only (allowed for: {", ".join(only)})')
+                continue
+            # an item-only list has no generic list to fall back to: the minimum and the safe variant are asked of it
+            exclusive = item_id in echo.ACTIONS[action].exclusive      # [B4] no generic list to fall back to
+            check_action(f'item.{item_id}.{action}', action, node, (echo.ACTIONS[action].minimum if only else echo.EXCLUSIVE_MINIMUM if exclusive else 0),
+                         bool(only) or exclusive)
+    for action, row in echo.ACTIONS.items():
+        for item_id in (*(row.items or ()), *row.exclusive):
+            if not echo.variants_of(sections['item'].get(item_id, {}).get(action) if isinstance(sections['item'].get(item_id), dict) else None):
+                reports.append(f'item.{item_id}.{action}: missing ({action} is item-only or exclusive for {item_id}; without it the old line is printed)')
     claimed = {}
     for name, group in sections['item_group'].items():
         members = group.get('items') if isinstance(group, dict) else None
@@ -473,6 +558,9 @@ def validate_echo_content(data, catalog, errors, reports):
             if action not in echo.ACTIONS:
                 errors.append(f'item_group.{name}.{action}: unknown action')
                 continue
+            if echo.ACTIONS[action].items is not None:
+                errors.append(f'item_group.{name}.{action}: {action} is item-only; use item.<id>.{action}')
+                continue
             check_action(f'item_group.{name}.{action}', action, node)
             for member in members:
                 if (member, action) in claimed and claimed[member, action] != name:
@@ -484,7 +572,12 @@ def validate_echo_content(data, catalog, errors, reports):
     for event in echo.EVENTS:
         pools = sections['reaction'].get(event, {})
         for manner in echo.MANNERS:
-            if manner not in pools and sections['reaction']:  # [R14] a new event needs all four manners
+            if event in echo.KNOWN_ONLY_EVENTS:      # [R33] a known-only event: `.bekend` for every manner, no plain pool
+                if manner + '.bekend' not in pools and sections['reaction']:
+                    errors.append(f'reaction.{event}.{manner}.bekend: no pool (a known-only event needs a .bekend pool for every manner)')
+                if manner in pools:
+                    errors.append(f'reaction.{event}.{manner}: a plain pool is not allowed (only .bekend pools: a stranger is not greeted)')
+            elif manner not in pools and sections['reaction']:  # [R14] a new event needs all four manners
                 errors.append(f'reaction.{event}.{manner}: no pool (every event needs a pool for every manner)')
     for event, pools in sections['reaction'].items():
         if event not in echo.EVENTS:
@@ -495,6 +588,7 @@ def validate_echo_content(data, catalog, errors, reports):
             if name.removesuffix('.bekend') not in echo.MANNERS:
                 errors.append(f'reaction.{event}.{name}: unknown manner (known: {", ".join(echo.MANNERS)})')
             where = f'reaction.{event}.{name}'
+            allowed = (echo.PERSON_FIELDS | {'p'}) if event in echo.KNOWN_ONLY_EVENTS else reaction_allowed
             entries = list(lines_of(node))
             if len(entries) < echo.REACTION_MIN:
                 errors.append(f'{where}: {len(entries)} variants, at least {echo.REACTION_MIN} needed')
@@ -505,7 +599,7 @@ def validate_echo_content(data, catalog, errors, reports):
                     continue
                 if tags is not None and not (isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
                     errors.append(f'{where} #{position}: tags must be a list of strings')
-                names = check_template(f'{where} #{position}', template, reaction_allowed, errors)
+                names = check_template(f'{where} #{position}', template, allowed, errors)
                 if not names & ({'p'} | PERSON_PRONOUN_FIELDS):
                     independent = True
                 for form in bare_forms(template, JE_FORMS + U_FORMS):
@@ -513,23 +607,47 @@ def validate_echo_content(data, catalog, errors, reports):
             if entries and not independent:
                 errors.append(f'{where}: no variant without {{p:...}} and the pronoun fields')
             sample_check(where, [t for _, t, _ in entries], True, echo.MAX_REACTION_CHARS, errors)
-    for key, action in STATUS_KEYS.items():
+            report_counted_reactions(where, event, entries, reports)
+    def status_forms(key, template):
+        for name, argument in echo.parse_fields(template):
+            if name in ('price', 'left') and argument is None:
+                (errors if STATUS_FORMS_ARE_ERRORS else reports).append(
+                    f'status.{key}: {{{name}}} needs an explicit form ({{{name}:cijfer}}, spec 03 4.5)')
+
+    for key, actions in STATUS_KEYS.items():
         template = sections['status'].get(key)
-        if action in sections['echo'] and template is None:
-            errors.append(f'status.{key}: missing (echo.{action} needs it for the price line)')
+        for action in actions:       # a generic list, or an item's own list (the horse's koop, verkoop and voer)
+            own = [item_id for item_id, lists in sections['item'].items() if isinstance(lists, dict) and lists.get(action)]
+            if template is None and (action in sections['echo'] or own):
+                errors.append(f'status.{key}: missing (echo.{action}{"" if action in sections["echo"] else " / item." + own[0] + "." + action} needs it for the price line)')
         if template is not None:
             names = check_template(f'status.{key}', template, {'price'}, errors) if isinstance(template, str) else set()
             if 'price' not in names:
                 errors.append(f'status.{key}: must contain {{price}}')
+            if isinstance(template, str):
+                status_forms(key, template)
     for key, field in OPTIONAL_STATUS.items():
         template = sections['status'].get(key)
         if template is not None:
             names = check_template(f'status.{key}', template, {field or 'left'}, errors) if isinstance(template, str) else set()
             if field and field not in names:
                 errors.append(f'status.{key}: must contain {{{field}}}')
+            if isinstance(template, str):
+                status_forms(key, template)
+    for key, action in NEED_STATUS.items():
+        template = sections['status'].get(key)
+        if template is None:
+            if action in sections['echo'] and key == echo.ACTIONS[action].need:
+                reports.append(f'status.{key}: missing (echo.{action} prints no need line without it)')
+        elif not isinstance(template, str) or not template.strip():
+            errors.append(f'status.{key}: must be a text')
+        else:
+            check_template(f'status.{key}', template, set(), errors)
+            if not re.search(r'[.]$', template.strip()):
+                errors.append(f'status.{key}: a status line ends with a period')
     for key in sections['status']:
-        if key not in STATUS_KEYS and key not in OPTIONAL_STATUS:
-            errors.append(f'status.{key}: unknown status key (known: {", ".join((*STATUS_KEYS, *OPTIONAL_STATUS))})')
+        if key not in STATUS_KEYS and key not in OPTIONAL_STATUS and key not in NEED_STATUS:
+            errors.append(f'status.{key}: unknown status key (known: {", ".join((*STATUS_KEYS, *OPTIONAL_STATUS, *NEED_STATUS))})')
     for key in MESSAGE_KEYS:
         if key not in sections['messages'] and sections['messages'] != {}:
             reports.append(f'messages.{key}: missing (the vertelling command prints nothing for it)')
@@ -546,18 +664,29 @@ def validate_echo_content(data, catalog, errors, reports):
         reports.append('messages: missing (the vertelling command prints nothing)')
 
 
-def validate_echo_data(root, titles, errors, reports, strict_names):
+def echo_item_files(data):
+    """[(file label, {id: record})] of everything the echo reads as an item: the item files and the door fixtures."""
+    found = []
+    for filename in ECHO_ITEM_FILES:
+        path = data / 'items' / filename
+        if path.is_file():
+            found.append((filename, read_records(path)))
+    path = data / ECHO_FIXTURE_FILE
+    if path.is_file():
+        doors = {key: record for key, record in read_records(path).items()
+                 if isinstance(record, dict) and record.get('kind') in ECHO_FIXTURE_KINDS and isinstance(record.get('nl'), str)}
+        found.append((Path(ECHO_FIXTURE_FILE).name, doors))
+    return found
+
+
+def validate_echo_data(root, titles, errors, reports, strict_names, quest_ids=None):
     """Item and NPC data read by the echo (9.3): values, article and lexicon agreement, [R2]-[R6]."""
     data = root / DATA_REL
     lexicon = read_records(data / 'noun_lexicon.json') if (data / 'noun_lexicon.json').is_file() else {}
     names = errors if strict_names else reports
     missing = {}
-    for filename in ECHO_ITEM_FILES:
-        path = data / 'items' / filename
-        if not path.is_file():
-            continue
-        equipment = filename == 'equipment.json'
-        for key, item in read_records(path).items():
+    for filename, records in echo_item_files(data):
+        for key, item in records.items():
             where, nl = f'{filename}:{key}', item['nl']
             proper = item.get('proper')
             if 'proper' in item and proper is not True:
@@ -591,6 +720,11 @@ def validate_echo_data(root, titles, errors, reports, strict_names):
                 errors.append(f'{where}: a het-name is singular')
             if 'indef' in item and not (isinstance(item['indef'], str) and item['indef'].strip()):
                 errors.append(f'{where}: indef must be a non-empty text')
+            if 'plural' in item:        # [R20] the plural phrase of `{item_count}`
+                if not (isinstance(item['plural'], str) and item['plural'].strip()):
+                    errors.append(f'{where}: plural must be a non-empty text')
+                if proper:
+                    errors.append(f'{where}: [R20] a proper name has no plural')
             if 'indef_number' in item:
                 if item['indef_number'] not in NUMBERS:
                     errors.append(f'{where}: [R2] indef_number must be sg or pl')
@@ -605,10 +739,11 @@ def validate_echo_data(root, titles, errors, reports, strict_names):
                         errors.append(text)
                     else:        # countable unknown: {item_een} stays off, so no wrong Dutch is possible yet
                         reports.append(text + ' (countable unknown: {item_een} stays off)')
-            if not equipment and (number is None or pronoun is None):
+            if number is None or pronoun is None:
                 missing.setdefault(filename, []).append(key)
     for filename, keys in missing.items():
-        command = 'neem' if filename == 'room_items.json' else 'koop/verkoop/leg in rugzak'
+        command = ('neem' if filename == 'room_items.json' else 'open/ontgrendel' if filename == 'interactive.json'
+                   else 'draag/leg in rugzak' if filename == 'equipment.json' else 'koop/verkoop/leg in rugzak')
         reports.append(f'{filename}: {len(keys)} item(s) without number or pronoun ({command}); '
                        f'first: {", ".join(keys[:5])}')
     # people
@@ -634,6 +769,15 @@ def validate_echo_data(root, titles, errors, reports, strict_names):
                 errors.append(f'{where}: npc_short_name "{short}" starts with a capitalised title')
         for event, texts in (record.get('npc_reactions') or {}).items():
             check_npc_reactions(where, record, event, texts, errors, reports)
+        if 'npc_known_after' in record:        # [R21]
+            ids = record['npc_known_after']
+            if not (isinstance(ids, list) and ids and all(isinstance(i, str) and i for i in ids)):
+                errors.append(f'{where}: npc_known_after must be a non-empty list of quest, lesson or contract ids')
+            else:
+                if quest_ids is None:
+                    quest_ids = real_quest_ids()
+                errors.extend(f'{where}: npc_known_after: {i} is not a quest, lesson or contract id'
+                              for i in ids if i not in quest_ids)
         if ident in reachable:
             if 'npc_pronoun' not in record:
                 no_pronoun.append(record['npc'])
@@ -645,6 +789,83 @@ def validate_echo_data(root, titles, errors, reports, strict_names):
     if unknown_person:
         reports.append(f'[R4] NPCs behind an echoing command whose {{person}} is unknown (add npc_short_name or a '
                        f'person_titles word): {len(unknown_person)}; first: {", ".join(unknown_person[:5])}')
+
+
+def real_quest_ids():
+    """The ids of the real game (only read when a record has `npc_known_after`)."""
+    from taalreiziger import terminal
+    from taalreiziger.quests import quest_system
+
+    return set(quest_system.all_ids(terminal.ROOMS))
+
+
+def check_echoes(where, record, errors):
+    """[R22] The `echoes` group of a module content file: `echo_<name>` answer echoes and `reaction_<name>` quest
+    reactions, lists of variants in the `echo.json` shape. Fields: item, person and agreement fields, plus the
+    plain-text fields the module declares in `echo_fields`."""
+    echoes = record.get('echoes')
+    if not isinstance(echoes, dict):
+        errors.append(f'{where}: echoes must be an object')
+        return
+    fields = record.get('echo_fields') if isinstance(record.get('echo_fields'), dict) else {}
+    for key, node in echoes.items():
+        context = f'{where}: echoes.{key}'
+        if not key.startswith(ECHO_KEY_PREFIXES):
+            errors.append(f'{context}: a key starts with echo_ or reaction_')
+            continue
+        if not isinstance(node, list) or not node:
+            errors.append(f'{context}: expected a non-empty list of variants')
+            continue
+        declared = frozenset(n for n in fields.get(key, ()) if isinstance(n, str))
+        reaction = key.startswith('reaction_')
+        allowed = echo.ITEM_FIELDS | echo.PERSON_FIELDS | {'n', 'p'} | (declared & echo.EXTRA_FIELDS)   # a declared `price` is typed money
+        entries = list(lines_of(node))
+        for position, template, tags in entries:
+            at = f'{context} #{position}'
+            if template is None:
+                errors.append(f'{at}: not a usable variant')
+                continue
+            if tags is not None and not (isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
+                errors.append(f'{at}: tags must be a list of strings')
+            check_template(at, template, allowed, errors, declared)
+            if reaction:
+                errors.extend(f'{at}: bare address form "{form}"; use {{p:...|...}}'
+                              for form in bare_forms(template, JE_FORMS + U_FORMS))
+            else:
+                if not re.search(r'[.]$', template.strip()):
+                    errors.append(f'{at}: an echo ends with a period')
+                if SENTENCE_BREAK.search(template):
+                    errors.append(f'{at}: an echo is one sentence')
+        sample_check(context, [t for _, t, _ in entries], True,
+                     echo.MAX_REACTION_CHARS if reaction else echo.MAX_ECHO_CHARS, errors, declared=sorted(declared))
+
+
+def validate_echoes(root, errors):
+    """Every module content file under resources/content that has an `echoes` group."""
+    folder = root / CONTENT_REL
+    for path in sorted(folder.rglob('*.json')) if folder.is_dir() else ():
+        if path == folder / 'engine/echo.json':
+            continue
+        text = path.read_text(encoding='utf-8', errors='replace')
+        if '"echoes"' not in text:
+            continue
+        try:
+            record = json.loads(text)
+        except ValueError:
+            continue                  # the module checks report a damaged file
+        if isinstance(record, dict) and 'echoes' in record:
+            check_echoes(path.relative_to(folder).as_posix(), record, errors)
+
+
+COUNTED_EVENTS = ('koopt_in', 'verkoopt')      # [R33] the events of a purchase or a sale, which can come with a count
+
+
+def report_counted_reactions(where, event, entries, reports):
+    """[R33] Report (not an error) a pool of a counted event with no variant usable at a count above 1: every variant
+    names the item but not the count, so `koop 3 ...` and `verkoop 3 ...` get no reaction from it."""
+    templates = [template for _, template, _ in entries if template]
+    if event in COUNTED_EVENTS and templates and not any(echo.reaction_fits_count(t, 2) for t in templates):
+        reports.append(f'{where}: no variant usable at a count above 1 (every variant names the item but not the count)')
 
 
 def check_npc_reactions(where, record, event, texts, errors, reports):
@@ -662,7 +883,8 @@ def check_npc_reactions(where, record, event, texts, errors, reports):
             continue
         if tags is not None and not (isinstance(tags, list) and all(isinstance(t, str) for t in tags)):
             errors.append(f'{context}: tags must be a list of strings')
-        check_template(context, template, echo.ITEM_FIELDS | echo.PERSON_FIELDS | {'n', 'p'}, errors)
+        npc_fields = (echo.PERSON_FIELDS | {'p'}) if event in echo.KNOWN_ONLY_EVENTS else echo.ITEM_FIELDS | echo.PERSON_FIELDS | {'n', 'p'}
+        check_template(context, template, npc_fields, errors)
         je_forms, u_forms = bare_forms(template, JE_FORMS), bare_forms(template, U_FORMS)
         if je_forms or u_forms:
             if register is None:
@@ -670,17 +892,17 @@ def check_npc_reactions(where, record, event, texts, errors, reports):
             elif (register == 'je' and u_forms) or (register == 'u' and je_forms):
                 errors.append(f'{context}: address form does not match npc_register "{register}"')
     sample_check(f'{where}: npc_reactions.{event}', [t for _, t, _ in entries], True, echo.MAX_REACTION_CHARS, errors)
+    report_counted_reactions(f'{where}: npc_reactions.{event}', event, entries, reports)
 
 
-def validate_echo(root=ROOT, *, strict_names=None):
-    """Return (errors, reports) for the narrated-echo content and data under `root`."""
+def validate_echo(root=ROOT, *, strict_names=None, quest_ids=None):
+    """Return (errors, reports) for the narrated-echo content and data under `root`. `quest_ids`: the ids
+    `npc_known_after` may name (default: the real game's, read only when a record has the field)."""
     strict_names = ECHO_NAMES_ARE_ERRORS if strict_names is None else strict_names
     errors, reports = [], []
     catalog = {}
-    for filename in ECHO_ITEM_FILES:
-        path = root / DATA_REL / 'items' / filename
-        if path.is_file():
-            catalog.update(read_records(path))
+    for _, records in echo_item_files(root / DATA_REL):
+        catalog.update(records)
     file = root / CONTENT_REL / 'engine/echo.json'
     data = {}
     if file.is_file():
@@ -698,7 +920,8 @@ def validate_echo(root=ROOT, *, strict_names=None):
         if data:
             validate_echo_content(data, catalog, errors, reports)
         validate_echo_data(root, {str(t).casefold() for t in data.get('person_titles', ()) if isinstance(t, str)},
-                           errors, reports, strict_names)
+                           errors, reports, strict_names, quest_ids)
+        validate_echoes(root, errors)
     finally:
         echo.use_content(None)
     return errors, reports
@@ -851,6 +1074,8 @@ def literal_ref(node, names, economy, depth=0):
     if name == 'money' and owner != 'economy':
         literals = [arg.value for arg in node.args if isinstance(arg, ast.Constant)]
         return ('money', literals[0], literals[1]) if len(literals) == 2 and type(literals[0]) is int else ('money', None, None)
+    if name == 'copper':
+        return ('money', None, None)          # engine.money.copper(n): a copper amount as a typed money
     if name == 'purse' or (name == 'of' and inner == 'purse'):
         return ('purse', None, None)
     if name == 'number' and owner in (None, 'money_format', 'money'):

@@ -1,6 +1,7 @@
 """Personal horses on the established Waterdeep–Leilon riding route."""
 from taalreiziger.engine import purse
 from taalreiziger.engine import money as money_format
+from taalreiziger.engine import echo
 
 from taalreiziger.content_loader import load_content
 from taalreiziger.records.economy import amount as economy_amount, money as economy_money
@@ -15,6 +16,8 @@ BUY_PRICE = economy_amount('items', 'owned_mount.buy_price', 'price')
 SALE_PRICE = economy_amount('items', 'owned_mount.sale_price', 'buyback')
 FEED_PRICE = economy_amount('items', 'owned_mount.feed_price', 'price')
 FEED_PRICE_MONEY = economy_money('items', 'owned_mount.feed_price', 'price')   # for the texts: a Money, so a form works
+BUY_PRICE_MONEY = economy_money('items', 'owned_mount.buy_price', 'price')
+SALE_PRICE_MONEY = economy_money('items', 'owned_mount.sale_price', 'buyback')
 STABLE_FEE = economy_amount('other', 'owned_mount.stable_fee', 'amount')
 REST_HOURS = 8
 RECORD = 'owned_horse'
@@ -46,6 +49,25 @@ def show_routes(game, stables, links):
     if horse['rest_until'] > minutes:
         hours, rest = divmod(horse['rest_until'] - minutes, 60)
         print(CONTENT.text('show_routes_print_5', hours=hours, rest=rest))
+
+
+def act(game, action, price=None, *, paid=None, event=None, free=False):
+    """The echo of a stable action (`koop`, `verkoop`, `voer`), after the state change and the save: the horse is the item, the
+    stable resident the person. The money tail is the action table's (price line unless `{price}` is in the echo, the change
+    line when change was given, the money left); `free` (a feed voucher) prints no price line and no balance. True when the echo
+    printed, False when the caller prints the old line (and the change line)."""
+    person = echo.seller(game)
+    foundation = game.s['foundation']
+    fields = {}
+    if not free:
+        fields = {'change_text': money_format.change_line(*paid) if paid else '',
+                  'price': money_format.money(price.amount, price.coin),      # the typed value of the money module (a form works)
+                  # purse.purse_of(foundation) is the player's coins as stored in the save (f['purse']); not the same as
+                  # money.purse_of(counts), which builds a purse value from a coin count.
+                  'left': money_format.purse.of(purse.purse_of(foundation)),
+                  'left_empty': purse.purse_value(foundation) == 0}
+    return echo.act(game, action, item=echo.horse_record(), person=person, event=event,
+                    known=echo.known(game, person), status=False if free else None, **fields)
 
 
 def handle(game, command, stables, links, finish_journey):
@@ -93,8 +115,12 @@ def handle(game, command, stables, links, finish_journey):
             paid = purse.pay(foundation, BUY_PRICE)
             foundation[RECORD] = {'stable': loc, 'fed': False, 'rest_until': 0}
             game.save()
-            print(CONTENT.text('handle_print_5', BUY_PRICE=BUY_PRICE, value=stables[loc]))
-            money_format.announce_change(paid)
+            remainder = CONTENT.text('handle_print_5_echo', value=stables[loc])
+            if act(game, 'koop', BUY_PRICE_MONEY, paid=paid, event='verkoopt'):
+                print(remainder)       # where the horse stands, after the echo and the money lines
+            else:
+                print(CONTENT.text('handle_print_5', BUY_PRICE=BUY_PRICE, value=stables[loc]))
+                money_format.announce_change(paid)
         return True
     if not horse or horse['stable'] != loc:
         show_routes(game, stables, links)
@@ -103,7 +129,8 @@ def handle(game, command, stables, links, finish_journey):
         del foundation[RECORD]
         purse.receive(foundation, SALE_PRICE)
         game.save()
-        print(CONTENT.text('handle_print_2', SALE_PRICE=SALE_PRICE))
+        if not act(game, 'verkoop', SALE_PRICE_MONEY, event='koopt_in'):
+            print(CONTENT.text('handle_print_2', SALE_PRICE=SALE_PRICE))
         return True
     if action == 'voer':
         if horse['fed']:
@@ -112,15 +139,20 @@ def handle(game, command, stables, links, finish_journey):
             horse['fed'] = True
             foundation[VOUCHER_QUEST]['feed_voucher_used'] = True
             game.save()
-            print(CONTENT.text('handle_print_17'))
+            remainder = CONTENT.text('handle_print_17_echo')
+            if act(game, 'voer', free=True):
+                print(remainder)
+            else:
+                print(CONTENT.text('handle_print_17'))
         elif purse.purse_value(foundation) < FEED_PRICE:
             print(CONTENT.text('handle_print_7', FEED_PRICE=FEED_PRICE_MONEY))
         else:
             horse['fed'] = True
             paid = purse.pay(foundation, FEED_PRICE)
             game.save()
-            print(CONTENT.text('handle_print_8', FEED_PRICE=FEED_PRICE_MONEY))
-            money_format.announce_change(paid)
+            if not act(game, 'voer', FEED_PRICE_MONEY, paid=paid):
+                print(CONTENT.text('handle_print_8', FEED_PRICE=FEED_PRICE_MONEY))
+                money_format.announce_change(paid)
         return True
     destination = action.removeprefix('reis ')
     target = next((room for room in links.get(loc, {})

@@ -196,6 +196,19 @@ def contract_fare():
     return money_format.money(ROUTES['gewone']['price'], 'koper')
 
 
+def contract_echo():
+    """(answer echo, reaction) variants of the accepted contract; () while the content has none (PENDING_KEYS)."""
+    try:
+        choice = CONTENT.variants('echo_contract_choice')
+    except KeyError:
+        choice = ()
+    try:
+        reaction = CONTENT.variants('reaction_contract_accepted')
+    except KeyError:
+        reaction = ()
+    return choice, reaction
+
+
 def _contract_reply(choice):
     """The reply without the filler words: `de`, `karavaan`, `dagen` and the old `koper`."""
     tokens = normalize(choice).split()
@@ -220,7 +233,8 @@ def format_goods(f):
 
 def packable(save, key):
     item = objects.catalogs()['items'].get(objects.inventory_reference(save, key))
-    return bool(item and item.get('type') not in {'water', 'container'} and item.get('kind') != 'key')
+    # a bag (the rugzak, the reizigersrugzak: it has a `capacity`) never goes into a bag
+    return bool(item and item.get('type') not in {'water', 'container'} and item.get('kind') != 'key' and 'capacity' not in item)
 
 
 def bag_key(save, subject, keys):
@@ -314,6 +328,197 @@ def trade_key(subject, stock):
     if name in stock:
         return name
     return next((key for key, item in stock.items() if strip_article(item['name']) == name), name)
+
+
+# D1 (`koop <aantal> <ding>`): the quantity helpers. The keys are the writer's; until the content has them an English
+# placeholder is printed (a missing key must not crash the shop).
+MAX_QUANTITY = 10
+
+
+def parse_quantity(word):
+    """The quantity of `koop <aantal> <ding>`: an int 1..10 (digits or a number word); 0 when it is a number outside
+    1..10; None when it is not a number. Leading zeros in digits are ignored (`03` is 3)."""
+    from taalreiziger.language.numbers import parse_number
+    if word.isascii() and word.isdigit() and len(word) <= 12:
+        word = str(int(word))
+    n = parse_number(word)
+    if n is None:
+        return None
+    return n if 1 <= n <= MAX_QUANTITY else 0
+
+
+def same_unit(word, unit):
+    """The player's unit word is the item's own (*paar*, *flesjes*, *porties*), its singular (*flesje*, *portie*) or the
+    echo's *flesje(s)* form: the letters alone read as the plural unit."""
+    letters = ''.join(ch for ch in word if ch.isalpha())
+    return unit in (word, letters) or word + 's' == unit
+
+
+def quantity_keys(noun, stock, save, counted=False):
+    """The stock keys a counted noun names (a list: one key, none, or several when a head noun is shared): the singular
+    name (as `trade_key`), the item's plural phrase, the plural head noun alone (*reismantels* for *bruine
+    reismantels*), and the plural phrase with its unit word (*paar lage wandelschoenen*, *flesjes lampolie*) either
+    left out or in the singular, with the singular name, the plural rest or the head noun after it. A head noun also
+    names a compound that ends in it (*doeken*: *katoenen doeken* and *zeildoeken*). With `counted` (a count came first)
+    the singular head noun names an item too (`koop 2 doek`, PT1-3), so a shared head asks `buy_which`."""
+    key = trade_key(noun, stock)
+    if key in stock:
+        return [key]
+    name = strip_article(noun)
+    words = name.split()
+    exact, heads = [], []
+    for candidate in stock:
+        item = echo.Item(echo.item_record(save, candidate, SHOP, JEWEL))
+        plural = item.item_plural()
+        if not plural:
+            continue
+        plural = strip_article(plural)
+        if plural == name:
+            exact.append(candidate)
+            continue
+        rest = plural.split()
+        unit = rest[0] if len(rest) > 1 and echo.head_noun(plural) != rest[0] else None
+        if unit and len(words) > 1 and same_unit(words[0], unit):
+            tail = ' '.join(words[1:])
+            if tail in {' '.join(rest[1:]), echo.head_noun(' '.join(rest[1:])), strip_article(SHOP[candidate]['name'])}:
+                exact.append(candidate)
+                continue
+        head = echo.head_noun(plural)
+        singular = echo.head_noun(strip_article(SHOP[candidate]['name'])) if counted else None
+        if name == head or (len(words) == 1 and len(name) >= 4 and (head.endswith(name) or (singular and singular.endswith(name)))):
+            heads.append(candidate)
+    return exact or heads
+
+
+def quantity_key(noun, stock, save):
+    """The one stock key of `quantity_keys`, or None when it names none or several."""
+    found = quantity_keys(noun, stock, save)
+    return found[0] if len(found) == 1 else None
+
+
+def join_or(names):
+    """*a, b of c*: the options of a question, with Dutch *of* before the last (the word is the writer's, `buy_which_or`)."""
+    names = list(names)
+    return names[0] if len(names) == 1 else CONTENT.text('run_print_108').join(names[:-1]) + CONTENT.text('buy_which_or') + names[-1]
+
+
+def refuse_need(kind):
+    """Eating at 0% hunger or drinking at 0% thirst is refused without using the item up (PT1-6)."""
+    if kind == 'hunger':
+        print(CONTENT.text('not_hungry'))
+    else:
+        print(CONTENT.text('not_thirsty'))
+
+
+def bought_apples(save):
+    """How many bought apples the player carries."""
+    return clean(save)['goods'].get('appel', 0)
+
+
+def use_bought_apple(save):
+    clean(save)['goods']['appel'] -= 1
+
+
+def eat_usage():
+    """Bare `eet`: say what to type (PT1-1); it used to print nothing."""
+    print(CONTENT.text('eat_usage'))
+
+
+def counted_items(save, key, amount):
+    """The counted phrase of a purchase for the refusal and terse texts (`{items}`): *3 broden*, digits; *een brood*
+    at 1; the item's definite name when the item has no plural phrase."""
+    record = echo.item_record(save, key, SHOP, JEWEL)
+    return echo.Item(record).counted_digits(amount) or (SHOP.get(key) or JEWEL[key])['name']
+
+
+def countable_for_quantity(save, key):
+    """Decision D1 / CR1-2: a quantity above 1 only for an item whose plural phrase is known
+    (`plural` field, or for an item with no `countable` data the lexicon plural); without a plural there is no {item_count}.
+    `countable: true` without a plural, unknown `countable` with no plural, `countable: false` without `plural`, proper names, and the unique things (backpack, lantern, key ring) refuse."""
+    if key in {'rugzak', lighting.LANTERN, 'sleutelring'}:
+        return False
+    item = echo.Item(echo.item_record(save, key, SHOP, JEWEL))
+    if item.proper:
+        return False
+    return item.item_plural() is not None
+
+
+
+
+SELL_RANGE, SELL_MISSING, SELL_INVALID = 1, 2, 3      # the refusals of `sell_lookup`
+
+
+def sell_lookup(bits, goods, save, found=()):
+    """The trade goods a `verkoop` command names: (keys, quantity, refusal). `quantity` is None for a plain sale;
+    `refusal` is SELL_RANGE, SELL_MISSING or SELL_INVALID (None: no refusal) for a count of 0 or above 10, a plural with no count, or a count that is not a number.
+    Parsed as `koop` does: the plain name first (`een brood` is an article, not a count), then a count and a noun
+    (singular, plural, or a plural head noun). The goods the player holds loose are tried first; only when none of them
+    fits, every trade good, so the refusals can name the item."""
+    both = SHOP | JEWEL
+    rest = ' '.join(bits[1:])
+    key = trade_key(rest, both)
+    if key in both:
+        return [key], None, None
+    if len(bits) < 2:
+        return [], None, None
+    number = parse_quantity(bits[1]) if len(bits) >= 3 else None
+    noun = ' '.join(bits[2:])
+    if number is not None:
+        single = trade_key(noun, both)
+        if single in both:
+            return ([], None, SELL_RANGE) if number == 0 else ([single], number, None)
+        for code in found:      # a found item by its plural (`verkoop 2 oude munten`): the count is refused later, it is unique
+            plural = echo.Item(echo.item_record(save, code, SHOP, JEWEL)).item_plural() if code in JEWEL else None
+            if plural and strip_article(plural) == noun:
+                return ([], None, SELL_RANGE) if number == 0 else ([code], number, None)
+    held = {code: item for code, item in SHOP.items() if goods.get(code, 0) > 0}
+    for pool in (held, SHOP):
+        counted = quantity_keys(noun, pool, save) if len(bits) >= 3 else []
+        if not counted and number is not None:
+            counted = quantity_keys(noun, pool, save, counted=True)
+        if counted and number is not None:
+            return ([], None, SELL_RANGE) if number == 0 else (counted, number, None)
+        plural_rest = quantity_keys(rest, pool, save)
+        if plural_rest:
+            return plural_rest, None, SELL_MISSING      # the keys come with the refusal: `verkoop broden` with none held says so
+        if counted:
+            return [], None, SELL_INVALID
+    if len(bits) >= 4 and bits[1:3] == ['een', 'paar']:      # TAAL1-5: `een paar` is vague, so the count is asked for (a unit word such as the *paar* of shoes is handled above)
+        for pool in (held, SHOP):
+            vague = quantity_keys(' '.join(bits[3:]), pool, save) or quantity_keys(' '.join(bits[3:]), pool, save, counted=True)
+            if vague:
+                return vague, None, SELL_MISSING
+    singular = quantity_keys(rest, held, save, counted=True) if number is None or len(bits) < 3 else []
+    if singular:
+        return singular, None, None      # TAAL1-5: `verkoop doek` for a held *katoenen doek* (a shared head noun asks `sell_which`)
+    return [], None, None
+
+
+
+SELL_POSSESSIVES = frozenset({'mijn', 'jouw', 'je'})
+
+
+def sell_none_owned_plural(save, keys, bits):
+    """The `{plural}` of `sell_none_owned`: the item's plural phrase when one item is meant, else the typed noun."""
+    if len(keys) == 1:
+        plural = echo.Item(echo.item_record(save, keys[0], SHOP, JEWEL)).item_plural()
+        if plural:
+            return strip_article(plural)
+    words = list(bits[1:])
+    if words[:2] == ['een', 'paar'] and len(words) > 2:
+        words = words[2:]
+    elif len(words) > 1 and parse_quantity(words[0]) is not None:
+        words = words[1:]
+    return strip_article(' '.join(words))
+
+
+def holds_none(s, keys):
+    """True when the player has no copy at all (loose, worn, in the rugzak, found) of any of `keys`. Drinking water and the
+    kitchen's meals are never "held" in the goods: their own refusals answer, so they are not counted as missing here."""
+    f = s['foundation']
+    if any(code == 'water' and s['wilderness']['water'] > 0 or code in KITCHEN_MENU for code in keys):
+        return False
+    return bool(keys) and not any(f['goods'].get(code, 0) > 0 or code in f['found'] or code in f['bag'] for code in keys)
 
 
 def market_sales_record(location):
@@ -442,25 +647,36 @@ def run(g, raw):
         print(CONTENT.text('run_print_9'))
         return True
     if cmd == 'eet':
-        name = ' '.join(bits[1:]).removeprefix('de ')
+        name = ' '.join(bits[1:]).removeprefix('de ').removeprefix('een ')
         if name in KITCHEN_MENU:
             menu_item = KITCHEN_MENU[name]
             if f['goods'].get(name, 0) < 1:
                 print(CONTENT.text('run_print_105_message', name=name))
                 return True
+            if s['wilderness']['hunger'] < 1:
+                refuse_need('hunger');return True
             f['goods'][name] -= 1
             s['wilderness']['hunger'] = max(0, s['wilderness']['hunger'] - menu_item['relief'])
             g.save()
-            print(CONTENT.text('run_print_94_message', value=menu_item['name']))
+            if not echo.act(g, 'eet', item=echo.item_record(s, name, SHOP), need_left=s['wilderness']['hunger']):
+                print(CONTENT.text('run_print_94_message', value=menu_item['name']))
             return True
-    if raw in {'eet brood','eet het brood'}:
+    if raw in {'eet brood','eet het brood','eet een brood'}:
         if f['goods'].get('brood',0)<1:print(CONTENT.text('run_print_19'));return True
+        if s['wilderness']['hunger']<1:refuse_need('hunger');return True
         f['goods']['brood']-=1;s['wilderness']['hunger']=max(0,s['wilderness']['hunger']-35)
-        g.save();print(CONTENT.text('run_print_10'));return True
-    if raw in {'eet gekochte appel','eet appel uit tas'}:
+        g.save()
+        if not echo.act(g, 'eet', item=echo.item_record(s, 'brood', SHOP), need_left=s['wilderness']['hunger']):
+            print(CONTENT.text('run_print_10'))
+        return True
+    if raw in {'eet gekochte appel','eet appel uit tas','eet een gekochte appel'}:
         if f['goods'].get('appel',0)<1:print(CONTENT.text('run_print_20'));return True
+        if s['wilderness']['hunger']<1:refuse_need('hunger');return True
         f['goods']['appel']-=1;s['wilderness']['hunger']=max(0,s['wilderness']['hunger']-25)
-        g.save();print(CONTENT.text('run_print_11'));return True
+        g.save()
+        if not echo.act(g, 'eet', item=echo.item_record(s, 'appel', SHOP), need_left=s['wilderness']['hunger']):
+            print(CONTENT.text('run_print_11'))
+        return True
     if raw in {'geld','beurs'}:
         if purse.purse_value(f) == 0:print(money_format.purse_text(purse.purse_of(f)));return True
         print(CONTENT.text('run_print_77_message', purse=money_format.purse.of(purse.purse_of(f))));return True
@@ -488,17 +704,55 @@ def run(g, raw):
         if loc not in SHOP_ROOMS:print(CONTENT.text('run_print_26'));return True
         stock = market_items(loc, s)
         key = trade_key(' '.join(bits[1:]), stock)
+        quantity = None                 # D1: `koop <aantal> <ding>`; None is the plain single purchase
+        if key not in stock and len(bits) >= 2:
+            counted = quantity_keys(' '.join(bits[2:]), stock, s) if len(bits) >= 3 else []
+            if not counted and len(bits) >= 3 and parse_quantity(bits[1]) is not None:
+                counted = quantity_keys(' '.join(bits[2:]), stock, s, counted=True)      # `koop 2 doek`: a singular head noun
+            amount_word = parse_quantity(bits[1]) if counted else None
+            if counted and amount_word is not None:
+                quantity = amount_word      # a singular count with a plural noun (`1 broden`, `een broden`) buys one
+                if quantity == 0:
+                    print(CONTENT.text('buy_count_range'));return True
+                found = counted
+            else:
+                found = quantity_keys(' '.join(bits[1:]), stock, s)     # a plural without a count (`gebreide mutsen`)
+                if found:
+                    print(CONTENT.text('buy_count_missing'));return True
+                if counted:
+                    print(CONTENT.text('buy_count_invalid', word=bits[1]));return True
+            if not found and not counted and len(bits) >= 4 and bits[1:3] == ['een', 'paar'] \
+                    and (quantity_keys(' '.join(bits[3:]), stock, s) or quantity_keys(' '.join(bits[3:]), stock, s, counted=True)):
+                print(CONTENT.text('buy_count_missing'));return True      # TAAL1-5: `een paar` is vague, the count is asked for
+            if len(found) > 1:
+                print(CONTENT.text('buy_which',
+                                    options=join_or(stock[code]['name'] for code in found)));return True
+            if found:
+                key = found[0]
         if not key and len(bits) == 1:
             print(CONTENT.text('buy_usage'));return True
         if key not in stock:print(CONTENT.text('run_print_27'));return True
         item=SHOP[key]
+        amount = quantity or 1
+        if amount > 1 and not countable_for_quantity(s, key):
+            print(CONTENT.text('buy_count_not_countable', item=item['name']));return True
         if key in HARBOR_GOODS and harbor_stock(s, key) == 0:
             print(CONTENT.text('run_print_28'));return True
+        if key in HARBOR_GOODS and harbor_stock(s, key) < amount:
+            print(CONTENT.text('buy_count_stock', left=harbor_stock(s, key), items=counted_items(s, key, amount)));return True
         held = s['wilderness']['water'] if key == 'water' else f['goods'].get(key, 0)
         if key != 'rugzak' and held >= 999:
             print(CONTENT.text('run_print_29'));return True
-        price = reward_perks.shop_price(s, item)
-        if purse.purse_value(f) < price:print(CONTENT.text('run_print_30'));return True
+        if key != 'rugzak' and held + amount > 999:
+            print(CONTENT.text('buy_count_too_many', items=counted_items(s, key, amount)));return True
+        unit = reward_perks.shop_price(s, item)
+        price = unit * amount
+        if purse.purse_value(f) < price:
+            if amount > 1:
+                print(CONTENT.text('buy_count_money', items=counted_items(s, key, amount), price=coin_label(price)))
+            else:
+                print(CONTENT.text('run_print_30'))
+            return True
         if key=='rugzak' and f['has_bag']:print(CONTENT.text('run_print_31'));return True
         if key == lighting.LANTERN and (held or key in f['bag']):
             print(CONTENT.text('run_print_32'))
@@ -508,31 +762,55 @@ def run(g, raw):
             return True
         if key not in {'rugzak', 'water'} and not capacity.room_for(s):
             return True
+        if amount > 1 and key not in {'rugzak', 'water'} and capacity.used(s) + amount > capacity.LIMIT:
+            print(CONTENT.text('buy_count_room', free=capacity.LIMIT - capacity.used(s), items=counted_items(s, key, amount)))
+            return True
         paid = purse.pay(f, price)
         if key=='rugzak':f['has_bag']=True
-        elif key=='water':s['wilderness']['water']+=1
-        else:f['goods'][key]=f['goods'].get(key,0)+1
+        elif key=='water':s['wilderness']['water']+=amount
+        else:f['goods'][key]=f['goods'].get(key,0)+amount
         if key in HARBOR_GOODS:
             day = clean_clock(s['worldClock'])['day']
             record = market_sales_record(loc)
             if f.get(record, {}).get('day') != day:
                 f[record] = {'day': day, 'items': {}}
             sales = f[record]['items']
-            sales[key] = sales.get(key, 0) + 1
+            sales[key] = sales.get(key, 0) + amount
         change_text = money_format.change_line(*paid)
-        if not echo.act(g, 'koop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='verkoopt',
-                        status='betaald', change_text=change_text, price=money_format.money(price, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0):
-            print(CONTENT.text('run_print_106_message', value=item['name'], coin_label=coin_label(price)))
+        echo_count = amount if quantity is not None else None      # a plain `koop <ding>` passes no count
+        if not echo.act(g, 'koop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='verkoopt', known=echo.known(g, echo.seller(g)),
+                        change_text=change_text, price=money_format.money(price, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0, count=None if echo_count is None else money_format.number(echo_count)):
+            if quantity is None:
+                print(CONTENT.text('run_print_106_message', value=item['name'], coin_label=coin_label(price)))
+            else:
+                print(CONTENT.text('buy_count_message', items=counted_items(s, key, amount), price=coin_label(price)))
             if change_text:
                 print(change_text)      # the echo prints it itself when it ran
         g.save();return True
     if cmd=='verkoop':
-        key = trade_key(' '.join(bits[1:]), SHOP | JEWEL)
         if len(bits) == 1:
             print(CONTENT.text('sell_usage'));return True
+        if len(bits) >= 3 and bits[1] in SELL_POSSESSIVES:
+            bits = [bits[0], *bits[2:]]      # `verkoop mijn broden`: the possessive is not a count
+        keys, quantity, refusal = sell_lookup(bits, f['goods'], s, f['found'])      # E1: `verkoop <aantal> <ding>`; quantity None is the plain sale
+        if refusal == SELL_RANGE:
+            print(CONTENT.text('sell_count_range'));return True
+        if (refusal == SELL_MISSING or quantity is not None) and holds_none(s, keys):      # TAAL1-4
+            print(CONTENT.text('sell_none_owned', plural=sell_none_owned_plural(s, keys, bits)));return True
+        if refusal == SELL_MISSING:
+            print(CONTENT.text('sell_count_missing'));return True
+        if refusal:      # SELL_INVALID: the first word is not a number
+            print(CONTENT.text('sell_count_invalid', word=bits[1]));return True
+        if len(keys) > 1:
+            print(CONTENT.text('sell_which',
+                                options=join_or((SHOP | JEWEL)[code]['name'] for code in keys)));return True
+        key = keys[0] if keys else trade_key(' '.join(bits[1:]), SHOP | JEWEL)
         if parcel_held(s):
             from taalreiziger.engine import natural_commands      # lazy: natural_commands imports this module
-            if strip_article(' '.join(bits[1:])) in natural_commands.PARCEL_NAMES:
+            counted_noun = len(bits) >= 3 and parse_quantity(bits[1]) is not None
+            noun = strip_article(' '.join(bits[2:] if counted_noun else bits[1:]))
+            if noun in natural_commands.PARCEL_NAMES or (counted_noun and any(noun.startswith(name) for name in natural_commands.PARCEL_NAMES)) \
+                    or strip_article(' '.join(bits[1:])) in natural_commands.PARCEL_NAMES:
                 receiver = natural_commands.display(g, max(CONTRACT_RECEIVERS, key=len))
                 print(CONTENT.text('sell_parcel_refused', receiver=receiver));return True
         if SHOP_ROOMS.get(loc) == 'awning' and key != awning_trade.stock(f):
@@ -549,27 +827,50 @@ def run(g, raw):
         if key == 'sleutelring' and f['keyring']:
             print(CONTENT.text('run_print_40'))
             return True
-        if (SHOP.get(key, {}).get('kind') == 'clothing'
-                and key in s.get('wear', {}).values() and f['goods'].get(key, 0) <= 1):
+        if key == 'water' and s['wilderness']['water'] > 0:     # drinking water is owned but never bought back
+            print(CONTENT.text('sell_water_refused'));return True
+        amount = quantity or 1
+        found_item = key in JEWEL and key in f['found']
+        if amount > 1 and (key in SHOP or key in JEWEL) and (found_item or not countable_for_quantity(s, key)):
+            print(CONTENT.text('sell_count_not_countable',
+                                item=(SHOP.get(key) or JEWEL[key])['name']));return True
+        worn = int(SHOP.get(key, {}).get('kind') == 'clothing' and key in s.get('wear', {}).values())
+        if worn and f['goods'].get(key, 0) <= 1:
             print(CONTENT.text('run_print_2', key=key))
             return True
-        loose_copy = f['goods'].get(key, 0) > 0 or key in f['found']      # a copy in the rugzak is not for sale, a loose one is
+        loose_copy = f['goods'].get(key, 0) > 0 or found_item      # a copy in the rugzak is not for sale, a loose one is
         if key in f['bag'] and not loose_copy:
             print(CONTENT.text('run_print_41', item=(SHOP.get(key) or JEWEL.get(key) or {}).get('name', key)));return True
-        if key in JEWEL and key in f['found']:
-            f['found'].remove(key);amount=JEWEL[key]['buyback']
-        elif key in SHOP and f['goods'].get(key,0)>0 and key!='water':
-            f['goods'][key]-=1;amount=SHOP[key]['buyback']
+        if found_item:
+            unit = JEWEL[key]['buyback']
+        elif key in SHOP and f['goods'].get(key,0)>0:
+            have = f['goods'][key] - worn      # a worn garment and a copy in the rugzak are not for sale
+            if have < amount:
+                print(CONTENT.text('sell_count_have',
+                                    items=counted_items(s, key, amount), have=have))
+                if worn or key in f['bag']:
+                    print(CONTENT.text('sell_count_note'))
+                return True
+            unit = SHOP[key]['buyback']
+        else:print(CONTENT.text('run_print_78'));return True
+        total = unit * amount
+        if found_item:
+            f['found'].remove(key)
+        else:
+            f['goods'][key] -= amount
             if key == lighting.LANTERN:
                 s['lighting']['oil_minutes'] = 0
-        elif key == 'water' and s['wilderness']['water'] > 0:     # drinking water is owned but never bought back
-            print(CONTENT.text('sell_water_refused'));return True
-        else:print(CONTENT.text('run_print_78'));return True
-        purse.receive(f, amount)
-        if not echo.act(g, 'verkoop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='koopt_in',
-                        status='ontvangen', price=money_format.money(amount, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0):
-            print(CONTENT.text('run_print_79_message', coin_label=coin_label(amount)))
-        g.save();return True
+        purse.receive(f, total)
+        g.save()
+        if not echo.act(g, 'verkoop', item=echo.item_record(s, key, SHOP, JEWEL), person=echo.seller(g), event='koopt_in', known=echo.known(g, echo.seller(g)),
+                        price=money_format.money(total, 'koper'), left=money_format.purse.of(purse.purse_of(f)), left_empty=purse.purse_value(f) == 0,
+                        count=None if quantity is None else money_format.number(amount)):      # a plain `verkoop <ding>` passes no count
+            if quantity is None:
+                print(CONTENT.text('run_print_79_message', coin_label=coin_label(total)))
+            else:
+                print(CONTENT.text('sell_count_message',
+                                    items=counted_items(s, key, amount), price=coin_label(total)))
+        return True
     if raw in {'onderzoek rugzak','open rugzak','rugzak'}:
         if not f['has_bag']:print(CONTENT.text('run_print_43'));return True
         print(container_contents(s, CONTENT.text('run_print_44')))
@@ -697,12 +998,13 @@ def run(g, raw):
                     return True
                 if not any(j['from']=='fd_wd_stop' and j['to']=='fd_nw_stop' and j['kind']=='gewone' and j.get('contract_delivery') for j in f['journeys']):
                     print(CONTENT.text('run_print_103'));return True
+                knows_receiver = echo.known(g, g.room)      # [R21] read before the hand-in completes the quest
                 f['quest_state']='complete';purse.receive(f, CONTRACT['reward_money'])
                 f['learning_evidence'].append({'task':CONTRACT['quest_id'],'skill':CONTENT.text('run_skill_2'),'result':CONTENT.feedback('run_result_2'),'attempts':f['quest_attempts']})
                 g.save()
                 reaction = CONTENT.text('reaction_parcel_handin')
                 echoed = echo.act(g, 'geef', item=echo.parcel_record(), person=g.room, event='bedankt',
-                                  quest_reaction=[reaction])
+                                  quest_reaction=[reaction], known=knows_receiver)
                 # With the echo on, the echo and the quest's own reaction already say the rest: the outcome line keeps
                 # the verdict and the reward. The full line stays for `uit`.
                 short = echoed and CONTENT.text('run_print_84_echo', reward=CONTRACT['reward_money'])
@@ -725,7 +1027,17 @@ def run(g, raw):
             g.save();return True
         f['quest_state']='delivery'
         f['quest_due'] = clock_minutes(s['worldClock']) + CONTRACT_WINDOW
-        g.save();print(CONTENT.text('run_print_16', price=ROUTES['gewone']['price'], reward=CONTRACT['reward_money']))
+        g.save()
+        # The answer echo (always shown, D2), the handler's reaction, then the rest of the old line. All three need
+        # their content: without the echo or the remainder text the old line prints as it was.
+        remainder = CONTENT.text('run_print_16_echo', reward=CONTRACT['reward_money'])
+        choice_echo, handler_reaction = contract_echo()
+        if remainder and echo.answer(g, choice_echo, price=contract_fare()):
+            if loc == 'fd_wd_stop':      # the handler is there; elsewhere the parcel is not handed over in the room
+                echo.answer_reaction(g, handler_reaction, g.room)
+            print(remainder)
+        else:
+            print(CONTENT.text('run_print_16', price=ROUTES['gewone']['price'], reward=CONTRACT['reward_money']))
         return True
     if cmd=='routes' or (cmd=='reis' and len(bits)>=2 and (len(bits)<3 or bits[1]!='regio')):
         services = list(travel_services(loc, save=s))

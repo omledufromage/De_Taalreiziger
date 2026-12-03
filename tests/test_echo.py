@@ -355,7 +355,7 @@ echo.use_content(fixture(echo={**FIXTURE['echo'], 'koop': ['Je koopt {item}.']},
 game = new_game('status')
 to_market(game)
 text = say(game, 'koop brood')
-check(text.startswith('Je koopt het brood.\nDe prijs is 8 koperstukken.\n') and 'terug' in text.splitlines()[-1] and len(text.splitlines()) == 3, text)   # + the change line (E5)
+check(text.startswith('Je koopt het brood.\n') and text.count('8 koperstukken') == 1 and 'terug' in text.splitlines()[-1] and len(text.splitlines()) == 3, text)   # + the change line (E5)
 echo.use_content(fixture(echo={**FIXTURE['echo'], 'koop': ['Je betaalt {price} voor {item}.']}, reaction={}))
 text = say(game, 'koop brood')
 check(text.startswith('Je betaalt 8 koperstukken voor het brood.\n') and text.count('Je betaalt 8') == 1, text)   # not duplicated; a change line may follow (E5)                # not duplicated
@@ -422,7 +422,7 @@ game.s['foundation']['purse'] = purse.from_legacy(500)
 text = say(game, 'koop zwaard')                                  # not for sale
 check('Je koopt' not in text and 'betaal' not in text.lower(), text)
 text = say(game, 'verkoop brood')                                # nothing to sell
-check('Je verkoopt' not in text and 'Linde' not in text, text)
+check('Je verkoopt het brood' not in text and 'Linde' not in text, text)      # the refusal starts `Je verkoopt niets:`; the echo would name the item
 text = say(game, 'leg brood in rugzak')                          # no rugzak, no brood
 check('stopt' not in text and 'rugzak gaat' not in text and 'Voorzichtig' not in text, text)
 text = say(game, 'haal brood uit rugzak')
@@ -613,7 +613,7 @@ LEXICON = {'folder': {'article': 'de'}, 'mes': {'article': 'het'}, 'laarzen': {'
            'takje': {'article': 'het'}}
 
 
-def validate_root(echo_data=None, items=None, rooms=None, npcs=None, shops=None):
+def validate_root(echo_data=None, items=None, rooms=None, npcs=None, shops=None, quest_ids=None, modules=None):
     folder = TemporaryDirectory()
     root = Path(folder.name)
     data = root / DATA_REL
@@ -630,8 +630,11 @@ def validate_root(echo_data=None, items=None, rooms=None, npcs=None, shops=None)
     if echo_data is not None:
         (root / CONTENT_REL / 'engine').mkdir(parents=True)
         (root / CONTENT_REL / 'engine/echo.json').write_text(json.dumps(echo_data), encoding='utf-8')
+    for name, record in (modules or {}).items():
+        (root / CONTENT_REL / 'quests').mkdir(parents=True, exist_ok=True)
+        (root / CONTENT_REL / 'quests' / name).write_text(json.dumps(record), encoding='utf-8')
     try:
-        return validate_echo(root)
+        return validate_echo(root, quest_ids=quest_ids)
     finally:
         folder.cleanup()
 
@@ -753,6 +756,19 @@ for strict in (False, True):
     check(len(names) == len(wrong) and not other, strict, len(names), len(wrong), other)
     folder.cleanup()
 
+# the missing-data report covers equipment.json too (an item without number or pronoun)
+folder = TemporaryDirectory()
+root = Path(folder.name)
+shutil.copytree(DATA_DIR, root / DATA_REL, ignore=shutil.ignore_patterns('world_export.json'))
+(root / DATA_REL / 'world_export.json').write_text(json.dumps({'rooms': []}), encoding='utf-8')
+equipment = read_content(root / DATA_REL / 'items/equipment.json')
+bare = next(iter(equipment))
+(root / DATA_REL / 'items/equipment.json').write_text(json.dumps({**equipment, bare: {k: v for k, v in equipment[bare].items()
+                                                                                       if k not in ('number', 'pronoun')}}), encoding='utf-8')
+errors, reports = validate_echo(root)
+check(has(reports, 'equipment.json: 1 item(s) without number or pronoun') and bare in ''.join(reports), [r for r in reports if 'equipment' in r])
+folder.cleanup()
+
 # people
 rooms = [{'id': 'fd_a', 'npc': 'Koopvrouw Linde', 'npc_pronoun': 'zij', 'npc_register': 'u', 'npc_manner': 'vriendelijk'},
          {'id': 'fd_b', 'npc': 'Stalmeester Joris'}, {'id': 'fd_c', 'npc': 'Bas', 'npc_pronoun': 'hij'}]
@@ -849,8 +865,8 @@ bad(with_group(wild={'items': ['lantaarn'], 'neem': ['Je raapt {item} op.']},
                bos={'items': ['lantaarn'], 'neem': ['Je vindt {item}.']}), 'is also in item_group')
 bad(lambda d: d.__setitem__('item_group', 'kapot'), 'item_group must be an object')
 bad(lambda d: d['status'].__setitem__('over', 'Je houdt geld over.'), 'must contain {left}')
-bad(lambda d: d['status'].__setitem__('over', 'Je hebt {left} en {price}.'), 'not available here')
-errors, _ = validate_root(fixture(status={**FIXTURE['status'], 'over': 'Je hebt nog {left}.'}))
+bad(lambda d: d['status'].__setitem__('over', 'Je hebt {left:cijfer} en {price:cijfer}.'), 'not available here')
+errors, _ = validate_root(fixture(status={**FIXTURE['status'], 'over': 'Je hebt nog {left:cijfer}.'}))
 check(not errors, errors)
 
 # --- batch 2: engine -------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -928,7 +944,7 @@ for number in range(3):
 check(echo._state(game)['streak'] == 3)
 
 # PT1-4: the money left after koop and verkoop, an optional `status.over` ({left})
-echo.use_content(fixture(status={**FIXTURE['status'], 'over': 'Je houdt nog {left}.'}, reaction={}))
+echo.use_content(fixture(status={**FIXTURE['status'], 'over': 'Je houdt nog {left:cijfer}.'}, reaction={}))
 game = new_game('left')
 to_market(game)
 game.s['foundation']['purse'] = purse.from_legacy(100)
@@ -936,7 +952,7 @@ text = say(game, 'koop brood')
 check(text.strip().splitlines()[-1] == 'Je houdt nog 92 koperstukken.', text)
 text = say(game, 'verkoop brood')
 check(text.strip().splitlines()[-1] == 'Je houdt nog 95 koperstukken.', text)
-echo.use_content(fixture(echo={**FIXTURE['echo'], 'koop': ['Je betaalt {price} voor {item}.']}, status={**FIXTURE['status'], 'over': 'Je houdt nog {left}.'}, reaction={}))
+echo.use_content(fixture(echo={**FIXTURE['echo'], 'koop': ['Je betaalt {price} voor {item}.']}, status={**FIXTURE['status'], 'over': 'Je houdt nog {left:cijfer}.'}, reaction={}))
 text = say(game, 'koop brood')
 check(text == 'Je betaalt 8 koperstukken voor het brood.\nJe houdt nog 87 koperstukken.\n', text)   # also when the echo said the price
 echo.use_content(fixture(reaction={}))                                    # no `over` text: nothing extra
@@ -1036,6 +1052,306 @@ pools = echo.echo_pools('neem', wild[0])
 check([key for key, _ in pools][0] == 'item_group.wild.neem', pools)
 check(any('raapt' in v if isinstance(v, str) else 'raapt' in v.get('text', '') for v in pools[0][1]), pools[0])
 check(echo.echo_pools('neem', 'brood')[0][0] != 'item_group.wild.neem')
+
+
+# --- phase 2, batch B1 ([R20] [R21] [R22]) ---------------------------------------------------------------------------------------------------------------------
+from taalreiziger.engine.money import number
+from taalreiziger.quests import quest_system
+
+echo.use_content(fixture())
+BROOD = item('het brood', number='sg', countable=True, pronoun='het')
+TEKENING = item('de kleine tekening', number='sg', countable=True, pronoun='ze')
+BROOD_PL = {'het brood', 'broden'}
+
+
+def counted(template, record, n):
+    return echo.fill(template, record, None, {'count': number(n)})
+
+
+# `known`: true, false, unknown id, malformed field, no record
+check(echo.known(game, {'npc_known_after': [quest_system.CONTRACT_ID]}) is False)       # the contract is not done yet
+game.s['foundation']['quest_state'] = 'complete'
+check(echo.known(game, {'npc_known_after': [quest_system.CONTRACT_ID]}) is True)
+check(echo.known(game, {'npc_known_after': ['no_such_quest', quest_system.CONTRACT_ID]}) is True)   # any id counts
+for field in ({'npc_known_after': ['no_such_quest']}, {'npc_known_after': []}, {'npc_known_after': 'x'}, {'npc_known_after': [3, None]},
+              {'npc_known_after': {'a': 1}}, {}, None, 'text', {'npc_known_after': ['lesson:no_such']}):
+    check(echo.known(game, field) is False, field)
+
+# the hooks pass `known=`: koop and verkoop (the seller), geef (the person), the hand-in BEFORE it completes
+passed = []
+real_act = echo.act
+
+
+def spy(g, action, **kwargs):
+    passed.append((action, kwargs.get('known')))
+    return real_act(g, action, **kwargs)
+
+
+game = new_game('known-hooks')
+to_market(game)
+seller = game.room
+check(seller.get('npc'))
+with patch.object(echo, 'act', spy):
+    say(game, 'koop brood')
+    seller['npc_known_after'] = [quest_system.CONTRACT_ID]
+    try:
+        say(game, 'koop brood')                                    # not known yet
+        game.s['foundation']['quest_state'] = 'complete'
+        say(game, 'koop brood')
+        say(game, 'verkoop brood')
+        say(game, 'geef brood aan ' + seller['npc'].split()[-1].lower())
+    finally:
+        del seller['npc_known_after']
+check([flag for action, flag in passed] == [False, False, True, True, True], passed)
+check([action for action, _ in passed] == ['koop', 'koop', 'koop', 'verkoop', 'bied_aan'], passed)
+
+# the parcel hand-in reads `known` before `quest_state` becomes `complete`
+passed.clear()
+game = new_game('known-handin')
+state = game.s['foundation']
+game.s['room'] = 'fd_nw_guild'
+state['quest_state'] = 'delivery'
+state['journeys'].append({'from': 'fd_wd_stop', 'to': 'fd_nw_stop', 'kind': 'gewone', 'contract_delivery': True})
+guild = game.room
+guild['npc_known_after'] = [quest_system.CONTRACT_ID]
+try:
+    with patch.object(echo, 'act', spy):
+        say(game, 'geef pakket aan fien')
+    check(state['quest_state'] == 'complete' and passed == [('geef', False)], passed)   # done afterwards, not known at the hand-in
+    check(echo.known(game, guild) is True)
+finally:
+    del guild['npc_known_after']
+
+# the `.bekend` pool is chosen over the plain pool when known; the plain pool when the manner has no `.bekend`
+pools = {'bedankt': {'formeel': ['{Person} zegt: “Een.”', '{Person} zegt: “Twee.”', '{Person} zegt: “Drie.”'],
+                     'formeel.bekend': ['{Person} lacht: “Vier.”', '{Person} lacht: “Vijf.”', '{Person} lacht: “Zes.”'],
+                     'vriendelijk': ['{Person} knikt: “Zeven.”', '{Person} knikt: “Acht.”', '{Person} knikt: “Negen.”']}}
+echo.use_content(fixture(reaction=pools))
+echo.seed(3)
+check(all(echo.react(game, 'bedankt', FOLDER, echo.Person(FIEN), {}, known=True).startswith('Fien lacht') for _ in range(12)))
+check(all(echo.react(game, 'bedankt', FOLDER, echo.Person(FIEN), {}).startswith('Fien zegt') for _ in range(12)))
+nors_known = {**BAS, 'npc_manner': 'nors'}                          # no `nors` pool: vriendelijk (no `.bekend` there either)
+check(echo.react(game, 'bedankt', FOLDER, echo.Person(nors_known), {}, known=True).startswith('Bas knikt'))
+echo.use_content(fixture())
+
+# `{count}` and `{item_count}`: 1, 3, 12; `:woord`; the plural from the lexicon, from `plural`, a mass noun, a proper name
+check(counted('{item_count}', BROOD, 1) == 'een brood')
+check(counted('{item_count}', BROOD, 3) == '3 broden')
+check(counted('{item_count:woord}', BROOD, 3) == 'drie broden' and counted('{item_count:cijfer}', BROOD, 12) == '12 broden')
+check(counted('{item_count:beide}', BROOD, 3) == 'drie (3) broden')
+check(counted('{item_count:woord}', BROOD, 1) == 'een brood')
+check(counted('{item_count:Woord}', BROOD, 3) == 'Drie broden' and counted('{item_count:Woord}', BROOD, 1) == 'Een brood')
+check(counted('{item_count}', TEKENING, 3) == '3 kleine tekeningen')                    # the head noun, not the adjective
+check(counted('{item_count}', TEKENING, 1) == 'een kleine tekening')
+check(counted('{item_count}', item('de leren laarzen', number='pl', countable=True), 3) == '3 leren laarzen')
+check(counted('{item_count}', LAARZEN, 1) == 'een paar leren laarzen')
+check(counted('{item_count}', LAARZEN, 3) is None)                                      # a pair: 3 boots is wrong, `plural` needed [CR1-1]
+check(counted('{item_count}', {**LAARZEN, 'plural': 'paar leren laarzen'}, 3) == '3 paar leren laarzen')
+check(counted('{item_count}', {**LAARZEN, 'plural': 'paar leren laarzen'}, 1) == 'een paar leren laarzen')
+PORTIES = item('het drinkwater', number='sg', countable=False, pronoun='het', indef='een portie drinkwater', plural='porties drinkwater')
+check(counted('{item_count}', PORTIES, 3) == '3 porties drinkwater' and counted('{item_count}', PORTIES, 1) == 'een portie drinkwater')
+check(counted('{item_count:woord}', PORTIES, 12) == 'twaalf porties drinkwater')
+check(counted('{item_count}', WATER, 3) is None)                                         # a mass noun without `plural`
+check(counted('{item_count}', item('het water', number='sg', countable=False), 1) is None)
+check(counted('{item_count}', SPELD, 3) is None and counted('{item_count}', SPELD, 1) is None)   # proper
+check(counted('{item_count}', item('de speld', number='sg', countable=True, proper=True, plural='spelden'), 3) is None)
+check(counted('{item_count}', VEST, 3) is None)                                          # `handelaarsvest`: no lexicon plural
+check(counted('{item_count}', item('het vest', number='sg', countable=True, plural='vesten'), 3) == '3 vesten')
+check(counted('{item_count}', BARE, 3) is None)                                          # no number, no countable: nothing but the plural phrase
+check(counted('{item_count}', BROOD, 0) is None)                                         # zero is no count of items
+check(echo.fill('{item_count}', BROOD, None, {}) is None)                                # a hook without a count: unknown
+check(echo.fill('{item_count}', BROOD, None, {'count': 3}) == '3 broden')                # a plain int is accepted
+check(echo.fill('{item_count:kort}', BROOD, None, {'count': number(3)}) is None and
+      echo.fill('{item_count:kort}', BROOD, None, {'count': number(1)}) is None and      # [CR1-4] unknown at every count
+      echo.fill('{item_count:x|y}', BROOD, None, {'count': number(3)}) is None)
+check(counted('{count}', BROOD, 3) == '3' and counted('{count:woord}', BROOD, 3) == 'drie' and counted('{count:kist|kisten}', BROOD, 1) == 'kist'
+      and counted('{count:kist|kisten}', BROOD, 3) == 'kisten')
+check(counted('Je hebt {count} {item_bare}.', BROOD, 3) == 'Je hebt 3 brood.')           # {count} is only the number
+# agreement follows the count
+check(counted('Er {n:ligt|liggen} {item_count}.', BROOD, 1) == 'Er ligt een brood.')
+check(counted('Er {n:ligt|liggen} {item_count}.', BROOD, 3) == 'Er liggen 3 broden.')
+check(counted('Er {n:ligt|liggen} {item_count}.', LAARZEN, 1) == 'Er ligt een paar leren laarzen.')   # indef_number sg
+check(counted('{Item} {n:is|zijn} er {count}.', BROOD, 1) == 'Het brood is er 1.')
+check(counted('{Item} {n:is|zijn} er {count}.', BROOD, 3) == 'Het brood zijn er 3.')    # the field follows the count; the writer writes sentences that fit
+check(counted('{n:is|zijn} {count}', None, 3) == 'zijn 3' and counted('{n:is|zijn} {count}', None, 1) is None)
+for clash in ('{item_count} {item}', '{item_count} {Item} {n:ligt|liggen}', '{item_count} {item_een} {n:ligt|liggen}',
+              '{item_count} {item_deze} {n:ligt|liggen}'):
+    check(counted(clash, BROOD, 3) is None if 'n:' in clash else True, clash)
+check(echo.ambiguous_agreement(['item_count', 'item', 'n']) and echo.ambiguous_agreement(['item_count', 'item_een', 'n'])
+      and not echo.ambiguous_agreement(['item_count', 'n']))
+check(counted('Je {n:koopt|kopen} {item_count} en {item}.', BROOD, 3) is None)
+# an action without the count column drops the count; one with it keeps it
+check({name for name, row in echo.ACTIONS.items() if row.count} == {'koop', 'verkoop'})   # D1: koop is the first action with a count; E1: verkoop
+passed_extra = []
+with patch.dict(echo.ACTIONS, {'neem': echo.Action(5, False, True)}):
+    echo.use_content(fixture(echo={**FIXTURE['echo'], 'neem': ['Je neemt {item_count}.'] * 5}))
+    out = StringIO()
+    with redirect_stdout(out):
+        check(echo.act(game, 'neem', item=BROOD, count=number(3)))
+    check(out.getvalue().strip() == 'Je neemt 3 broden.', out.getvalue())
+echo.use_content(fixture(echo={**FIXTURE['echo'], 'neem': ['Je neemt {item_count}.'] * 5}))
+out = StringIO()
+with redirect_stdout(out):
+    check(not echo.act(game, 'neem', item=BROOD, count=number(3)) and out.getvalue() == '')   # no count column: the variant drops
+echo.use_content(fixture())
+
+# the sentence starts with a capital (CR1-9): a filled echo line starts with a capital letter
+for template, record in (('{Item} ligt hier.', BROOD), ('{Person} neemt {item} aan.', BROOD)):
+    text = echo.fill(template, record, FIEN)
+    check(text[0].isupper(), text)
+
+# the sample tool shows a count variant for 1, 3 and 12
+with patch.dict(echo.ACTIONS, {'neem': echo.Action(5, False, True)}):
+    echo.use_content(fixture(echo={**FIXTURE['echo'], 'neem': ['Je neemt {item_count}.'] * 5}))
+    sample = '\n'.join(echo_samples.sample_lines('echo.neem'))
+    check('Je neemt een folder.' in sample and 'Je neemt 3 porties drinkwater.' in sample and 'x12' in sample, sample)
+echo.use_content(fixture())
+
+# --- validator, B1 -------------------------------------------------------------------------------------------------------------------------------------
+QUESTS = {'q_one', 'lesson:x'}
+NPC = {'a': {'npc': 'Linde', 'npc_pronoun': 'zij'}}
+room = lambda **kw: {'id': 'r1', 'npc': 'Linde', 'npc_pronoun': 'zij', **kw}
+for good in (['q_one'], ['q_one', 'lesson:x']):
+    errors, _ = validate_root(fixture(), rooms=[room(npc_known_after=good)], quest_ids=QUESTS)
+    check(not errors, errors)
+for broken, text in (([], 'non-empty list'), ('q_one', 'non-empty list'), ([1], 'non-empty list'), ([''], 'non-empty list'),
+                     (['q_two'], 'q_two is not a quest')):
+    errors, _ = validate_root(fixture(), rooms=[room(npc_known_after=broken)], quest_ids=QUESTS)
+    check(has(errors, text), broken, errors)
+errors, _ = validate_root(fixture(), npcs={'z': {'npc': 'Bas', 'npc_known_after': ['nope']}}, quest_ids=QUESTS)
+check(has(errors, 'nope is not a quest'), errors)                                          # roaming NPC records too
+errors, _ = validate_root(fixture(), rooms=[room(npc_known_after=['q_one'])])               # real ids by default
+check(has(errors, 'q_one is not a quest'), errors)
+errors, _ = validate_root(fixture(), rooms=[room(npc_known_after=[quest_system.CONTRACT_ID])])
+check(not errors, errors)
+# `.bekend` pools: optional; when present at least 3 and every check of a plain pool
+bekend = lambda pool: fixture(reaction={**FIXTURE['reaction'], 'bedankt': {**FIXTURE['reaction']['bedankt'], 'vriendelijk.bekend': pool}})
+errors, _ = validate_root(bekend(['{Person} lacht: “Een.”', '{Person} lacht: “Twee.”', '{Person} lacht: “Drie.”']))
+check(not errors, errors)
+errors, _ = validate_root(bekend(['{Person} lacht: “Een.”', '{Person} lacht: “Twee.”']))
+check(has(errors, 'reaction.bedankt.vriendelijk.bekend: 2 variants, at least 3'), errors)
+errors, _ = validate_root(bekend(['{Person} lacht: “Een.”', '{Person} lacht: “Twee.”', '{Person} zegt: “Dank je.”']))
+check(has(errors, 'bare address form'), errors)
+errors, _ = validate_root(bekend(['{Person} lacht: “Een.”', '{Person} lacht: “Twee.”', '{Person} lacht: “{onzin}.”']))
+check(has(errors, 'unknown field {onzin}'), errors)
+errors, _ = validate_root(bekend(['{Person} lacht: “{p:Een|Twee}.”'] * 3 + ['{Person} lacht: “{p:Drie|Vier}.”']))
+check(has(errors, 'no variant without') and has(errors, 'same text as #'), errors)
+# {count} and {item_count} only in an action with the count column
+bad(lambda d: d['echo']['neem'].append('Je neemt {item_count}.'), 'field {item_count} is not available here')
+bad(lambda d: d['echo']['neem'].append('Je neemt {count} stuks {item_bare}.'), 'field {count} is not available here')
+bad(lambda d: d['echo']['neem'].append('Je verkoopt {item_count}.'), 'field {item_count} is not available here')
+bad(lambda d: d['item'].setdefault('lantaarn', {}).update(neem=['Je neemt {item_count}.']), 'not available here')
+bad(lambda d: d['reaction']['bedankt']['formeel'].append('{Person} telt {count}: “Goed.”'), 'not available here')
+with patch.dict(echo.ACTIONS, {'neem': echo.Action(5, False, True)}):
+    def counted_data(*extra):
+        data = fixture()
+        data['echo']['neem'] = data['echo']['neem'] + list(extra)
+        return data
+    errors, _ = validate_root(counted_data('Je neemt {item_count}.', 'Je pakt {count} keer {item_bare}.'))
+    check(not [e for e in errors if 'not available' in e], errors)
+    errors, _ = validate_root(counted_data('Je neemt {item_count:woord}.'))
+    check(not errors, errors)
+    for template, text in (('Je neemt {item_count:kort}.', 'cannot print'), ('Je neemt {item_count:x|y}.', 'not an agreement pair'),
+                           ('Je neemt {item_count:raar}.', 'unknown form'), ('Er {n:ligt|liggen} {item_count} en {item}.', 'ambiguous agreement'),
+                           ('Er {n:ligt|liggen} {item_een} en {item_count}.', 'ambiguous agreement')):
+        errors, _ = validate_root(counted_data(template))
+        check(has(errors, text), template, errors)
+    errors, _ = validate_root(counted_data('Je neemt {count:cijfer} of {count:woord}.'))      # a count may mix forms (spec 03)
+    check(not has(errors, 'more than one form'), errors)
+    errors, _ = validate_root(counted_data('Je neemt {item_count}.', 'Je neemt {item_count:cijfer}.'))
+    check(has(errors, 'same text as #'), errors)                                         # identical after filling (count 3: `3 ...`)
+# item `plural`
+for plural, text in (('', 'plural must be a non-empty text'), (3, 'plural must be a non-empty text')):
+    errors, _ = validate_root(fixture(), items={'folder': dict(FOLDER, id=None, plural=plural)})
+    check(has(errors, text), plural, errors)
+errors, _ = validate_root(fixture(), items={'folder': dict(FOLDER, id=None, plural='folders')})
+check(not errors, errors)
+errors, _ = validate_root(fixture(), items={'speld': dict(SPELD, id=None, plural='spelden')})
+check(has(errors, 'a proper name has no plural'), errors)
+
+# `echoes`: the module content group, CONTENT.variants
+from taalreiziger.content_loader import ModuleContent
+module = ModuleContent({'texts': {}, 'feedback': {}, 'answers': {}, 'echoes': {'echo_maat': ['Ada noteert {size}.', {'text': 'Je zegt {size}.', 'tags': ['x']}]}})
+check(module.variants('echo_maat') == ('Ada noteert {size}.', {'text': 'Je zegt {size}.', 'tags': ['x']}))
+check(echo.variants_of(list(module.variants('echo_maat'))) == ['Ada noteert {size}.', 'Je zegt {size}.'])
+try:
+    module.variants('echo_ontbreekt')
+    check(False)
+except KeyError:
+    check(True)
+check(echo.fill('Ada noteert {size}.', None, None, {'size': 'groot'}) == 'Ada noteert groot.')
+check(echo.fill('Ada noteert {size}.', None, None, {}) is None)                          # an undeclared or missing field drops the variant
+GOOD = {'module': 'x', 'texts': {}, 'feedback': {}, 'answers': {},
+        'echoes': {'echo_maat': ['Ada noteert {size} op de lijst.', 'Je hebt {item} voor {person} gemeten, op {hour}.'],
+                   'reaction_klaar': ['{Person} leest het door: “Dat klopt.”', '{Person} knikt: “{p:Goed gedaan|Dank u}.”']},
+        'echo_fields': {'echo_maat': ['size', 'hour']}}
+errors, _ = validate_root(fixture(), modules={'x.json': GOOD})
+check(not errors, errors)
+
+
+def echoes_bad(change, text):
+    record = copy.deepcopy(GOOD)
+    change(record)
+    errors, _ = validate_root(fixture(), modules={'x.json': record})
+    check(has(errors, text), text, errors)
+
+
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert {onzin}.'), 'unknown field {onzin}')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert {hoogte}.'), 'unknown field {hoogte}')          # not declared
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert {size:woord}.'), 'takes no argument')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt {size}: “Goed.”'), 'unknown field {size}')   # declared for echo_maat only
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert het. Daarna sluit ze het boek.'), 'one sentence')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert het'), 'ends with a period')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert het ' + 'woord ' * 30 + 'op.'), 'characters after filling (limit 120)')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt: “' + 'Dat klopt wel ' * 12 + '.”'), 'limit 160')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt: “Dank u wel.”'), 'bare address form')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt: “Dank je wel.”'), 'bare address form')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt: “Jouw werk.”'), 'bare address form')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append({'text': 'Ada noteert het.', 'tags': 'x'}), 'tags must be a list of strings')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append({'text': '{Person} knikt: “Goed.”', 'tags': [1]}), 'tags must be a list of strings')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Je betaalt 3 koperstukken.'), 'money in the text')
+echoes_bad(lambda r: r['echoes']['reaction_klaar'].append('{Person} zegt: “Dat kost {price}.”'), 'field {price} is not available here')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append(3), 'not a usable variant')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Ada noteert {size} op de lijst.'), 'same text as #1')
+echoes_bad(lambda r: r['echoes'].update(echo_leeg=[]), 'non-empty list')
+echoes_bad(lambda r: r['echoes'].update(echo_vorm='Ada schrijft.'), 'non-empty list')
+echoes_bad(lambda r: r['echoes'].update(antwoord=['Ada schrijft.']), 'starts with echo_ or reaction_')
+echoes_bad(lambda r: r.update(echoes=['a']), 'echoes must be an object')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('{Item} {n:ligt|liggen} {item_een}.'), 'ambiguous agreement')
+echoes_bad(lambda r: r['echoes']['echo_maat'].append('Je gaf {person} {item} voor {count}.'), 'field {count} is not available here')
+
+# the module validator: `echoes` and `echo_fields` are accepted; CONTENT.variants keys must match the content
+from tools import validate_content as vc
+with TemporaryDirectory() as folder:
+    folder = Path(folder)
+    code = folder / 'x.py'
+    content = folder / 'x.json'
+    code.write_text("from taalreiziger.content_loader import load_content\nCONTENT = load_content(__name__)\n"
+                    "def run():\n    return CONTENT.variants('echo_maat'), CONTENT.variants('reaction_klaar'), CONTENT.text('titel')\n", encoding='utf-8')
+    record = {**GOOD, 'texts': {'titel': 'Een titel'}}
+    content.write_text(json.dumps(record), encoding='utf-8')
+    vc.validate_module(content, code, set(), {'quests': {}}, set())              # accepted
+    for change, text in ((lambda r: r['echoes'].pop('reaction_klaar'), 'missing or unused keys'),
+                         (lambda r: r['echoes'].update(echo_extra=['Ada schrijft.']), 'missing or unused keys'),
+                         (lambda r: r['echo_fields'].update(echo_nergens=['a']), 'echo_fields'),
+                         (lambda r: r['echo_fields'].update(echo_maat=['not valid']), 'echo_fields'),
+                         (lambda r: r.update(echoes=[]), 'expected objects')):
+        broken = copy.deepcopy(record)
+        change(broken)
+        content.write_text(json.dumps(broken), encoding='utf-8')
+        try:
+            vc.validate_module(content, code, set(), {'quests': {}}, set())
+            check(False, text)
+        except ValueError as error:
+            check(text in str(error), text, str(error))
+    code.write_text("from taalreiziger.content_loader import load_content\nCONTENT = load_content(__name__)\n"
+                    "def run(key):\n    return CONTENT.variants(key)\n", encoding='utf-8')
+    content.write_text(json.dumps(record), encoding='utf-8')
+    try:
+        vc.validate_module(content, code, set(), {'quests': {}}, set())
+        check(False)
+    except ValueError as error:
+        check('literal content key' in str(error), str(error))
 
 PATCH.stop()
 TEMP.cleanup()

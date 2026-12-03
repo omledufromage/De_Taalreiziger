@@ -1,13 +1,14 @@
 """Two passenger-facing river assignments with a usable ferry voucher."""
 
 from taalreiziger.content_loader import load_content
-from taalreiziger.records.economy import amount as economy_amount
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
 from taalreiziger.quests.linked_quest import Source, Stage, WritingPractice
 from taalreiziger.quests.river_ferry import FARE, LANDINGS, MINUTES, NORTH, SOUTH, VOUCHER_QUEST
 
+BUDGET = economy_money('other', 'river_ferry.budget', 'amount')
 CITY = CONTENT.text('city')
 TITLE = CONTENT.title
 
@@ -17,7 +18,7 @@ STAGES = (
         (Source('onderzoek de veerkaart',
                 CONTENT.text('stages_sources_1_text', FARE=FARE, MINUTES=MINUTES)),
          Source('onderzoek het verzoek van simeon',
-                CONTENT.text('1_sources_2_text'),
+                CONTENT.text('1_sources_2_text', BUDGET=BUDGET),
                 'fd_sm_r01', CONTENT.text('1_sources_2_location'))),
         CONTENT.text('stages_1_goal'),
         CONTENT.text('stages_1_prompt'),

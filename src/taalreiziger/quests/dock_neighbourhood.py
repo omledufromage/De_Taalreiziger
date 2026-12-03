@@ -5,9 +5,12 @@ from taalreiziger.content_loader import load_content
 CONTENT = load_content(__name__)
 
 from taalreiziger.engine import foundation
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 from taalreiziger.language.answer_quality import strip_article
 
 KEY = 'dock_neighbourhood:scarf'
+REWARD = economy_amount('quests', 'dock_neighbourhood:scarf', 'reward')
+REWARD_MONEY = economy_money('quests', 'dock_neighbourhood:scarf', 'reward')
 TITLE = CONTENT.title
 LEVEL = CONTENT.level
 START = 'fd_wd_dock_lost_property'
@@ -119,7 +122,7 @@ def perform(game, action):
             print(CONTENT.text('perform_print_16'))
             return True
         task.update(published=choice, complete=True)
-        foundation.finish_paid_quest(game.s, 'koerier', 24, {
+        foundation.finish_paid_quest(game.s, 'koerier', REWARD, {
             'task': KEY, 'attempts': task['attempts'], 'uitkomst': choice,
             'result': CONTENT.feedback('perform_result'),
             'assessment_limits': CONTENT.text('perform_assessment_limits'),
@@ -127,7 +130,7 @@ def perform(game, action):
         game.save()
         print(CONTENT.text('perform_print_17') if choice == 'openbaar'
               else CONTENT.text('perform_print_18'))
-        print(CONTENT.text('perform_print_13'))
+        print(CONTENT.text('perform_print_13', REWARD=REWARD_MONEY))
     else:
         print(CONTENT.text('perform_print_14'))
     return True

@@ -1,7 +1,7 @@
 """Compare two cart offers and record a Dock Ward dispatch decision."""
 
 from taalreiziger.content_loader import load_content
-from taalreiziger.records.economy import amount as economy_amount, money as economy_money
+from taalreiziger.records.economy import Money, amount as economy_amount, money as economy_money
 
 CONTENT = load_content(__name__)
 
@@ -45,6 +45,9 @@ PRICE_AFHALEN = economy_money('other', 'dock_cart.quote.afhalen', 'amount')
 PRICE_BEZORGEN = economy_money('other', 'dock_cart.quote.bezorgen', 'amount')
 BUDGET_MONEY = economy_money('other', 'dock_cart.budget', 'amount')
 PRICE_HAAST = economy_money('other', 'dock_cart.quote.haast', 'amount')
+# The remainders of the two affordable plans, derived (spec 03, 3.5): the budget minus the quote, in copper. TODO 7: they become
+# the field {left} of plans_afhalen_3 / plans_bezorgen_3 once the writer's texts have it (TODO 33 reworks this quest).
+LEFT = {plan: Money(BUDGET_MONEY.amount - price.amount, BUDGET_MONEY.coin) for plan, price in (('afhalen', PRICE_AFHALEN), ('bezorgen', PRICE_BEZORGEN))}
 ANSWER_FIELDS = dict(price_afhalen=PRICE_AFHALEN, price_bezorgen=PRICE_BEZORGEN, budget=BUDGET_MONEY, price_haast=PRICE_HAAST)
 TEXTS = {
     REQUEST: ('werkbrief', CONTENT.text('texts_2', budget=BUDGET_MONEY)),

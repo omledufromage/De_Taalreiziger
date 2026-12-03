@@ -29,7 +29,8 @@
     "countable": true,
     "pronoun": "ze",
     "indef": "een paar leren laarzen",
-    "indef_number": "sg"
+    "indef_number": "sg",
+    "plural": "paar leren laarzen"
   },
   "koeriersjas": {
     "nl": "de blauwe koeriersjas",
@@ -41,7 +42,8 @@
     "description": "Op de blauwe jas staat een witte wegpaal geborduurd. Daaraan herken je een medewerker van het koeriersgilde.",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "blauwe koeriersjassen"
   },
   "koerierslaarzen": {
     "nl": "de verstevigde koerierslaarzen",
@@ -54,7 +56,8 @@
     "countable": true,
     "pronoun": "ze",
     "indef": "een paar verstevigde koerierslaarzen",
-    "indef_number": "sg"
+    "indef_number": "sg",
+    "plural": "paar verstevigde koerierslaarzen"
   },
   "handelaarsvest": {
     "nl": "het groene handelaarsvest",
@@ -67,7 +70,8 @@
     "number": "sg",
     "countable": true,
     "pronoun": "het",
-    "indef": "een groen handelaarsvest"
+    "indef": "een groen handelaarsvest",
+    "plural": "groene handelaarsvesten"
   },
   "handelaarsriem": {
     "nl": "de leren handelaarsriem",
@@ -78,7 +82,8 @@
     "rank": "vakkracht",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "leren handelaarsriemen"
   },
   "geleerdenmantel": {
     "nl": "de grijze geleerdenmantel",
@@ -90,7 +95,8 @@
     "description": "Op de grijze mantel staat een zilverkleurig open boek geborduurd. Daaraan herken je een medewerker van het geleerdengilde.",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "grijze geleerdenmantels"
   },
   "geleerdenhemd": {
     "nl": "het geborduurde geleerdenhemd",
@@ -102,7 +108,8 @@
     "number": "sg",
     "countable": true,
     "pronoun": "het",
-    "indef": "een geborduurd geleerdenhemd"
+    "indef": "een geborduurd geleerdenhemd",
+    "plural": "geborduurde geleerdenhemden"
   },
   "reismantel": {
     "nl": "de bruine reismantel",
@@ -114,7 +121,8 @@
     "description": "Een bruine mantel met een kap en een houten sluiting.",
     "number": "sg",
     "countable": true,
-    "pronoun": "hem"
+    "pronoun": "hem",
+    "plural": "bruine reismantels"
   },
   "sjaal": {
     "nl": "de wollen sjaal",
@@ -138,7 +146,8 @@
     "description": "Een broek van stevig linnen met een diepe zak.",
     "number": "sg",
     "countable": true,
-    "pronoun": "ze"
+    "pronoun": "ze",
+    "plural": "stevige reisbroeken"
   },
   "wandelschoenen": {
     "nl": "de lage wandelschoenen",
@@ -152,7 +161,8 @@
     "countable": true,
     "pronoun": "ze",
     "indef": "een paar lage wandelschoenen",
-    "indef_number": "sg"
+    "indef_number": "sg",
+    "plural": "paar lage wandelschoenen"
   },
   "muts": {
     "nl": "de gebreide muts",
@@ -176,7 +186,8 @@
     "description": "Op dit gilde-insigne staat een witte wegpaal. Het insigne hoort bij de rang vakkracht.",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "plural": "koeriersinsignes"
   },
   "handelaarsinsigne": {
     "nl": "het handelaarsinsigne",
@@ -188,7 +199,8 @@
     "description": "Op dit gilde-insigne staat een gouden weegschaal. Het insigne hoort bij de rang vakkracht.",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "plural": "handelaarsinsignes"
   },
   "geleerdeninsigne": {
     "nl": "het geleerdeninsigne",
@@ -200,6 +212,7 @@
     "description": "Op dit gilde-insigne staat een zilverkleurig open boek. Het insigne hoort bij de rang vakkracht.",
     "number": "sg",
     "countable": true,
-    "pronoun": "het"
+    "pronoun": "het",
+    "plural": "geleerdeninsignes"
   }
 }

@@ -36,7 +36,7 @@ with tempfile.TemporaryDirectory() as tmp:
   before=purse.purse_value(g.s['foundation'])
   assert 'Tip:' in cmd('werk antwoord onzin')
   assert purse.purse_value(g.s['foundation'])==before
-  assert 'Correct begrepen' in cmd('werk antwoord '+job['answers'][0])
+  assert 'niet de gezochte' not in cmd('werk antwoord '+job['answers'][0])
   assert purse.purse_value(g.s['foundation'])==before+25
  assert 'reiskas' in cmd('werk')
  assert purse.purse_value(g.s['foundation'])==215+3*25
@@ -48,7 +48,7 @@ with tempfile.TemporaryDirectory() as tmp:
  coins=purse.purse_value(g.s['foundation'])
  assert 'Herlees' in cmd('opdracht antwoord gewone 40')
  assert purse.purse_value(g.s['foundation'])==coins
- assert 'Goed gekozen' in cmd('opdracht antwoord gewone 40 2')
+ assert 'Herlees' not in cmd('opdracht antwoord gewone 40 2')
  assert purse.purse_value(g.s['foundation'])==coins
  assert g.s['foundation']['quest_state']=='delivery'
  clock=g.s['worldClock'].copy()

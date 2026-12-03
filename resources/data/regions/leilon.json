@@ -720,6 +720,9 @@
       "item": "item_fd_ll_hire_stable",
       "npc": "Bram",
       "npc_description": "Bram draagt een zandkleurige jas met een versleten kraag en houdt een zachte borstel in zijn linkerhand.",
+      "npc_pronoun": "hij",
+      "npc_register": "je",
+      "npc_manner": "vriendelijk",
       "dialogue": "Vraag me over de aankomst, of typ routes als je wilt terugrijden.",
       "intro": "Bram legt een hand tegen de brede deur. Aan de westkant lopen reizigers naar de halte. In het noorden staat een ontvangstbank.",
       "exits": {

@@ -1,7 +1,7 @@
 """Exercise the real terminal commands for a zero-cash ordinary fare."""
 from taalreiziger.engine import purse
 from taalreiziger.engine.careers import RECOVERY_PAY, TRAVEL_FUND
-from taalreiziger.engine.professions import JOBS
+from taalreiziger.engine.professions import JOBS, NOOD_JOBS
 
 
 def earn_fare(game, command, required):
@@ -17,9 +17,9 @@ def earn_fare(game, command, required):
             command('wacht 12')
             command('wacht 12')
             continue
-        job = next(job for job in JOBS['koerier'] if job['id'] == foundation['job_info'])
+        job = next(job for job in NOOD_JOBS if job['id'] == foundation['job_info'])
         assert 'niet de gezochte' in command('werk antwoord onzin')
         assert purse.purse_value(foundation) == before
-        assert 'Correct begrepen' in command('werk antwoord ' + job['answers'][0])
+        assert 'niet de gezochte' not in command('werk antwoord ' + job['answers'][0])
         assert purse.purse_value(foundation) == min(TRAVEL_FUND, before + RECOVERY_PAY)
     assert purse.purse_value(foundation) >= required

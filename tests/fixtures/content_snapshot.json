@@ -1394,7 +1394,7 @@
         "stages_1_answers_2": "kustboot {FARE} {HOURS}",
         "stages_1_answers_3": "boot {FARE} koperstukken {HOURS} uur",
         "stages_sources_1_text": "Neverwinter naar Luskan: kustboot, {FARE} koperstukken en {HOURS} uur. De boot neemt reizigers met handbagage mee. Koop een nieuw biljet voor een volgende rit.",
-        "1_sources_2_text": "De brief moet binnen dertig uur in Luskan zijn. Budget: 45 koperstukken. Gewone karavaan: {ORDINARY_FARE} koperstukken en {ORDINARY_HOURS} uur. Snelle karavaan: {FAST_FARE} koperstukken en {FAST_HOURS} uur.",
+        "1_sources_2_text": "De brief moet binnen 30 uur in Luskan zijn. Budget: {BUDGET:cijfer}. Gewone karavaan: {ORDINARY_FARE} koperstukken en {ORDINARY_HOURS} uur. Snelle karavaan: {FAST_FARE} koperstukken en {FAST_HOURS} uur.",
         "city": "Neverwinter / Luskan",
         "stages_1_title": "Binnen dertig uur naar Luskan",
         "stages_1_goal": "Vergelijk de vervoeropties en beveel er één aan voor de reiziger met de handbrief.",
@@ -1729,7 +1729,7 @@
       "module": "discovery",
       "texts": {
         "invitation_return": "Wil je hiermee aan de slag? Typ quest neem {title}",
-        "room_text_return": "{value} valt je op."
+        "room_text_return": "{value}: daar moet je even naar kijken."
       },
       "answers": {},
       "feedback": {}
@@ -1852,7 +1852,7 @@
         "perform_print_10": "Herken eerst de sjaal met quest herken.",
         "perform_print_11": "Lees de huisregel opnieuw. Wat mag iedereen lezen? Wie kan een gesloten briefje bezorgen?",
         "perform_print_12": "Zelfcheck: schrijf één korte zin voor hetzelfde publiek. Bij een openbaar bericht laat je namen en herkenningsdetails weg.",
-        "perform_print_13": "Je krijgt 24 koperstukken en 1 beroepservaring als koerier.",
+        "perform_print_13": "Je krijgt {REWARD:cijfer} en 1 beroepservaring als koerier.",
         "perform_print_14": "Gebruik quest lees, quest herken, quest kies of quest inleveren.",
         "perform_print_16": "Kies eerst hoe je het bericht bezorgt.",
         "perform_assessment_limits": "Vaste antwoorden. Geen vrije grammatica beoordeeld.",
@@ -5037,6 +5037,7 @@
         "handle_print_3": "Je paard staat in {site} en {fed}. Typ paard routes.",
         "handle_print_4": "Je hebt {BUY_PRICE} koperstukken nodig. Een huurpaard blijft beschikbaar per rit.",
         "handle_print_5": "Je koopt een paard voor {BUY_PRICE} koperstukken. Het staat in de stal in {value}.",
+        "handle_print_5_echo": "Je paard staat nu in de stal in {value}.",
         "handle_print_6": "Je hebt {STABLE_FEE} koperstukken stalgeld nodig. Typ werk nood of ga te voet.",
         "handle_print_7": "Je hebt {FEED_PRICE} koperstukken nodig voor voer. Typ werk nood voor hulp met reiskosten.",
         "handle_print_8": "Je paard krijgt voer voor {FEED_PRICE} koperstukken.",
@@ -5058,7 +5059,8 @@
         "handle_2_1": "een paard verkopen",
         "handle_2_3": " · je ontvangt dit bedrag",
         "handle_4_3": " per rit",
-        "handle_print_17": "Je paard krijgt voer. De stalhouder gebruikt je voerbon. Je betaalt niets.",
+        "handle_print_17": "Je paard krijgt voer. Je levert je voerbon in. Je betaalt niets.",
+        "handle_print_17_echo": "Je levert je voerbon in. Je betaalt niets.",
         "prices_feed": "paardenvoer",
         "prices_stable_fee": "stalgeld"
       },
@@ -5387,7 +5389,7 @@
         "perform_print_6": "Lees eerst de voorraadkaart, de bewonersbrief en het werkrooster.",
         "perform_print_7": "Bekijk hoeveel droge planken die klus vraagt. Kies de behoefte die de klus direct helpt.",
         "perform_print_8": "Zelfcheck: schrijf één zin met “vandaag” en één met “morgen”. Vertel de bewoners wat eerst gebeurt en waarom.",
-        "perform_print_9": "Je krijgt 25 koperstukken en 1 beroepservaring als geleerde.",
+        "perform_print_9": "Je krijgt {REWARD:cijfer} en 1 beroepservaring als geleerde.",
         "perform_print_10": "Gebruik quest lees, quest kies of quest inleveren.",
         "perform_print_12": "Stel eerst een werkbon voor met quest kies.",
         "perform_assessment_limits": "Vaste antwoorden; vrij schrijven is zelfcontrole.",
@@ -6265,7 +6267,7 @@
         "stages_2_prompt": "Typ quest antwoord <kar brug/kar boot> <gratis/4 koper>.",
         "stages_2_followup": "Je krijgt één veerbon. Die wordt gebruikt bij je volgende overtocht.",
         "stages_2_location": "De veersteiger aan de Zuidoever",
-        "1_sources_2_text": "Ik heb één schoudertas bij me. Ik moet over twintig minuten aan de steiger aan de overkant zijn. Ik wil maximaal vijf koperstukken betalen. Te voet kom ik te laat.",
+        "1_sources_2_text": "Ik heb één schoudertas bij me. Ik moet over twintig minuten aan de steiger aan de overkant zijn. Ik wil maximaal {BUDGET:beide} betalen. Te voet kom ik te laat.",
         "1_sources_2_location": "het plein van de noordelijke oever",
         "stages_1_writing_prompt": "Schrijf een kort reisadvies aan Simeon.",
         "stages_1_writing_checklist": "Noem het vaarmiddel, de prijs en de tijd in minuten.",
@@ -6511,7 +6513,7 @@
         "stages_2_prompt": "Typ quest antwoord <wie neemt over> <is de terugrit inbegrepen?>.",
         "stages_2_followup": "Wie zonder koper reist, kan langs dezelfde Hoge Weg te voet terug.",
         "stages_2_location": "De verhuurstal ten oosten van de karavaanhalte in Leilon",
-        "stages_sources_1_text": "Liesbeth: “De bode moet binnen dertien uur in Leilon zijn. Hij mag hoogstens vijfenzeventig koperstukken betalen.”",
+        "stages_sources_1_text": "Liesbeth: “De bode moet binnen dertien uur in Leilon zijn. Hij mag hoogstens {BUDGET:woord} betalen.”",
         "1_sources_2_location": "de prijzenhoek ten zuiden van de verhuurstal",
         "stages_1_writing_prompt": "Schrijf de reiziger waarom deze rit binnen de afspraak past.",
         "stages_1_writing_checklist": "Geef de tijd en prijs. Zorg dat je beide grenzen uit het verzoek respecteert.",
@@ -8442,6 +8444,8 @@
     "content": {
       "module": "appearance",
       "texts": {
+        "wear_usage": "Wat wil je aandoen of uitdoen? Typ draag <kledingstuk> of trek <kledingstuk> uit. Typ kleding om je kleren te zien.",
+        "wear_not_clothing": "Je kunt ‘{thing}’ niet dragen. Typ kleding om te zien wat je kunt dragen.",
         "example": "Ik ben {build} gebouwd.",
         "edit_print": "De rondleiding is beschikbaar vanaf {CHOICE_XP} XP in één beroep.",
         "edit": " Druk op Enter om {choice} te gebruiken.",
@@ -8488,7 +8492,10 @@
         "show_worn_print_5": "",
         "show_worn_print_6": ", ",
         "show_worn_print_3_message": "Je draagt {value}{value_2}{value_3}.",
-        "handle_print_6_message": "{value}."
+        "handle_print_6_message": "{value}.",
+        "handle_already_worn": "Je draagt {value} al.",
+        "handle_which": "Wat bedoel je: {options}? Typ het hele commando opnieuw met de volledige naam.",
+        "handle_which_or": " of "
       },
       "answers": {},
       "feedback": {}
@@ -8553,7 +8560,7 @@
         "check_qualification_print": "Opleiding afgerond. Je bent nu gekwalificeerd als {profession}.",
         "profession_command_print": "Vanaf {CHOICE_XP} XP kies je zelf een werkopdracht. Vanaf {BONUS_XP} XP betaalt nieuw, zelfgekozen werk {SKILLED_PAY} koperstukken.",
         "show_recovery_limit_print": "De reiskas vult alleen aan tot {TRAVEL_FUND} koperstukken. Nieuw beroepswerk is volledig betaald.",
-        "show_recovery_limit_print_2": "Nieuw betaald herhaal- of noodwerk over {value}.",
+        "show_recovery_limit_print_2": "Nieuw betaald herhaal- of noodwerk over {value}",
         "accept_answer_print": "Correct begrepen. Je verdient {pay} koperstukken en 1 beroepservaring.",
         "work_command_print": "Je kunt vanaf {CHOICE_XP} punten in dit beroep zelf een opdracht kiezen.",
         "work_command_print_2": "Je opleidingsopdrachten zijn klaar. Meld je over {value} weer bij een werkpost. Ondertussen kun je reizen, andere quests doen of werk nood vragen.",
@@ -8586,6 +8593,9 @@
         "profession_command_print_15": "Kies of wissel je beroep bij een werkpost. Gebruik reisplan om bij een halte te komen.",
         "present_job_print_4": "Herhaalopdracht voor de reiskas.",
         "accept_answer_print_7": "Correct begrepen. De onbetaalde opleidingsopdracht is geregistreerd.",
+        "accept_answer_print_echo": "Je verdient {pay:cijfer} en 1 punt beroepservaring.",
+        "accept_answer_print_2_echo": "Je ontvangt {pay:cijfer} voor je reiskosten.",
+        "accept_answer_print_7_echo": "De onbetaalde opleidingsopdracht is geregistreerd.",
         "work_command_print_6": "Vraag noodwerk aan bij een werkpost, karavaanhalte of aanlegsteiger.",
         "work_command_print_7": "Kies eerst een beroep met beroep <naam>, of typ werk om als koerier te beginnen.",
         "work_command_print_8": "Typ werk kies voor nieuwe opdrachten van je gilde.",
@@ -8608,7 +8618,7 @@
       "SKILLED_PAY": 30,
       "REPEAT_PAY": 12,
       "RECOVERY_PAY": 20,
-      "TRAVEL_FUND": 90
+      "TRAVEL_FUND": 100
     }
   },
   "taalreiziger.engine.carried_items": {
@@ -8877,6 +8887,7 @@
         "handle_print": "{message} Typ kaart voor de doorgangen.",
         "handle_print_2": "De {name} staat al open.",
         "handle_print_3": "Je doet de {name} van het slot. De deur is nog dicht. Typ {value}.",
+        "handle_print_3_echo": "De deur is nog dicht. Typ {value}.",
         "handle_print_4": "Je opent de {name}.",
         "status_return": "op slot",
         "handle_message": "Hier is geen deur met die naam.",
@@ -8893,6 +8904,10 @@
     "content": {
       "module": "foundation",
       "texts": {
+        "not_hungry": "Je hebt geen honger.",
+        "not_thirsty": "Je hebt geen dorst.",
+        "eat_usage": "Wat wil je eten? Typ eet <eten>, bijvoorbeeld eet brood of eet gekochte appel.",
+        "buy_count_missing": "Hoeveel wil je er kopen? Typ koop <aantal> <ding>, bijvoorbeeld koop 3 appels.",
         "coin_label_return": "{n} koperstukken",
         "container_contents_return": "{value} ({slots}/{capacity} plaatsen): ",
         "finish_journey_print": "Je reist {value} uur {mode} naar {value_3}. Betaald: {value_4}.",
@@ -8949,6 +8964,7 @@
         "run_print_14": "Je stopt {item} in de rugzak.",
         "run_print_15": "Je haalt {item} uit de rugzak.",
         "run_print_16": "Goed gekozen: de gewone karavaan kost {price} koperstukken en is twee dagen onderweg. De koopvrouw geeft je het pakket. Neem die karavaan naar Neverwinter en breng het pakket binnen drie dagen naar bibliothecaris Fien (noordelijke werkpost). Typ daar geef pakket aan fien. Dan krijg je {reward:cijfer}.",
+        "run_print_16_echo": "Je krijgt het pakket mee. Neem de gewone karavaan naar Neverwinter en breng het pakket binnen drie dagen naar bibliothecaris Fien (noordelijke werkpost). Typ daar geef pakket aan fien. Dan krijg je {reward:cijfer}.",
         "keyring_action_print_4": "Je kunt alleen een losse sleutel aan de ring hangen.",
         "keyring_action_print_5": "Die sleutel hangt niet aan je sleutelring.",
         "finish_journey_print_3": "De stalhouder neemt het huurpaard over.",
@@ -8976,8 +8992,27 @@
         "run_print_39": "Doof eerst je lantaarn.",
         "run_print_40": "Haal eerst de sleutels van je sleutelring.",
         "run_print_41": "Je moet {item} eerst uit je rugzak halen. Typ haal {item} uit rugzak.",
-        "buy_usage": "Wat wil je kopen? Typ koop <ding>. Typ prijzen om te zien wat hier te koop is.",
-        "sell_usage": "Wat wil je verkopen? Typ verkoop <ding>. Je kunt alleen op een markt verkopen.",
+        "buy_usage": "Wat wil je kopen? Typ koop <ding> of koop <aantal> <ding>, bijvoorbeeld koop 3 appels. Typ prijzen om te zien wat hier te koop is.",
+        "buy_count_invalid": "Je koopt niets: ‘{word}’ is geen getal. Typ koop <aantal> <ding>, bijvoorbeeld koop 3 appels of koop drie appels.",
+        "buy_count_range": "Je koopt niets: je kunt 1 tot en met 10 stuks tegelijk kopen.",
+        "buy_count_not_countable": "Je koopt niets: {item} koop je per stuk. Typ koop en de naam, zonder aantal.",
+        "buy_count_stock": "Je koopt niets: je wilt {items} kopen, maar de verkoper heeft er nog maar {left}.",
+        "buy_count_too_many": "Je koopt niets: met {items} erbij draag je meer dan het maximum van 999 stuks.",
+        "buy_count_money": "Je koopt niets: voor {items} betaal je samen {price}, en zoveel geld heb je niet.",
+        "buy_count_room": "Je koopt niets: voor {items} heb je geen plaats. Je hebt nog plaats voor {free}. Typ hulp inventaris.",
+        "buy_count_message": "Gekocht: {items} voor {price}.",
+        "buy_which": "Wat bedoel je: {options}? Typ koop, het aantal en de volledige naam.",
+        "buy_which_or": " of ",
+        "sell_usage": "Wat wil je verkopen? Typ verkoop <ding> of verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden. Je kunt alleen op een markt verkopen.",
+        "sell_count_missing": "Hoeveel wil je er verkopen? Typ verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden.",
+        "sell_count_invalid": "Je verkoopt niets: ‘{word}’ is geen getal. Typ verkoop <aantal> <ding>, bijvoorbeeld verkoop 3 broden of verkoop drie broden.",
+        "sell_count_range": "Je verkoopt niets: je kunt 1 tot en met 10 stuks tegelijk verkopen.",
+        "sell_count_not_countable": "Je verkoopt niets: {item} verkoop je per stuk. Typ verkoop en de naam, zonder aantal.",
+        "sell_count_have": "Je verkoopt niets: je wilt {items} verkopen, maar je hebt er maar {have}.",
+        "sell_count_note": "Wat je draagt of in je rugzak bewaart, telt niet mee.",
+        "sell_count_message": "Verkocht: {items} voor {price}.",
+        "sell_which": "Wat bedoel je: {options}? Typ verkoop, het aantal en de volledige naam.",
+        "sell_none_owned": "Je verkoopt niets: je hebt geen {plural}.",
         "sell_water_refused": "Drinkwater koopt de handelaar niet terug. Drink het zelf of bewaar het voor onderweg.",
         "sell_parcel_refused": "Het pakket is niet van jou, dus je kunt het niet verkopen. {receiver} wacht erop.",
         "status_delivery": "Pakket naar Fien",
@@ -9016,7 +9051,7 @@
         "run_print_75": "Controleer eerst beide documenten in de Zaal van Getuigenissen.",
         "run_skill": "bron en datum vergelijken",
         "run_assessment_limits": "factual comprehension only",
-        "run_print_78": "Dit mag je niet verkopen: je bezit het niet, of het is beschermd.",
+        "run_print_78": "Je verkoopt niets: dat heb je niet bij je, of dat kun je hier niet verkopen.",
         "run_print_82": "De koopvrouw wacht bij de halte in Waterdeep.",
         "run_print_83": "Je hebt de gewone karavaan gekozen. Breng het pakket naar bibliothecaris Fien bij de noordelijke werkpost in Neverwinter. Typ daar geef pakket aan fien of opdracht afleveren fien.",
         "run_print_84": "Bibliothecaris Fien neemt het pakket aan. Je hebt de juiste route en ontvanger gekozen. Beloning: {reward:cijfer}.",
@@ -9075,6 +9110,52 @@
         "contract_feedback": "Bij fout: herlees prijs en bezorgtermijn, probeer opnieuw; ontvang de beloning pas na echte bezorging.",
         "run_result": "verified dates and first-hand versus reported evidence",
         "run_result_2": "verified factual choices and actual delivery"
+      },
+      "echoes": {
+        "echo_contract_choice": [
+          {
+            "text": "Voor {price:cijfer} neem je de gewone karavaan, die er twee dagen over doet.",
+            "tags": [
+              "inversie",
+              "bijzin",
+              "er"
+            ]
+          },
+          {
+            "text": "Je kiest de gewone karavaan, die {price:cijfer} kost en twee dagen onderweg is.",
+            "tags": [
+              "bijzin"
+            ]
+          },
+          {
+            "text": "Je kiest de gewone karavaan van {price:cijfer}, omdat die goedkoper is en toch op tijd in Neverwinter aankomt.",
+            "tags": [
+              "bijzin",
+              "scheidbaar"
+            ]
+          }
+        ],
+        "reaction_contract_accepted": [
+          "{Person} geeft je het pakket: “Het adres staat al op het etiket.”",
+          {
+            "text": "{Person} geeft je het pakket en kijkt alweer naar {p_poss} offertes: “Goede reis.”",
+            "tags": [
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "{Person} overhandigt je het pakket en wijst naar de wagens: “Daar vertrekt {p:je|uw} karavaan.”",
+            "tags": [
+              "meewerkend_voorwerp",
+              "inversie"
+            ]
+          }
+        ]
+      },
+      "echo_fields": {
+        "echo_contract_choice": [
+          "price"
+        ]
       }
     },
     "constants": {}
@@ -9335,6 +9416,36 @@
         "jobs_koerier_3_text": "Op het briefje staat: “De eerste straat links is afgesloten. Neem de tweede straat links en ga dan rechtdoor.” Welke straat links moet je nemen?",
         "jobs_koerier_3_hint": "De eerste straat is afgesloten.",
         "jobs_koerier_3_skill": "route-instructies begrijpen",
+        "jobs_nood_1_text": "Op het pakje staan twee regels. Bovenaan: “Van: de herbergier aan de haven van Waterdeep.” Onderaan: “Voor: de wasvrouw in de Smalle Steeg.” Wie heeft het pakje verstuurd?",
+        "jobs_nood_1_hint": "Lees de kleine woorden aan het begin van de twee regels: van en voor. Welk woord staat bij wie het pakje verstuurt?",
+        "jobs_nood_1_skill": "afzender en ontvanger onderscheiden",
+        "jobs_nood_2_text": "Briefje aan het loket: “Woensdag. Deze brief mag vandaag nog niet vertrekken. Geef hem morgen mee met de eerste wagen naar Waterdeep.” Op welke dag van de week vertrekt de brief?",
+        "jobs_nood_2_hint": "Bovenaan het briefje staat de dag van vandaag. De brief vertrekt pas morgen: welke dag van de week is dat?",
+        "jobs_nood_2_skill": "vandaag en morgen omzetten in een dag",
+        "jobs_nood_3_text": "Bestelling voor de gaarkeuken: “Twee zakken meel, vier zakken zout en één zak bonen.” Daaronder staat in een ander handschrift: “Het zout is gisteren al geleverd.” Hoeveel zakken breng je vandaag nog?",
+        "jobs_nood_3_hint": "Lees ook de regel in het andere handschrift: wat is er al geleverd? Tel alleen de zakken die nog moeten komen.",
+        "jobs_nood_3_skill": "een bestelling met een aanvulling lezen",
+        "jobs_nood_4_text": "Bij de stal staan twee kisten klaar. Op een kaartje staat: “De rode kist is te zwaar voor één persoon; de kar haalt die morgen op. Neem jij vandaag de kleinere, groene kist mee.” Welke kist neem je mee?",
+        "jobs_nood_4_hint": "Lees wat er met de rode kist gebeurt en welke kist het kaartje aan jou geeft.",
+        "jobs_nood_4_skill": "een keuze tussen twee voorwerpen begrijpen",
+        "jobs_nood_5_text": "Een brief voor mevrouw Vos in Waterdeep. Op de envelop staat haar oude adres: Molenstraat 3. Iemand heeft eronder geschreven: “Sinds de lente woont ze in de Visserstraat 12, boven de bakkerij.” In welke straat bezorg je de brief?",
+        "jobs_nood_5_hint": "Het adres op de envelop is oud. Lees wat iemand eronder heeft geschreven.",
+        "jobs_nood_5_skill": "een adreswijziging lezen",
+        "jobs_nood_6_text": "Bericht van de voerman bij de karavaanhalte: “De karavaan naar Yartar vertrekt morgen om 8 uur. Breng de post een halfuur vroeger, dan kan ik alles nog inladen.” Hoe laat breng je de post?",
+        "jobs_nood_6_hint": "Om 8 uur vertrekt de karavaan, maar de voerman wil de post vroeger. Hoeveel vroeger?",
+        "jobs_nood_6_skill": "een tijdstip afleiden uit een instructie",
+        "jobs_nood_7_text": "Aan de kade krijg je een brief voor de kapitein van een vrachtschip. Op de achterkant staat: “Als de kapitein niet aan boord is, geef de brief dan aan de stuurvrouw, niet aan de matrozen.” Een matroos roept: “De kapitein is vandaag in de stad!” Aan wie geef je de brief?",
+        "jobs_nood_7_hint": "Lees de achterkant van de brief en wat de matroos roept: is de kapitein aan boord?",
+        "jobs_nood_7_skill": "een voorwaarde toepassen (als iemand er niet is)",
+        "jobs_nood_8_text": "Op het etiket van het pakje staat: “Alleen afgeven tegen handtekening van de ontvanger. Is de ontvanger niet thuis, breng het pakje dan terug naar het postkantoor. Laat het niet bij de buren achter.” Je klopt aan bij het huis van de ontvanger, maar niemand doet open. De buurvrouw wil het pakje graag aannemen. Waar breng je het pakje naartoe?",
+        "jobs_nood_8_hint": "Lees op het etiket wat je moet doen als de ontvanger niet thuis is, en wat je niet mag doen.",
+        "jobs_nood_8_skill": "voorwaarden en een verbod op een etiket begrijpen",
+        "jobs_nood_9_text": "Een genezer in Leilon wacht dringend op kruiden: ze moeten morgen vóór 14 uur bij hem zijn. Op het bord van de karavaanhalte lees je: “Karavanen van Waterdeep naar Leilon. Gewone karavaan: vertrek vandaag 9 uur, aankomst in Leilon morgen 15 uur. Snelle karavaan: vertrek vandaag 20 uur, aankomst in Leilon morgen 11 uur.” Welke karavaan neem je met de kruiden?",
+        "jobs_nood_9_hint": "Kijk niet naar het vertrekuur, maar naar het aankomstuur. Vergelijk dat met het uur waarop de kruiden er moeten zijn.",
+        "jobs_nood_9_skill": "een dienstregeling vergelijken met een deadline",
+        "jobs_nood_10_text": "Briefje van de stalmeester: “Ik heb bij de smid spijkers en hoefijzers besteld. De spijkers heb ik gisteren zelf opgehaald. Wil jij vandaag de rest ophalen?” Wat haal jij bij de smid op?",
+        "jobs_nood_10_hint": "Het briefje noemt twee dingen. Lees wat de stalmeester gisteren al zelf heeft gedaan.",
+        "jobs_nood_10_skill": "een ophaalopdracht begrijpen",
         "jobs_handelaar_1_text": "Een klant vraagt: “Ik wil drie appels kopen, maar geen brood.” Hoeveel appels wil de klant?",
         "jobs_handelaar_1_hint": "Tel de appels, niet de soorten voedsel.",
         "jobs_handelaar_1_skill": "aantallen begrijpen",
@@ -9415,6 +9526,173 @@
           "de tweede straat",
           "2"
         ],
+        "jobs_nood_1_answers": [
+          "herbergier",
+          "de herbergier",
+          "herbergier aan de haven",
+          "de herbergier aan de haven",
+          "de herbergier aan de haven van waterdeep",
+          "de herbergier van waterdeep",
+          "herbergier aan de haven van waterdeep",
+          "herbergier van waterdeep",
+          "de herbergier uit waterdeep",
+          "herbergier uit waterdeep",
+          "de herbergier heeft het pakje verstuurd",
+          "de herbergier aan de haven heeft het pakje verstuurd"
+        ],
+        "jobs_nood_2_answers": [
+          "donderdag",
+          "op donderdag",
+          "donderdag met de eerste wagen",
+          "op donderdag met de eerste wagen",
+          "donderdag met de eerste wagen naar waterdeep",
+          "op donderdag met de eerste wagen naar waterdeep",
+          "morgen donderdag",
+          "morgen, donderdag",
+          "de brief vertrekt donderdag",
+          "de brief vertrekt op donderdag"
+        ],
+        "jobs_nood_3_answers": [
+          "drie",
+          "3",
+          "drie zakken",
+          "3 zakken",
+          "nog drie",
+          "nog drie zakken",
+          "nog 3 zakken",
+          "nog 3",
+          "vandaag nog drie",
+          "vandaag nog 3",
+          "vandaag nog drie zakken",
+          "vandaag nog 3 zakken",
+          "ik breng nog drie zakken",
+          "ik breng nog 3 zakken",
+          "ik breng vandaag nog drie zakken",
+          "ik breng vandaag nog 3 zakken"
+        ],
+        "jobs_nood_4_answers": [
+          "groene",
+          "de groene",
+          "groene kist",
+          "de groene kist",
+          "de kleinere",
+          "kleinere kist",
+          "de kleinere kist",
+          "de kleine kist",
+          "kleine groene kist",
+          "de kleine groene kist",
+          "de kleinere groene kist",
+          "de kleinere, groene kist",
+          "kleinere",
+          "kleine kist",
+          "kleinere groene kist",
+          "kleinere, groene kist",
+          "de kleine groene",
+          "ik neem de groene kist mee"
+        ],
+        "jobs_nood_5_answers": [
+          "visserstraat",
+          "de visserstraat",
+          "visserstraat 12",
+          "de visserstraat 12",
+          "in de visserstraat",
+          "in de visserstraat 12",
+          "naar de visserstraat",
+          "naar de visserstraat 12",
+          "visserstraat 12, boven de bakkerij",
+          "de visserstraat 12, boven de bakkerij",
+          "in de visserstraat 12, boven de bakkerij",
+          "de visserstraat 12 boven de bakkerij",
+          "in de visserstraat 12 boven de bakkerij",
+          "ik bezorg de brief in de visserstraat",
+          "ik bezorg de brief in de visserstraat 12"
+        ],
+        "jobs_nood_6_answers": [
+          "7.30",
+          "7:30",
+          "07.30",
+          "07:30",
+          "7.30 uur",
+          "7:30 uur",
+          "07.30 uur",
+          "7u30",
+          "7 uur 30",
+          "om 7 uur 30",
+          "7 uur dertig",
+          "om 7 uur dertig",
+          "zeven uur dertig",
+          "om zeven uur dertig",
+          "om 7.30",
+          "om 7:30",
+          "om 7.30 uur",
+          "om 7:30 uur",
+          "om 7u30",
+          "half acht",
+          "halfacht",
+          "om half acht",
+          "om halfacht",
+          "half 8",
+          "om half 8",
+          "07:30 uur",
+          "om 07.30 uur",
+          "om 07:30 uur",
+          "7.30u",
+          "om 7.30u",
+          "morgen om half acht",
+          "morgen om halfacht",
+          "morgen om 7.30 uur",
+          "morgen om 7.30",
+          "ik breng de post om half acht",
+          "ik breng de post om halfacht",
+          "ik breng de post om 7.30 uur"
+        ],
+        "jobs_nood_7_answers": [
+          "stuurvrouw",
+          "de stuurvrouw",
+          "aan de stuurvrouw",
+          "aan de stuurvrouw, niet aan de matrozen",
+          "ik geef de brief aan de stuurvrouw",
+          "ik geef hem aan de stuurvrouw"
+        ],
+        "jobs_nood_8_answers": [
+          "postkantoor",
+          "het postkantoor",
+          "naar het postkantoor",
+          "terug naar het postkantoor",
+          "ik breng het terug naar het postkantoor",
+          "naar het postkantoor terug",
+          "ik breng het pakje terug naar het postkantoor",
+          "ik breng het naar het postkantoor terug",
+          "ik breng het pakje naar het postkantoor terug"
+        ],
+        "jobs_nood_9_answers": [
+          "snelle karavaan",
+          "de snelle karavaan",
+          "de snelle",
+          "snelle",
+          "de snellere karavaan",
+          "de snelste karavaan",
+          "snelste karavaan",
+          "de snelste",
+          "de tweede karavaan",
+          "de karavaan van 20 uur",
+          "karavaan van 20 uur",
+          "de karavaan van 20",
+          "de karavaan van twintig uur",
+          "de karavaan van 20.00 uur",
+          "de snelle karavaan van 20 uur",
+          "ik neem de snelle karavaan"
+        ],
+        "jobs_nood_10_answers": [
+          "hoefijzers",
+          "de hoefijzers",
+          "de hoefijzers bij de smid",
+          "ik haal de hoefijzers op",
+          "ik haal de hoefijzers bij de smid op",
+          "alleen de hoefijzers",
+          "alleen hoefijzers",
+          "ik haal de hoefijzers op bij de smid"
+        ],
         "jobs_handelaar_1_answers": [
           "drie",
           "3"
@@ -9480,7 +9758,477 @@
           "bera heeft het zelf gezien"
         ]
       },
-      "feedback": {}
+      "feedback": {},
+      "echoes": {
+        "echo_jobs_koerier_1": [
+          {
+            "text": "Je levert het pakje af bij de bakker aan de Kerkstraat 8.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Bij de bakker geef je het pakje af, niet bij de slager.",
+            "tags": [
+              "inversie",
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Je brengt het pakje naar de bakker, die het meteen aanneemt.",
+            "tags": [
+              "bijzin",
+              "voornaamwoord",
+              "scheidbaar"
+            ]
+          }
+        ],
+        "echo_jobs_koerier_2": [
+          "Je brengt het pakket dinsdag vóór 16.00 uur naar de apotheek.",
+          {
+            "text": "Dinsdag ben je vóór 16.00 uur met het pakket bij de apotheek.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je moet vóór 16.00 uur bij de apotheek zijn, ook al sluit ze pas om 17.00 uur.",
+            "tags": [
+              "bijzin",
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_jobs_koerier_3": [
+          "Je neemt de tweede straat links en gaat dan rechtdoor.",
+          {
+            "text": "De eerste straat is afgesloten, dus je slaat de tweede straat links in.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Omdat de eerste straat afgesloten is, neem je de tweede straat links.",
+            "tags": [
+              "bijzin",
+              "inversie"
+            ]
+          }
+        ],
+        "echo_jobs_nood_1": [
+          "De herbergier aan de haven heeft het pakje verstuurd.",
+          {
+            "text": "Het pakje komt van de herbergier, en de wasvrouw in de Smalle Steeg krijgt het.",
+            "tags": [
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Je ziet dat de herbergier het pakje naar de wasvrouw heeft gestuurd.",
+            "tags": [
+              "bijzin",
+              "werkwoordsvorm"
+            ]
+          }
+        ],
+        "echo_jobs_nood_2": [
+          "De brief vertrekt donderdag met de eerste wagen naar Waterdeep.",
+          {
+            "text": "Vandaag blijft de brief nog liggen, want hij mag pas morgen vertrekken.",
+            "tags": [
+              "inversie",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Omdat het vandaag woensdag is, gaat de brief donderdag met de eerste wagen mee.",
+            "tags": [
+              "bijzin",
+              "inversie",
+              "scheidbaar"
+            ]
+          }
+        ],
+        "echo_jobs_nood_3": [
+          "Je brengt vandaag nog drie zakken naar de gaarkeuken.",
+          {
+            "text": "Het zout is er al, dus je brengt alleen de twee zakken meel en de zak bonen.",
+            "tags": [
+              "er"
+            ]
+          },
+          {
+            "text": "Omdat het zout gisteren al geleverd is, laad je nog maar drie zakken op de kar.",
+            "tags": [
+              "bijzin",
+              "inversie",
+              "werkwoordsvorm"
+            ]
+          }
+        ],
+        "echo_jobs_nood_4": [
+          {
+            "text": "Je neemt de groene kist mee en laat de rode kist voor de kar staan.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "De rode kist blijft staan, want de kar haalt die morgen op.",
+            "tags": [
+              "scheidbaar",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Omdat de rode kist te zwaar is, draag je vandaag de kleinere, groene kist.",
+            "tags": [
+              "bijzin",
+              "inversie"
+            ]
+          }
+        ],
+        "echo_jobs_nood_5": [
+          "Je bezorgt de brief in de Visserstraat 12, boven de bakkerij.",
+          {
+            "text": "Mevrouw Vos woont niet meer in de Molenstraat, dus je gaat naar de Visserstraat.",
+            "tags": []
+          },
+          {
+            "text": "In de Visserstraat geef je de brief af, want daar woont mevrouw Vos sinds de lente.",
+            "tags": [
+              "inversie",
+              "scheidbaar"
+            ]
+          }
+        ],
+        "echo_jobs_nood_6": [
+          "Je brengt de post morgen om 7.30 uur naar de voerman.",
+          {
+            "text": "De karavaan vertrekt om 8 uur, dus je bent er een halfuur vroeger met de post.",
+            "tags": [
+              "er"
+            ]
+          },
+          {
+            "text": "Om 7.30 uur geef je de post af, zodat de voerman alles nog kan inladen.",
+            "tags": [
+              "inversie",
+              "bijzin",
+              "scheidbaar"
+            ]
+          }
+        ],
+        "echo_jobs_nood_7": [
+          "Je geeft de brief aan de stuurvrouw, want de kapitein is in de stad.",
+          {
+            "text": "Aan de stuurvrouw geef je de brief, niet aan de matrozen.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Omdat de kapitein niet aan boord is, geef je de brief aan de stuurvrouw.",
+            "tags": [
+              "bijzin",
+              "inversie"
+            ]
+          }
+        ],
+        "echo_jobs_nood_8": [
+          "Je brengt het pakje terug naar het postkantoor, want niemand doet open.",
+          {
+            "text": "Je laat het pakje niet bij de buurvrouw achter, maar je brengt het terug naar het postkantoor.",
+            "tags": [
+              "scheidbaar",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Omdat de ontvanger niet thuis is, breng je het pakje terug naar het postkantoor.",
+            "tags": [
+              "bijzin",
+              "inversie"
+            ]
+          }
+        ],
+        "echo_jobs_nood_9": [
+          "Je neemt de snelle karavaan van 20 uur en bent morgen om 11 uur in Leilon.",
+          {
+            "text": "De gewone karavaan komt pas morgen om 15 uur aan, dus je kiest de snelle karavaan.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Met de snelle karavaan ben je morgen om 11 uur in Leilon, ruim vóór 14 uur.",
+            "tags": [
+              "inversie"
+            ]
+          }
+        ],
+        "echo_jobs_nood_10": [
+          {
+            "text": "Je haalt de hoefijzers bij de smid op, want de spijkers zijn al opgehaald.",
+            "tags": [
+              "scheidbaar",
+              "werkwoordsvorm"
+            ]
+          },
+          {
+            "text": "Bij de smid haal je alleen de hoefijzers op.",
+            "tags": [
+              "inversie",
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "De stalmeester heeft de spijkers al, dus jij brengt hem de hoefijzers.",
+            "tags": [
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_jobs_handelaar_1": [
+          {
+            "text": "Je legt drie appels voor de klant klaar, maar geen brood.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          "De klant krijgt drie appels van je en geen brood.",
+          {
+            "text": "Je pakt drie appels in en geeft ze aan de klant.",
+            "tags": [
+              "scheidbaar",
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_jobs_handelaar_2": [
+          "Je koopt de broden bij koopman A, want daar zijn ze goedkoper.",
+          {
+            "text": "Bij koopman A betaal je minder voor twee broden dan bij koopman B.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je kiest koopman A, die minder vraagt voor twee broden.",
+            "tags": [
+              "bijzin"
+            ]
+          }
+        ],
+        "echo_jobs_handelaar_3": [
+          "Je schrijft 140 als totaal voor twee rugzakken op de rekening.",
+          {
+            "text": "Na de korting vraag je de klant 140 voor twee rugzakken.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je trekt de korting van 20 af, zodat de klant voor twee rugzakken 140 betaalt.",
+            "tags": [
+              "scheidbaar",
+              "bijzin"
+            ]
+          }
+        ],
+        "echo_jobs_geleerde_1": [
+          {
+            "text": "Je noteert dat de bibliotheek op maandag gesloten is.",
+            "tags": [
+              "bijzin"
+            ]
+          },
+          {
+            "text": "Op maandag ga je niet naar de bibliotheek, want dan is ze gesloten.",
+            "tags": [
+              "inversie",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Je schrijft maandag op als de dag waarop de bibliotheek dicht is.",
+            "tags": [
+              "scheidbaar",
+              "bijzin"
+            ]
+          }
+        ],
+        "echo_jobs_geleerde_2": [
+          {
+            "text": "Je zegt tegen de deelnemers dat ze om kwart voor negen aanwezig moeten zijn.",
+            "tags": [
+              "bijzin",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Om kwart voor negen zijn de deelnemers er, een kwartier voordat de bijeenkomst begint.",
+            "tags": [
+              "inversie",
+              "bijzin",
+              "er"
+            ]
+          },
+          {
+            "text": "Je schrijft 8.45 uur op als het uur waarop de deelnemers er moeten zijn.",
+            "tags": [
+              "scheidbaar",
+              "bijzin",
+              "er"
+            ]
+          }
+        ],
+        "echo_jobs_geleerde_3": [
+          {
+            "text": "Je telt na: zes boeken zijn uitgeleend, dus er staan nog achttien boeken in de kast.",
+            "tags": [
+              "scheidbaar",
+              "er"
+            ]
+          },
+          {
+            "text": "In de kast staan nog 18 boeken, want alleen de uitgeleende boeken zijn weg.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je noteert dat er nog 18 boeken in de kast staan, de drie beschadigde meegerekend.",
+            "tags": [
+              "bijzin",
+              "er"
+            ]
+          }
+        ],
+        "echo_guild_board_koerier_1": [
+          {
+            "text": "Je geeft de nieuwe afspraak door aan Sela: zij haalt het pakket donderdag op.",
+            "tags": [
+              "scheidbaar",
+              "voornaamwoord"
+            ]
+          },
+          {
+            "text": "Donderdag om 15.00 uur haalt Sela het pakket op, want de afhaling is verplaatst.",
+            "tags": [
+              "inversie",
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Je zet Sela op de lijst, want zij is donderdag verantwoordelijk voor de afhaling.",
+            "tags": [
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_guild_board_koerier_2": [
+          {
+            "text": "Je stuurt Rosa, die om 16.20 uur kan komen en een getekende bon heeft.",
+            "tags": [
+              "bijzin"
+            ]
+          },
+          {
+            "text": "Om 16.20 uur haalt Rosa de brief op, met een ondertekende bon.",
+            "tags": [
+              "inversie",
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Je kiest Rosa, omdat zij op tijd komt en een ondertekende bon heeft.",
+            "tags": [
+              "bijzin",
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_guild_board_handelaar_1": [
+          {
+            "text": "Je plaatst de bestelling bij kraam B, want daar liggen vandaag zes broden klaar.",
+            "tags": [
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Bij kraam B bestel je de zes broden voor de wachters.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je kiest kraam B, die vandaag al genoeg broden heeft.",
+            "tags": [
+              "bijzin"
+            ]
+          }
+        ],
+        "echo_guild_board_handelaar_2": [
+          "Je kiest aanbod B: twee kisten voor samen 48, met gratis bezorging.",
+          {
+            "text": "Omdat aanbod A met de bezorging op 50 uitkomt, kies je aanbod B voor precies 48.",
+            "tags": [
+              "bijzin",
+              "inversie",
+              "scheidbaar"
+            ]
+          },
+          {
+            "text": "Je schrijft aanbod B op, want dat blijft met 48 binnen het budget.",
+            "tags": [
+              "scheidbaar",
+              "voornaamwoord"
+            ]
+          }
+        ],
+        "echo_guild_board_geleerde_1": [
+          "Je verandert de affiche: de rondleiding is nu zaterdag om 10.00 uur.",
+          {
+            "text": "Op de affiche zet je bij de rondleiding: zaterdag om 10.00 uur.",
+            "tags": [
+              "inversie"
+            ]
+          },
+          {
+            "text": "Je past de affiche aan, zodat erop staat dat de rondleiding zaterdag om 10.00 uur begint.",
+            "tags": [
+              "scheidbaar",
+              "bijzin",
+              "er"
+            ]
+          }
+        ],
+        "echo_guild_board_geleerde_2": [
+          {
+            "text": "Je citeert Bera als ooggetuige, omdat zij de kist zelf heeft zien aankomen.",
+            "tags": [
+              "bijzin",
+              "voornaamwoord",
+              "werkwoordsvorm"
+            ]
+          },
+          {
+            "text": "Bera zag de kist zelf van de wagen komen, dus je citeert haar als ooggetuige.",
+            "tags": [
+              "voornaamwoord",
+              "werkwoordsvorm"
+            ]
+          },
+          {
+            "text": "Piet heeft het alleen van een wachter gehoord, dus kies je Bera als ooggetuige.",
+            "tags": [
+              "inversie",
+              "werkwoordsvorm"
+            ]
+          }
+        ]
+      }
     },
     "constants": {}
   },
@@ -9641,7 +10389,8 @@
       "module": "terminal",
       "texts": {
         "prompt_text_first": "{label} {t} | {season} | {weather} | {directions}",
-        "prompt_text_second": "Dorst {value}% | Honger {value_2}% | Opdracht: {label}",
+        "prompt_text_second": "{needs} | Opdracht: {label}",
+        "prompt_text_second_no_needs": "Opdracht: {label}",
         "colorize_room_name_return": "1;38;5;{value}",
         "colorize_level_return": "[{level}]",
         "prompt_text_return": "{t} | {weather} | {directions} >> ",
@@ -9955,8 +10704,8 @@
         "run_print_27": "· Kamers bezocht:",
         "run_print_28": "Oefeningen:",
         "run_print_29": "/",
-        "run_print_30": "· Honger:",
-        "run_print_31": "· Dorst:",
+        "run_print_30": "· {hunger}",
+        "run_print_31": "· {thirst}",
         "run_print_32": "Geld:",
         "run_print_33": " · Geregistreerde taalopdrachten:",
         "run_print_34": "Ras:",
@@ -9964,8 +10713,6 @@
         "run_print_36": "· Beroep:",
         "run_print_37": " / ",
         "run_print_38": "—",
-        "run_print_39": "Neem het voorwerp eerst.",
-        "run_print_40": "Dit voorwerp kun je niet dragen.",
         "run_print_41": "Er is hier niemand om mee te praten. Dieren kun je observeren met kijk.",
         "run_print_46": "Onbekend commando. Typ help. ",
         "item_visible": "Je ziet hier {label}.",
@@ -10020,7 +10767,6 @@
         "run_print_19_message": "{value}: {mark_nouns}",
         "action_print_29_message": "Je onderzoekt {f} nauwkeurig.",
         "run_print_23_message": "Omgeving: {value}",
-        "run_print_42_message": "Je draagt {value}",
         "run_print_44_message": "Die persoon is hier niet. Je kunt hier praten met {names}.",
         "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten.",
         "interaction_hint": " (Typ {commands}.)",

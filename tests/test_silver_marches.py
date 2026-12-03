@@ -79,12 +79,12 @@ with TemporaryDirectory() as folder, patch.multiple(
         act(game, f'quest antwoord {scope} gehoord brief prive', saved_result)
         with patch('builtins.input', return_value='Mijn eigen conceptvraag'):
             act(game, 'quest schrijf', model, 'blijft buiten je opgeslagen spel')
-        act(game, 'quest inleveren', '15 koperstukken')
+        act(game, 'quest inleveren', '16 koperstukken')
         game = terminal.Game(scope)
         act(game, 'onderzoek de afspraak met mara', saved_result)
         act(game, 'kijk', 'bergt haar familiebrief op')
         act(game, 'quest inleveren', saved_result)
-        assert purse.purse_value(game.s['foundation']) == 327
+        assert purse.purse_value(game.s['foundation']) == 328
         assert len(game.s['foundation']['learning_evidence']) == 2
         assert 'Mijn eigen conceptvraag' not in str(game.s)
         assert not quest_system.done(game.s, joiners_passage.OPENING)

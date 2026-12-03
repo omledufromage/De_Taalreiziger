@@ -4,125 +4,216 @@
     "en": "side door key",
     "kind": "key",
     "protected": true,
-    "description": "De blauwe sleutel past op de zijdeur van het buurthuis."
+    "description": "De blauwe sleutel past op de zijdeur van het buurthuis.",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "adbar_inspection_lamp": {
     "nl": "de inspectielamp van Adbar",
     "en": "Adbar inspection lamp",
-    "kind": "loan"
+    "kind": "loan",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "waxed_tube": {
     "nl": "de gewaxte verzendkoker",
     "en": "waxed dispatch tube",
-    "kind": "craft"
+    "kind": "craft",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "packing_sample": {
     "nl": "het proefpakket met paklijst",
     "en": "sample parcel with packing list",
-    "kind": "craft"
+    "kind": "craft",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "annotated_rubbing": {
     "nl": "de geannoteerde afdruk",
     "en": "annotated rubbing",
-    "kind": "craft"
+    "kind": "craft",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "travel_kit": {
     "nl": "het reispakket",
     "en": "travel kit",
-    "kind": "craft"
+    "kind": "craft",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "two_trades_pin": {
     "nl": "de Speld van Twee Vakken",
     "en": "Pin of Two Trades",
     "kind": "reward",
-    "proper": true
+    "proper": true,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "opvangkaart": {
     "nl": "de opvangkaart",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "clerk_seal": {
     "nl": "het griffierszegel",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "travel_backpack": {
     "nl": "de reizigersrugzak",
     "kind": "reward",
-    "capacity": 24
+    "capacity": 24,
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "caravan_pass": {
     "nl": "de karavaanpas",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "merchant_card": {
     "nl": "de handelaarskaart",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "mountain_boots": {
     "nl": "de berglaarzen van Felbarr",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "pl",
+    "countable": true,
+    "pronoun": "ze",
+    "indef": "een paar berglaarzen van Felbarr",
+    "indef_number": "sg"
   },
   "griffiersbewijs": {
     "nl": "het griffiersbewijs",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   },
   "onderhoudsmap": {
     "nl": "de onderhoudsmap",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "routekaart": {
     "nl": "de nagekeken routekaart",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "bruikleenfiche": {
     "nl": "de afgestempelde bruikleenfiche",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "steenafdruk": {
     "nl": "de afdruk van de gedenksteen",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "map_coin": {
     "nl": "de kaartmunt",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "gate_coin": {
     "nl": "de poortmunt",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "violin_coin": {
     "nl": "de vioolmunt",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "workshop_coin": {
     "nl": "de werkplaatsmunt",
-    "kind": "reward"
+    "kind": "reward",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "ring": {
     "nl": "de ring van de valse toon",
     "hint": "Typ draag ring. Luister naar Fer en Aaf in Luskan of naar de vertegenwoordiger bij de pakhuizen in Waterdeep. Bij de zeekade kun je ook naar Otte luisteren.",
-    "kind": "magic"
+    "kind": "magic",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "mantel": {
     "nl": "de onzichtbaarheidsmantel",
     "hint": "Typ gebruik mantel bij de pakhuizen in Waterdeep of op de passagierskade tijdens De tweede heffing.",
-    "kind": "magic"
+    "kind": "magic",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "amulet": {
     "nl": "de nabijheidsamulet",
     "hint": "Typ gebruik amulet in de eetzaal van Adbar, in de riviertuin van Neverwinter of op het bordes tijdens De stem naast de deur.",
-    "kind": "magic"
+    "kind": "magic",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
   },
   "lens": {
     "nl": "de lens voor oude inkt",
     "hint": "Gebruik lens in Yartar bij Een ingetrokken afspraak of bij de kraam onder de luifel in Baldur’s Gate.",
-    "kind": "magic"
+    "kind": "magic",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "ze"
   },
   "lichtstaf": {
     "nl": "de lichtstaf",
     "en": "light staff",
     "kind": "magic",
     "protected": true,
-    "description": "In de punt van de houten staf zit een matte steen. Typ gebruik lichtstaf om het licht aan of uit te doen."
+    "description": "In de punt van de houten staf zit een matte steen. Typ gebruik lichtstaf om het licht aan of uit te doen.",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "hem"
+  },
+  "owned_horse": {
+    "nl": "het paard",
+    "en": "owned horse",
+    "kind": "mount",
+    "number": "sg",
+    "countable": true,
+    "pronoun": "het"
   }
 }

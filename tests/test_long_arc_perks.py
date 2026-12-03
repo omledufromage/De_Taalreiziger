@@ -70,6 +70,11 @@ with TemporaryDirectory() as tmp, patch.multiple(
     assert g.s['foundation']['bag'] == ['appel'] * 12 + ['brood'] * 12
     command(g, 'haal brood uit rugzak', 'Je haalt')
     command(g, 'onderzoek rugzak', '23/24 plaatsen')
+    # A bag does not go into a bag: the reizigersrugzak is not packable (nothing moves).
+    assert not foundation.packable(g.s, 'travel_backpack') and foundation.packable(g.s, 'brood')
+    before_pack = deepcopy(g.s['foundation']['bag'])
+    command(g, 'leg reizigersrugzak in rugzak')
+    assert g.s['foundation']['bag'] == before_pack and g.s['foundation']['has_bag']
     g = start('regular-pack', 'fd_wd_market')
     command(g, 'koop rugzak', '80 koperstukken')
     command(g, 'onderzoek rugzak', '0/12 plaatsen')
@@ -135,7 +140,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         command(g, 'quest neem ' + quest_system.CONTRACT_ID, 'Opdracht aanvaard')
         command(g, 'quest verleng', 'Bevestig eerst')
         command(g, 'quest antwoord gewone 30 2', 'Herlees de offertes')
-        command(g, 'quest antwoord gewone 40 2', 'Goed gekozen')
+        command(g, 'quest antwoord gewone 40 2')
         if seal:
             command(g, 'quest lees', 'quest verleng')
             command(g, 'quest verleng', '24 uur extra')

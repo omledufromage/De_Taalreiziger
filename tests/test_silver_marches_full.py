@@ -151,6 +151,7 @@ with TemporaryDirectory() as folder, patch.multiple(
             act(game, 'kijk', 'kruik drinkwater')
             act(game, 'vul fles', 'Je vult je lege fles')
             assert game.s['wilderness']['water'] == 1
+            game.s['wilderness']['thirst'] = 40      # PT1-6: no drinking at 0% thirst
             act(game, 'drink water')
         else:
             act(game, 'vul fles', 'geen water')
@@ -163,6 +164,7 @@ with TemporaryDirectory() as folder, patch.multiple(
                 act(game, 'vul fles', 'Je vult je lege fles')
                 assert game.s['wilderness']['water'] == 1
                 act(game, 'vul fles', 'nog gevuld')
+                game.s['wilderness']['thirst'] = 40
                 act(game, 'drink water')
                 assert game.s['wilderness']['water'] == 0
             else:

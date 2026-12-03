@@ -11,7 +11,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1])); sys.path.insert(0,
 from taalreiziger.engine import purse
 from taalreiziger.engine import careers
 from taalreiziger import terminal
-from taalreiziger.engine.professions import JOBS
+from taalreiziger.engine.professions import JOBS, NOOD_JOBS
 from taalreiziger.engine.world_clock import advance_clock, clock_minutes
 
 
@@ -26,8 +26,8 @@ def submit(game, profession, job, *, paid=0):
     before = deepcopy(game.s)
     run(game, 'werk antwoord onzin', expect='Tip:')
     assert game.s == before
-    task = next(task for task in JOBS[profession] if task['id'] == job)
-    run(game, 'werk antwoord ' + task['answers'][0], expect='Correct begrepen')
+    task = next(task for task in (*JOBS[profession], *NOOD_JOBS) if task['id'] == job)
+    run(game, 'werk antwoord ' + task['answers'][0])
     assert purse.purse_value(game.s['foundation']) == purse.purse_value(before['foundation']) + paid
     assert clock_minutes(game.s['worldClock']) == clock_minutes(before['worldClock']) + 120
 
@@ -119,17 +119,18 @@ with TemporaryDirectory() as tmp, patch.multiple(
     wait(game, 24)
     run(game, 'werk nood', expect='20 koperstukken')
     game = terminal.Game('new')
-    submit(game, 'koerier', 'k1', paid=20)
+    submit(game, 'koerier', 'n1', paid=20)
     f = game.s['foundation']
     assert f['career']['recovery_count'] == 1
     game.s['room'] = 'fd_wd_guild'
     run(game, 'werk', expect='Nieuw betaald herhaal- of noodwerk over')
-    f['purse'] = purse.from_legacy(87)
+    fund = careers.TRAVEL_FUND          # careers.TRAVEL_FUND (the engine constant)
+    f['purse'] = purse.from_legacy(fund - 13)
     wait(game, 24)
-    run(game, 'werk nood', expect='Beloning: 3 koperstukken')
-    submit(game, 'koerier', 'k2', paid=3)
+    run(game, 'werk nood', expect='Beloning: 13 koperstukken')
+    submit(game, 'koerier', 'n2', paid=13)
     wait(game, 24)
-    run(game, 'werk nood', expect='De reiskas vult alleen aan tot 90')
+    run(game, 'werk nood', expect=f'De reiskas vult alleen aan tot {fund}')
     assert f['profession_xp'] == paid and f['learning_evidence'] == records
 
     # Like a real old profile, paid history can come from a daily register or the evidence.

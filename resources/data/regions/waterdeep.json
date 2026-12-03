@@ -400,7 +400,10 @@
       "npc_pronoun": "hij",
       "npc_short_name": "Bas",
       "npc_register": "je",
-      "npc_manner": "vriendelijk"
+      "npc_manner": "vriendelijk",
+      "npc_known_after": [
+        "work:waterdeep_courier"
+      ]
     },
     {
       "id": "fd_wd_quay",
@@ -513,7 +516,10 @@
         "hoge weg naar leilon": 30,
         "handelsweg naar daggerford": 40,
         "lange weg naar amphail": 40
-      }
+      },
+      "npc_known_after": [
+        "contract:caravan"
+      ]
     },
     {
       "id": "fd_wd_knowledge_court",
@@ -711,7 +717,11 @@
       "npc_pronoun": "zij",
       "npc_short_name": "Ada",
       "npc_register": "je",
-      "npc_manner": "formeel"
+      "npc_manner": "formeel",
+      "npc_known_after": [
+        "lesson:dossier",
+        "museum:guided_visit"
+      ]
     },
     {
       "id": "fd_wd_memorial_gallery",
@@ -758,7 +768,11 @@
       "npc_pronoun": "hij",
       "npc_short_name": "Ivo",
       "npc_register": "je",
-      "npc_manner": "vriendelijk"
+      "npc_manner": "vriendelijk",
+      "npc_known_after": [
+        "lesson:dossier",
+        "museum:guided_visit"
+      ]
     },
     {
       "id": "fd_wd_library",
@@ -895,7 +909,10 @@
       "npc_pronoun": "zij",
       "npc_short_name": "Esra",
       "npc_register": "je",
-      "npc_manner": "vriendelijk"
+      "npc_manner": "vriendelijk",
+      "npc_known_after": [
+        "research:waterdeep_counts"
+      ]
     },
     {
       "id": "fd_wd_school_desk",

@@ -18,7 +18,7 @@
     "stages_2_prompt": "Typ quest antwoord <wie neemt over> <is de terugrit inbegrepen?>.",
     "stages_2_followup": "Wie zonder koper reist, kan langs dezelfde Hoge Weg te voet terug.",
     "stages_2_location": "De verhuurstal ten oosten van de karavaanhalte in Leilon",
-    "stages_sources_1_text": "Liesbeth: “De bode moet binnen dertien uur in Leilon zijn. Hij mag hoogstens vijfenzeventig koperstukken betalen.”",
+    "stages_sources_1_text": "Liesbeth: “De bode moet binnen dertien uur in Leilon zijn. Hij mag hoogstens {BUDGET:woord} betalen.”",
     "1_sources_2_location": "de prijzenhoek ten zuiden van de verhuurstal",
     "stages_1_writing_prompt": "Schrijf de reiziger waarom deze rit binnen de afspraak past.",
     "stages_1_writing_checklist": "Geef de tijd en prijs. Zorg dat je beide grenzen uit het verzoek respecteert.",

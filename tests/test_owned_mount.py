@@ -14,7 +14,7 @@ from taalreiziger.engine import journey_planner
 from taalreiziger.quests import owned_mount as horse
 from taalreiziger.quests import quest_system
 from taalreiziger import terminal
-from taalreiziger.engine.professions import JOBS
+from taalreiziger.engine.professions import JOBS, NOOD_JOBS
 from taalreiziger.engine.world_clock import clock_minutes
 
 WATERDEEP = 'fd_wd_hire_stable'
@@ -50,7 +50,8 @@ with TemporaryDirectory() as tmp, patch.multiple(
     menu = ' '.join(run(game, 'paard prijzen').split())
     for line in ('een paard kopen 155', 'een paard verkopen 95', 'paardenvoer 4', 'stalgeld 12'):
         assert line + ' ks' in menu
-    run(game, 'paard koop', 'Je koopt een paard voor 155')
+    run(game, 'paard koop')       # the echo variant is random: assert the state, not the wording
+    assert game.s['foundation'][horse.RECORD] == {'stable': WATERDEEP, 'fed': False, 'rest_until': 0}
     assert purse.purse_value(game.s['foundation']) == 300 - horse.BUY_PRICE
     run(game, 'paard koop', 'hebt al')
     run(game, 'paard reis leilon', 'voer nodig')
@@ -84,7 +85,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
     run(game, 'paard voer', 'nodig voor voer')
     run(game, 'werk nood', '20 koperstukken')
     taskid = game.s['foundation']['job_info']
-    job = next(task for task in JOBS['koerier'] if task['id'] == taskid)
+    job = next(task for task in NOOD_JOBS if task['id'] == taskid)
     run(game, 'werk antwoord ' + job['answers'][0], '20 koperstukken')
     run(game, 'paard voer', '4 koperstukken')
     run(game, 'paard reis waterdeep', 'Betaald: 12 koperstukken')

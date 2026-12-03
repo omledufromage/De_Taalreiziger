@@ -139,9 +139,10 @@ assert [dock_cart.PLANS[plan][0] for plan in ('afhalen', 'bezorgen')] == [
 # The old latent mismatch: `afhalen 12 12.00` is read like the other spellings.
 assert dock_cart.READABLE[normalize('afhalen 12 12.00')] == 'afhalen'
 
+PT1_PENDING = {'not_hungry', 'not_thirsty', 'eat_usage', 'sell_one_at_a_time', 'wear_usage', 'wear_not_clothing'}   # the writer's PT1 refusals
 # ---------------------------------------------------------------------------------------------------------------- TODO 6: landed keys
 # Every key listed as pending has landed and the code reads it with CONTENT.text; the PENDING mechanism stays (empty).
-assert vc.PENDING_KEYS == set() and vc.PENDING_FIELDS == set()
+assert vc.PENDING_KEYS == set() and vc.PENDING_FIELDS == set()   # every key has landed
 for key, label in (('status_compared', class_actions.COMPARED), ('status_performed', class_actions.PERFORMED),
                    ('status_prepared', class_actions.PREPARED)):
     assert key in class_actions.CONTENT.record['texts'], f'{key} is missing from the content file'     # landed: plain lookup
@@ -321,9 +322,10 @@ with TemporaryDirectory() as folder, patch.multiple(terminal, SAVES=Path(folder)
     save = terminal.fresh()
     save['room'] = 'fd_wd_stop'
     save['foundation']['quest_state'] = 'active'
+    save['magicSettings']['echo'] = 'uit'
     terminal.persist('answer', save)
     game = terminal.Game('answer')
-    with texts(foundation, run_print_16='{price}/{reward}'):
+    with texts(foundation, run_print_16='{price}/{reward}'), patch.object(foundation.echo, 'ANSWER_ECHO_ALWAYS', False):
         out = StringIO()
         with redirect_stdout(out):
             game.run('opdracht antwoord gewone 40 2')

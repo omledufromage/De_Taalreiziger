@@ -16,6 +16,36 @@
     "jobs_koerier_3_text": "Op het briefje staat: “De eerste straat links is afgesloten. Neem de tweede straat links en ga dan rechtdoor.” Welke straat links moet je nemen?",
     "jobs_koerier_3_hint": "De eerste straat is afgesloten.",
     "jobs_koerier_3_skill": "route-instructies begrijpen",
+    "jobs_nood_1_text": "Op het pakje staan twee regels. Bovenaan: “Van: de herbergier aan de haven van Waterdeep.” Onderaan: “Voor: de wasvrouw in de Smalle Steeg.” Wie heeft het pakje verstuurd?",
+    "jobs_nood_1_hint": "Lees de kleine woorden aan het begin van de twee regels: van en voor. Welk woord staat bij wie het pakje verstuurt?",
+    "jobs_nood_1_skill": "afzender en ontvanger onderscheiden",
+    "jobs_nood_2_text": "Briefje aan het loket: “Woensdag. Deze brief mag vandaag nog niet vertrekken. Geef hem morgen mee met de eerste wagen naar Waterdeep.” Op welke dag van de week vertrekt de brief?",
+    "jobs_nood_2_hint": "Bovenaan het briefje staat de dag van vandaag. De brief vertrekt pas morgen: welke dag van de week is dat?",
+    "jobs_nood_2_skill": "vandaag en morgen omzetten in een dag",
+    "jobs_nood_3_text": "Bestelling voor de gaarkeuken: “Twee zakken meel, vier zakken zout en één zak bonen.” Daaronder staat in een ander handschrift: “Het zout is gisteren al geleverd.” Hoeveel zakken breng je vandaag nog?",
+    "jobs_nood_3_hint": "Lees ook de regel in het andere handschrift: wat is er al geleverd? Tel alleen de zakken die nog moeten komen.",
+    "jobs_nood_3_skill": "een bestelling met een aanvulling lezen",
+    "jobs_nood_4_text": "Bij de stal staan twee kisten klaar. Op een kaartje staat: “De rode kist is te zwaar voor één persoon; de kar haalt die morgen op. Neem jij vandaag de kleinere, groene kist mee.” Welke kist neem je mee?",
+    "jobs_nood_4_hint": "Lees wat er met de rode kist gebeurt en welke kist het kaartje aan jou geeft.",
+    "jobs_nood_4_skill": "een keuze tussen twee voorwerpen begrijpen",
+    "jobs_nood_5_text": "Een brief voor mevrouw Vos in Waterdeep. Op de envelop staat haar oude adres: Molenstraat 3. Iemand heeft eronder geschreven: “Sinds de lente woont ze in de Visserstraat 12, boven de bakkerij.” In welke straat bezorg je de brief?",
+    "jobs_nood_5_hint": "Het adres op de envelop is oud. Lees wat iemand eronder heeft geschreven.",
+    "jobs_nood_5_skill": "een adreswijziging lezen",
+    "jobs_nood_6_text": "Bericht van de voerman bij de karavaanhalte: “De karavaan naar Yartar vertrekt morgen om 8 uur. Breng de post een halfuur vroeger, dan kan ik alles nog inladen.” Hoe laat breng je de post?",
+    "jobs_nood_6_hint": "Om 8 uur vertrekt de karavaan, maar de voerman wil de post vroeger. Hoeveel vroeger?",
+    "jobs_nood_6_skill": "een tijdstip afleiden uit een instructie",
+    "jobs_nood_7_text": "Aan de kade krijg je een brief voor de kapitein van een vrachtschip. Op de achterkant staat: “Als de kapitein niet aan boord is, geef de brief dan aan de stuurvrouw, niet aan de matrozen.” Een matroos roept: “De kapitein is vandaag in de stad!” Aan wie geef je de brief?",
+    "jobs_nood_7_hint": "Lees de achterkant van de brief en wat de matroos roept: is de kapitein aan boord?",
+    "jobs_nood_7_skill": "een voorwaarde toepassen (als iemand er niet is)",
+    "jobs_nood_8_text": "Op het etiket van het pakje staat: “Alleen afgeven tegen handtekening van de ontvanger. Is de ontvanger niet thuis, breng het pakje dan terug naar het postkantoor. Laat het niet bij de buren achter.” Je klopt aan bij het huis van de ontvanger, maar niemand doet open. De buurvrouw wil het pakje graag aannemen. Waar breng je het pakje naartoe?",
+    "jobs_nood_8_hint": "Lees op het etiket wat je moet doen als de ontvanger niet thuis is, en wat je niet mag doen.",
+    "jobs_nood_8_skill": "voorwaarden en een verbod op een etiket begrijpen",
+    "jobs_nood_9_text": "Een genezer in Leilon wacht dringend op kruiden: ze moeten morgen vóór 14 uur bij hem zijn. Op het bord van de karavaanhalte lees je: “Karavanen van Waterdeep naar Leilon. Gewone karavaan: vertrek vandaag 9 uur, aankomst in Leilon morgen 15 uur. Snelle karavaan: vertrek vandaag 20 uur, aankomst in Leilon morgen 11 uur.” Welke karavaan neem je met de kruiden?",
+    "jobs_nood_9_hint": "Kijk niet naar het vertrekuur, maar naar het aankomstuur. Vergelijk dat met het uur waarop de kruiden er moeten zijn.",
+    "jobs_nood_9_skill": "een dienstregeling vergelijken met een deadline",
+    "jobs_nood_10_text": "Briefje van de stalmeester: “Ik heb bij de smid spijkers en hoefijzers besteld. De spijkers heb ik gisteren zelf opgehaald. Wil jij vandaag de rest ophalen?” Wat haal jij bij de smid op?",
+    "jobs_nood_10_hint": "Het briefje noemt twee dingen. Lees wat de stalmeester gisteren al zelf heeft gedaan.",
+    "jobs_nood_10_skill": "een ophaalopdracht begrijpen",
     "jobs_handelaar_1_text": "Een klant vraagt: “Ik wil drie appels kopen, maar geen brood.” Hoeveel appels wil de klant?",
     "jobs_handelaar_1_hint": "Tel de appels, niet de soorten voedsel.",
     "jobs_handelaar_1_skill": "aantallen begrijpen",
@@ -96,6 +126,173 @@
       "de tweede straat",
       "2"
     ],
+    "jobs_nood_1_answers": [
+      "herbergier",
+      "de herbergier",
+      "herbergier aan de haven",
+      "de herbergier aan de haven",
+      "de herbergier aan de haven van waterdeep",
+      "de herbergier van waterdeep",
+      "herbergier aan de haven van waterdeep",
+      "herbergier van waterdeep",
+      "de herbergier uit waterdeep",
+      "herbergier uit waterdeep",
+      "de herbergier heeft het pakje verstuurd",
+      "de herbergier aan de haven heeft het pakje verstuurd"
+    ],
+    "jobs_nood_2_answers": [
+      "donderdag",
+      "op donderdag",
+      "donderdag met de eerste wagen",
+      "op donderdag met de eerste wagen",
+      "donderdag met de eerste wagen naar waterdeep",
+      "op donderdag met de eerste wagen naar waterdeep",
+      "morgen donderdag",
+      "morgen, donderdag",
+      "de brief vertrekt donderdag",
+      "de brief vertrekt op donderdag"
+    ],
+    "jobs_nood_3_answers": [
+      "drie",
+      "3",
+      "drie zakken",
+      "3 zakken",
+      "nog drie",
+      "nog drie zakken",
+      "nog 3 zakken",
+      "nog 3",
+      "vandaag nog drie",
+      "vandaag nog 3",
+      "vandaag nog drie zakken",
+      "vandaag nog 3 zakken",
+      "ik breng nog drie zakken",
+      "ik breng nog 3 zakken",
+      "ik breng vandaag nog drie zakken",
+      "ik breng vandaag nog 3 zakken"
+    ],
+    "jobs_nood_4_answers": [
+      "groene",
+      "de groene",
+      "groene kist",
+      "de groene kist",
+      "de kleinere",
+      "kleinere kist",
+      "de kleinere kist",
+      "de kleine kist",
+      "kleine groene kist",
+      "de kleine groene kist",
+      "de kleinere groene kist",
+      "de kleinere, groene kist",
+      "kleinere",
+      "kleine kist",
+      "kleinere groene kist",
+      "kleinere, groene kist",
+      "de kleine groene",
+      "ik neem de groene kist mee"
+    ],
+    "jobs_nood_5_answers": [
+      "visserstraat",
+      "de visserstraat",
+      "visserstraat 12",
+      "de visserstraat 12",
+      "in de visserstraat",
+      "in de visserstraat 12",
+      "naar de visserstraat",
+      "naar de visserstraat 12",
+      "visserstraat 12, boven de bakkerij",
+      "de visserstraat 12, boven de bakkerij",
+      "in de visserstraat 12, boven de bakkerij",
+      "de visserstraat 12 boven de bakkerij",
+      "in de visserstraat 12 boven de bakkerij",
+      "ik bezorg de brief in de visserstraat",
+      "ik bezorg de brief in de visserstraat 12"
+    ],
+    "jobs_nood_6_answers": [
+      "7.30",
+      "7:30",
+      "07.30",
+      "07:30",
+      "7.30 uur",
+      "7:30 uur",
+      "07.30 uur",
+      "7u30",
+      "7 uur 30",
+      "om 7 uur 30",
+      "7 uur dertig",
+      "om 7 uur dertig",
+      "zeven uur dertig",
+      "om zeven uur dertig",
+      "om 7.30",
+      "om 7:30",
+      "om 7.30 uur",
+      "om 7:30 uur",
+      "om 7u30",
+      "half acht",
+      "halfacht",
+      "om half acht",
+      "om halfacht",
+      "half 8",
+      "om half 8",
+      "07:30 uur",
+      "om 07.30 uur",
+      "om 07:30 uur",
+      "7.30u",
+      "om 7.30u",
+      "morgen om half acht",
+      "morgen om halfacht",
+      "morgen om 7.30 uur",
+      "morgen om 7.30",
+      "ik breng de post om half acht",
+      "ik breng de post om halfacht",
+      "ik breng de post om 7.30 uur"
+    ],
+    "jobs_nood_7_answers": [
+      "stuurvrouw",
+      "de stuurvrouw",
+      "aan de stuurvrouw",
+      "aan de stuurvrouw, niet aan de matrozen",
+      "ik geef de brief aan de stuurvrouw",
+      "ik geef hem aan de stuurvrouw"
+    ],
+    "jobs_nood_8_answers": [
+      "postkantoor",
+      "het postkantoor",
+      "naar het postkantoor",
+      "terug naar het postkantoor",
+      "ik breng het terug naar het postkantoor",
+      "naar het postkantoor terug",
+      "ik breng het pakje terug naar het postkantoor",
+      "ik breng het naar het postkantoor terug",
+      "ik breng het pakje naar het postkantoor terug"
+    ],
+    "jobs_nood_9_answers": [
+      "snelle karavaan",
+      "de snelle karavaan",
+      "de snelle",
+      "snelle",
+      "de snellere karavaan",
+      "de snelste karavaan",
+      "snelste karavaan",
+      "de snelste",
+      "de tweede karavaan",
+      "de karavaan van 20 uur",
+      "karavaan van 20 uur",
+      "de karavaan van 20",
+      "de karavaan van twintig uur",
+      "de karavaan van 20.00 uur",
+      "de snelle karavaan van 20 uur",
+      "ik neem de snelle karavaan"
+    ],
+    "jobs_nood_10_answers": [
+      "hoefijzers",
+      "de hoefijzers",
+      "de hoefijzers bij de smid",
+      "ik haal de hoefijzers op",
+      "ik haal de hoefijzers bij de smid op",
+      "alleen de hoefijzers",
+      "alleen hoefijzers",
+      "ik haal de hoefijzers op bij de smid"
+    ],
     "jobs_handelaar_1_answers": [
       "drie",
       "3"
@@ -161,5 +358,132 @@
       "bera heeft het zelf gezien"
     ]
   },
-  "feedback": {}
+  "feedback": {},
+  "echoes": {
+    "echo_jobs_koerier_1": [
+      {"text": "Je levert het pakje af bij de bakker aan de Kerkstraat 8.", "tags": ["scheidbaar"]},
+      {"text": "Bij de bakker geef je het pakje af, niet bij de slager.", "tags": ["inversie", "scheidbaar"]},
+      {"text": "Je brengt het pakje naar de bakker, die het meteen aanneemt.", "tags": ["bijzin", "voornaamwoord", "scheidbaar"]}
+    ],
+    "echo_jobs_koerier_2": [
+      "Je brengt het pakket dinsdag vóór 16.00 uur naar de apotheek.",
+      {"text": "Dinsdag ben je vóór 16.00 uur met het pakket bij de apotheek.", "tags": ["inversie"]},
+      {"text": "Je moet vóór 16.00 uur bij de apotheek zijn, ook al sluit ze pas om 17.00 uur.", "tags": ["bijzin", "voornaamwoord"]}
+    ],
+    "echo_jobs_koerier_3": [
+      "Je neemt de tweede straat links en gaat dan rechtdoor.",
+      {"text": "De eerste straat is afgesloten, dus je slaat de tweede straat links in.", "tags": ["scheidbaar"]},
+      {"text": "Omdat de eerste straat afgesloten is, neem je de tweede straat links.", "tags": ["bijzin", "inversie"]}
+    ],
+    "echo_jobs_nood_1": [
+      "De herbergier aan de haven heeft het pakje verstuurd.",
+      {"text": "Het pakje komt van de herbergier, en de wasvrouw in de Smalle Steeg krijgt het.", "tags": ["voornaamwoord"]},
+      {"text": "Je ziet dat de herbergier het pakje naar de wasvrouw heeft gestuurd.", "tags": ["bijzin", "werkwoordsvorm"]}
+    ],
+    "echo_jobs_nood_2": [
+      "De brief vertrekt donderdag met de eerste wagen naar Waterdeep.",
+      {"text": "Vandaag blijft de brief nog liggen, want hij mag pas morgen vertrekken.", "tags": ["inversie", "voornaamwoord"]},
+      {"text": "Omdat het vandaag woensdag is, gaat de brief donderdag met de eerste wagen mee.", "tags": ["bijzin", "inversie", "scheidbaar"]}
+    ],
+    "echo_jobs_nood_3": [
+      "Je brengt vandaag nog drie zakken naar de gaarkeuken.",
+      {"text": "Het zout is er al, dus je brengt alleen de twee zakken meel en de zak bonen.", "tags": ["er"]},
+      {"text": "Omdat het zout gisteren al geleverd is, laad je nog maar drie zakken op de kar.", "tags": ["bijzin", "inversie", "werkwoordsvorm"]}
+    ],
+    "echo_jobs_nood_4": [
+      {"text": "Je neemt de groene kist mee en laat de rode kist voor de kar staan.", "tags": ["scheidbaar"]},
+      {"text": "De rode kist blijft staan, want de kar haalt die morgen op.", "tags": ["scheidbaar", "voornaamwoord"]},
+      {"text": "Omdat de rode kist te zwaar is, draag je vandaag de kleinere, groene kist.", "tags": ["bijzin", "inversie"]}
+    ],
+    "echo_jobs_nood_5": [
+      "Je bezorgt de brief in de Visserstraat 12, boven de bakkerij.",
+      {"text": "Mevrouw Vos woont niet meer in de Molenstraat, dus je gaat naar de Visserstraat.", "tags": []},
+      {"text": "In de Visserstraat geef je de brief af, want daar woont mevrouw Vos sinds de lente.", "tags": ["inversie", "scheidbaar"]}
+    ],
+    "echo_jobs_nood_6": [
+      "Je brengt de post morgen om 7.30 uur naar de voerman.",
+      {"text": "De karavaan vertrekt om 8 uur, dus je bent er een halfuur vroeger met de post.", "tags": ["er"]},
+      {"text": "Om 7.30 uur geef je de post af, zodat de voerman alles nog kan inladen.", "tags": ["inversie", "bijzin", "scheidbaar"]}
+    ],
+    "echo_jobs_nood_7": [
+      "Je geeft de brief aan de stuurvrouw, want de kapitein is in de stad.",
+      {"text": "Aan de stuurvrouw geef je de brief, niet aan de matrozen.", "tags": ["inversie"]},
+      {"text": "Omdat de kapitein niet aan boord is, geef je de brief aan de stuurvrouw.", "tags": ["bijzin", "inversie"]}
+    ],
+    "echo_jobs_nood_8": [
+      "Je brengt het pakje terug naar het postkantoor, want niemand doet open.",
+      {"text": "Je laat het pakje niet bij de buurvrouw achter, maar je brengt het terug naar het postkantoor.", "tags": ["scheidbaar", "voornaamwoord"]},
+      {"text": "Omdat de ontvanger niet thuis is, breng je het pakje terug naar het postkantoor.", "tags": ["bijzin", "inversie"]}
+    ],
+    "echo_jobs_nood_9": [
+      "Je neemt de snelle karavaan van 20 uur en bent morgen om 11 uur in Leilon.",
+      {"text": "De gewone karavaan komt pas morgen om 15 uur aan, dus je kiest de snelle karavaan.", "tags": ["scheidbaar"]},
+      {"text": "Met de snelle karavaan ben je morgen om 11 uur in Leilon, ruim vóór 14 uur.", "tags": ["inversie"]}
+    ],
+    "echo_jobs_nood_10": [
+      {"text": "Je haalt de hoefijzers bij de smid op, want de spijkers zijn al opgehaald.", "tags": ["scheidbaar", "werkwoordsvorm"]},
+      {"text": "Bij de smid haal je alleen de hoefijzers op.", "tags": ["inversie", "scheidbaar"]},
+      {"text": "De stalmeester heeft de spijkers al, dus jij brengt hem de hoefijzers.", "tags": ["voornaamwoord"]}
+    ],
+    "echo_jobs_handelaar_1": [
+      {"text": "Je legt drie appels voor de klant klaar, maar geen brood.", "tags": ["scheidbaar"]},
+      "De klant krijgt drie appels van je en geen brood.",
+      {"text": "Je pakt drie appels in en geeft ze aan de klant.", "tags": ["scheidbaar", "voornaamwoord"]}
+    ],
+    "echo_jobs_handelaar_2": [
+      "Je koopt de broden bij koopman A, want daar zijn ze goedkoper.",
+      {"text": "Bij koopman A betaal je minder voor twee broden dan bij koopman B.", "tags": ["inversie"]},
+      {"text": "Je kiest koopman A, die minder vraagt voor twee broden.", "tags": ["bijzin"]}
+    ],
+    "echo_jobs_handelaar_3": [
+      "Je schrijft 140 als totaal voor twee rugzakken op de rekening.",
+      {"text": "Na de korting vraag je de klant 140 voor twee rugzakken.", "tags": ["inversie"]},
+      {"text": "Je trekt de korting van 20 af, zodat de klant voor twee rugzakken 140 betaalt.", "tags": ["scheidbaar", "bijzin"]}
+    ],
+    "echo_jobs_geleerde_1": [
+      {"text": "Je noteert dat de bibliotheek op maandag gesloten is.", "tags": ["bijzin"]},
+      {"text": "Op maandag ga je niet naar de bibliotheek, want dan is ze gesloten.", "tags": ["inversie", "voornaamwoord"]},
+      {"text": "Je schrijft maandag op als de dag waarop de bibliotheek dicht is.", "tags": ["scheidbaar", "bijzin"]}
+    ],
+    "echo_jobs_geleerde_2": [
+      {"text": "Je zegt tegen de deelnemers dat ze om kwart voor negen aanwezig moeten zijn.", "tags": ["bijzin", "voornaamwoord"]},
+      {"text": "Om kwart voor negen zijn de deelnemers er, een kwartier voordat de bijeenkomst begint.", "tags": ["inversie", "bijzin", "er"]},
+      {"text": "Je schrijft 8.45 uur op als het uur waarop de deelnemers er moeten zijn.", "tags": ["scheidbaar", "bijzin", "er"]}
+    ],
+    "echo_jobs_geleerde_3": [
+      {"text": "Je telt na: zes boeken zijn uitgeleend, dus er staan nog achttien boeken in de kast.", "tags": ["scheidbaar", "er"]},
+      {"text": "In de kast staan nog 18 boeken, want alleen de uitgeleende boeken zijn weg.", "tags": ["inversie"]},
+      {"text": "Je noteert dat er nog 18 boeken in de kast staan, de drie beschadigde meegerekend.", "tags": ["bijzin", "er"]}
+    ],
+    "echo_guild_board_koerier_1": [
+      {"text": "Je geeft de nieuwe afspraak door aan Sela: zij haalt het pakket donderdag op.", "tags": ["scheidbaar", "voornaamwoord"]},
+      {"text": "Donderdag om 15.00 uur haalt Sela het pakket op, want de afhaling is verplaatst.", "tags": ["inversie", "scheidbaar"]},
+      {"text": "Je zet Sela op de lijst, want zij is donderdag verantwoordelijk voor de afhaling.", "tags": ["voornaamwoord"]}
+    ],
+    "echo_guild_board_koerier_2": [
+      {"text": "Je stuurt Rosa, die om 16.20 uur kan komen en een getekende bon heeft.", "tags": ["bijzin"]},
+      {"text": "Om 16.20 uur haalt Rosa de brief op, met een ondertekende bon.", "tags": ["inversie", "scheidbaar"]},
+      {"text": "Je kiest Rosa, omdat zij op tijd komt en een ondertekende bon heeft.", "tags": ["bijzin", "voornaamwoord"]}
+    ],
+    "echo_guild_board_handelaar_1": [
+      {"text": "Je plaatst de bestelling bij kraam B, want daar liggen vandaag zes broden klaar.", "tags": ["scheidbaar"]},
+      {"text": "Bij kraam B bestel je de zes broden voor de wachters.", "tags": ["inversie"]},
+      {"text": "Je kiest kraam B, die vandaag al genoeg broden heeft.", "tags": ["bijzin"]}
+    ],
+    "echo_guild_board_handelaar_2": [
+      "Je kiest aanbod B: twee kisten voor samen 48, met gratis bezorging.",
+      {"text": "Omdat aanbod A met de bezorging op 50 uitkomt, kies je aanbod B voor precies 48.", "tags": ["bijzin", "inversie", "scheidbaar"]},
+      {"text": "Je schrijft aanbod B op, want dat blijft met 48 binnen het budget.", "tags": ["scheidbaar", "voornaamwoord"]}
+    ],
+    "echo_guild_board_geleerde_1": [
+      "Je verandert de affiche: de rondleiding is nu zaterdag om 10.00 uur.",
+      {"text": "Op de affiche zet je bij de rondleiding: zaterdag om 10.00 uur.", "tags": ["inversie"]},
+      {"text": "Je past de affiche aan, zodat erop staat dat de rondleiding zaterdag om 10.00 uur begint.", "tags": ["scheidbaar", "bijzin", "er"]}
+    ],
+    "echo_guild_board_geleerde_2": [
+      {"text": "Je citeert Bera als ooggetuige, omdat zij de kist zelf heeft zien aankomen.", "tags": ["bijzin", "voornaamwoord", "werkwoordsvorm"]},
+      {"text": "Bera zag de kist zelf van de wagen komen, dus je citeert haar als ooggetuige.", "tags": ["voornaamwoord", "werkwoordsvorm"]},
+      {"text": "Piet heeft het alleen van een wachter gehoord, dus kies je Bera als ooggetuige.", "tags": ["inversie", "werkwoordsvorm"]}
+    ]
+  }
 }

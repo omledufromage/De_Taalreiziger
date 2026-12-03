@@ -254,6 +254,19 @@
           "inversie",
           "scheidbaar"
         ]
+      },
+      "Je koopt {item_count} voor {price}.",
+      {
+        "text": "Je neemt {item_count} mee en betaalt in totaal {price}.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "{Person} pakt {item_count} voor je in.",
+        "tags": [
+          "scheidbaar"
+        ]
       }
     ],
     "verkoop": [
@@ -276,6 +289,27 @@
           "bijzin",
           "voornaamwoord",
           "scheidbaar"
+        ]
+      }
+    ,
+      "Je verkoopt {item_count} voor {price}.",
+      {
+        "text": "Je verkoopt {item_count} en krijgt er {price} voor.",
+        "tags": [
+          "er"
+        ]
+      },
+      {
+        "text": "Voor {item_count} krijg je {price}.",
+        "tags": [
+          "inversie"
+        ]
+      },
+      {
+        "text": "{Person} neemt {item_count} aan en geeft je {price}.",
+        "tags": [
+          "scheidbaar",
+          "meewerkend_voorwerp"
         ]
       }
     ],
@@ -408,6 +442,215 @@
           "voornaamwoord"
         ]
       }
+    ],
+    "draag": [
+      {
+        "text": "Je trekt {item} aan.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je pakt {item} en trekt {it} aan.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Snel trek je {item} aan.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je trekt {item} aan en kijkt of {it_subj} goed {n:zit|zitten}.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "voornaamwoord",
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je neemt even de tijd en trekt {item} aan.",
+        "tags": [
+          "scheidbaar"
+        ]
+      }
+    ],
+    "eet": [
+      {
+        "text": "Je eet {item} op.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Met smaak eet je {item} op.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je eet {item_een} en voelt je meteen beter.",
+        "tags": [
+          "lidwoord",
+          "wederkerend"
+        ]
+      },
+      {
+        "text": "Je pakt {item} en eet {it} meteen op.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Voordat je verdergaat, eet je {item} op.",
+        "tags": [
+          "bijzin",
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je eet {item} langzaam op, zodat je er lang van kunt genieten.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "er"
+        ]
+      }
+    ],
+    "drink": [
+      "Je drinkt een paar slokken uit je fles.",
+      {
+        "text": "Je maakt je fles open en neemt een flinke slok.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je drinkt uit je fles en veegt je mond af.",
+        "tags": [
+          "scheidbaar"
+        ]
+      }
+    ],
+    "trek_uit": [
+      {
+        "text": "Je trekt {item} uit.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je trekt {item} uit en legt {it} even opzij.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Rustig trek je {item} uit.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je trekt {item} uit en kijkt of {it_subj} nog heel {n:is|zijn}.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "voornaamwoord",
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je trekt {item} uit, omdat je {it} nu even niet nodig hebt.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "voornaamwoord"
+        ]
+      }
+    ],
+    "open": [
+      {
+        "text": "Je doet {item} open.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Met een duw doe je {item} open.",
+        "tags": [
+          "inversie",
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Langzaam {n:gaat|gaan} {item} open.",
+        "tags": [
+          "inversie",
+          "scheidbaar",
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je opent {item} en laat {it} openstaan.",
+        "tags": [
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Je duwt de klink naar beneden en doet {item} open.",
+        "tags": [
+          "scheidbaar"
+        ]
+      },
+      {
+        "text": "Je trekt {item} open, zodat de doorgang vrij is.",
+        "tags": [
+          "scheidbaar",
+          "bijzin"
+        ]
+      }
+    ],
+    "ontgrendel": [
+      "Je doet {item} van het slot.",
+      {
+        "text": "Je steekt de sleutel in het slot van {item} en draait hem om.",
+        "tags": [
+          "scheidbaar",
+          "voornaamwoord"
+        ]
+      },
+      {
+        "text": "Met een zachte klik {n:gaat|gaan} {item} van het slot.",
+        "tags": [
+          "inversie",
+          "congruentie"
+        ]
+      },
+      {
+        "text": "Je pakt je sleutel en doet er {item} mee van het slot.",
+        "tags": [
+          "er"
+        ]
+      },
+      {
+        "text": "Je draait de sleutel twee keer om, zodat {item} van het slot {n:is|zijn}.",
+        "tags": [
+          "scheidbaar",
+          "bijzin",
+          "congruentie"
+        ]
+      }
     ]
   },
   "item": {
@@ -417,6 +660,14 @@
         "Je krijgt {item_een} in een warme kom.",
         {
           "text": "Even later {n:staat|staan} {item_een} voor je klaar.",
+          "tags": [
+            "inversie",
+            "congruentie"
+          ]
+        },
+        "Je bestelt {item_count} aan de toonbank.",
+        {
+          "text": "Even later {n:staat|staan} {item_count} op tafel.",
           "tags": [
             "inversie",
             "congruentie"
@@ -434,6 +685,14 @@
             "inversie",
             "congruentie"
           ]
+        },
+        "Je bestelt {item_count} aan de toonbank.",
+        {
+          "text": "Even later {n:staat|staan} {item_count} op tafel.",
+          "tags": [
+            "inversie",
+            "congruentie"
+          ]
         }
       ]
     },
@@ -443,6 +702,57 @@
         "Je koopt {item_een} voor onderweg.",
         {
           "text": "Voor onderweg koop je {item_een}.",
+          "tags": [
+            "inversie"
+          ]
+        },
+        {
+          "text": "Voor onderweg neem je {item_count} mee.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        }
+      ],
+      "drink": [
+        "Je drinkt wat water uit je fles.",
+        {
+          "text": "Met grote slokken drink je water uit je fles.",
+          "tags": [
+            "inversie"
+          ]
+        },
+        {
+          "text": "Voordat je verdergaat, drink je nog wat water.",
+          "tags": [
+            "bijzin",
+            "inversie",
+            "scheidbaar"
+          ]
+        }
+      ],
+      "vul": [
+        "Je vult je fles met fris water.",
+        {
+          "text": "Je vult je fles en duwt de kurk er weer in.",
+          "tags": [
+            "er"
+          ]
+        },
+        {
+          "text": "Voorzichtig vul je je fles tot aan de rand.",
+          "tags": [
+            "inversie"
+          ]
+        },
+        {
+          "text": "Je vult je fles tot ze helemaal vol is.",
+          "tags": [
+            "bijzin"
+          ]
+        },
+        {
+          "text": "Even later is je fles weer vol.",
           "tags": [
             "inversie"
           ]
@@ -458,10 +768,283 @@
           "tags": [
             "inversie"
           ]
+        },
+        {
+          "text": "Je koopt {item_count} om je lantaarn bij te vullen.",
+          "tags": [
+            "scheidbaar"
+          ]
         }
       ],
       "neem": [
         "Je neemt {item_een} mee."
+      ],
+      "vul": [
+        "Je vult je lantaarn met verse olie.",
+        {
+          "text": "Je giet {item_een} in je lantaarn.",
+          "tags": [
+            "lidwoord"
+          ]
+        },
+        {
+          "text": "Je doet je lantaarn open en giet er {item_een} in.",
+          "tags": [
+            "scheidbaar",
+            "er",
+            "lidwoord"
+          ]
+        },
+        {
+          "text": "Voorzichtig giet je {item_bare} in je lantaarn tot die vol is.",
+          "tags": [
+            "inversie",
+            "bijzin"
+          ]
+        },
+        {
+          "text": "Even later zit er weer olie in je lantaarn.",
+          "tags": [
+            "inversie",
+            "er"
+          ]
+        }
+      ]
+    },
+    "muts": {
+      "draag": [
+        {
+          "text": "Je zet {item} op.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Snel zet je {item} op.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je zet {item} op en trekt {it} over je oren.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ],
+      "trek_uit": [
+        {
+          "text": "Je zet {item} af.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Voorzichtig zet je {item} af.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je zet {item} af en strijkt door je haar.",
+          "tags": [
+            "scheidbaar"
+          ]
+        }
+      ]
+    },
+    "sjaal": {
+      "draag": [
+        {
+          "text": "Je doet {item} om.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        "Je slaat {item} om je hals.",
+        {
+          "text": "Zorgvuldig sla je {item} twee keer om je hals.",
+          "tags": [
+            "inversie"
+          ]
+        }
+      ],
+      "trek_uit": [
+        {
+          "text": "Je doet {item} af.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Voorzichtig doe je {item} af.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je doet {item} af en hangt {it} over je arm.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ]
+    },
+    "handelaarsriem": {
+      "draag": [
+        {
+          "text": "Je doet {item} om.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je gespt {item} om.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je doet {item} om en maakt de gesp vast.",
+          "tags": [
+            "scheidbaar"
+          ]
+        }
+      ],
+      "trek_uit": [
+        {
+          "text": "Je doet {item} af.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je maakt de gesp los en doet {item} af.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Voorzichtig doe je {item} af.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        }
+      ]
+    },
+    "owned_horse": {
+      "koop": [
+        "Je koopt {item} voor {price:cijfer}.",
+        {
+          "text": "Voor {price:cijfer} koop je {item_een} bij {person}.",
+          "tags": [
+            "inversie",
+            "lidwoord"
+          ]
+        },
+        {
+          "text": "{Person} verkoopt je {item_een} voor {price:cijfer}.",
+          "tags": [
+            "meewerkend_voorwerp",
+            "lidwoord"
+          ]
+        },
+        {
+          "text": "Je kiest {item_een} uit en betaalt {person} {price:cijfer}.",
+          "tags": [
+            "scheidbaar",
+            "meewerkend_voorwerp",
+            "lidwoord"
+          ]
+        },
+        {
+          "text": "Je bekijkt {item_een} goed en koopt {it} voor {price:cijfer}.",
+          "tags": [
+            "lidwoord",
+            "voornaamwoord"
+          ]
+        },
+        {
+          "text": "Nu je {price:cijfer} betaald hebt, is {item} van jou.",
+          "tags": [
+            "bijzin",
+            "inversie"
+          ]
+        }
+      ],
+      "verkoop": [
+        "Je verkoopt {item} voor {price:cijfer}.",
+        {
+          "text": "Je verkoopt {item} en krijgt er {price:cijfer} voor.",
+          "tags": [
+            "er"
+          ]
+        },
+        {
+          "text": "Voor {price:cijfer} neemt {person} {item} van je over.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je neemt afscheid van {item} en verkoopt {it} voor {price:cijfer}.",
+          "tags": [
+            "voornaamwoord"
+          ]
+        },
+        {
+          "text": "Je verkoopt {item} aan {person}, die {it} op stal houdt.",
+          "tags": [
+            "bijzin",
+            "voornaamwoord"
+          ]
+        }
+      ],
+      "voer": [
+        {
+          "text": "Je geeft {item} voer.",
+          "tags": [
+            "meewerkend_voorwerp"
+          ]
+        },
+        {
+          "text": "Je betaalt {price:cijfer} en geeft {item} voer.",
+          "tags": [
+            "meewerkend_voorwerp"
+          ]
+        },
+        {
+          "text": "Voor {price:cijfer} krijgt {item} een flinke portie haver.",
+          "tags": [
+            "inversie"
+          ]
+        },
+        {
+          "text": "Je voert {item} en klopt {it} zachtjes op de hals.",
+          "tags": [
+            "voornaamwoord"
+          ]
+        },
+        {
+          "text": "Je schept haver in de voerbak en {item} begint meteen te eten.",
+          "tags": [
+            "te_infinitief"
+          ]
+        },
+        {
+          "text": "Je geeft {item} voer, zodat {it_subj} klaar is voor de volgende rit.",
+          "tags": [
+            "bijzin",
+            "voornaamwoord"
+          ]
+        }
       ]
     }
   },
@@ -513,9 +1096,167 @@
           ]
         }
       ]
+    },
+    "kom": {
+      "items": [
+        "groentesoep",
+        "gerstpap"
+      ],
+      "eet": [
+        {
+          "text": "Je eet {item} met een lepel op.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Lepel voor lepel eet je de kom {item_bare} leeg.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je eet {item} op terwijl {it_subj} nog warm is.",
+          "tags": [
+            "scheidbaar",
+            "bijzin",
+            "voornaamwoord"
+          ]
+        }
+      ]
+    },
+    "mantel": {
+      "items": [
+        "reismantel",
+        "geleerdenmantel"
+      ],
+      "draag": [
+        {
+          "text": "Je trekt {item} aan.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        "Je slaat {item} om je schouders.",
+        {
+          "text": "Je slaat {item} om en maakt {it} dicht.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ],
+      "trek_uit": [
+        {
+          "text": "Je doet {item} uit.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Rustig doe je {item} uit.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je maakt {item} los en trekt {it} uit.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ]
+    },
+    "insigne": {
+      "items": [
+        "koeriersinsigne",
+        "handelaarsinsigne",
+        "geleerdeninsigne"
+      ],
+      "draag": [
+        {
+          "text": "Je speldt {item} op.",
+          "tags": [
+            "scheidbaar",
+            "werkwoordsvorm"
+          ]
+        },
+        {
+          "text": "Je speldt {item} op je borst.",
+          "tags": [
+            "werkwoordsvorm"
+          ]
+        },
+        {
+          "text": "Trots speld je {item} op.",
+          "tags": [
+            "inversie",
+            "scheidbaar",
+            "werkwoordsvorm"
+          ]
+        },
+        {
+          "text": "Je speldt {item} op, zodat iedereen je rang kan zien.",
+          "tags": [
+            "scheidbaar",
+            "bijzin"
+          ]
+        }
+      ],
+      "trek_uit": [
+        {
+          "text": "Je haalt {item} af.",
+          "tags": [
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Voorzichtig haal je {item} af.",
+          "tags": [
+            "inversie",
+            "scheidbaar"
+          ]
+        },
+        {
+          "text": "Je maakt {item} los en stopt {it} weg.",
+          "tags": [
+            "scheidbaar",
+            "voornaamwoord"
+          ]
+        }
+      ]
     }
   },
   "reaction": {
+    "begroet": {
+      "vriendelijk.bekend": [
+        "{Person} kijkt op en glimlacht: “Fijn {p:je|u} weer te zien!”",
+        "{Person} herkent je meteen en lacht: “Hé, daar {p:ben je|bent u} weer!”",
+        "{Person} zwaait vrolijk naar je: “Hallo, wat leuk, een bekend gezicht!”",
+        "{Person} steekt blij een hand op: “Dag, hoe gaat het ermee?”"
+      ],
+      "formeel.bekend": [
+        "{Person} kijkt op en knikt beleefd: “Goedendag, fijn {p:je|u} weer te zien.”",
+        "{Person} richt zich vriendelijk tot je: “Wat kan ik vandaag voor {p:je|u} doen?”",
+        "{Person} herkent je en knikt: “Goedendag, welkom terug.”",
+        "{Person} kijkt op en glimlacht even: “Ah, welkom terug.”"
+      ],
+      "druk.bekend": [
+        "{Person} knikt kort zonder echt op te kijken: “Dag, ik luister.”",
+        "{Person} herkent je en knikt kort: “Dag, {p:zeg het maar|zegt u het maar}.”",
+        "{Person} steekt snel een hand op: “Dag! Snel dan, ik heb het druk.”",
+        "{Person} kijkt even op en knikt: “Dag, waarmee kan ik helpen?”"
+      ],
+      "nors.bekend": [
+        "{Person} bromt: “O, {p:jij|u} weer.”",
+        "{Person} fronst, maar knikt dan toch: “Wat {p:wil je|wilt u}?”",
+        "{Person} kijkt even op en knikt stug: “Dag.”",
+        "{Person} bromt iets dat op een groet lijkt: “Ja, ja, dag.”"
+      ]
+    },
     "bedankt": {
       "vriendelijk": [
         "{Person} glimlacht: “Wat fijn, hartelijk bedankt!”",
@@ -523,11 +1264,23 @@
         "{Person} straalt: “{p:Dank je wel|Dank u wel}!”",
         "{Person} knikt blij: “Heel vriendelijk, bedankt.”"
       ],
+      "vriendelijk.bekend": [
+        "{Person} herkent je meteen en lacht: “Wat leuk, een bekend gezicht, hartelijk bedankt!”",
+        "{Person} glimlacht: “Fijn {p:je|u} weer te zien, en {p:dank je|dank u} wel!”",
+        "{Person} neemt {it} blij aan: “{p:Jij|U} denkt ook altijd aan mij, bedankt!”",
+        "{Person} straalt: “Daar is mijn vaste helper weer, wat attent!”"
+      ],
       "formeel": [
         "{Person} knikt: “Dat is in orde, bedankt.”",
         "{Person} maakt een korte notitie: “Goed ontvangen, hartelijk dank.”",
         "{Person} controleert {it} zorgvuldig en zegt: “Alles klopt.”",
         "{Person} noteert de ontvangst in een register: “{p:Dank je|Dank u}.”"
+      ],
+      "formeel.bekend": [
+        "{Person} herkent je en knikt: “Weer zorgvuldig gedaan, hartelijk dank.”",
+        "{Person} kijkt op en glimlacht even: “Goed om {p:je|u} weer te zien, {p:dank je|dank u}.”",
+        "{Person} neemt {it} aan en knikt: “Op {p:jou|u} kan ik altijd rekenen, bedankt.”",
+        "{Person} noteert de ontvangst: “Zoals altijd in orde, bedankt.”"
       ],
       "druk": [
         "{Person} knikt kort: “Bedankt.”",
@@ -547,10 +1300,21 @@
         "{Person} zwaait je na: “Goede reis, en tot de volgende keer!”",
         "{Person} knikt tevreden: “Mag het nog iets zijn?”"
       ],
+      "vriendelijk.bekend": [
+        "{Person} herkent je en glimlacht: “Ha, een vaste klant, veel plezier ermee!”",
+        "{Person} lacht: “Fijn {p:je|u} weer te zien, tot de volgende keer!”",
+        "{Person} zegt hartelijk: “Leuk dat {p:je|u} weer langskomt, nog een fijne dag!”",
+        "{Person} knikt tevreden: “Altijd een plezier om {p:jou|u} te helpen, tot gauw!”"
+      ],
       "formeel": [
-        "{Person} telt het geld na: “Dat klopt precies.”",
+        "{Person} telt het geld na: “Dat klopt.”",
         "{Person} noteert de verkoop in een kasboek.",
         "{Person} knikt: “{p:Dank je|Dank u} voor de aankoop.”"
+      ],
+      "formeel.bekend": [
+        "{Person} knikt herkennend en telt het geld na: “Dat klopt, zoals altijd.”",
+        "{Person} noteert de verkoop en kijkt op: “{p:Je|U} bent hier geen onbekende meer.”",
+        "{Person} telt het geld na: “Goed om {p:je|u} weer te zien, en {p:dank je|dank u} voor de aankoop.”"
       ],
       "druk": [
         "{Person} knikt kort: “Volgende!”",
@@ -610,10 +1374,14 @@
     }
   },
   "status": {
-    "betaald": "De prijs is {price}.",
-    "ontvangen": "Je ontvangt {price}.",
-    "over": "Je hebt nog {left}.",
-    "leeg": "Je hebt geen geld meer."
+    "betaald": "Je betaalt {price:cijfer}.",
+    "ontvangen": "Je ontvangt {price:cijfer}.",
+    "over": "Je hebt nog {left:cijfer}.",
+    "leeg": "Je hebt geen geld meer.",
+    "honger": "Je hebt minder honger.",
+    "verzadigd": "Je hebt geen honger meer.",
+    "dorst": "Je hebt minder dorst.",
+    "gelest": "Je hebt geen dorst meer."
   },
   "messages": {
     "status": "De vertelling staat op ‘{mode}’. Typ vertelling volledig, vertelling kort of vertelling uit om dat te veranderen.",

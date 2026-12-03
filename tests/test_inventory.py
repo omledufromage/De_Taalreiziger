@@ -74,10 +74,14 @@ with TemporaryDirectory() as temp:
         refusal = run('geef sleutel aan samira')
         assert 'quest inleveren' not in refusal and 'Samira' in refusal, refusal
         assert game.s == before
-        assert 'Je doet de zijdeur van het slot' in run('ontgrendel zijdeur')
+        unlocked = run('ontgrendel zijdeur')      # the echo variant is random: whichever it is names the door and the lock
+        assert game.s['foundation'].get('unlocked_doors'), game.s['foundation']
+        assert 'zijdeur' in unlocked and 'slot' in unlocked and 'Onbekend' not in unlocked, unlocked
         assert '1/12' in run('bekijk sleutelring')
         assert 'binnendeur' not in game.s['foundation'].get('opened_doors', ())
-        assert 'Je opent de zijdeur' in run('open zijdeur')
+        opened = run('open zijdeur')
+        assert game.s['foundation'].get('opened_doors'), game.s['foundation']
+        assert 'zijdeur' in opened and 'Onbekend' not in opened, opened
         run('noord')
         assert game.s['room'] == 'r0_0_15'
 

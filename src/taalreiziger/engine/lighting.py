@@ -4,6 +4,7 @@ from taalreiziger.content_loader import load_content
 CONTENT = load_content(__name__)
 
 from taalreiziger.records import objects
+from taalreiziger.engine import echo
 from taalreiziger.engine.world_clock import clock_minutes, is_night
 from taalreiziger.language.answer_quality import strip_article
 
@@ -108,7 +109,8 @@ def handle(game, command):
             goods[OIL] -= 1
             light['oil_minutes'] = light_duration(LANTERN)
             game.save()
-            print(CONTENT.text('handle_print_16'))
+            if not echo.act(game, 'vul', item=echo.item_record(save, OIL)):
+                print(CONTENT.text('handle_print_16'))
         return True
     if verb == 'doof' or verb == 'gebruik' and current == STAFF:
         if name != current:

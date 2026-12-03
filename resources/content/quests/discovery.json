@@ -2,7 +2,7 @@
   "module": "discovery",
   "texts": {
     "invitation_return": "Wil je hiermee aan de slag? Typ quest neem {title}",
-    "room_text_return": "{value} valt je op."
+    "room_text_return": "{value}: daar moet je even naar kijken."
   },
   "answers": {},
   "feedback": {}

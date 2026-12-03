@@ -15,19 +15,88 @@
       "Put on a garment. Try draag hemd."
     ],
     [
+      "trek <kledingstuk> aan",
+      "Hetzelfde als draag. Probeer trek laarzen aan.",
+      "Same as draag. Try trek laarzen aan."
+    ],
+    [
+      "doe <kledingstuk> aan",
+      "Hetzelfde als draag. Probeer doe reismantel aan.",
+      "Same as draag. Try doe reismantel aan."
+    ],
+    [
+      "doe <kledingstuk> om",
+      "Hetzelfde, vooral voor een sjaal. Probeer doe sjaal om.",
+      "The same, mostly for a scarf. Try doe sjaal om."
+    ],
+    [
+      "gesp <kledingstuk> om",
+      "Hetzelfde, vooral voor een riem. Probeer gesp riem om.",
+      "The same, mostly for a belt. Try gesp riem om."
+    ],
+    [
+      "zet <kledingstuk> op",
+      "Hetzelfde, vooral voor een muts. Probeer zet muts op.",
+      "The same, mostly for a woolly hat. Try zet muts op."
+    ],
+    [
+      "speld <kledingstuk> op",
+      "Hetzelfde, vooral voor een gilde-insigne. Probeer speld koeriersinsigne op.",
+      "The same, mostly for a guild badge. Try speld koeriersinsigne op."
+    ],
+    [
+      "trek <kledingstuk> uit",
+      "Trek een kledingstuk uit. Probeer trek laarzen uit.",
+      "Take off a garment. Try trek laarzen uit."
+    ],
+    [
       "doe <kledingstuk> uit",
-      "Trek een kledingstuk uit.",
-      "Take off a garment."
+      "Hetzelfde als trek … uit.",
+      "Same as trek … uit."
+    ],
+    [
+      "doe <kledingstuk> af",
+      "Hetzelfde, vooral voor een sjaal of muts.",
+      "The same, mostly for a scarf or woolly hat."
+    ],
+    [
+      "zet <kledingstuk> af",
+      "Hetzelfde, vooral voor een muts.",
+      "The same, mostly for a woolly hat."
+    ],
+    [
+      "haal <kledingstuk> af",
+      "Hetzelfde, vooral voor een gilde-insigne.",
+      "The same, mostly for a guild badge."
+    ],
+    [
+      "gesp <kledingstuk> los",
+      "Hetzelfde als doe … af, vooral voor een riem.",
+      "Same as doe … af, mostly for a belt."
+    ],
+    [
+      "speld <kledingstuk> los",
+      "Hetzelfde als haal … af, vooral voor een gilde-insigne.",
+      "Same as haal … af, mostly for a guild badge."
+    ],
+    [
+      "maak <kledingstuk> los",
+      "Hetzelfde als doe … af. Probeer maak sjaal los.",
+      "Same as doe … af. Try maak sjaal los."
     ]
   ],
   "notes": [
+    [
+      "Het tweede deel (aan, om, op, uit, af, los) komt achteraan: trek laarzen aan.",
+      "The particle (aan, om, op, uit, af, los) goes at the end: trek laarzen aan."
+    ],
     [
       "Je begint met een linnen hemd, een wollen broek en leren laarzen.",
       "You start in a linen shirt, wool trousers and leather boots."
     ],
     [
       "Koop gewone kleding op de markt met koop <kledingstuk>. Je krijgt het uniformstuk bij 3 XP en het gilde-insigne bij 8 XP in dat beroep.",
-      "Buy ordinary clothes at a market with koop <kledingstuk>. You earn the uniform piece at 3 XP and the guild insignia at 8 XP in that profession."
+      "Buy ordinary clothes at a market with koop <kledingstuk>. You earn the uniform piece at 3 XP and the guild badge at 8 XP in that profession."
     ]
   ],
   "related": [

@@ -214,6 +214,11 @@ class number(_Value):
         raise ValueError('a count has no kort form')
 
 
+def copper(n):
+    """A copper amount as a typed `money` value (for texts that print it with a form: `{pay:cijfer}`)."""
+    return money(n, 'koper')
+
+
 def label(n, coin='koper'):
     """The amount in the `cijfer` form (the legacy `{coin_label}`); copper unless a coin type is given."""
     return format(money(n, coin), 'cijfer')

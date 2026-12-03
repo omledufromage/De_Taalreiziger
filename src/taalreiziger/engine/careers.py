@@ -1,12 +1,13 @@
 """Profession enrolment, supervised placements and pay for verified work."""
-from taalreiziger.engine import purse
+from taalreiziger.engine import echo, purse
+from taalreiziger.engine.money import copper
 
 from taalreiziger.content_loader import load_content
 from taalreiziger.records.economy import amount as economy_amount
 
 CONTENT = load_content(__name__)
 
-from taalreiziger.engine.professions import GUILD_BOARD, JOBS, PROFESSIONS
+from taalreiziger.engine.professions import GUILD_BOARD, JOBS, NOOD_JOBS, PROFESSIONS, echo_variants
 from taalreiziger.engine.world_clock import advance_clock, clock_minutes
 
 CHOICE_XP = 3
@@ -23,7 +24,7 @@ RECOVERY_PAY = economy_amount('wages', 'careers.recovery_pay', 'pay')
 TRAVEL_FUND = economy_amount('other', 'careers.travel_fund', 'amount')
 TRAINING_JOBS = 2
 
-JOB_IDS = {job['id'] for catalog in (JOBS, GUILD_BOARD) for jobs in catalog.values() for job in jobs}
+JOB_IDS = {job['id'] for catalog in (JOBS, GUILD_BOARD) for jobs in catalog.values() for job in jobs} | {job['id'] for job in NOOD_JOBS}
 
 
 def fresh():
@@ -194,6 +195,15 @@ def present_job(game, job, *, mode, pay, selected=False):
     print(CONTENT.text('present_job_print_2'))
 
 
+def remainder_line(mode, pay):
+    """The line after the answer echo: what the answer earned, per mode."""
+    if mode == 'new':
+        return CONTENT.text('accept_answer_print_echo', pay=copper(pay))
+    if mode == 'training':
+        return CONTENT.text('accept_answer_print_7_echo')
+    return CONTENT.text('accept_answer_print_2_echo', pay=copper(pay))
+
+
 def accept_answer(game, answer, at_workpost, at_recovery_site):
     save = game.s
     f = save['foundation']
@@ -206,7 +216,8 @@ def accept_answer(game, answer, at_workpost, at_recovery_site):
         print(CONTENT.text('accept_answer_print_4'))
         return
     profession = f['profession']
-    eligible = JOBS['koerier'] if recovery else (*JOBS[profession], *board_jobs(f))
+    # k1-k3 stay resolvable: a save made before the n-pool may hold a pending recovery job from the courier list
+    eligible = (*NOOD_JOBS, *JOBS['koerier']) if recovery else (*JOBS[profession], *board_jobs(f))
     job = next((job for job in eligible if job['id'] == f.get('job_info')), None)
     if job is None:
         clear_job(f)
@@ -247,7 +258,12 @@ def accept_answer(game, answer, at_workpost, at_recovery_site):
     advance_clock(save, SHIFT_HOURS * 60)
     check_qualification(game)
     game.save()
-    if mode == 'new':
+    # The answer echo says what the correct answer means; the remainder line says what it earned (spec 02, 10.1 B3).
+    # Without echo content (or a remainder text) the old line stays.
+    remainder = remainder_line(mode, pay)
+    if remainder and echo.answer(game, echo_variants(job)):
+        print(remainder)
+    elif mode == 'new':
         print(CONTENT.text('accept_answer_print', pay=pay))
     elif mode == 'training':
         print(CONTENT.text('accept_answer_print_7'))
@@ -267,9 +283,20 @@ def work_command(game, raw, at_workpost, at_recovery_site):
     if recovery:
         if not at_recovery_site:
             print(CONTENT.text('work_command_print_6'))
+        elif raw == 'werk' and f['job_pending']:
+            # CR1-1: bare `werk` re-reads the pending job (also an old k1-k3) whatever the pay; the answer path checks pay and limit
+            job = next((j for j in (*NOOD_JOBS, *JOBS['koerier']) if j['id'] == f.get('job_info')),
+                       NOOD_JOBS[career['recovery_count'] % len(NOOD_JOBS)])
+            pay = repeat_pay(save, RECOVERY_PAY)
+            if pay:
+                present_job(game, job, mode='recovery', pay=pay)
+            else:  # no pay now: the text only (the heading template carries the pay), then the limit; the job stays pending
+                if 'title' in job:
+                    print(job['title'])
+                print(job['text'])
+                show_recovery_limit(save)
         elif pay := repeat_pay(save, RECOVERY_PAY):
-            job = JOBS['koerier'][career['recovery_count'] % len(JOBS['koerier'])]
-            present_job(game, job, mode='recovery', pay=pay)
+            present_job(game, NOOD_JOBS[career['recovery_count'] % len(NOOD_JOBS)], mode='recovery', pay=pay)
         else:
             show_recovery_limit(save)
         return True

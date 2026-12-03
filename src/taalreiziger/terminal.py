@@ -31,6 +31,7 @@ from taalreiziger.language.answer_quality import grade, normalize, strip_article
 from taalreiziger.quests.discovery import person_names
 from taalreiziger.language import person_names as person_names_text
 from taalreiziger.engine import advancement
+from taalreiziger.engine import needs
 from taalreiziger.engine import reward_perks
 from taalreiziger.engine import campaign_rewards
 from taalreiziger.story import campaign_journal
@@ -149,7 +150,7 @@ def fresh():
                 ending=None, schoolProgress={},sentenceProgress={},savedWords=[],
                 magicSettings={'highlight':'off','help':'independent','nouns':True},
                 profile={'name':CONTENT.text('fresh_return_profile_name'),'gender':'unspecified','race':'mens','specialisation':'ontdekkingsreiziger'},
-                wilderness={'tips':True,'thirst':0,'hunger':0,'turns':0,'apples':0,'water':0},
+                wilderness={'tips':True,'thirst':0,'hunger':0,'turns':0,'apples':0,'water':0,**needs.DEFAULTS},
                 lighting=lighting.fresh(), worldClock={'day':0,'minute':480},promptMode='standaard',acceptedQuests=[],trackedQuest=None,
                 foundation=foundation.fresh())
 
@@ -179,7 +180,8 @@ def prompt_text(s,r):
     elif not label:label=CONTENT.text('prompt_text_label')
     elif quest_system.done(s,tracked):label='✓ '+label
     else:label+=' '+quest_system.progress(s,tracked)
-    w=s['wilderness'];second=CONTENT.text('prompt_text_second', value=w['thirst'], value_2=w['hunger'], label=label)
+    need_words=needs.prompt_words(s)
+    second=CONTENT.text('prompt_text_second', needs=need_words, label=label) if need_words else CONTENT.text('prompt_text_second_no_needs', label=label)
     if mode=='uitgebreid':second+=CONTENT.text('prompt_text', value=len(s['visited']), value_2=len(ROOMS), value_3=s['correct'], value_4=s['attempted'], value_5=len(s['acceptedQuests']))
     return first+'\n'+second+'\n>> '
 
@@ -218,6 +220,7 @@ def load(slot):
     if not saved.get('clothingInitialized'):
         out['wear'] = appearance.starter_wear() | out['wear']
     if not isinstance(out.get('wilderness'),dict):out['wilderness']={}
+    needs.repair(out['wilderness'])
     for key,val in fresh()['wilderness'].items():out['wilderness'].setdefault(key,val)
     for key in ('thirst', 'hunger', 'turns', 'apples', 'water'):
         if type(out['wilderness'][key]) is not int:
@@ -860,9 +863,34 @@ class Game:
             if key not in self.s['done']:self.s['done'].append(key);self.save()
             transit.observe(self)
             print(CONTENT.text('action_print_27_message', value=it['nl'], value_2=lighting.item_tags(it), value_3=it.get('description', r['intro'])));return
-        if s in {'drink','drink water'}:
+        if s in {'drink','drink water','drink wat water','drink een slok water'}:
             if w['water']<1:print(CONTENT.text('action_print_3'))
-            else:w['water']-=1;w['thirst']=max(0,w['thirst']-40);print(CONTENT.text('action_print_4'));self.save()
+            elif w['thirst']<1:foundation.refuse_need('thirst')
+            else:
+                w['water']-=1;w['thirst']=max(0,w['thirst']-40);self.save()
+                if not echo.act(self, 'drink', item=echo.item_record(self.s, 'water'), need_left=w['thirst']):
+                    print(CONTENT.text('action_print_4'))
+            return
+        if s in {'eet','eet appel','eet een appel'}:
+            # PT1-1: works in every room. `eet appel` eats a plucked wild apple first (it was picked here and now, and
+            # `pluk appel` is the way to get one), else a bought apple from the bag; bare `eet` says what to type.
+            if s=='eet':foundation.eat_usage();return
+            wild=w['apples']>0
+            if not wild and foundation.bought_apples(self.s)<1:print(CONTENT.text('action_print_9'))
+            elif w['hunger']<1:foundation.refuse_need('hunger')
+            else:
+                if wild:w['apples']-=1
+                else:foundation.use_bought_apple(self.s)
+                w['hunger']=max(0,w['hunger']-25);self.save()
+                if not echo.act(self, 'eet', item=echo.item_record(self.s, 'appel'), need_left=w['hunger']):
+                    print(CONTENT.text('action_print_10'))
+            return
+        if s in {'vul','vul fles','vul de fles','vul water'}:
+            if f in {'bron','waterput'}:
+                w['water']+=1;self.save()
+                if not echo.act(self, 'vul', item=echo.item_record(self.s, 'water')):
+                    print(CONTENT.text('action_print_11'))
+            else:print(CONTENT.text('action_print_12'))
             return
         if not f:return None
         if s.startswith('onderzoek '):
@@ -889,14 +917,6 @@ class Game:
             return
         if s in {'pluk bes','pluk bessen'}:
             print(CONTENT.text('action_print_7') if f=='bessenstruik' else CONTENT.text('action_print_8'))
-            return
-        if s in {'eet','eet appel','eet een appel'}:
-            if w['apples']<1:print(CONTENT.text('action_print_9'))
-            else:w['apples']-=1;w['hunger']=max(0,w['hunger']-25);print(CONTENT.text('action_print_10'));self.save()
-            return
-        if s in {'vul','vul fles','vul de fles','vul water'}:
-            if f in {'bron','waterput'}:w['water']+=1;print(CONTENT.text('action_print_11'));self.save()
-            else:print(CONTENT.text('action_print_12'))
             return
         return None
     def quiz(self):
@@ -1045,6 +1065,12 @@ class Game:
         return True
 
     def run(self,cmd):
+        snap=needs.begin(self)
+        handled=self._run(cmd)
+        if needs.finish(self,snap,' '.join(cmd.lower().strip().split())) and self.autosave:persist(self.slot,self.s)
+        return handled
+
+    def _run(self,cmd):
         if player_reports.intercept(self, cmd, MELDINGEN, quest_lookup):
             return True
         self.previous_room = self.s['room']
@@ -1053,7 +1079,12 @@ class Game:
         echo.begin_command(self)  # also for an empty line: it ends a streak of repeated echoes
         if not s:return True
         if natural_commands.route(self, s, self.dispatch):return True
-        return self.dispatch(s)
+        handled = self.dispatch(s)
+        if handled and s in {'praat', 'spreek'}:      # CR1-4: a bare `praat` answered by a module is contact too
+            people = self.people(self.room)
+            if people:
+                echo.mark_talked(self, people[0])
+        return handled
 
     def dispatch(self, s, probe=False):
         """Run one normalised command. With `probe`, stop before the generic fallbacks and say whether a
@@ -1067,6 +1098,8 @@ class Game:
                 or guilds.handle(self, s)):
             return True
         if self.darkness_blocks(s):
+            return True
+        if doors.handle_phrase(self, s):        # `doe/maak <deur> open`, `doe <deur> van het slot`, before the crafting `maak`
             return True
         if followup_practice.run(self, s) or language_practice.run(self, s):
             return True
@@ -1229,7 +1262,7 @@ class Game:
             for a in WORLD['areas']:print(str(a['id']+1).rjust(2),a['name'])
         elif re.fullmatch(CONTENT.text('run'),s):
             print(CONTENT.text('run_print_24'))
-        elif s.startswith('lidwoorden') or s=='dehet' or (s.startswith('onderzoek ') and self.room.get('feature')) or s in {'pluk appel','pluk appels','pluk bes','pluk bessen','eet','eet appel','eet een appel','drink','drink water','vul','vul fles','vul de fles','vul water'}:self.action(s)
+        elif s.startswith('lidwoorden') or s=='dehet' or (s.startswith('onderzoek ') and self.room.get('feature')) or s in {'pluk appel','pluk appels','pluk bes','pluk bessen','eet','eet appel','eet een appel','drink','drink water','drink wat water','drink een slok water','vul','vul fles','vul de fles','vul water'}:self.action(s)
         elif s.startswith('onderzoek '):self.action(s)
         elif s in {'inventaris', 'tas'}:
             carried_items.show_inventory(self.s)
@@ -1237,7 +1270,7 @@ class Game:
             print(CONTENT.text('run_print_25'))
         elif s=='personage':
             print(CONTENT.text('run_print_26'),self.s['profile'].get('name') or self.slot,CONTENT.text('run_print_27'),len(self.s['visited']))
-            print(CONTENT.text('run_print_28'),self.s['correct'],CONTENT.text('run_print_29'),self.s['attempted'],CONTENT.text('run_print_30'),self.wild['hunger'],CONTENT.text('run_print_31'),self.wild['thirst'])
+            print(CONTENT.text('run_print_28'),self.s['correct'],CONTENT.text('run_print_29'),self.s['attempted'],CONTENT.text('run_print_31', thirst=needs.stage_word(self.s,'thirst')),CONTENT.text('run_print_30', hunger=needs.stage_word(self.s,'hunger')))
             print(CONTENT.text('run_print_32'),money_format.purse_short(purse.purse_of(foundation.initialize(self.s))) + CONTENT.text('run_print_33'),len(self.s['foundation']['learning_evidence']))
             f = self.s['foundation']
             profession = f['profession'] if f['career']['started'] else CONTENT.text('profession_none')
@@ -1249,10 +1282,9 @@ class Game:
         elif s=='neem' or s=='pak' or s.startswith('neem ') or s.startswith('pak '):
             self.take_item(s.partition(' ')[2])
         elif s=='draag':
-            it=self.room['item'];iid=it['id']
-            if iid not in self.s['inventory']:print(CONTENT.text('run_print_39'))
-            elif it['slot']=='voorwerp':print(CONTENT.text('run_print_40'))
-            else:self.s['wear'][it['slot']]=iid;self.save();print(CONTENT.text('run_print_42_message', value=it['nl']))
+            appearance.wear_usage()
+        elif s.partition(' ')[0]=='draag':
+            appearance.wear_refused(s.partition(' ')[2])
         elif s in {'praat','spreek'} or s.startswith(('praat ','spreek ')):
             target = normalize(s.partition(' ')[2])
             people = self.people(self.room)
@@ -1263,6 +1295,10 @@ class Game:
                 names = natural_commands.names_of(people)
                 print(CONTENT.text('run_print_44_message', names=names))
             else:
+                if not (speaker is self.room and guilds.recognized(self)):
+                    echo.greet(self, speaker)       # [R31] a known person's greeting, before the dialogue
+                else:
+                    echo.mark_talked(self, speaker)
                 words = mark_nouns(speaker['dialogue'], self.s['magicSettings'].get('nouns', True))
                 print(dialogue(speaker['npc'], words))
                 if speaker is self.room:

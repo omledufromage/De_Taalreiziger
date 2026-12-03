@@ -7,7 +7,7 @@
     "stages_1_answers_2": "kustboot {FARE} {HOURS}",
     "stages_1_answers_3": "boot {FARE} koperstukken {HOURS} uur",
     "stages_sources_1_text": "Neverwinter naar Luskan: kustboot, {FARE} koperstukken en {HOURS} uur. De boot neemt reizigers met handbagage mee. Koop een nieuw biljet voor een volgende rit.",
-    "1_sources_2_text": "De brief moet binnen dertig uur in Luskan zijn. Budget: 45 koperstukken. Gewone karavaan: {ORDINARY_FARE} koperstukken en {ORDINARY_HOURS} uur. Snelle karavaan: {FAST_FARE} koperstukken en {FAST_HOURS} uur.",
+    "1_sources_2_text": "De brief moet binnen 30 uur in Luskan zijn. Budget: {BUDGET:cijfer}. Gewone karavaan: {ORDINARY_FARE} koperstukken en {ORDINARY_HOURS} uur. Snelle karavaan: {FAST_FARE} koperstukken en {FAST_HOURS} uur.",
     "city": "Neverwinter / Luskan",
     "stages_1_title": "Binnen dertig uur naar Luskan",
     "stages_1_goal": "Vergelijk de vervoeropties en beveel er één aan voor de reiziger met de handbrief.",

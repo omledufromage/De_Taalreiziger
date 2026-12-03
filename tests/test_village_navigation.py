@@ -102,7 +102,8 @@ with TemporaryDirectory() as tmp:
         assert ' (Typ open binnendeur.)' in command('kijk')
         assert 'Samira' not in command('kijk oost')
         assert 'binnendeur is dicht' in command('oost') and game.s['room'] == 'r0_1_0'
-        assert 'Je opent de binnendeur' in command('open deur')
+        command('open deur')
+        assert 'binnendeur' in game.s['foundation']['opened_doors']
         assert '- Samira' in command('kijk oost')
         command('oost')
         assert game.s['room'] == 'r0_1_1'
@@ -138,7 +139,9 @@ with TemporaryDirectory() as tmp:
         for direction in ('oost', 'oost'):
             command(direction)
         assert 'Typ ontgrendel zijdeur' in command('open zijdeur')
-        assert 'Je doet de zijdeur van het slot. De deur is nog dicht.' in command('ontgrendel zijdeur')
+        unlocked = command('ontgrendel zijdeur')
+        assert 'zijdeur' in game.s['foundation']['unlocked_doors'] and 'zijdeur' not in game.s['foundation'].get('opened_doors', ())
+        assert 'De deur is nog dicht' in unlocked and 'Typ open zijdeur' in unlocked
         game = terminal.Game('village')
         assert 'Typ open zijdeur' in command('noord')
         assert game.s['room'] == 'r0_1_3'
@@ -146,7 +149,8 @@ with TemporaryDirectory() as tmp:
         saved = (saves / 'village.json').read_bytes()
         assert 'Typ open zijdeur' in command('ontgrendel zijdeur')
         assert (saves / 'village.json').read_bytes() == saved
-        assert 'Je opent de zijdeur' in command('open zijdeur')
+        command('open zijdeur')
+        assert 'zijdeur' in game.s['foundation']['opened_doors']
         game = terminal.Game('village')
         command('noord')
         assert game.s['room'] == 'r0_0_15'

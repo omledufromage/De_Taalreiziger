@@ -69,7 +69,7 @@ with tempfile.TemporaryDirectory() as tmp:
   g.s['room']=guild;g.s['foundation']['purse'] = purse.from_legacy(0);g.save()
   assert 'WERK' in cmd('werk')
   job=next(j for j in foundation.PROFESSION_JOBS[g.s['foundation']['profession']] if j['id']==g.s['foundation']['job_info'])
-  assert 'Correct begrepen' in cmd('werk antwoord '+job['answers'][0])
+  assert 'niet de gezochte' not in cmd('werk antwoord '+job['answers'][0])
   assert purse.purse_value(g.s['foundation'])>=25
  terminal.SAVES,terminal.BACKUPS=old
 print('PASS alpha5: directed roads, all four towns, new descriptions, tasks and delayed rewards, no double pay, recovery jobs, persistence')

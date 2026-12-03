@@ -28,7 +28,7 @@
     "perform_print_10": "Herken eerst de sjaal met quest herken.",
     "perform_print_11": "Lees de huisregel opnieuw. Wat mag iedereen lezen? Wie kan een gesloten briefje bezorgen?",
     "perform_print_12": "Zelfcheck: schrijf één korte zin voor hetzelfde publiek. Bij een openbaar bericht laat je namen en herkenningsdetails weg.",
-    "perform_print_13": "Je krijgt 24 koperstukken en 1 beroepservaring als koerier.",
+    "perform_print_13": "Je krijgt {REWARD:cijfer} en 1 beroepservaring als koerier.",
     "perform_print_14": "Gebruik quest lees, quest herken, quest kies of quest inleveren.",
     "perform_print_16": "Kies eerst hoe je het bericht bezorgt.",
     "perform_assessment_limits": "Vaste antwoorden. Geen vrije grammatica beoordeeld.",

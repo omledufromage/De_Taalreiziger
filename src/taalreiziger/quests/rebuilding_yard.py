@@ -5,9 +5,12 @@ from taalreiziger.content_loader import load_content
 CONTENT = load_content(__name__)
 
 from taalreiziger.engine import foundation
+from taalreiziger.records.economy import amount as economy_amount, money as economy_money
 from taalreiziger.language.answer_quality import strip_article
 
 KEY = 'rebuilding_yard:priorities'
+REWARD = economy_amount('quests', 'rebuilding_yard:priorities', 'reward')
+REWARD_MONEY = economy_money('quests', 'rebuilding_yard:priorities', 'reward')
 TITLE = CONTENT.title
 LEVEL = CONTENT.level
 START = 'fd_nw_works_office'
@@ -102,7 +105,7 @@ def perform(game, action):
             return True
         boards, reason, result = PLANS[choice]
         task.update(committed=choice, complete=True)
-        foundation.finish_paid_quest(game.s, 'geleerde', 25, {
+        foundation.finish_paid_quest(game.s, 'geleerde', REWARD, {
             'task': KEY, 'attempts': task['attempts'], 'uitkomst': choice,
             'planken': boards, 'reden': reason,
             'result': CONTENT.feedback('perform_result'),
@@ -110,7 +113,7 @@ def perform(game, action):
         })
         game.save()
         print(CONTENT.text('perform_print_13_message', result=result))
-        print(CONTENT.text('perform_print_9'))
+        print(CONTENT.text('perform_print_9', REWARD=REWARD_MONEY))
     else:
         print(CONTENT.text('perform_print_10'))
     return True

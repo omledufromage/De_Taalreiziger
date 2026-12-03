@@ -41,7 +41,7 @@ Each help topic is a JSON file in `resources/help/commands/`; character-creation
 
 A module's Dutch is in its content file (`resources/content/<kind>/<module>.json`), read through `CONTENT = load_content(__name__)` (the loader is `src/taalreiziger/content_loader.py`; `src/taalreiziger/paths.py` says where the `resources/` folders are) with a literal key: `CONTENT.text('key', field=value)`, `CONTENT.feedback(...)`, `CONTENT.answers(...)`. `python3 tools/validate_content.py` reads the code and asks that every key the code uses exists, that every key in the file is used, and that each text has exactly the template fields the code passes.
 
-Sometimes the code is ready before the text: a new message, or an old message that should now show an amount. Two lists at the top of `tools/validate_content.py` let the code land first. Both are empty now; an entry is temporary and is removed as soon as the text exists.
+Sometimes the code is ready before the text: a new message, or an old message that should now show an amount. Two lists at the top of `tools/validate_content.py` let the code land first. They are usually empty; an entry is temporary and is removed as soon as the text exists.
 
 - **A new key.** The code reads it with `optional_text(CONTENT, 'key', fallback, **fields)` from `src/taalreiziger/engine/pending_content.py`, and the key goes in `PENDING_KEYS` as `(module, 'texts', 'key')`. Until the key exists, `optional_text` returns the fallback, filled with the same fields: the text the game printed before, an existing `CONTENT.text(...)`, or `None` when the caller then prints nothing extra. The key must be a literal; `optional_text` is accepted only for a key in `PENDING_KEYS`, and a plain `CONTENT.text` of a key that does not exist yet is an error even when the key is listed (it would fail when the game runs).
 - **A new field in an existing text.** The code already passes the field (`CONTENT.text('key', reward=amount)`) while the text still has the old literal; Python ignores a field the text does not use, so the old text prints unchanged. The key goes in `PENDING_FIELDS`. The text may use fewer fields than the code passes, never other ones.
@@ -68,29 +68,51 @@ What the styling means, for anyone writing text that the terminal prints (the st
 
 ## Narrated echo
 
-After a short command (`koop brood`, `neem folder`, `geef pakket aan Fien`) the game tells the player's own action in one natural Dutch sentence, optionally followed by one reaction from the person involved, then the existing status line (*Je betaalt 3 koperstukken.*). The echo is reading input: never graded, never evidence. The engine is `src/taalreiziger/engine/echo.py`; every Dutch word is in `resources/content/engine/echo.json`. When a variant cannot be filled from known data, or the content is missing, nothing is printed and the command prints its old terse line: the echo never prints wrong or half-filled Dutch.
+After a short command (`koop brood`, `neem folder`, `geef pakket aan Fien`, `draag sjaal`, `open deur`, `paard voer`) the game tells the player's own action in one natural Dutch sentence, optionally followed by one reaction from the person involved, then the status lines (*De prijs is 3 koperstukken.*). The echo is reading input: never graded, never evidence. The engine is `src/taalreiziger/engine/echo.py`; every Dutch word is in `resources/content/engine/echo.json` (generic texts) or in a module's content file (quest and task echoes). When a variant cannot be filled from known data, or the content is missing, nothing is printed and the command prints its old terse line: the echo never prints wrong or half-filled Dutch.
 
 ### Setting
 
 `vertelling` shows the mode; `vertelling volledig|kort|uit` changes it (help page `resources/help/commands/vertelling.json`). It is saved as `magicSettings.echo`; a save without it gets `volledig`.
 
-- `volledig` (default): echo, reaction, status line.
-- `kort`: echo and status line, no reaction. A refused offer prints the plain refusal line instead of a reaction.
+- `volledig` (default): echo, reaction, status lines.
+- `kort`: echo and status lines, no reaction. A refused offer prints the plain refusal line instead of a reaction.
 - `uit`: the old terse lines.
-- Repeat guard: the third and later identical action in a row (same action, item and room) shows the `kort` form.
-- Answer echoes inside quests (the museum interview) belong to the quest and are not affected by the setting.
+- Repeat guard: the third and later identical action in a row (same action, item and room, with no other command in between) shows the `kort` form.
+- Answer echoes (the museum interview, `werk antwoord`, `opdracht antwoord`) are shown in every mode, `uit` included (`ANSWER_ECHO_ALWAYS = True` in `echo.py`); the reaction that goes with them only in `volledig`. See "Answer echoes".
+
+### The action table
+
+Every echoing action is a row of `ACTIONS` in `src/taalreiziger/engine/echo.py`; the engine and the validator read the same table, and `echo.act` returns False for an action that is not in it.
+
+| Column | Meaning | Today |
+|---|---|---|
+| `minimum` | variants the generic list `echo.<action>` needs | 5: `neem`, `koop`, `in_rugzak`, `geef`, `eet`; 3: the rest |
+| `person` | a person takes part: the generic list needs a safe variant that starts with `{Person}` | `geef`, `bied_aan` |
+| `count` | the hook may pass a count: `{count}` and `{item_count}` are allowed | `koop` |
+| `money` | the price line `status.<money>` and the money tail (see "Status lines") | `koop`, `voer`: `betaald`; `verkoop`: `ontvangen` |
+| `need` | the hook passes `need_left`: a hunger or thirst line follows the echo | `eet`: `honger`; `drink`: `dorst` |
+| `items` | item-only: no `echo.<action>`, only `item.<id>.<action>` for the listed ids | `vul`: `water`, `lampolie`; `voer`: `owned_horse` |
+| `exclusive` | these items never fall back to a group or the generic list | `koop`, `verkoop`: `owned_horse` |
+
+The actions: `neem`, `koop`, `verkoop`, `in_rugzak`, `uit_rugzak`, `geef`, `bied_aan`, `draag` (`draag`, `trek … aan` and the other put-on forms), `trek_uit` (`trek … uit`, `doe … uit` and the other take-off forms), `eet`, `drink`, `vul`, `open`, `ontgrendel`, `voer`.
+
+- `vul` is item-only because the container differs (*je fles* for `water`, *je lantaarn* for `lampolie`): a generic text would be wrong for one of them. `echo.vul` is an error; each listed item's own list needs the minimum and a safe variant.
+- An exclusive item (the horse) has no generic list to fall back to, so its own list needs at least 3 variants (`EXCLUSIVE_MINIMUM`) and a safe one. A missing own list of an item-only or exclusive item is a report: the old line prints.
+- `voer` is in `SOMETIMES_FREE`: with a feed voucher nothing is paid and no `{price}` is passed, so its list needs a variant without `{price}`.
 
 ### `echo.json`
 
 | Section | Content |
 |---|---|
 | `person_titles` | lower-case title words (`bewaker`, `koopvrouw` ...) used to read NPC names |
-| `echo.<action>` | variants per action: `neem`, `koop`, `verkoop`, `in_rugzak`, `uit_rugzak`, `geef`, `bied_aan` |
-| `item.<item_id>.<action>` | optional item-specific variants, preferred over `echo.<action>` |
+| `echo.<action>` | the generic variants of an action of the table (not for an item-only action) |
+| `item.<item_id>.<action>` | optional item-specific variants, preferred over the group and `echo.<action>`; required for item-only and exclusive items |
 | `item_group.<name>` | optional: `{"items": [item IDs], "<action>": [variants]}`, one block of variants shared by several items (see "Item groups") |
-| `reaction.<event>.<manner>[.bekend]` | generic reaction pools; events `bedankt`, `verkoopt`, `koopt_in`, `weigert` |
-| `status.betaald`, `status.ontvangen` | the price line after `koop` / `verkoop` (must contain `{price}`) |
-| `status.over`, `status.leeg` | optional: the money left after `koop` / `verkoop` (see "Money left"); `over` must contain `{left}` |
+| `reaction.<event>.<manner>` | generic reaction pools; events `bedankt`, `verkoopt`, `koopt_in`, `weigert`, `begroet`; every event needs a pool for each of the four manners; `begroet` is known-only (`echo.KNOWN_ONLY_EVENTS`): only `reaction.begroet.<manner>.bekend` pools, all four manners, a plain pool is an error |
+| `reaction.<event>.<manner>.bekend` | optional: the pool for a person the player knows (see "People") |
+| `status.betaald`, `status.ontvangen` | the price line of the money column (must contain `{price}`) |
+| `status.over`, `status.leeg` | optional: the money left (see "Status lines"); `over` must contain `{left}` |
+| `status.honger`, `status.verzadigd`, `status.dorst`, `status.gelest` | the need lines after `eet` and `drink` (no fields, end with a period) |
 | `messages.status`, `.set`, `.usage` | texts of the `vertelling` command (only field: `{mode}`) |
 
 A variant is a string, or `{"text": "...", "tags": ["scheidbaar", "inversie"]}`. Tags name the grammar point the variant models (`scheidbaar`, `inversie`, `bijzin`, `voornaamwoord`, `meewerkend_voorwerp` ...); they are for review and are not printed.
@@ -102,35 +124,45 @@ A variant is a string, or `{"text": "...", "tags": ["scheidbaar", "inversie"]}`.
 | `{item}` / `{Item}` | de folder / De folder | `nl` with a lower-case article, or `proper` |
 | `{item_bare}` | folder | an article; not for `proper` items |
 | `{item_een}` | een folder; laarzen; een paar leren laarzen | `indef`, else `number` + `countable: true`; not for `proper` |
-| `{item_deze}` | deze folder / dit mes | `number`; not for `proper` |
+| `{item_deze}` | deze folder / dit mes | `number`; not for `proper`, not for `countable: false` (*deze lampolie*) |
 | `{it}` / `{It}` / `{it_subj}` | hem, ze, het / Hij, Ze, Het / hij, ze, het | `pronoun` |
-| `{n:ligt\|liggen}` | the singular or plural form of any word pair | `number` (in a variant with `{item_een}`: `indef_number` if set) |
+| `{n:ligt\|liggen}` | the singular or plural form of any word pair | `number` (in a variant with `{item_een}` or `{item_count}`: `indef_number` if set; with a count: see below) |
 | `{person}` / `{Person}` | Linde, koopvrouw Linde / Koopvrouw Linde | see "People" below |
 | `{p_subj}` / `{P_subj}`, `{p_obj}`, `{p_poss}` | ze, haar, haar / hij, hem, zijn | `npc_pronoun` |
 | `{p:je\|u}` | the first form for `je`, the second for `u` (any pair: `{p:je\|uw}`, `{p:dank je\|dank u}`) | `npc_register` |
-| `{price}` | the amount as the game writes it | passed by `koop` / `verkoop` |
+| `{price}` | the amount, a typed money value: bare = `cijfer`, or `{price:woord}` ... | an action with a money column (`koop`, `verkoop`, `voer`), or an answer echo that declares it |
+| `{count}` | the count: bare *3* | an action with the count column (`koop`), when the hook passed a count |
+| `{item_count}` | 1: *een brood* (as `{item_een}`); above 1: *3 broden*, `{item_count:woord}` *drie broden*, *3 porties drinkwater*, *2 paar leren laarzen* | as `{count}`; the plural is the item's `plural` field, else the head noun's lexicon plural; unknown for `proper`, for `countable: false` without `plural`, for a pair item without `plural`, without a lexicon plural, and for 0 |
+
+In a variant with `{count}` or `{item_count}`, `{n:…\|…}` follows the count (1: the item's number, else plural); `{item_count}` together with `{item}`, `{Item}`, `{item_deze}` or `{item_een}` and an `{n:…}` field is refused (ambiguous). `{price}` in a count variant is the total. `{item_count:kort}` and `{count:kort}` are errors (the form prints no count), and `{item_count}` takes no agreement pair. The `koop` hook passes the count as a plain number, so today only the bare `{count}` fills; `{count:woord}` and `{count:kist|kisten}` drop out at run time (the validator, which fills with a typed number, does not see it): write `{item_count:woord}` for a count in words.
 
 The capitalised forms exist only to start a sentence. **Safe** fields are present whenever the data is valid: `{item}`, `{Item}`, `{Person}`, `{price}`. A variant that uses any other field is dropped for an item or person whose data does not give it, so the safe variants carry the cases where data is missing. A variant that combines `{item_een}` with `{item}`, `{Item}` or `{item_deze}` and an `{n:…}` field is refused (its agreement would be ambiguous).
 
 ### Item data
 
-On item records in `resources/data/items/` (`trade.json`, `clothing.json`, `room_items.json`, `equipment.json`):
+On item records in `resources/data/items/` (`trade.json`, `clothing.json`, `room_items.json`, `equipment.json`), and on the door fixtures (`kind: door`) in `resources/data/fixtures/interactive.json`:
 
 - `nl`: the name with its article in lower case (`de reizigersrugzak`). A title keeps the capitals of its own words: `"nl": "de Speld van Twee Vakken"` with `"proper": true`. A name without an article (`Prisma`) is allowed only with `proper` and must start with a capital.
 - `number`: `sg` | `pl`. A `het` name is singular; a head noun marked `pluralOf` in the lexicon is plural; otherwise unknown, never assumed singular.
 - `countable`: `true` | `false` (mass nouns: *water*, *meel*). Unknown means no `{item_een}`.
 - `pronoun`: `hem` | `ze` | `het`. `het` only for a singular het-name; a plural takes `ze`. A de-noun may inherit `hem`/`ze` from `resources/data/noun_lexicon.json`.
 - `indef`: the indefinite phrase when the rule is wrong (*een portie drinkwater*, *een paar leren laarzen*). Required for a singular het-name with an inflected adjective: `het groene handelaarsvest` takes `"indef": "een groen handelaarsvest"`.
+- `plural`: the bare plural phrase for `{item_count}` and `koop <aantal> <ding>` (*porties drinkwater*, *flesjes lampolie*, *paar leren laarzen*); a non-empty text, not on a `proper` item. Without it the plural is built from the lexicon plural of the head noun (*kleine tekening* → *kleine tekeningen*). A pair item (`number: pl`, `indef_number: sg`, *een paar leren laarzen*) needs it: without it the item has no plural.
 - `indef_number`: `sg` | `pl`, only with `indef`, when the phrase's number differs from the item's (*een paar leren laarzen*: `number: pl`, `indef_number: sg`, so *Er ligt een paar leren laarzen*).
+
+Two echo items are not inventory things: a door is its fixture record (`echo.fixture_record`), and the horse is the item `owned_horse` in `equipment.json` (`echo.horse_record`), never placed in an inventory.
 
 ### People
 
-On a resident's room record, or a roaming NPC's record in `resources/data/npcs/`:
+On a resident's room record (the region files in `resources/data/regions/`), or a roaming NPC's record in `resources/data/npcs/`:
 
 - `npc_pronoun`: `zij` | `hij`. `npc_register`: `je` | `u`. `npc_manner`: `vriendelijk` (default) | `formeel` | `druk` | `nors`; it picks the reaction pool and says nothing about *je* or *u*.
 - `npc_short_name`: the name used mid-sentence (`Marrit` for *Mandendrager Marrit*); it must not start with a capitalised title.
-- `npc_reactions`: `{"<event>": [variants]}`, this person's own reactions.
+- `npc_reactions`: `{"<event>": [variants]}`, this person's own reactions (at least 3 per event).
+- `npc_known_after`: a non-empty list of quest, lesson or contract ids (as `quest_system.all_ids`; Fien and Ilse have `["contract:caravan"]`). When any of them is done the player *knows* the person: `echo.known(game, record)` is True and the reaction picks the `.bekend` pool first. A hook passes `known=echo.known(game, person_record)`: `koop`/`verkoop` (the seller), `paard koop`/`verkoop` (the stable resident), `echo.offer_refused` (the person) and the parcel hand-in, where it is read *before* `quest_state` becomes `complete`, so nobody greets the player as known at the hand-in that makes them known. Nothing is saved for it: it is read from the quest state.
 - `{person}` is, in this order: `npc_short_name`; `npc` when it is one word; `npc` with its first word lower-cased when that word is in `person_titles` (*koopvrouw Linde*); otherwise unknown. `{Person}` is `{person}` capitalised, or the raw `npc` value, so it is always available.
+
+**A `.bekend` pool** (`reaction.bedankt.formeel.bekend`) is optional per event and manner. When present it has at least 3 variants and passes every check of a plain pool (fields, address forms only through `{p:…}`, one variant without `{p:…}` and the pronoun fields, length). Order when the player knows the person: the manner's `.bekend` pool, the manner's plain pool, `vriendelijk.bekend`, `vriendelijk`.
 
 ### Writing rules
 
@@ -138,13 +170,36 @@ On a resident's room record, or a roaming NPC's record in `resources/data/npcs/`
 - Never a title and a name mid-sentence as the raw `npc` (*Je geeft het aan Koopvrouw Linde*): use `{person}` mid-sentence, `{Person}` at the start.
 - In reactions, address the player only through `{p:je|u}`: no bare *je, jij, jou, jouw, u, uw, alsjeblieft, alstublieft*, *dank je*, *dank u* inside the quotes. The narrator's *je* outside the quotes is the player and is fine. An NPC's own `npc_reactions` may use bare forms that match its `npc_register`.
 - No money in the text (*koperstuk*, *goud*, *3 kp* ...): only `{price}`.
-- An echo is one sentence ending in a period, at most 120 characters after filling; a reaction at most 160 (one narration sentence and one spoken sentence in curly quotes “…”).
-- Minimum variants: 5 for `neem`, `koop`, `in_rugzak`, `geef`; 3 for `verkoop`, `uit_rugzak`, `bied_aan`; 3 per reaction pool. Each `echo.<action>` needs at least one safe variant; for `geef` and `bied_aan` it starts with `{Person}`. Each reaction pool needs one variant without `{p:…}` and the pronoun fields, so an NPC without `npc_register` or `npc_pronoun` still reacts. Variants differ in structure (inversion, separable verb, pronoun, subordinate clause), not only in words.
+- An echo is one sentence ending in a period, at most 120 characters after filling; a reaction at most 160 (one narration sentence and one spoken sentence in curly quotes “…”). The validator fills every list with the sample items and people of `tools/echo_samples.py`, and a counted list also with the counts 1, 3 and 12.
+- Minimums: see the action table; 3 per reaction pool. Each `echo.<action>` needs at least one safe variant; for `geef` and `bied_aan` it starts with `{Person}`. Each reaction pool needs one variant without `{p:…}` and the pronoun fields, so an NPC without `npc_register` or `npc_pronoun` still reacts. Variants differ in structure (inversion, separable verb, pronoun, subordinate clause), not only in words.
+- Echo texts must not say more than happened: an `open` or `ontgrendel` echo does not take the player through the door (moving is a separate command).
 - No tussentaal in generic pools; only an NPC's own `npc_reactions` may use it, marked as the language conventions require.
 
 ### Selection and reactions
 
-The engine collects the item's own variants, else its group's, else the action's; drops variants with unknown fields; skips the last two used for that key; and picks at random (seed with the `TAALREIZIGER_ECHO_SEED` environment variable for reproducible transcripts). The reaction is the first that exists of: the quest's own (`reaction_*` keys in the quest's content), the NPC's `npc_reactions.<event>`, the generic pool for the NPC's manner (the `.bekend` pool first when the player knows the NPC), the `vriendelijk` pool. The same NPC never gives the same reaction twice in a row. Refusals (no money, item absent, full inventory) print no echo.
+The engine tries the item's own list, then its group's, then `echo.<action>` (not for an item-only action, and not after the own list for an exclusive item); in each list it drops variants with unknown fields; it moves to the next list when none is left; it skips the last two used for that list and picks at random (seed with the `TAALREIZIGER_ECHO_SEED` environment variable for reproducible transcripts). The reaction is the first that exists of: the quest's own (`reaction_*` in the module's `echoes`), the NPC's `npc_reactions.<event>`, the generic pool for the NPC's manner (the `.bekend` pool first when the player knows the NPC), the `vriendelijk` pool. The same NPC never gives the same reaction twice in a row. Refusals (no money, item absent, full inventory, already worn, door already open) print no echo.
+
+**With a count above 1** (`koop 3 broden`) only echo variants with `{count}` or `{item_count}` are used; a list without one falls through to the next list (an item's own `koop` list without count variants hands over to the group or the generic list). A reaction with an item field (`{item}`, `{it}` ...) is dropped at a count above 1, since it speaks of one thing; a reaction without item fields fits every count. Reaction pools cannot use the count fields (the validator refuses them), so a reaction to a counted purchase is one without item fields. The validator reports a generic list of a counted action with fewer than 3 count variants (`COUNT_MINIMUM`).
+
+### Status lines
+
+`act` prints, after the echo and the reaction, in this order:
+
+1. The price line `status.<money column>` (`betaald`, `ontvangen`), unless the chosen echo variant already used `{price}`. A hook that charged nothing (the feed voucher) passes `status=False`: no price line.
+2. The need line of `eet` / `drink` when the hook passes `need_left`: `status.verzadigd` / `status.gelest` at 0, else `status.honger` / `status.dorst` (the first falls back to the second when absent).
+3. The change line (`change_text`, built by `money_format.change_line` from `resources/content/engine/money.json`, never copied into `echo.json`) when change was given.
+4. The money left when the hook passes `left`: `status.over` with `{left}`, or `status.leeg` when the balance is exactly zero (without `status.leeg`, `status.over` is printed for zero too). `{left}` is only for these lines.
+
+Status lines are information, not narration: they print in `volledig` and `kort` and when the repeat guard shortens the echo, never in `uit` or when the echo drops out (the command then prints its old line, and the change line itself). Write typed fields in `status.*` with an explicit form (`{price:cijfer}`, `{left:cijfer}`); a bare one is a report now (`STATUS_FORMS_ARE_ERRORS = False`). Any key under `status` that is not in the table above is an error.
+
+### Answer echoes and quest reactions (`echoes`)
+
+A module content file (`resources/content/<kind>/<module>.json`) may have a group `echoes`: keys `echo_<name>` (an answer echo: one sentence with a period, at most 120 characters) and `reaction_<name>` (a quest reaction: narration plus one spoken sentence in “…”, at most 160), each a non-empty list of variants in the `echo.json` shape. The code reads one with `CONTENT.variants('echo_<name>')` (a literal key; the entries, not filled). Fields: item, person and agreement fields, plus the fields the module declares for that key in `echo_fields`: `"echo_fields": {"echo_contract_choice": ["price"]}` (the code passes them as `price=...`; a declared `price`, `count` or `left` is a typed value, any other declared field is plain text without a form). Address forms in a reaction only through `{p:…|…}`; no money literal. `tools/validate_content.py` checks the module (keys used by the code and keys in `echoes` must match) and each list (`check_echoes`). A single-string `texts.reaction_*` stays valid as one variant.
+
+- **Answer echo** (`echo.answer(game, variants, **fields)`): after a correct answer only, it says what the answer means, never the verdict. Shown in every mode (D2). Used by `werk antwoord` (`src/taalreiziger/engine/careers.py`, lists `echo_<job>` in `resources/content/engine/professions.json`) and `opdracht antwoord` (`foundation.run`, `echo_contract_choice` in `foundation.json`).
+- **Quest reaction** (`echo.answer_reaction(game, variants, person)`): only in `volledig`; Ilse's `reaction_contract_accepted`, only in her room. Inside `echo.act` a quest passes its reaction list as `quest_reaction=` (Fien's `reaction_parcel_handin`).
+- **Remainder line** (`<old key>_echo`): when the old terse line says the action *and* something else (a hint, the pay, the next step), the writer adds `<old key>_echo` in the same content file with only the something-else, and the hook prints it after the echo: `run_print_84_echo`, `run_print_16_echo` (foundation), `accept_answer_print_echo`, `_2_echo`, `_7_echo` (careers), `handle_print_3_echo` (doors), `handle_print_5_echo`, `handle_print_17_echo` (owned_mount). The old line stays for `uit` and the fallback.
+- **All or nothing**: a hook prints echo and remainder only when it has both; otherwise the old line prints as it was, so the player never gets half the new output and half the old.
 
 ### Item groups
 
@@ -159,26 +214,51 @@ An `item_group` gives several items the same variants for one action without rep
 }
 ```
 
-- Order of precedence: the item's own `item.<item_id>.<action>`, then the group that lists the item, then `echo.<action>`. The engine tries these lists in turn and takes the first one with a variant it can fill; when every variant of a list drops out for missing data, it moves on to the next list. Each list keeps its own memory of recent choices.
-- `items` is a non-empty list of existing item IDs; every other key is an action from `ACTIONS`. An item may be in only one group per action.
+- `items` is a non-empty list of existing item IDs; every other key is an action from `ACTIONS` (not an item-only one). An item may be in only one group per action.
 - The group's variants follow the same rules as `echo.<action>` (fields, one sentence, a period, the length limit). They need no minimum number and no safe variant, because `echo.<action>` catches every item the group cannot fill.
 - An item in a group that also has its own `item.<item_id>.<action>` is not an error: its own variants win, and `python3 tools/validate_content.py --reports` lists it so the group entry can be dropped. `python3 tools/echo_samples.py --key item_group` prints the group variants.
 
-### Money left
+### Counted purchases: `koop <aantal> <ding>`
 
-After a `koop` or `verkoop` that printed an echo, the game prints one more line with the money the player still has, on its own line after the price line: *Je betaalt 3 koperstukken.* / *Je hebt nog 12 koperstukken.*
+`koop 3 broden`, `koop drie brood`, `koop 2 flesjes lampolie`, `koop 2 paar wandelschoenen` (`foundation.run`, helpers `parse_quantity`, `quantity_keys`, `countable_for_quantity`):
 
-- `status.over` is that line, with `{left}`: the balance written the same way as `{price}`. `{left}` is only for this line; an echo variant cannot use it.
-- `status.leeg` replaces it when the balance is exactly zero (*Je hebt geen geld meer.*). It needs no field. Without `status.leeg`, `status.over` is printed for a zero balance too.
-- Both are optional: without `status.over` no balance line is printed. Any other key under `status` is an error.
-- The balance line belongs to the echo. It is printed in `volledig` and `kort`, and also when the repeat guard shortens the echo; it is not printed in `uit`, or when the echo drops out and the command prints its old terse line.
-- Only `koop` and `verkoop` pass the balance (`left=` and `left_empty=` in `echo.act`, called from `src/taalreiziger/engine/foundation.py`). Another action gets a balance line only when its call passes `left`.
+- The count is 1 to 10 (`MAX_QUANTITY`), in digits or words; 0 or above 10 prints `buy_count_range`; a word that is not a number before a counted noun prints `buy_count_invalid`.
+- The noun may be the singular name, the item's plural phrase, the plural head noun alone (*reismantels*), or the plural phrase with its unit word left out or in the singular (*flesje lampolie*). A singular count with a plural noun (`1 broden`) buys one. A plural without a count (`koop gebreide mutsen`) prints `buy_usage`. A head noun shared by several goods asks `buy_which` (`{options}`: the names, joined with `run_print_108` and `buy_which_or`).
+- A count above 1 only for an item that is `countable: true` or has a known plural, never for a `proper` item or the backpack, lantern and key ring (`buy_count_not_countable`).
+- All or nothing: when stock, room, the 999 limit or money is short, nothing is bought, and the refusal names the lot with `{items}` (*3 broden*, digits; `buy_count_stock`, `buy_count_room`, `buy_count_too_many`, `buy_count_money`). Without the echo the purchase prints `buy_count_message`.
+- One echo for the lot: the hook passes `count=` and the total `price`. A plain `koop <ding>` passes no count, so every variant fits.
 
-### Adding an echo
+### Commands the echo teaches
 
-1. Engineer: add the action to `ACTIONS` in `src/taalreiziger/engine/echo.py` (minimum variants, whether a person takes part) and call `echo.act(game, action, item=..., person=..., event=..., status=..., price=...)` after the action has succeeded; when it returns False, print the old terse line.
-2. Writer: add `echo.<action>` (and the reaction pools for a new event) to `echo.json`, and the data fields of the items and NPCs the command touches.
-3. Check: `python3 tools/validate_content.py` (errors; `--reports` lists all items and NPCs with missing data; the name-article rule is an error (`ECHO_NAMES_ARE_ERRORS = True`); `--strict-names` is kept for the reports-only setting). `python3 tools/echo_samples.py [--key <action>]` prints every variant filled with the fixed sample items and people, with `-` where a variant drops out; the taalcoach reviews that output.
+The verbs the echo uses work as commands, so the player can type what the echo just showed:
+
+- Doors (`doors.handle_phrase`, before the crafting `maak`): `doe <deur> open` and `maak <deur> open` = `open <deur>`; `doe <deur> van het slot` = `ontgrendel <deur>`. Only for a door of the current room; anything else falls through.
+- Clothing (`appearance.handle`): put on with `draag`, `trek … aan`, `doe … aan`, `doe … om`, `gesp … om`, `zet … op`, `speld … op` (echo `draag`); take off with `trek … uit`, `doe … uit`, `doe … af`, `zet … af`, `haal … af`, `gesp … los`, `maak … los`, `speld … los` (echo `trek_uit`). Any verb works for any garment.
+- The object may carry `de`/`het` or a possessive (`je`, `jouw`, `mijn`: *trek je jas uit*). A bare noun of at least 4 letters resolves to the owned garment whose name ends with it (*sjaal* for *wollen sjaal*), or asks `handle_which` (`{options}`, joined with `show_worn_print_6` and `handle_which_or`) when several fit. A bare noun that names an owned magic item (`mantel`, `ring` ...), and `speld <klasse> op`, never resolve here: they fall through to their own commands.
+- Usage line (`wear_usage`, [R35]): bare `trek`, bare `doe`, bare `draag` (the refusal branch of `terminal.py` takes `draag <thing>` only), a wear verb (`doe`, `trek`, `zet`, `gesp`, `speld`) with a garment but no particle (`doe muts`; the garment is any known one, owned or not), and an object that is only articles or possessives (`draag het`, `trek de aan`). An object that names no garment falls through (`doe deur open`). `haal … los` and `maak … af` are not accepted.
+- Wearing what is already worn prints `handle_already_worn` (a refusal, no echo); swapping clothes in a slot echoes only the new item.
+
+### Greeting (`begroet`)
+
+`echo.greet(game, person)` runs in the generic `praat`/`spreek` branch of `terminal.py` before the NPC's dialogue (not when a quest, story or guild handler answers first; for a recognised guild member only `echo.mark_talked`). The visit lives in `game.echo_state` (`visit_room`, `visit_known`, `talked`), session only, nothing saved: `echo.begin_command` starts a new visit when the room differs from `visit_room` and reads `echo.known` once for the people present then. `natural_commands.talk` marks `talked` for a topic conversation (`praat X over Y`, `vraag X naar Y`), which never greets.
+
+### Doors and the stable
+
+- Doors (`src/taalreiziger/engine/doors.py`): `ontgrendel` (the `op slot` door with the key) echoes `ontgrendel` and then `handle_print_3_echo` (the door is still closed, the `open` hint); `open` echoes `open`. The item is the door's fixture. No echo when the door is already open, locked without the key, or the target is wrong.
+- Stable (`src/taalreiziger/quests/owned_mount.py`, `act`): `paard koop` (echo `koop`, event `verkoopt`, then `handle_print_5_echo`), `paard verkoop` (echo `verkoop`, event `koopt_in`), `paard voer` (echo `voer`, no reaction). The item is `owned_horse`, the person the stable resident; the money tail is the table's, with typed values. With a feed voucher `voer` passes `status=False` and no balance, then prints `handle_print_17_echo`. When the echo drops out the old line prints and `announce_change` prints the change. `paard reis` is movement: no echo.
+
+### Recipes
+
+**A new echoing action.**
+1. Engineer: add a row to `ACTIONS` (see the table) and call `echo.act(game, action, item=..., person=..., event=..., price=..., ...)` after the state change and `game.save()`, on the success branch only; when it returns False, print the old terse line.
+2. Writer: add `echo.<action>` (or the `item.<id>.<action>` lists of an item-only action), the reaction pools for a new event (all four manners), a `<old key>_echo` remainder where the old line says more than the action, and the data fields of the items and NPCs the command touches.
+3. Check: `python3 tools/validate_content.py` (errors; `--reports` lists items and NPCs with missing data; the name-article rule is an error, `ECHO_NAMES_ARE_ERRORS = True`). `python3 tools/echo_samples.py [--key <action>]` prints every variant filled with the sample items and people, with `-` where a variant drops out; the taalcoach reviews that output.
+
+**A reaction pool.** Add `reaction.<event>.<manner>` (or `.<manner>.bekend`) with at least 3 variants: narration, then one spoken sentence in “…”; address only through `{p:…|…}`; at least one variant without `{p:…}` and the pronoun fields; no count fields. For a `.bekend` pool, give the people it is meant for an `npc_known_after`.
+
+**A counted variant.** In `echo.koop` (or an item's own `koop` list), write the item through `{item_count}` and let the agreement follow it: *Je koopt {item_count} voor {price}.*, *{Person} pakt {item_count:woord} voor je in.* Do not combine `{item_count}` with another item-name field and `{n:…}`. Give the items that may be counted a `plural` where the lexicon rule fails (*porties groentesoep*, *paar lage wandelschoenen*). Keep at least 3 count variants in the generic list.
+
+**Text the code waits for.** When the engineer's code is ready before the Dutch, it reads the key with `optional_text` and lists it in `PENDING_KEYS` (see "Content keys the code waits for"); when the writer adds the key, the validator fails with "now exist: remove from PENDING_KEYS" until the engineer removes the entry.
 
 ## Numbers and coins
 

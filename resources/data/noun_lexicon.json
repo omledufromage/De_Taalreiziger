@@ -1335,7 +1335,9 @@
   "dennenappel": {
     "article": "de",
     "en": "pine cone",
-    "source": "vocabulary"
+    "source": "vocabulary",
+    "pronoun": "hem",
+    "plural": "dennenappels"
   },
   "deportatie": {
     "article": "de",
@@ -1554,6 +1556,13 @@
     "contextRequired": true,
     "en": "",
     "source": "supplement"
+  },
+  "drinkfles": {
+    "article": "de",
+    "en": "water bottle",
+    "source": "supplement",
+    "pronoun": "ze",
+    "plural": "drinkflessen"
   },
   "drinkwater": {
     "article": "het",
@@ -2892,7 +2901,9 @@
   "kiezelsteen": {
     "article": "de",
     "en": "pebble",
-    "source": "vocabulary"
+    "source": "vocabulary",
+    "pronoun": "hem",
+    "plural": "kiezelstenen"
   },
   "kijker": {
     "article": "de",

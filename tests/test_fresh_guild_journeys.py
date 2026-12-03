@@ -148,7 +148,7 @@ with TemporaryDirectory() as tmp, patch.multiple(
         act(game, 'beroep ' + role, 'betaalde opleiding')
         for exercise in JOBS[role]:
             act(game, 'werk', exercise['text'])
-            act(game, 'werk antwoord ' + exercise['answers'][0], 'Correct begrepen')
+            act(game, 'werk antwoord ' + exercise['answers'][0])
         assert game.s['foundation']['profession_xp'][role] == 3
         assert role in game.s['foundation']['career']['qualified']
         first, advanced = GUILD_BOARD[role]

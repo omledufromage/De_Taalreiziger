@@ -20,7 +20,7 @@
     "stages_2_prompt": "Typ quest antwoord <kar brug/kar boot> <gratis/4 koper>.",
     "stages_2_followup": "Je krijgt één veerbon. Die wordt gebruikt bij je volgende overtocht.",
     "stages_2_location": "De veersteiger aan de Zuidoever",
-    "1_sources_2_text": "Ik heb één schoudertas bij me. Ik moet over twintig minuten aan de steiger aan de overkant zijn. Ik wil maximaal vijf koperstukken betalen. Te voet kom ik te laat.",
+    "1_sources_2_text": "Ik heb één schoudertas bij me. Ik moet over twintig minuten aan de steiger aan de overkant zijn. Ik wil maximaal {BUDGET:beide} betalen. Te voet kom ik te laat.",
     "1_sources_2_location": "het plein van de noordelijke oever",
     "stages_1_writing_prompt": "Schrijf een kort reisadvies aan Simeon.",
     "stages_1_writing_checklist": "Noem het vaarmiddel, de prijs en de tijd in minuten.",

@@ -36,8 +36,17 @@ SAMPLE_ITEMS = {
     'vest': {'id': 'vest', 'nl': 'het groene handelaarsvest', 'number': 'sg', 'countable': True, 'pronoun': 'het',
              'indef': 'een groen handelaarsvest'},
     'drinkwater': {'id': 'drinkwater', 'nl': 'het drinkwater', 'number': 'sg', 'countable': False, 'pronoun': 'het',
-                   'indef': 'een portie drinkwater'},
+                   'indef': 'een portie drinkwater', 'plural': 'porties drinkwater'},
+    'brood': {'id': 'brood', 'nl': 'het brood', 'number': 'sg', 'countable': True, 'pronoun': 'het'},
+    'appel': {'id': 'appel', 'nl': 'de appel', 'number': 'sg', 'countable': True, 'pronoun': 'hem'},
+    'soep': {'id': 'groentesoep', 'nl': 'de groentesoep', 'number': 'sg', 'countable': False, 'pronoun': 'ze',
+             'indef': 'een portie groentesoep'},
+    'lampolie': {'id': 'lampolie', 'nl': 'de lampolie', 'number': 'sg', 'countable': False, 'pronoun': 'ze',
+                 'indef': 'een flesje lampolie'},
     'speld': {'id': 'speld', 'nl': 'de Speld van Twee Vakken', 'number': 'sg', 'pronoun': 'ze', 'proper': True},
+    'paard': {'id': 'owned_horse', 'nl': 'het paard', 'number': 'sg', 'countable': True, 'pronoun': 'het'},   # B4: the exclusive horse
+    'zijdeur': {'id': 'community_side_door', 'nl': 'de zijdeur', 'number': 'sg', 'countable': True, 'pronoun': 'ze'},   # B4: door fixtures
+    'binnendeur': {'id': 'community_interior_door', 'nl': 'de binnendeur', 'number': 'sg', 'countable': True, 'pronoun': 'ze'},
     'onbekend': {'id': 'onbekend', 'nl': 'de sleutel'},                      # missing data: only {item} works
     'lang': {'id': 'lang', 'nl': 'de afgestempelde bruikleenfiche van de bibliothecaris', 'number': 'sg',
              'countable': True, 'pronoun': 'ze'},                            # the longest name, for the length limits
@@ -49,11 +58,16 @@ SAMPLE_PEOPLE = {
     'titel': {'npc': 'Koopvrouw Linde', 'npc_pronoun': 'zij', 'npc_register': 'u', 'npc_manner': 'vriendelijk'},
     'onbekende_titel': {'npc': 'Stalmeester Joris', 'npc_pronoun': 'hij', 'npc_register': 'u', 'npc_manner': 'nors'},
     'zonder_voornaamwoord': {'npc': 'Liesbeth'},
+    # B4: the three stable residents (fd_wd_hire_stable, fd_ll_hire_stable, fd_nw_high_stable)
+    'liesbeth': {'npc': 'Liesbeth', 'npc_pronoun': 'zij'},
+    'bram': {'npc': 'Bram', 'npc_pronoun': 'hij'},
+    'maya': {'npc': 'Stalhouder Maya', 'npc_short_name': 'Maya', 'npc_pronoun': 'zij'},
 }
 # Typed samples (spec 03, 3.3): the price is an amount, `left` the purse after the payment, `count` a number.
 SAMPLE_PRICE = money(12, 'koper')
 SAMPLE_LEFT = purse(0, 2, 15)
 SAMPLE_COUNT = number(2)
+SAMPLE_COUNTS = (1, 3, 12)      # a variant with {count} or {item_count} is shown for each (singular, plural, two digits)
 DEFAULT_ITEM = 'folder'
 DEFAULT_PERSON = 'bas'
 
@@ -62,11 +76,12 @@ def uses(template, fields):
     return any(name in fields for name, _ in echo.parse_fields(template))
 
 
-def render(template, item, person):
-    return echo.fill(template, item, person, {'price': SAMPLE_PRICE, 'left': SAMPLE_LEFT, 'count': SAMPLE_COUNT})
+def render(template, item, person, count=None):
+    return echo.fill(template, item, person, {'price': SAMPLE_PRICE, 'left': SAMPLE_LEFT,
+                                              'count': SAMPLE_COUNT if count is None else number(count)})
 
 
-def show_variants(key, templates, lines, *, person_actions=False):
+def show_variants(key, templates, lines, *, person_actions=False, only=None):
     for number, entry in enumerate(templates, 1):
         template = echo.variant_text(entry)
         if template is None:
@@ -75,16 +90,22 @@ def show_variants(key, templates, lines, *, person_actions=False):
         tags = entry.get('tags') if isinstance(entry, dict) else None
         lines.append(f'[{key} #{number}] {template}' + (f'   tags: {", ".join(tags)}' if tags else ''))
         with_person = uses(template, echo.PERSON_FIELDS | {'p'}) or person_actions
-        with_item = uses(template, echo.ITEM_FIELDS | {'n'})
+        with_item = uses(template, echo.ITEM_FIELDS | {'n', 'item_count'})
+        counts = SAMPLE_COUNTS if uses(template, echo.COUNT_FIELDS) else (None,)
         items = SAMPLE_ITEMS if with_item else {DEFAULT_ITEM: SAMPLE_ITEMS[DEFAULT_ITEM]}
+        if only:       # an item-only action (`vul`): shown with its own item only
+            items = {name: item for name, item in items.items() if item.get('id') == only} or items
         people = SAMPLE_PEOPLE if with_person else {DEFAULT_PERSON: SAMPLE_PEOPLE[DEFAULT_PERSON]}
         for item_name, item in items.items():
             for person_name, person in people.items():
-                text = render(template, item, person)
-                label = item_name if not with_person else f'{item_name} / {person_name}' if with_item else person_name
-                if not with_item and not with_person:
-                    label = 'always'
-                lines.append(f'      {label:>34}: ' + (text if text is not None else '-'))
+                for count in counts:
+                    text = render(template, item, person, count)
+                    label = item_name if not with_person else f'{item_name} / {person_name}' if with_item else person_name
+                    if not with_item and not with_person:
+                        label = 'always'
+                    if count is not None:
+                        label += f' x{count}'
+                    lines.append(f'      {label:>34}: ' + (text if text is not None else '-'))
                 if not with_person:
                     break
 
@@ -96,19 +117,21 @@ def sample_lines(key_filter=''):
         key = f'echo.{action}'
         if key_filter in key and templates:
             lines.append('')
-            show_variants(key, templates, lines, person_actions=echo.ACTIONS[action][1])
+            show_variants(key, templates, lines, person_actions=echo.ACTIONS[action].person)
     for item_id, actions in sorted((echo.content().get('item') or {}).items()):
         for action, templates in sorted(actions.items()):
             key = f'item.{item_id}.{action}'
             if key_filter in key:
                 lines.append('')
-                show_variants(key, templates, lines, person_actions=echo.ACTIONS.get(action, (0, False))[1])
+                show_variants(key, templates, lines, person_actions=getattr(echo.ACTIONS.get(action), 'person', False),
+                              only=item_id if getattr(echo.ACTIONS.get(action), 'items', None)
+                              or item_id in getattr(echo.ACTIONS.get(action), 'exclusive', ()) else None)
     for name, group in sorted((echo.content().get('item_group') or {}).items()):
         for action, templates in sorted((group if isinstance(group, dict) else {}).items()):
             key = f'item_group.{name}.{action}'
             if action != 'items' and key_filter in key:
                 lines.append('')
-                show_variants(key, templates, lines, person_actions=echo.ACTIONS.get(action, (0, False))[1])
+                show_variants(key, templates, lines, person_actions=getattr(echo.ACTIONS.get(action), 'person', False))
     for event, manners in sorted((echo.content().get('reaction') or {}).items()):
         for manner, templates in sorted(manners.items()):
             key = f'reaction.{event}.{manner}'
