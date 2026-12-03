@@ -6,8 +6,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / 'src'))
 
-from taalreiziger.terminal import main  # noqa: E402
+from taalreiziger.launcher import main  # noqa: E402   (imports taalreiziger.terminal only to play)
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

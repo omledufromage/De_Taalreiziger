@@ -1,0 +1,16 @@
+{
+  "module": "side_viewer",
+  "texts": {
+    "header": "De Taalreiziger · zijkolom · {character} · {room}",
+    "waiting": "Dit venster wacht op het spel. Start het spel in een ander venster, in dezelfde map van het spel: taalreiziger (of python3 terminal.py).",
+    "stopped": "Het spel is gestopt. Dit venster toont nog de laatste pagina; Ctrl+C sluit het.",
+    "too_narrow": "Te smal: min. 30 kolommen",
+    "unreadable": "Het bestand voor de zijkolom kan niet worden gelezen. (Systeemfout: {reason})",
+    "newer": "Dit bestand komt van een nieuwere versie van het spel. Werk deze kopie van het spel bij, of start de zijkolom in dezelfde map als het spel.",
+    "verbs_heading": "Minder gewone werkwoorden hier:",
+    "footer": "Bijgewerkt om {time} · Ctrl+C sluit dit venster",
+    "no_page": "Nog geen pagina. Typ in het spel help <onderwerp>."
+  },
+  "answers": {},
+  "feedback": {}
+}

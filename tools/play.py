@@ -5,11 +5,13 @@ The game writes its saves to `saves/`, and player error reports (`meld fout`) to
 next to the launcher it runs from. This tool copies
 `terminal.py`, `src/` and `resources/` into a play folder (by default `scratch/play-<name>-<date>/`), pipes
 a list of commands into `NO_COLOR=1 python3 terminal.py` there, and writes the transcript next
-to it. The project's own `saves/` and `meldingen/` are never read or written.
+to it. The project's own `saves/`, `meldingen/` and
+`zijkolom/` are never read or written; the game's side file lands in the play folder's own `zijkolom/`
+(`--zijkolom` copies it next to the transcript).
 
 Safety: the tool works only in folders it created itself (they hold a `.play-folder` marker with
-the project root). Inside the play folder, `terminal.py`, `src/`, `resources/`, `saves/`, `meldingen/` and
-`snapshots/` and everything under them must be real files and folders: a symbolic link there, or a
+the project root). Inside the play folder, `terminal.py`, `src/`, `resources/`, `saves/`, `meldingen/`, `zijkolom/`
+and `snapshots/` and everything under them must be real files and folders: a symbolic link there, or a
 path that resolves outside the play folder or into the project's `saves/` or `meldingen/`, is
 refused, and every path is
 checked again at the moment the tool deletes, copies, reads or runs it.
@@ -40,12 +42,13 @@ from tools.project_copy import PACKAGE_REL, RUNTIME_ITEMS, copy_project
 SCRATCH = ROOT / 'scratch'
 PROJECT_SAVES = ROOT / 'saves'
 PROJECT_REPORTS = ROOT / 'meldingen'
+PROJECT_SIDE = ROOT / 'zijkolom'
 LABEL = re.compile(r'[A-Za-z0-9][A-Za-z0-9_.-]{0,63}')
 QUIT = {'stop', 'quit', 'exit', 'afsluiten'}
 MARKER = '.play-folder'
 # What a play folder holds; nothing under these may be a symbolic link.
 # 'game' is the stale pre-rename copy in an adopted old play folder: never run, but still checked.
-GUARDED = ('terminal.py', *RUNTIME_ITEMS, 'game', 'saves', 'meldingen', 'snapshots')
+GUARDED = ('terminal.py', *RUNTIME_ITEMS, 'game', 'saves', 'meldingen', 'zijkolom', 'snapshots')
 
 
 class PlayError(Exception):
@@ -73,6 +76,8 @@ def play_folder(name='proef', folder=None, day=None):
         raise PlayError(f'refusing to play in {target}: it is inside the project saves/')
     if _inside(target, PROJECT_REPORTS.resolve()):
         raise PlayError(f'refusing to play in {target}: it is inside the project meldingen/')
+    if _inside(target, PROJECT_SIDE.resolve()):
+        raise PlayError(f'refusing to play in {target}: it is inside the project zijkolom/')
     if target.exists() and not target.is_dir():
         raise PlayError(f'refusing to play in {target}: it is not a folder')
     check_tree(target)
@@ -97,6 +102,8 @@ def check_path(folder, path, tree=False):
             raise PlayError(f'refusing to use {path}: it resolves into the project saves/')
         if _inside(real, PROJECT_REPORTS.resolve()):
             raise PlayError(f'refusing to use {path}: it resolves into the project meldingen/')
+        if _inside(real, PROJECT_SIDE.resolve()):
+            raise PlayError(f'refusing to use {path}: it resolves into the project zijkolom/')
         if tree and path.is_dir():
             for base, dirs, files in os.walk(path):
                 for name in dirs + files:
@@ -229,6 +236,17 @@ def snapshots(folder):
     return sorted(path.name for path in base.iterdir() if path.is_dir()) if base.is_dir() else []
 
 
+def copy_side_file(folder, transcript):
+    """Copy the play folder's own side file (written by the game in `<folder>/zijkolom/`) next to the transcript, as
+    `<transcript>.zijkolom.json`. Returns the copy, or None when the run wrote none. Reads only the play folder."""
+    source = check_path(folder, folder / 'zijkolom' / 'zijkolom.json')
+    if not source.is_file():
+        return None
+    target = check_path(folder, folder / (transcript.stem + '.zijkolom.json'))
+    shutil.copyfile(source, target)
+    return target
+
+
 def run_game(folder, commands, args=(), width=80):
     """Run the copied launcher with the commands on stdin; return (exit code, output)."""
     check_tree(folder)
@@ -275,6 +293,7 @@ def parser():
     p.add_argument('--snapshots', action='store_true', help='list the snapshots in the play folder')
     p.add_argument('--transcript', metavar='NAME', help='transcript file name in the play folder (default: transcript-<time>.txt)')
     p.add_argument('--width', type=int, default=80, help='terminal width for the game (default: 80)')
+    p.add_argument('--zijkolom', action='store_true', help="copy the play folder's side file (zijkolom/zijkolom.json: the last help page and state) next to the transcript, as <transcript>.zijkolom.json")
     p.add_argument('--quiet', action='store_true', help='print only the transcript path, not the transcript')
     return p
 
@@ -309,6 +328,9 @@ def main(argv=None):
             code, output = run_game(folder, commands, ['--slot', args.slot] if args.slot else [], args.width)
             _write(folder, name, output)
             _write(folder, transcript.stem + '.commands.txt', ''.join(line + '\n' for line in commands))
+            if args.zijkolom:
+                copied = copy_side_file(folder, transcript)
+                print(f'[play] side file: {copied}' if copied else '[play] no side file was written', file=sys.stderr)
             if not args.quiet:
                 print(output, end='' if output.endswith('\n') else '\n')
             if commands and commands[-1].strip().casefold() not in QUIT:

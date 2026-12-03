@@ -18,12 +18,12 @@ release = json.loads((ROOT / 'resources/data/world_manifest.json').read_text(enc
 assert re.split(r'[-]', release, maxsplit=1)[0] == project['version'], (release, project['version'])
 
 module_name, _, attribute = project['scripts']['taalreiziger'].partition(':')
-assert module_name == 'taalreiziger.terminal' and attribute == 'main'
+assert module_name == 'taalreiziger.launcher' and attribute == 'main'     # dispatches `zijkolom` before importing the game
 assert callable(getattr(importlib.import_module(module_name), attribute))
 
 main_py = ROOT / 'src/taalreiziger/__main__.py'
-assert main_py.is_file() and 'taalreiziger.terminal import main' in main_py.read_text(encoding='utf-8')
+assert main_py.is_file() and 'taalreiziger.launcher import main' in main_py.read_text(encoding='utf-8')
 
 paths = importlib.import_module('taalreiziger.paths')
-assert paths.PROJECT_ROOT == ROOT and paths.SAVES_DIR == ROOT / 'saves' and paths.CONTENT_DIR.is_dir()
+assert paths.PROJECT_ROOT == ROOT and paths.SAVES_DIR == ROOT / 'saves' and paths.REPORTS_DIR == ROOT / 'meldingen' and paths.SIDE_DIR == ROOT / 'zijkolom' and paths.CONTENT_DIR.is_dir()
 print('PASS packaging: version, entry point, __main__, paths')

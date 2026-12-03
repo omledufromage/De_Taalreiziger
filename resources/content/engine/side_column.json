@@ -1,0 +1,20 @@
+{
+  "module": "side_column",
+  "texts": {
+    "verbs_note_later": "Minder gewone werkwoorden: nog niet beschikbaar.",
+    "pointer": "(→ zijkolom: {command})",
+    "not_open_notice": "(De zijkolom is niet open. Typ zijkolom om te lezen hoe je die opent.)",
+    "set_ernaast": "Pagina’s verschijnen nu alleen in de zijkolom.",
+    "set_hier": "Pagina’s verschijnen weer hier (en ook in de zijkolom).",
+    "cleared": "De pagina in de zijkolom is leeggemaakt.",
+    "usage": "Dat kent het spel niet. Je kunt typen:\n  zijkolom: hoe je de zijkolom opent en hoe ze nu staat\n  zijkolom ernaast: pagina’s alleen in de zijkolom\n  zijkolom hier: pagina’s hier en in de zijkolom\n  zijkolom leeg: de pagina in de zijkolom wissen",
+    "mode_hier": "ook hier",
+    "mode_ernaast": "alleen ernaast",
+    "window_open": "open",
+    "window_closed": "niet gevonden",
+    "status": "Zijkolom: open een tweede terminal (of splits deze terminal) en typ daar taalreiziger zijkolom (of python3 terminal.py zijkolom in de map van het spel).\nPagina’s: {pages}.\nVenster: {window}.",
+    "write_failed": "Het bestand voor de zijkolom kon niet worden geschreven. (Systeemfout: {reason})"
+  },
+  "answers": {},
+  "feedback": {}
+}

@@ -24,6 +24,15 @@ ROOT = Path(__file__).resolve().parents[1]
 TESTS = ROOT / 'tests'
 
 
+def side_file_stamp():
+    """(mtime_ns, size) of the project's side file, or None: tests must never write it (docs/design/04, 7.1, 9.4)."""
+    try:
+        stat = (ROOT / 'zijkolom' / 'zijkolom.json').stat()
+    except OSError:
+        return None
+    return stat.st_mtime_ns, stat.st_size
+
+
 def select(filters):
     tests = sorted(TESTS.glob('test_*.py'))
     return [test for test in tests if not filters or any(word in test.name for word in filters)]
@@ -61,6 +70,7 @@ def main(argv=None):
         print(f'run_tests: no tests match {args.filters}', file=sys.stderr)
         return 2
     start = time.monotonic()
+    side_before = side_file_stamp()
     results = []
     with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as pool:
         for future in as_completed([pool.submit(run_one, test, args.timeout) for test in tests]):
@@ -73,6 +83,10 @@ def main(argv=None):
     total = time.monotonic() - start
 
     failures = sorted((r for r in results if r[1] != 0), key=lambda r: r[0].name)
+    wrote_side_file = side_file_stamp() != side_before
+    if wrote_side_file:
+        print('\nFAIL: this run wrote zijkolom/zijkolom.json in the project root. A test that calls main() must patch '
+              'terminal.SIDE_DIR to a temporary folder.', flush=True)
     for test, code, output, _ in failures:
         lines = output.rstrip('\n').splitlines()
         print(f'\n===== FAIL {test.relative_to(ROOT)} (exit code {code}); last {min(args.tail, len(lines))} '
@@ -83,7 +97,7 @@ def main(argv=None):
                                        sorted(results, key=lambda r: -r[3])[:args.slowest]))
     print(f'\n{len(results) - len(failures)} passed, {len(failures)} failed, {len(results)} tests '
           f'in {total:.1f} s (-j {max(1, args.jobs)})')
-    return 1 if failures else 0
+    return 1 if failures or wrote_side_file else 0
 
 
 if __name__ == '__main__':

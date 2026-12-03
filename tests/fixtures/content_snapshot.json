@@ -10770,7 +10770,8 @@
         "run_print_44_message": "Die persoon is hier niet. Je kunt hier praten met {names}.",
         "run_print_47_message": "Je kunt ook vragen: praat {value} over geruchten.",
         "interaction_hint": " (Typ {commands}.)",
-        "profession_none": "nog niet gekozen"
+        "profession_none": "nog niet gekozen",
+        "main_help_zijkolom": "zijkolom: met zijkolom als argument open je de zijkolom in een tweede venster (python3 terminal.py zijkolom)."
       },
       "answers": {
         "quiz_answers": [

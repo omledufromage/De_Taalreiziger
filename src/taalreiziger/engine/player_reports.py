@@ -21,6 +21,7 @@ import tempfile
 import unicodedata
 import uuid
 
+from taalreiziger.engine import side_column
 from taalreiziger.paths import DATA_DIR
 from taalreiziger.paths import PROJECT_ROOT
 from taalreiziger.quests import quest_system
@@ -173,7 +174,7 @@ def build(game, lookup, form, text, screen, commands, identity):
     room = game.room
     clock = save.get('worldClock') or {}
     tracked = save.get('trackedQuest')
-    return {
+    record = {
         'id': uuid.uuid4().hex,
         'created': datetime.now().astimezone().isoformat(timespec='seconds'),
         'install_id': identity['install_id'] if identity else None,
@@ -192,6 +193,9 @@ def build(game, lookup, form, text, screen, commands, identity):
         'text': text,
         'form': form,
     }
+    if side_page := side_column.current_command():     # a report about a page in the side window stays traceable
+        record['side_page'] = side_page
+    return record
 
 
 def quest_summary(save, qid, lookup):

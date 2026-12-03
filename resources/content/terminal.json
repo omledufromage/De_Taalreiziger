@@ -160,6 +160,7 @@
     "main_parser_description": "De Taalreiziger — terminal-MUD",
     "main_help": "existing save slot or character name",
     "main_help_2": "list existing disk save slots",
+    "main_help_zijkolom": "zijkolom: met zijkolom als argument open je de zijkolom in een tweede venster (python3 terminal.py zijkolom).",
     "main_print_3": "Voortgang opgeslagen. Tot ziens!",
     "main_print_4": "Deze sessie is niet opgeslagen. Tot ziens!",
     "fresh_return_profile_name": "",

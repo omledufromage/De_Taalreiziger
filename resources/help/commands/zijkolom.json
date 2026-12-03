@@ -1,0 +1,50 @@
+{
+  "title": [
+    "ZIJKOLOM",
+    "SIDE COLUMN"
+  ],
+  "intro": [
+    "De zijkolom is een tweede venster naast het spel. Daarin zie je de hulppagina’s die je opvraagt, bijvoorbeeld help koop. Later toont de zijkolom ook de minder gewone werkwoorden van de plek waar je bent. Dat deel is nu nog leeg.",
+    "The side column is a second window beside the game. In it you see the help pages you ask for, for example help koop. Later the side column will also show the less common verbs of the place where you are. That part is still empty for now."
+  ],
+  "entries": [
+    [
+      "zijkolom",
+      "Lees hoe je de zijkolom opent en hoe ze nu staat.",
+      "Read how to open the side column and see its current setting."
+    ],
+    [
+      "zijkolom hier",
+      "Pagina’s verschijnen hier en ook in de zijkolom. Dit is de standaard.",
+      "Pages appear here and also in the side column. This is the default."
+    ],
+    [
+      "zijkolom ernaast",
+      "Pagina’s verschijnen alleen in de zijkolom. Hier zie je dan één korte regel, bijvoorbeeld (→ zijkolom: help koop).",
+      "Pages appear only in the side column. Here you then see one short line, for example (→ zijkolom: help koop)."
+    ],
+    [
+      "zijkolom leeg",
+      "Maak de pagina in de zijkolom leeg.",
+      "Clear the page in the side column."
+    ]
+  ],
+  "notes": [
+    [
+      "Zo open je de zijkolom: open een tweede terminal, of splits het venster van je terminal in twee. Typ daar taalreiziger zijkolom, of python3 terminal.py zijkolom in de map van het spel. Ctrl+C sluit de zijkolom weer.",
+      "How to open the side column: open a second terminal, or split your terminal window in two. Type taalreiziger zijkolom there, or python3 terminal.py zijkolom in the game folder. Ctrl+C closes the side column again."
+    ],
+    [
+      "Het hoofdvenster blijft zoals het is: alles verschijnt daar zoals altijd, tenzij je zijkolom ernaast kiest.",
+      "The main window stays as it is: everything appears there as always, unless you choose zijkolom ernaast."
+    ],
+    [
+      "Is de zijkolom niet open terwijl je zijkolom ernaast gekozen hebt? Dan verschijnen de pagina’s gewoon hier.",
+      "Is the side column not open while you have chosen zijkolom ernaast? Then the pages simply appear here."
+    ]
+  ],
+  "related": [
+    "help",
+    "vertelling"
+  ]
+}

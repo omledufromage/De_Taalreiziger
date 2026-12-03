@@ -12,7 +12,8 @@ sys.path.insert(0, str(ROOT)); sys.path.insert(0, str(ROOT / 'src'))
 from taalreiziger import terminal
 
 TEMP = TemporaryDirectory()
-patch.multiple(terminal, SAVES=Path(TEMP.name), BACKUPS=Path(TEMP.name) / 'backups').start()
+patch.multiple(terminal, SAVES=Path(TEMP.name), BACKUPS=Path(TEMP.name) / 'backups',
+               SIDE_DIR=Path(TEMP.name) / 'zijkolom').start()   # main() switches the side file on: never in the project root
 
 
 def session(answers):

@@ -7,6 +7,7 @@ listed or touched.
 """
 from datetime import date
 import importlib.util
+import json
 import os
 from pathlib import Path
 import shutil
@@ -30,6 +31,8 @@ def build_fake_root(base):
     (root / 'saves' / 'backups' / 'b1.json').write_text('{"dummy": "backup"}\n', encoding='utf-8')
     (root / 'meldingen').mkdir()
     (root / 'meldingen' / 'fouten.jsonl').write_text('{"id": "dummy"}\n', encoding='utf-8')
+    (root / 'zijkolom').mkdir()
+    (root / 'zijkolom' / 'zijkolom.json').write_text('{"dummy": "zijkolom van het project"}\n', encoding='utf-8')
     (root / 'scratch').mkdir()
     return root
 
@@ -60,6 +63,8 @@ with TemporaryDirectory() as temp:
     SAVES = ROOT / 'saves'
     TOOL = ROOT / 'tools' / 'play.py'
     REPORTS = ROOT / 'meldingen'
+    SIDE = ROOT / 'zijkolom'
+    side_before = tree_state(SIDE)
     saves_before = tree_state(SAVES)
     reports_before = tree_state(REPORTS)
     code_before = sorted(str(p.relative_to(ROOT / 'src')) for p in (ROOT / 'src').rglob('*'))
@@ -166,6 +171,31 @@ with TemporaryDirectory() as temp:
     assert 'Testmelding' in (folder / 'meldingen' / 'fouten.jsonl').read_text(encoding='utf-8')
     assert (folder / 'meldingen' / 'installatie.json').is_file()
     assert tree_state(REPORTS) == reports_before
+
+    # The side file: a play run writes the play folder's own zijkolom/zijkolom.json, never the project's; --zijkolom
+    # copies it next to the transcript; a symlinked zijkolom/ (or one resolving into the project's) is refused.
+    result = play('--folder', str(folder), '--slot', 'Proef', '--zijkolom', '--transcript', 'side.txt',
+                  '-c', 'help koop', '-c', 'stop')
+    assert result.returncode == 0 and 'side file:' in result.stderr, result
+    own = json.loads((folder / 'zijkolom' / 'zijkolom.json').read_text(encoding='utf-8'))
+    assert own['format'] == 'de-taalreiziger-zijkolom' and own['state'] == 'stopped' and own['page']['command'] == 'help koop'
+    assert json.loads((folder / 'side.zijkolom.json').read_text(encoding='utf-8')) == own
+    assert tree_state(SIDE) == side_before
+    result = play('--folder', str(folder), '--slot', 'Proef', '--transcript', 'plain.txt', '-c', 'stop')
+    assert not (folder / 'plain.zijkolom.json').exists()          # without --zijkolom: no copy
+    assert tree_state(SIDE) == side_before
+    assert 'zijkolom' in tool.GUARDED
+    swap_in_link_side = lambda: ((folder / 'zijkolom').rename(folder / 'zijkolom.real'),
+                                 (folder / 'zijkolom').symlink_to(SIDE, target_is_directory=True))
+    swap_in_link_side()
+    for args in (('--slot', 'Proef', '-c', 'kijk', '-c', 'stop'), ('--list',), ('--refresh',), ('--zijkolom', '-c', 'stop')):
+        refused(play('--folder', str(folder), *args), 'symbolic link')
+    expect_error(lambda: tool.copy_side_file(folder, folder / 'x.txt'), 'symbolic link')
+    (folder / 'zijkolom').unlink()
+    (folder / 'zijkolom.real').rename(folder / 'zijkolom')
+    expect_error(lambda: tool.check_path(SIDE.parent, SIDE / 'zijkolom.json'), 'project zijkolom/')
+    expect_error(lambda: play_folder(folder=SIDE), 'refusing')
+    assert tree_state(SIDE) == side_before
 
     # CR1-1: src/ or terminal.py linked to the project (review D1, D2), or a link anywhere below.
     def swap_in_link(name, target, is_dir):
@@ -315,6 +345,7 @@ with TemporaryDirectory() as temp:
     # The fake project's saves/ and src/ are untouched by all of the above.
     assert tree_state(SAVES) == saves_before
     assert tree_state(REPORTS) == reports_before
+    assert tree_state(SIDE) == side_before
     assert sorted(str(p.relative_to(ROOT / 'src')) for p in (ROOT / 'src').rglob('*')) == code_before
 
 print('PASS play tool: copy, commands, transcript, snapshots, refusals, symlink and foreign-folder '

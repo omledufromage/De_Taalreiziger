@@ -35,6 +35,11 @@
           "Choose how the game narrates your actions (full, short or off). Type help vertelling for details."
         ],
         [
+          "zijkolom",
+          "Toon hulppagina’s in een tweede venster. Typ help zijkolom voor de uitleg.",
+          "Show help pages in a second window. Type help zijkolom for details."
+        ],
+        [
           "meld fout <tekst>",
           "Meld een fout in het spel. Typ help fout voor alle vormen en meer uitleg.",
           "Report a mistake in the game. Type help fout for all forms and more details."

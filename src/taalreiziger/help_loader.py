@@ -65,8 +65,13 @@ def page_rows(page):
     return rows
 
 
+RECORD = None   # a list while the side column captures a page (engine/side_column.py): `show` adds its rows
+
+
 def show(rows):
     print(render(rows, get_terminal_size(fallback=(80, 24)).columns))
+    if RECORD is not None:
+        RECORD.append(rows)
 
 
 def command(topic):

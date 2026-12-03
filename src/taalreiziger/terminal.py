@@ -21,7 +21,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from taalreiziger.paths import DATA_DIR
 from taalreiziger.records import objects
-from taalreiziger.paths import PROJECT_ROOT, REPORTS_DIR, SAVES_DIR
+from taalreiziger.paths import PROJECT_ROOT, REPORTS_DIR, SAVES_DIR, SIDE_DIR
 from taalreiziger import help_loader as game_help
 from taalreiziger.engine import appearance, capacity, carried_items, doors, echo, guilds, lighting, local_maps, newbie, roaming_npcs, world_maps
 from taalreiziger.terminal_colors import bold, dialogue, italic, named_entrance, styled
@@ -59,6 +59,7 @@ from taalreiziger.quests import narrative_cases
 from taalreiziger.quests import quest_system
 from taalreiziger.engine import player_reports
 from taalreiziger.engine import numbers_help
+from taalreiziger.engine import side_column
 from taalreiziger.engine import bank
 from taalreiziger.engine.professions import RACES, SPECIALISATIONS
 
@@ -241,6 +242,8 @@ def load(slot):
     out.setdefault('magicSettings',{}).setdefault('nouns',True)
     if out['magicSettings'].setdefault('echo', echo.DEFAULT_MODE) not in echo.MODES:
         out['magicSettings']['echo'] = echo.DEFAULT_MODE
+    if out['magicSettings'].setdefault('sidePages', side_column.DEFAULT_MODE) not in side_column.MODES:
+        out['magicSettings']['sidePages'] = side_column.DEFAULT_MODE
     try:
         foundation.clean(out)
     except (AttributeError, KeyError, TypeError, ValueError, OverflowError) as error:
@@ -1068,6 +1071,7 @@ class Game:
         snap=needs.begin(self)
         handled=self._run(cmd)
         if needs.finish(self,snap,' '.join(cmd.lower().strip().split())) and self.autosave:persist(self.slot,self.s)
+        side_column.update(self)
         return handled
 
     def _run(self,cmd):
@@ -1091,7 +1095,9 @@ class Game:
         specific handler accepted it (natural_commands tries rewritten forms this way)."""
         if echo.handle_setting(self, s):
             return True
-        if numbers_help.handle(s):
+        if side_column.handle(self, s):
+            return True
+        if side_column.page(self, s, lambda: numbers_help.handle(s)):
             return True
         if (newbie.handle(self, s) or lighting.handle(self, s)
                 or appearance.inspect_self(self, s) or appearance.handle(self, s)
@@ -1253,7 +1259,7 @@ class Game:
         elif s in {'atlas toestand', 'wereldkaart toestand'}:marches_world_state.show(self.s)
         elif s in {'atlas','wereldkaart'} or s.startswith('atlas '):self.atlas(s.partition(' ')[2])
         elif s in {'instellingen','huis van de taal','museum','bibliotheek'}:self.institutions()
-        elif s.partition(' ')[0] in {'help', 'hulp', '?'}:game_help.command(s.partition(' ')[2])
+        elif s.partition(' ')[0] in {'help', 'hulp', '?'}:side_column.page(self, s, lambda: game_help.command(s.partition(' ')[2]) or True)
         elif s.startswith('vertaal '):self.translate(s[len('vertaal '):])
         elif s=='vertaal':print(CONTENT.text('run_print_22'))
         elif s=='waar ben ik':print(self.room['name'])
@@ -1278,7 +1284,10 @@ class Game:
             print(journey_progress.summary(self))
             campaign_journal.show_character_progress(self.s)
         elif s=='woorden':
-            for w in self.room['words']:print(w['nl'],CONTENT.text('run_print_38'),w['en'])
+            def show_words():
+                for w in self.room['words']:print(w['nl'],CONTENT.text('run_print_38'),w['en'])
+                return True
+            side_column.page(self, s, show_words)
         elif s=='neem' or s=='pak' or s.startswith('neem ') or s.startswith('pak '):
             self.take_item(s.partition(' ')[2])
         elif s=='draag':
@@ -1310,9 +1319,9 @@ class Game:
         elif s in {'zinnen','zinsbouw'}:self.sentences()
         elif s in {'school','kleuterschool','peuterklas'}:self.school()
         elif s == 'handboek' or s.startswith('handboek '):
-            handbook.show(self, s.partition(' ')[2])
+            side_column.page(self, s, lambda: handbook.show(self, s.partition(' ')[2]) or True)
         elif s.startswith('woordenboek '):
-            handbook.dictionary(WORLD, s.partition(' ')[2])
+            side_column.page(self, s, lambda: handbook.dictionary(WORLD, s.partition(' ')[2]) or True)
         else:print(CONTENT.text('run_print_46'))
         return True
 
@@ -1416,7 +1425,8 @@ def confirm_save():
 
 
 def main():
-    parser=argparse.ArgumentParser(description=CONTENT.text('main_parser_description'))
+    parser=argparse.ArgumentParser(description=CONTENT.text('main_parser_description'),
+                                   epilog=CONTENT.text('main_help_zijkolom'))
     parser.add_argument('--slot',default=None,help=CONTENT.text('main_help'))
     parser.add_argument('--list',action='store_true',help=CONTENT.text('main_help_2'))
     args=parser.parse_args()
@@ -1447,21 +1457,26 @@ def main():
             break
     print(CONTENT.text('main_print_2'))
     print(CONTENT.text('main_ai_notice'))
+    side_column.enable(SIDE_DIR)
     game.look(arriving=True)
+    side_column.update(game)
     try:
-        while True:
-            print()
-            cmd = input(prompt_text(game.s, game.room))
-            print()
-            if cmd.strip().casefold() in QUIT_COMMANDS:
-                break
-            if not game.run(cmd):break
-    except EOFError:print()
-    except KeyboardInterrupt:print(CONTENT.text('main_print_5'))
-    if confirm_save():
-        game.save(commit=True)
-        print(CONTENT.text('main_print_3'))
-    else:
-        print(CONTENT.text('main_print_4'))
+        try:
+            while True:
+                print()
+                cmd = input(prompt_text(game.s, game.room))
+                print()
+                if cmd.strip().casefold() in QUIT_COMMANDS:
+                    break
+                if not game.run(cmd):break
+        except EOFError:print()
+        except KeyboardInterrupt:print(CONTENT.text('main_print_5'))
+        if confirm_save():
+            game.save(commit=True)
+            print(CONTENT.text('main_print_3'))
+        else:
+            print(CONTENT.text('main_print_4'))
+    finally:
+        side_column.stop()      # `state: stopped` in the side file, also after Ctrl+C or EOF
 
 if __name__=='__main__':main()

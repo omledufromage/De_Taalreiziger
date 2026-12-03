@@ -26,6 +26,24 @@ python3 terminal.py
 - Saves are kept in `saves/`, next to `terminal.py`. Keep the `src/` and `resources/` folders next to `terminal.py`. Next time, type the character's name at the first prompt.
 - `De_Taalreiziger_Quick_Start.txt` has more starting tips and explains how to recover a save from a backup.
 
+### The side column (a second window)
+
+Help pages (`help koop`, `woorden`, `handboek` …) can also appear in a second window beside the game, so the game window stays clean. The game never needs it. Open a second terminal window or pane, go to the same game folder, and start the side column there:
+
+```bash
+python3 terminal.py zijkolom      # or: taalreiziger zijkolom
+```
+
+Then play in the first window as usual. In the game, `zijkolom ernaast` sends pages only to the side window, `zijkolom hier` (the default) shows them in both windows, and `help zijkolom` explains the rest. Press Ctrl+C in the side window to close it.
+
+How to put the two side by side:
+
+- **Linux:** two terminal windows next to each other, or a split in a terminal that has one (Terminator, Tilix, kitty, WezTerm). With tmux: `tmux`, then Ctrl+B `%` splits the window left and right.
+- **macOS:** two Terminal windows (Cmd+N), or in iTerm2 a split pane (Cmd+D). On macOS, Terminal's own Cmd+D only splits the view of one window; it does not start a second shell.
+- **Windows:** in Windows Terminal, Alt+Shift+Plus opens a pane beside the current one, or open a second window. If `python3` is not found, use `py terminal.py zijkolom` (and `py terminal.py` for the game).
+
+The side column has been tested on Linux (terminal and tmux), not yet on macOS or Windows. If something looks wrong there, `meld fout` in the game or an issue on GitHub helps.
+
 ### The `taalreiziger` command
 
 To start the game from any folder by typing `taalreiziger`, install it once with pipx:
